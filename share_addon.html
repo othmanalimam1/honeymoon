@@ -60,7 +60,7 @@ async function checkInbox(){const m=location.hash.match(/^#s=([zj][\w-]+)/);if(!
   box.remove();if(pc.length===1)openPage("plan",pc[0]);else goFav();toast("تم الاستقبال ✓");};}
 /* ---- المفضلة: زر المشاركة + مفضلة الشريك + علامة «الاثنين» ---- */
 const _render4=render;
-render=function(){_render4();let bar=$("#shbar");
+render=function(){_render4();let bar=$("#shbar");["#when","#whenre"].forEach(x=>{const e=$(x);if(e)e.style.visibility=MODE==="fav"?"hidden":"";if(e)e.style.position=MODE==="fav"?"absolute":"";});
  if(MODE!=="fav"){if(bar)bar.remove();return;}
  if(!bar){bar=document.createElement("div");bar.id="shbar";$("#grid").before(bar);}
  const P=PFAV();bar.innerHTML=`<button onclick="shareAll()">↗ شارك مفضلتي مع شريكي</button>${P.length?`<span class="note">مفضلة شريكك: ${P.length}</span>`:""}`;
