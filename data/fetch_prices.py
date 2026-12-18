@@ -1,8 +1,12 @@
-import truststore;truststore.inject_into_ssl()
-import json,re,urllib.request,statistics,datetime
+# يحوّل أسعار الفنادق المذكورة في ويكي فوياج إلى ريال بسعر الصرف الحالي ويكتب data/prices.json
+try:
+  import truststore;truststore.inject_into_ssl()
+except ImportError:pass
+import json,re,urllib.request,statistics,datetime,os
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 R=json.load(urllib.request.urlopen("https://open.er-api.com/v6/latest/SAR"))
-rates=R["rates"];date=datetime.datetime.utcfromtimestamp(R["time_last_update_unix"]).strftime("%Y-%m-%d")
-s=open("D:/honeymapp/core.html",encoding="utf-8").read()
+rates=R["rates"];date=datetime.datetime.fromtimestamp(R["time_last_update_unix"],datetime.timezone.utc).strftime("%Y-%m-%d")
+s=open(os.path.join(ROOT,"core.html"),encoding="utf-8").read()
 i=s.find("const REG=")+10;REG,_=json.JSONDecoder().raw_decode(s[i:])
 LOC={"تركيا":"TRY","فرنسا":"EUR","المملكة المتحدة":"GBP","سويسرا":"CHF","إيطاليا":"EUR","إسبانيا":"EUR","اليونان":"EUR","النمسا":"EUR","البرتغال":"EUR","المجر":"HUF","التشيك":"CZK","ماليزيا":"MYR","إندونيسيا":"IDR","تايلاند":"THB","المالديف":"USD","اليابان":"JPY","كوريا الجنوبية":"KRW","سنغافورة":"SGD","فيتنام":"VND","سريلانكا":"LKR","المغرب":"MAD","مصر":"EGP","الأردن":"JOD","الإمارات":"AED","قطر":"QAR","عُمان":"OMR","جورجيا":"GEL","أذربيجان":"AZN","البوسنة والهرسك":"BAM","تنزانيا":"USD","جنوب أفريقيا":"ZAR","موريشيوس":"MUR","سيشل":"SCR","أستراليا":"AUD","نيوزيلندا":"NZD","الولايات المتحدة":"USD","كندا":"CAD"}
 SYM=[(r"US\$|USD",'USD'),(r"€|euro|EUR",'EUR'),(r"£|GBP",'GBP'),(r"\bTL\b|TRY|lira",'TRY'),(r"\bRM\b|MYR",'MYR'),(r"₩|KRW",'KRW'),(r"baht|THB|฿",'THB'),(r"lari|GEL",'GEL'),(r"manat|AZN",'AZN'),(r"\bJD\b|JOD",'JOD'),(r"\bQR\b|QAR",'QAR'),(r"¥|yen|JPY",'JPY'),(r"dong|VND|₫",'VND'),(r"LKR|Rs",'LKR'),(r"CHF|Fr\.",'CHF'),(r"AED|Dhs?|dirham",'AED'),(r"MAD|\bDH\b",'MAD'),(r"EGP|LE\b|E£",'EGP'),(r"IDR|\bRp",'IDR'),(r"HUF|Ft\b",'HUF'),(r"CZK|Kč",'CZK'),(r"\bR\s?\d",'ZAR'),(r"OMR|\bRO\b",'OMR'),(r"KM\b|BAM",'BAM'),(r"MUR",'MUR'),(r"SCR",'SCR')]
@@ -31,5 +35,5 @@ for c,L in REG.items():
         v=parse(h["p"],c)
         if v:T[h["tier"]].append(v);per[h["n"]+"|"+r["k"]]=v
   out[c]={t:round(statistics.median(v)) for t,v in T.items() if v}
-json.dump({"date":date,"src":"https://open.er-api.com","tiers":out,"hotel":per},open("prices.json","w",encoding="utf-8"),ensure_ascii=False)
-print(date,len(per));[print(c,v) for c,v in list(out.items())]
+json.dump({"date":date,"src":"https://open.er-api.com","tiers":out,"hotel":per},open(os.path.join(ROOT,"data","prices.json"),"w",encoding="utf-8"),ensure_ascii=False)
+print("rates",date,"hotels priced:",len(per))

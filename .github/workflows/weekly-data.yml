@@ -1,0 +1,58 @@
+# تحديث أسبوعي لبيانات رحّال: مطاعم الحلال من OpenStreetMap وأسعار الصرف للفنادق
+# يعمل تلقائيًا كل يوم جمعة، ويمكن تشغيله يدويًا من تبويب Actions ← Run workflow
+name: تحديث البيانات الأسبوعي
+
+on:
+  schedule:
+    - cron: "0 3 * * 5"   # الجمعة 3 فجرًا بتوقيت غرينتش (6 صباحًا بتوقيت السعودية)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: weekly-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: أسعار الصرف وأسعار الفنادق بالريال
+        run: python data/fetch_prices.py
+
+      - name: مطاعم الحلال من OpenStreetMap
+        run: python data/fetch_osm.py
+
+      - name: بناء الصفحة
+        run: |
+          python data/make_country_data.py
+          python build.py
+
+      - name: حفظ التغييرات إن وُجدت
+        id: commit
+        run: |
+          git config user.name "rahhal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/osm.json data/prices.json country_data.html index.html
+          if git diff --cached --quiet; then
+            echo "لا تغييرات"; echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "تحديث البيانات الأسبوعي $(date -u +%Y-%m-%d)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: إعادة نشر الموقع
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "سيُنشر مع أول تحديث قادم"

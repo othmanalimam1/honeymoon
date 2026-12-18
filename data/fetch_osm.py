@@ -1,9 +1,20 @@
-import truststore;truststore.inject_into_ssl()
+# يجلب المطاعم الموسومة حلال حول كل منطقة من OpenStreetMap ويحدّث data/osm.json
+# التشغيل من جذر المستودع: python data/fetch_osm.py [--missing]
+#  بدون خيار: يحدّث كل المناطق، وإذا فشلت منطقة تبقى بياناتها القديمة كما هي
+#  --missing: يجلب فقط المناطق غير الموجودة
+try:
+  import truststore;truststore.inject_into_ssl()
+except ImportError:pass
 import json,re,time,urllib.request,urllib.parse,math,sys
-s=open("D:/honeymapp/core.html",encoding="utf-8").read()
+import os
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT=os.path.join(ROOT,"data","osm.json")
+s=open(os.path.join(ROOT,"core.html"),encoding="utf-8").read()
 i=s.find("const REG=")+10;REG,_=json.JSONDecoder().raw_decode(s[i:])
 LL=dict(re.findall(r'"([^"]+)":\[([-\d.]+),([-\d.]+)\]',s[s.find("const LL="):s.find("const LL=")+8000]) and [(a,(float(b),float(c))) for a,b,c in re.findall(r'"([^"]+)":\[([-\d.]+),([-\d.]+)\]',s[s.find("const LL="):s.find("const LL=")+8000])])
-out=json.load(open("osm.json",encoding="utf-8")) if len(sys.argv)>1 else {}
+out=json.load(open(OUT,encoding="utf-8")) if os.path.exists(OUT) else {}
+ONLY_MISSING="--missing" in sys.argv
+ok=fail=0
 EP=["https://overpass.kumi.systems/api/interpreter","https://overpass-api.de/api/interpreter","https://overpass.private.coffee/api/interpreter"]
 FIX={"venice":(45.4371,12.3326),"seychelles":(-4.6191,55.4513)}
 def center(r):
@@ -19,7 +30,7 @@ def dist(a,b):
 for c,L in REG.items():
   for r in L:
     k=r["k"]
-    if k in out:continue
+    if ONLY_MISSING and k in out:continue
     ce=center(r)
     if not ce:print("nocenter",k);continue
     a=f"(around:10000,{ce[0]},{ce[1]})"
@@ -29,7 +40,8 @@ for c,L in REG.items():
         req=urllib.request.Request(EP[t%len(EP)],data=urllib.parse.urlencode({"data":q}).encode(),headers={"User-Agent":"rahhal-app/1.0"})
         js=json.load(urllib.request.urlopen(req,timeout=70));break
       except Exception as e:print("retry",k,e);time.sleep(5)
-    else:continue
+    else:
+      fail+=1;print("failed, keeping old:",k);continue
     H,M=[],[]
     for e in js["elements"]:
       tg=e.get("tags",{});ll=(e.get("lat") or e["center"]["lat"],e.get("lon") or e["center"]["lon"])
@@ -44,5 +56,6 @@ for c,L in REG.items():
     H.sort(key=lambda x:x["d"]);M.sort(key=lambda x:x["d"])
     out[k]={"c":[round(ce[0],4),round(ce[1],4)],"h":H[:20],"nh":len(H)}
     print(k,len(H),flush=True)
-    json.dump(out,open("osm.json","w",encoding="utf-8"),ensure_ascii=False)
+    json.dump(out,open(OUT,"w",encoding="utf-8"),ensure_ascii=False);ok+=1
     time.sleep(4)
+print(f"done: {ok} updated, {fail} kept old")
