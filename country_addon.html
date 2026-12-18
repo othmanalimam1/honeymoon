@@ -49,10 +49,10 @@ function cPros(c){const d=cities(c)[0],v=CV[c]||["",""],h=halal(d),P=[],C=[];
  return[P,C];}
 function flightH(d,o){const a=ORG[o],b=LL[d.n]||d.ll;if(!a||!b)return 0;const r=x=>x*Math.PI/180;
  const km=2*6371*Math.asin(Math.sqrt(Math.sin(r(b[0]-a[0])/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(r(b[1]-a[1])/2)**2));return km/800+0.5;}
-function cMonths(c){const cs=cities(c),y=+($("#year")||{}).value||new Date().getFullYear(),now=new Date().getMonth();
+function cMonths(c){const cs=cities(c),W=typeof WHEN!=="undefined"&&WHEN&&WHEN.m?WHEN:null,y=W?W.y:(+($("#year")||{}).value||new Date().getFullYear()),now=W?W.m-1:new Date().getMonth();
  return GM.map((g,k)=>{const n=cs.filter(d=>d.best.includes(k+1)).length,t=Math.round(cs.reduce((s,d)=>s+d.t[k],0)/cs.length);
   const ok=n*2>=cs.length&&n>0,col=t>=33?"#d0453f":t>=27?"#e07b30":t>=16?"#2e9e6a":t>=8?"#3a8fd0":"#7a5cc2";
-  return`<div class="m${ok?" ok":""}${k===now?" cur":""}"><b>${g}</b><small>${hijri(y,k+1)}</small><div class="t" style="color:${col}">${t}°</div>${ok?"⭐":""}</div>`}).join("");}
+  return`<div class="m${ok?" ok":""}${k===now?" cur":""}"><b>${g}</b><small>${hijri(y,k)}</small><div class="t" style="color:${col}">${t}°</div>${ok?"⭐":""}</div>`}).join("");}
 function cCost(c){const d=cities(c)[0],T={1:[],2:[],3:[]};
  (REG[c]||[]).forEach(r=>r.h.forEach(h=>{const v=PR.hotel[h.n+"|"+r.k];if(v)T[h.tier].push(v);}));
  const nm=["","اقتصادي","متوسط","فاخر"];

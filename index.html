@@ -734,10 +734,10 @@ function cPros(c){const d=cities(c)[0],v=CV[c]||["",""],h=halal(d),P=[],C=[];
  return[P,C];}
 function flightH(d,o){const a=ORG[o],b=LL[d.n]||d.ll;if(!a||!b)return 0;const r=x=>x*Math.PI/180;
  const km=2*6371*Math.asin(Math.sqrt(Math.sin(r(b[0]-a[0])/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(r(b[1]-a[1])/2)**2));return km/800+0.5;}
-function cMonths(c){const cs=cities(c),y=+($("#year")||{}).value||new Date().getFullYear(),now=new Date().getMonth();
+function cMonths(c){const cs=cities(c),W=typeof WHEN!=="undefined"&&WHEN&&WHEN.m?WHEN:null,y=W?W.y:(+($("#year")||{}).value||new Date().getFullYear()),now=W?W.m-1:new Date().getMonth();
  return GM.map((g,k)=>{const n=cs.filter(d=>d.best.includes(k+1)).length,t=Math.round(cs.reduce((s,d)=>s+d.t[k],0)/cs.length);
   const ok=n*2>=cs.length&&n>0,col=t>=33?"#d0453f":t>=27?"#e07b30":t>=16?"#2e9e6a":t>=8?"#3a8fd0":"#7a5cc2";
-  return`<div class="m${ok?" ok":""}${k===now?" cur":""}"><b>${g}</b><small>${hijri(y,k+1)}</small><div class="t" style="color:${col}">${t}°</div>${ok?"⭐":""}</div>`}).join("");}
+  return`<div class="m${ok?" ok":""}${k===now?" cur":""}"><b>${g}</b><small>${hijri(y,k)}</small><div class="t" style="color:${col}">${t}°</div>${ok?"⭐":""}</div>`}).join("");}
 function cCost(c){const d=cities(c)[0],T={1:[],2:[],3:[]};
  (REG[c]||[]).forEach(r=>r.h.forEach(h=>{const v=PR.hotel[h.n+"|"+r.k];if(v)T[h.tier].push(v);}));
  const nm=["","اقتصادي","متوسط","فاخر"];
@@ -796,6 +796,55 @@ function countryPage(c){const R=REG[c],Ls=D.map((d,i)=>[d,i]).filter(([d])=>d.c=
  <button class="planbtn" onclick="toast('مخطط الرحلة قادم في المرحلة الثالثة ✈️')">✈️ خطط رحلتك في ${c}</button>
  <details class="info"><summary>معلومات السفر التفصيلية</summary><div class="cc">${travelInfo(d)}</div></details>`;
  setTimeout(()=>cMap(c),50);}
+</script>
+<style>
+/* ===== متى سفرتكم؟ ===== */
+#when{margin:0 16px 12px;background:#fff;border-radius:18px;padding:14px;box-shadow:0 2px 12px #3a253012}
+#when h3{margin:0 0 4px;font-size:17px}#when p{margin:0 0 10px;color:var(--mute);font-size:13px}
+#when .ms{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+#when .ms button{border:1px solid #ecd3dc;background:#fff;border-radius:12px;padding:8px 2px;font:inherit;font-size:13px;cursor:pointer;line-height:1.3}
+#when .ms button small{display:block;color:var(--mute);font-size:10px}
+#when .ms button:active{background:var(--soft)}
+#when .row{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:10px;font-size:13px}
+#when select{font:inherit;border:1px solid #ecd3dc;border-radius:10px;padding:4px 8px;background:#fff}
+#when .lnk{background:none;border:none;color:var(--mute);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline}
+#when.set{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px}
+#when.set b{color:var(--pri)}#when.set .grow{flex:1;font-size:14px}
+#when.skip{display:none}
+.fit{display:inline-block;border-radius:10px;padding:2px 8px;font-size:11px;font-weight:700;color:#fff;margin:4px 0 2px}
+.fit.f5{background:#2e9e6a}.fit.f4{background:#7fb03a}.fit.f3{background:#e0a030}.fit.f2{background:#d0453f}.fit.f1{background:#3a8fd0}.fit.f0{background:#a99aa1}
+.fitx{display:block;font-size:11px;color:var(--mute)}
+#whenre{display:none;margin:0 16px 10px;background:none;border:1px dashed #e3bfcd;border-radius:14px;padding:8px;width:calc(100% - 32px);font:inherit;font-size:13px;color:var(--pri);cursor:pointer}
+</style>
+<script>
+/* ===== المرحلة الثانية: سؤال اختياري عن موعد السفر وترتيب الدول حسبه ===== */
+let WHEN=(()=>{try{return JSON.parse(localStorage.getItem("rahhal_when"))}catch(e){return null}})();
+function saveWhen(w){WHEN=w;localStorage.setItem("rahhal_when",JSON.stringify(w));drawWhen();renderCountries();}
+function drawWhen(){let el=$("#when");if(!el){el=document.createElement("div");el.id="when";$("#grid").before(el);
+  const b=document.createElement("button");b.id="whenre";b.textContent="متى سفرتكم؟ رتّب الدول حسب موعدكم";b.onclick=()=>saveWhen(null);$("#grid").before(b);}
+ const y0=new Date().getFullYear(),re=$("#whenre");re.style.display="none";
+ if(WHEN==="skip"){el.className="skip";el.innerHTML="";re.style.display="block";return;}
+ if(WHEN&&WHEN.m){el.className="set";
+  el.innerHTML=`<span class="grow">سفرتكم في <b>${GM[WHEN.m-1]} ${WHEN.y}</b> <small style="color:var(--mute)">(${hijri(WHEN.y,WHEN.m-1)})</small> — الدول مرتّبة حسب الأنسب</span>
+  <button class="lnk" onclick="saveWhen(null)">تغيير</button><button class="lnk" onclick="saveWhen('skip')">إلغاء الترتيب</button>`;return;}
+ el.className="";const yy=+(el.dataset.y||y0+(new Date().getMonth()>9?1:0));
+ el.innerHTML=`<h3>متى سفرتكم؟</h3><p>اختيار اختياري: نرتّب لكم الدول حسب الجو والفعاليات في موعدكم.</p>
+ <div class="ms">${GM.map((g,k)=>`<button onclick="saveWhen({m:${k+1},y:${yy}})">${g}<small>${hijri(yy,k).replace(/\s*\d{4}.*$/,"").replace(/ \/ .*/,"")}</small></button>`).join("")}</div>
+ <div class="row"><label>السنة <select onchange="$('#when').dataset.y=this.value;drawWhen()">${[y0,y0+1,y0+2].map(y=>`<option ${y===yy?"selected":""}>${y}</option>`).join("")}</select></label>
+ <button class="lnk" onclick="saveWhen('skip')">تخطّي</button></div>`;}
+// ملاءمة الدولة لشهر معيّن (1–12)
+function fit(c,m){const cs=D.filter(d=>d.c===c),k=m-1;
+ const ok=cs.filter(d=>d.best.includes(m)).length/cs.length,t=cs.reduce((s,d)=>s+d.t[k],0)/cs.length,r=cs.reduce((s,d)=>s+(d.r?d.r[k]:0),0)/cs.length;
+ const ev=cs.reduce((s,d)=>s+d.ev.filter(e=>e[0]===m).length,0)+(REG[c]||[]).filter(x=>!x.city).reduce((s,x)=>s+(x.ev||[]).filter(e=>e[0]===m).length,0);
+ let sc=ok*3+(ev?.5:0)-(t>=35?2:t>=32?1:0)-(t<=6?1.5:t<=10?.5:0)-(r>=15?1:0);
+ const lab=t>=35?["حار جدًا","f2"]:t<=6?["بارد جدًا","f1"]:sc>=2.5?["ممتاز في موعدكم","f5"]:ok>0&&sc>=1?["مناسب","f4"]:r>=15?["موسم أمطار","f1"]:ok>0?["مقبول","f3"]:["ليس أفضل وقت","f0"];
+ return{sc,lab,t:Math.round(t),ev};}
+const _rc=renderCountries;
+renderCountries=function(){_rc();if(!WHEN||!WHEN.m)return;const g=$("#grid"),cards=[...g.querySelectorAll(".card")];
+ const S=cards.map(cd=>{const c=cd.querySelector("h3").textContent,f=fit(c,WHEN.m);
+  cd.querySelector("h3").insertAdjacentHTML("afterend",`<span class="fit ${f.lab[1]}">${f.lab[0]}</span><span class="fitx">${f.t}° متوسط العظمى${f.ev?` · ${f.ev} فعاليات`:""}</span>`);return[f.sc,cd];});
+ S.sort((a,b)=>b[0]-a[0]).forEach(([,cd])=>g.appendChild(cd));};
+drawWhen();if(WHEN&&WHEN.m)renderCountries();
 </script>
 <style>
 .ei{display:inline-block;width:1.1em;height:1.1em;vertical-align:-.18em;margin-inline-end:.15em}
