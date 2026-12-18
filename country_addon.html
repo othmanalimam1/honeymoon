@@ -108,7 +108,7 @@ function countryPage(c){const R=REG[c],Ls=D.map((d,i)=>[d,i]).filter(([d])=>d.c=
   <span class="tag best">⭐ ${g.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</span></div></div>`}).join("")
  :Ls.map(([d,i])=>`<div class="card" onclick="openPage('city',${i})"><div class="ph" style="background-image:url('${(IMG[d.n]||[""])[0]}')"></div>
   <div class="bd"><h3>${d.n}</h3><div class="why">${d.why}</div><span class="tag best">⭐ ${d.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</span></div></div>`).join("")}</div>
- <button class="planbtn" onclick="toast('مخطط الرحلة قادم في المرحلة الثالثة ✈️')">✈️ خطط رحلتك في ${c}</button>
+ <button class="planbtn" onclick="openPage('plan','${c}')">✈️ خطط رحلتك في ${c}</button>
  <details class="info"><summary>معلومات السفر التفصيلية</summary><div class="cc">${travelInfo(d)}</div></details>`;
  setTimeout(()=>cMap(c),50);}
 </script>

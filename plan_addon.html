@@ -1,0 +1,146 @@
+<style>
+/* ===== المرحلة الثالثة: مخطط الرحلة ===== */
+.pl-box{background:#fff;border-radius:16px;padding:14px;box-shadow:0 2px 10px #3a253010;margin-bottom:12px}
+.pl-box h4{margin:0 0 10px;font-size:15px}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{border:1px solid #ecd3dc;background:#fff;border-radius:14px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer}
+.seg button.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.stop{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #f3e4ea}
+.stop:last-child{border-bottom:none}
+.stop .nm{flex:1;font-size:14px}
+.stop.off .nm{color:var(--mute)}
+.stp{display:flex;align-items:center;gap:6px}
+.stp button,.mv button{width:30px;height:30px;border-radius:50%;border:1px solid #ecd3dc;background:#fff;font:inherit;font-size:16px;cursor:pointer;line-height:1}
+.stp b{min-width:42px;text-align:center;font-size:13px}
+.mv{display:flex;gap:4px}
+.tot{margin-top:10px;font-size:14px;color:var(--mute)}.tot b{color:var(--pri)}
+.leg{background:var(--soft);border-radius:14px;padding:10px 12px;margin:10px 0;font-size:13px}
+.leg .hd{font-weight:700;margin-bottom:6px;display:flex;justify-content:space-between;gap:8px}
+.leg table{width:100%;border-collapse:collapse}.leg td{padding:3px 2px}
+.leg td:last-child{text-align:left;white-space:nowrap}
+.leg a{font-size:12px}
+.day{background:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 2px 10px #3a253010;margin-bottom:10px}
+.day h4{margin:0 0 8px;font-size:15px;display:flex;justify-content:space-between;align-items:center}
+.day h4 small{color:var(--mute);font-weight:400;font-size:12px}
+.it{display:flex;gap:8px;align-items:flex-start;padding:7px 0;border-top:1px dashed #f0dce4;font-size:14px}
+.it .tm{flex:none;width:58px;color:var(--pri);font-size:12px;font-weight:700;padding-top:2px}
+.it .tx{flex:1;line-height:1.6}.it .tx small{display:block;color:var(--mute);font-size:12px}
+.it .tx a{font-size:12px;margin-inline-end:8px}
+.it .ac{display:flex;gap:2px;flex:none}
+.it .ac button{border:none;background:none;color:var(--mute);font-size:15px;cursor:pointer;padding:2px 5px}
+.it.rest .tx{color:#2e9e6a}
+.add{display:flex;gap:6px;margin-top:8px}
+.add input{flex:1;border:1px solid #ecd3dc;border-radius:12px;padding:8px 10px;font:inherit;font-size:13px}
+.add button{border:none;background:var(--soft);color:var(--pri);border-radius:12px;padding:0 12px;font:inherit;cursor:pointer}
+.sumt{width:100%;border-collapse:collapse;font-size:14px}.sumt td{padding:6px 2px;border-bottom:1px solid #f3e4ea}
+.sumt td:last-child{text-align:left;white-space:nowrap;font-weight:700}
+.sumt tr.all td{border:none;color:var(--pri);font-size:16px}
+.note{font-size:12px;color:var(--mute);margin:6px 0 0;line-height:1.7}
+.pbtn{border:none;border-radius:14px;padding:10px 14px;font:inherit;font-weight:700;cursor:pointer;background:var(--grad);color:#fff}
+.pbtn.ghost{background:#fff;color:var(--pri);border:1px solid #ecd3dc}
+</style>
+<script>
+/* ===== مخطط الرحلة: مدن داخل دولة واحدة، تنقل بينها، جدول تلقائي قابل للتعديل أو يدوي ===== */
+const TRAIN=new Set(["فرنسا","المملكة المتحدة","سويسرا","إيطاليا","إسبانيا","النمسا","التشيك","المجر","البرتغال","اليابان","كوريا الجنوبية","المغرب","مصر","تركيا","ماليزيا","تايلاند","فيتنام","سريلانكا","إندونيسيا","الولايات المتحدة","أستراليا","البوسنة والهرسك","جورجيا","أذربيجان"]);
+const PK=c=>"rahhal_plan_"+c;
+function units(c){const R=REG[c];
+ if(R)return R.map(r=>{const d=r.city&&D.find(x=>x.n===r.city),o=OSM[r.k];
+  return{id:r.k,n:r.n.split(" — ")[0],full:r.n,ll:(o&&o.c)||(d&&(LL[d.n]||d.ll)),s:r.s||[],f:r.f||[],act:d?d.act:[],res:RES[r.k]||[],h:r.h||[],ev:d?d.ev:(r.ev||[])}});
+ return D.filter(d=>d.c===c).map(d=>({id:d.n,n:d.n,full:d.n,ll:LL[d.n]||d.ll,s:[],f:[],act:d.act||[],res:[],h:[],ev:d.ev||[]}));}
+function km(a,b){if(!a||!b)return 0;const r=x=>x*Math.PI/180;return 2*6371*Math.asin(Math.sqrt(Math.sin(r(b[0]-a[0])/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(r(b[1]-a[1])/2)**2));}
+const hm=h=>{const t=Math.max(15,Math.round(h*4)*15),H=Math.floor(t/60),M=t%60;return H?`${H} س${M?` ${M} د`:""}`:`${M} د`;};
+const sar=v=>Math.round(v/10)*10;
+// طرق التنقل بين محطتين — تقدير حسب المسافة (للشخصين)
+function legs(c,a,b){const d=km(a,b)*1.25,M=[];if(!d)return M;
+ if(d<1500)M.push(["سيارة (إيجار أو أجرة خاصة)",d/75,[sar(150+d*0.5),sar(300+d*1.2)]]);
+ if(d<1000)M.push(["باص",d/60+0.5,[sar(d*0.12*2),sar(d*0.3*2)]]);
+ if(TRAIN.has(c)&&d>60&&d<1200)M.push(["قطار (إن توفّر خط)",d/110+0.5,[sar(d*0.25*2),sar(d*0.7*2)]]);
+ if(d>350)M.push(["طيران داخلي",d/700+2.5,[sar((150+d*0.15)*2),sar((350+d*0.35)*2)]]);
+ if(d<=60)M.unshift(["تاكسي",d/35,[sar(30+d*3),sar(60+d*6)]]);
+ return M;}
+function gdir(a,b,mode){return`https://www.google.com/maps/dir/?api=1&origin=${a[0]},${a[1]}&destination=${b[0]},${b[1]}&travelmode=${mode}`;}
+function loadPlan(c){try{const p=JSON.parse(localStorage.getItem(PK(c)));if(p&&p.stops)return p;}catch(e){}
+ const U=units(c);return{c,from:"جدة",tier:2,mode:"auto",stops:U.slice(0,Math.min(2,U.length)).map((u,i)=>({id:u.id,days:i?3:4})).concat(U.slice(2).map(u=>({id:u.id,days:0}))),days:null};}
+function savePlan(p){localStorage.setItem(PK(p.c),JSON.stringify(p));}
+let PL=null;
+// أقرب مطعم حلال لنقطة
+function nearHalal(u,ll){const o=OSM[u.id];if(!o||!o.h.length)return null;if(!ll)return o.h[0];
+ return o.h.reduce((b,x)=>km(ll,x.ll)<km(ll,b.ll)?x:b,o.h[0]);}
+function gen(p){const U=units(p.c),act=p.stops.filter(s=>s.days>0),days=[];
+ act.forEach((s,si)=>{const u=U.find(x=>x.id===s.id);if(!u)return;
+  const pool=[...u.s.map(x=>({txt:x.n,ll:x.ll,q:x.n})),...u.f.map(x=>({txt:x})),...u.act.map(x=>({txt:x}))];
+  const seen=new Set(),P=pool.filter(x=>{const k=x.txt.slice(0,12);if(seen.has(k))return false;seen.add(k);return true;});
+  let pi=0;const next=()=>P.length?P[pi++%P.length]:null;
+  for(let d=0;d<s.days;d++){const it=[],first=d===0,last=d===s.days-1&&si===act.length-1;
+   if(first&&si===0)it.push({tm:"الوصول",txt:`الوصول من ${p.from} والتسجيل في الفندق`,k:"t"});
+   else if(first)it.push({tm:"الصباح",txt:`الانتقال إلى ${u.n} (انظر طرق التنقل أعلاه)`,k:"t"});
+   if(last){it.push({tm:"الصباح",txt:"إفطار هادئ وتجهيز الحقائب",k:"r"});it.push({tm:"المغادرة",txt:`العودة إلى ${p.from}`,k:"t"});days.push({u:u.id,it});continue;}
+   const a=first?null:next(),b=next();
+   if(a)it.push({tm:"الصباح",txt:a.txt,ll:a.ll,q:a.q,k:"a"});
+   const h=nearHalal(u,(a||b||{}).ll);
+   it.push({tm:"الظهر",txt:"غداء ثم راحة في الفندق وأداء الصلاة",sub:h?`مطعم حلال قريب: ${h.n}`:"",hq:h?h.n:"",k:"r"});
+   if(b&&b!==a)it.push({tm:"العصر",txt:b.txt,ll:b.ll,q:b.q,k:"a"});
+   if(d===1&&u.res.length)it.push({tm:"المساء",txt:`أمسية في ${u.res[0].n}`,q:u.res[0].q,k:"a"});
+   else it.push({tm:"المساء",txt:first?"نزهة خفيفة قرب الفندق وعشاء رومانسي":"عشاء رومانسي ونزهة مسائية",k:"r"});
+   days.push({u:u.id,it});}});
+ return days;}
+function planPage(c){PL=loadPlan(c);const U=units(c);
+ // أضف أي منطقة جديدة لم تكن في الخطة المحفوظة
+ U.forEach(u=>{if(!PL.stops.find(s=>s.id===u.id))PL.stops.push({id:u.id,days:0});});
+ PL.stops=PL.stops.filter(s=>U.find(u=>u.id===s.id));
+ if(!PL.days)PL.days=PL.mode==="auto"?gen(PL):[];savePlan(PL);
+ $("#ptitle").textContent="خطة رحلتكم: "+c;drawPlan();}
+function drawPlan(){const p=PL,c=p.c,U=units(c),act=p.stops.filter(s=>s.days>0),nights=act.reduce((s,x)=>s+x.days,0);
+ const u0=act.length&&U.find(u=>u.id===act[0].id),fh=u0?flightH({n:"",ll:u0.ll},p.from):0;
+ let h=`<div class="pl-box"><h4>الإقلاع من</h4><div class="seg">${["جدة","المدينة المنورة"].map(o=>`<button class="${p.from===o?"on":""}" onclick="setP('from','${o}')">${o}</button>`).join("")}</div>
+  ${u0?`<p class="note">الطيران إلى ${u0.n}: حوالي ${hm(flightH({n:"",ll:u0.ll},p.from))} (تقدير حسب المسافة، بدون توقف). <a href="https://www.google.com/travel/flights?q=${encodeURIComponent("flights from "+(p.from==="جدة"?"JED":"MED")+" to "+u0.full)}" target="_blank">ابحث عن الرحلات وأسعارها</a></p>`:""}</div>
+ <div class="pl-box"><h4>المدن وعدد الليالي <small style="color:var(--mute);font-weight:400">(رتّبها بالأسهم)</small></h4>
+  ${p.stops.map((s,i)=>{const u=U.find(x=>x.id===s.id);return`<div class="stop${s.days?"":" off"}"><div class="mv"><button onclick="mvStop(${i},-1)" aria-label="أعلى">↑</button><button onclick="mvStop(${i},1)" aria-label="أسفل">↓</button></div>
+   <span class="nm">${u.n}</span><div class="stp"><button onclick="setDays(${i},-1)">−</button><b>${s.days?s.days+" ليالٍ":"—"}</b><button onclick="setDays(${i},1)">+</button></div></div>`}).join("")}
+  <div class="tot">المجموع: <b>${nights} ليلة</b> في ${act.length} ${act.length===1?"مدينة":"مدن"}</div></div>`;
+ // التنقل بين المحطات
+ for(let i=1;i<act.length;i++){const a=U.find(u=>u.id===act[i-1].id),b=U.find(u=>u.id===act[i].id),M=legs(c,a.ll,b.ll);if(!M.length)continue;
+  h+=`<div class="leg"><div class="hd"><span>${ic("pin")} من ${a.n} إلى ${b.n}</span><span>~${Math.round(km(a.ll,b.ll)*1.25)} كم</span></div><table>
+   ${M.map(m=>`<tr><td>${m[0]}</td><td>${hm(m[1])}</td><td dir="ltr">${m[2][0]} – ${m[2][1]} ر.س</td></tr>`).join("")}</table>
+   <a href="${gdir(a.ll,b.ll,"transit")}" target="_blank">المواصلات العامة في قوقل</a> <a href="${gdir(a.ll,b.ll,"driving")}" target="_blank">الطريق بالسيارة</a></div>`;}
+ if(act.length>1)h+=`<p class="note">مدة التنقل وأسعاره تقدير حسب المسافة للشخصين، وليست جدول رحلات فعلي. تأكد من المواعيد والأسعار من الروابط.</p>`;
+ // الجدول
+ h+=`<h3 class="sec">${ic("party")}الجدول يومًا بيوم</h3>
+ <div class="seg" style="margin-bottom:10px"><button class="${p.mode==="auto"?"on":""}" onclick="setMode('auto')">تلقائي</button><button class="${p.mode==="manual"?"on":""}" onclick="setMode('manual')">يدوي</button>
+ ${p.mode==="auto"?`<button onclick="regen()">↻ أعد اقتراح الجدول</button>`:""}</div>`;
+ if(p.mode==="manual"&&!p.days.length)p.days=act.flatMap(s=>Array.from({length:s.days},()=>({u:s.id,it:[]})));
+ h+=p.days.map((d,di)=>{const u=U.find(x=>x.id===d.u)||{n:"",full:""};return`<div class="day"><h4>اليوم ${di+1}<small>${u.n}</small></h4>
+  ${d.it.map((x,ii)=>`<div class="it ${x.k==="r"?"rest":""}"><span class="tm">${x.tm}</span><div class="tx">${x.txt}${x.sub?`<small>${x.sub}</small>`:""}
+   ${x.q?`<a href="${gmap(x.q+" "+u.n)}" target="_blank">على الخريطة</a>`:""}${x.hq?`<a href="${gmap(x.hq+" "+u.n)}" target="_blank">تقييمات المطعم</a>`:""}</div>
+   <div class="ac"><button title="لليوم السابق" onclick="mvIt(${di},${ii},-1)">↑</button><button title="لليوم التالي" onclick="mvIt(${di},${ii},1)">↓</button><button title="حذف" onclick="rmIt(${di},${ii})">✕</button></div></div>`).join("")||`<p class="note">لا يوجد نشاط بعد.</p>`}
+  <div class="add"><input id="ad${di}" placeholder="أضف نشاطًا لهذا اليوم…" onkeydown="if(event.key==='Enter')addIt(${di})"><button onclick="addIt(${di})">إضافة</button></div></div>`;}).join("")||`<p class="note">اختر عدد الليالي لمدينة واحدة على الأقل.</p>`;
+ // التكلفة
+ h+=`<h3 class="sec">${ic("bag")}التكلفة التقديرية بالريال</h3><div class="pl-box"><h4>مستوى الإقامة</h4><div class="seg">${["","اقتصادي","متوسط","فاخر"].map((n,t)=>t?`<button class="${p.tier===t?"on":""}" onclick="setP('tier',${t})">${n}</button>`:"").join("")}</div>${costTable(p,U,act,nights)}</div>
+ <p class="note">الجدول محفوظ في جوالك ويُفتح متى رجعت. المشاركة والطباعة والتقويم في المرحلة القادمة.</p>`;
+ $("#pbody").innerHTML=h;}
+function costTable(p,U,act,nights){const T=p.tier,R=REG[p.c]||[],hp=[];
+ R.forEach(r=>r.h.forEach(x=>{const v=PR.hotel[x.n+"|"+r.k];if(v&&x.tier===T)hp.push(v);}));hp.sort((a,b)=>a-b);
+ const med=hp.length?hp[Math.floor(hp.length/2)]:null,day=SAR_DAY[T];
+ let tr=[0,0];for(let i=1;i<act.length;i++){const a=U.find(u=>u.id===act[i-1].id),b=U.find(u=>u.id===act[i].id),M=legs(p.c,a.ll,b.ll);if(M.length){const m=M.reduce((x,y)=>x[2][0]<y[2][0]?x:y);tr[0]+=m[2][0];tr[1]+=m[2][1];}}
+ const hot=med?[med*nights,med*nights]:null,liv=[Math.round(day[0]*0.45)*nights,Math.round(day[1]*0.45)*nights];
+ const lo=(hot?hot[0]:Math.round(day[0]*0.55)*nights)+liv[0]+tr[0],hi=(hot?hot[1]*1.3:Math.round(day[1]*0.55)*nights)+liv[1]+tr[1];
+ const f=v=>Math.round(v).toLocaleString("en");
+ return`<table class="sumt"><tr><td>الفنادق (${nights} ليلة)</td><td dir="ltr">${hot?`${f(med*nights)} (~${f(med)} لليلة)`:"تقدير عام"}</td></tr>
+ <tr><td>الأكل والأنشطة والتنقل داخل المدن</td><td dir="ltr">${f(liv[0])} – ${f(liv[1])}</td></tr>
+ <tr><td>التنقل بين المدن (أرخص طريقة)</td><td dir="ltr">${f(tr[0])} – ${f(tr[1])}</td></tr>
+ <tr class="all"><td>المجموع بدون تذاكر الطيران الدولي</td><td dir="ltr">${f(lo)} – ${f(hi)} ر.س</td></tr></table>
+ <p class="note">سعر الليلة من متوسط الفنادق ${["","الاقتصادية","المتوسطة","الفاخرة"][T]} المذكورة في ويكي فوياج${hp.length?` (${hp.length} فندق)`:" — لا توجد أسعار مسجّلة لهذا المستوى، فاستخدمنا التقدير العام"}، محوّلًا بسعر صرف ${PR.date}. باقي البنود تقدير عام للشخصين.</p>`;}
+function setP(k,v){PL[k]=v;if(k==="from"&&PL.mode==="auto")PL.days=gen(PL);savePlan(PL);drawPlan();}
+function setDays(i,d){const s=PL.stops[i];s.days=Math.max(0,Math.min(14,s.days+d));if(PL.mode==="auto")PL.days=gen(PL);else syncManual();savePlan(PL);drawPlan();}
+function mvStop(i,d){const j=i+d;if(j<0||j>=PL.stops.length)return;[PL.stops[i],PL.stops[j]]=[PL.stops[j],PL.stops[i]];if(PL.mode==="auto")PL.days=gen(PL);else syncManual();savePlan(PL);drawPlan();}
+function syncManual(){const old=PL.days||[],nd=[];PL.stops.filter(s=>s.days>0).forEach(s=>{const mine=old.filter(d=>d.u===s.id);for(let k=0;k<s.days;k++)nd.push(mine[k]||{u:s.id,it:[]});});PL.days=nd;}
+function setMode(m){if(m===PL.mode)return;if(m==="auto"&&!confirm("سيُستبدل جدولك الحالي بجدول مقترح. متابعة؟"))return;
+ PL.mode=m;PL.days=m==="auto"?gen(PL):PL.days.map(d=>({u:d.u,it:[]}));if(m==="manual"&&PL.days.some(d=>0))0;savePlan(PL);drawPlan();}
+function regen(){if(!confirm("إعادة اقتراح الجدول ستلغي تعديلاتك. متابعة؟"))return;PL.days=gen(PL);savePlan(PL);drawPlan();}
+function rmIt(di,ii){PL.days[di].it.splice(ii,1);savePlan(PL);drawPlan();}
+function mvIt(di,ii,d){const j=di+d;if(j<0||j>=PL.days.length)return;const[x]=PL.days[di].it.splice(ii,1);PL.days[j].it.push(x);savePlan(PL);drawPlan();}
+function addIt(di){const el=$("#ad"+di),v=el.value.trim();if(!v)return;PL.days[di].it.push({tm:"نشاط",txt:v.replace(/[<>]/g,""),k:"a"});savePlan(PL);drawPlan();}
+// ربط الصفحة بالتنقل
+const _st=showTop;
+showTop=function(){const t=STK[STK.length-1];if(t&&t[0]==="plan"){const pg=$("#page");pg.style.display="block";pg.scrollTop=0;planPage(t[1]);return;}_st();};
+</script>
