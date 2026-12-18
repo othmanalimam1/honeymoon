@@ -48,6 +48,7 @@ body,button,input,select{font-family:"Tajawal","Segoe UI",Tahoma,sans-serif}
 .card:active{transform:scale(.98)}
 .tabs button{transition:background .15s,color .15s}
 .favbtn{display:grid;place-items:center;font-size:22px}
+.tabs button{display:flex;align-items:center;gap:6px}.tabs .ico{width:17px;height:17px}
 </style>
 <nav id="nav">
  <button data-v="home" class="on" onclick="goHome()"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg></i>الرئيسية</button>
@@ -94,7 +95,7 @@ function countryPage(c){const R=REG[c],L=D.map((d,i)=>[d,i]).filter(([d])=>d.c==
  :L.map(([d,i])=>`<div class="card" onclick="openPage('city',${i})"><div class="ph" style="background-image:url('${(IMG[d.n]||[""])[0]}')"></div>
   <div class="bd"><h3>${d.n}</h3><div class="why">${d.why}</div><span class="tag best">⭐ ${d.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</span></div></div>`).join("")}</div>`;}
 // نستخدم دوال التفاصيل الحالية ثم نوزّع أقسامها على تبويبات
-const TABS=[["ov","✨ نظرة عامة"],["cl","🌤️ المناخ"],["st","🏨 الإقامة"],["se","🧭 المعالم والفعاليات"]];
+const TABS=[["ov",ic("star")+"نظرة عامة"],["cl",ic("sun")+"المناخ"],["st",ic("bed")+"الإقامة"],["se",ic("pin")+"المعالم والفعاليات"]];
 function tabOf(h){return /المناخ/.test(h)?"cl":/الفنادق|المنتجعات/.test(h)?"st":/الفعاليات|المعالم|الأنشطة/.test(h)?"se":"ov";}
 function detailPage(fill,title,favName){fill();$("#dlg").close();
  const src=document.createElement("div");src.innerHTML=$("#dbody").innerHTML;

@@ -69,6 +69,7 @@ ul.ev li{background:var(--soft);border-radius:12px;padding:10px 12px}
 ul.ev b{color:var(--pri)}
 .legend{font-size:12px;color:var(--mute)}
 .ctry{padding:0 24px 14px}.ctry .mapbtn{margin:4px 2px}.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:12px}.rgrid .card{cursor:pointer}
+.sec{display:flex;align-items:center;gap:8px}.sec .ico{color:var(--pri);flex:none}
 </style>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
@@ -98,6 +99,9 @@ ul.ev b{color:var(--pri)}
 <dialog id="dlg"><div class="dh"><h2 id="dt"></h2><button onclick="dlg.close()">✕</button></div><div class="db" id="dbody"></div></dialog>
 
 <script>
+const ICP={"star": "<path d=\"M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z\"/>", "leaf": "<path d=\"M5 19c0-9 6-14 15-14 0 9-5 15-14 15z\"/><path d=\"M5 19l8-8\"/>", "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"/>", "party": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4\"/><path d=\"M9 15l2 2 4-4\"/>", "bed": "<path d=\"M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6\"/><circle cx=\"7\" cy=\"11\" r=\"2\"/>", "palm": "<path d=\"M12 22c0-6 0-10 1-13\"/><path d=\"M13 9c-2-3-6-3-8-1 3 0 5 1 8 1zM13 9c2-3 6-3 8-1-3 0-5 1-8 1zM13 9c0-3-2-5-5-6 1 2 3 4 5 6zM13 9c1-3 3-4 6-4-2 1-4 3-6 4z\"/><path d=\"M6 22h12\"/>", "pin": "<path d=\"M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z\"/><circle cx=\"12\" cy=\"9\" r=\"2.5\"/>", "bag": "<rect x=\"4\" y=\"7\" width=\"16\" height=\"13\" rx=\"2\"/><path d=\"M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M4 12h16\"/>"};
+function ic(k){return '<svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+ICP[k]+'</svg>'}
+
 const GM=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
 const W=p=>"https://en.wikipedia.org/wiki/"+p;
 // t: متوسط الحرارة العظمى °م، r: أيام المطر (≥1 مم تقريبًا) أو null، st: المحطة ومصدر جدول ويكيبيديا، u: رابط الصفحة
@@ -377,19 +381,19 @@ function openRegion(c,i){const r=REG[c][i],g=regData(r),y=+$("#year").value,loc=
   <p class="legend">ملخص بأسلوبنا من آراء ومراجعات منشورة: ${r.src.map((u,j)=>`<a href="${u}" target="_blank">مصدر ${j+1}</a>`).join(" · ")}</p>`:`<p class="legend">لم نجمع آراء الزوار لهذه المنطقة بعد.</p>`;
  $("#dbody").innerHTML=`<p><a href="#" onclick="openCountry('${c}');return false">→ رجوع إلى مناطق ${c}</a></p>
  ${g.img?`<div class="hero" style="background-image:url('${g.img[0]}')"></div><div class="credit">📷 ويكيميديا كومنز — <a href="${g.img[1]}" target="_blank">المصدر والترخيص</a></div>`:""}
- <h3 class="sec">✨ بماذا تتميز</h3><ul class="ev">${r.f.map(x=>`<li>${x}</li>`).join("")}</ul>
- <h3 class="sec">🌿 الأجواء وكلام الناس</h3><p>${r.v}</p>${op}
- <h3 class="sec">🌤️ المناخ على مدار سنة ${y}م</h3>
+ <h3 class="sec">${ic("star")}بماذا تتميز</h3><ul class="ev">${r.f.map(x=>`<li>${x}</li>`).join("")}</ul>
+ <h3 class="sec">${ic("leaf")}الأجواء وكلام الناس</h3><p>${r.v}</p>${op}
+ <h3 class="sec">${ic("sun")}المناخ على مدار سنة ${y}م</h3>
  <table><tr><th>الشهر الميلادي</th><th>الشهر الهجري المقابل</th><th>متوسط العظمى</th><th>أيام المطر</th><th>أفضل وقت</th><th>فعاليات</th></tr>${rows}</table>
  <p class="legend">📚 مصدر المناخ: ${g.st} — <a href="${g.u}" target="_blank">ويكيبيديا</a>.${g.bc?" ⭐ أفضل الأشهر محسوبة آليًا من المناخ.":""}</p>
- <h3 class="sec">🎉 الفعاليات</h3><ul class="ev">${g.ev.map(e=>`<li><b>${GM[e[0]-1]} (${hijri(y,e[0]-1)})</b> — ${e[1]}<br><small>${e[2]}</small> ${e[3]?`<small>📚 <a href="${e[3]}" target="_blank">المصدر</a></small>`:`<small style="color:#c0392b">⚠️ لم يُتحقق منه</small>`}</li>`).join("")||"<li>لم نُضف فعاليات موثقة لهذه المنطقة بعد.</li>"}</ul>
- <h3 class="sec">🏨 الفنادق</h3>${r.h.length?"":`<p class="legend">لا توجد فنادق لهذه المنطقة في دليل ويكي فوياج بعد — ابحث في <a href="${gmap("hotels "+r.n)}" target="_blank">خرائط قوقل</a>.</p>`}<ul class="ev">${r.h.map(h=>`<li><b>${TIER[h.tier]}</b> — ${h.n}${h.p?` <small>· ${h.p}</small>`:""}<br>
+ <h3 class="sec">${ic("party")}الفعاليات</h3><ul class="ev">${g.ev.map(e=>`<li><b>${GM[e[0]-1]} (${hijri(y,e[0]-1)})</b> — ${e[1]}<br><small>${e[2]}</small> ${e[3]?`<small>📚 <a href="${e[3]}" target="_blank">المصدر</a></small>`:`<small style="color:#c0392b">⚠️ لم يُتحقق منه</small>`}</li>`).join("")||"<li>لم نُضف فعاليات موثقة لهذه المنطقة بعد.</li>"}</ul>
+ <h3 class="sec">${ic("bed")}الفنادق</h3>${r.h.length?"":`<p class="legend">لا توجد فنادق لهذه المنطقة في دليل ويكي فوياج بعد — ابحث في <a href="${gmap("hotels "+r.n)}" target="_blank">خرائط قوقل</a>.</p>`}<ul class="ev">${r.h.map(h=>`<li><b>${TIER[h.tier]}</b> — ${h.n}${h.p?` <small>· ${h.p}</small>`:""}<br>
   <small>${h.u?`<a href="${h.u}" target="_blank">الموقع الرسمي</a> · `:""}<a href="${gmap(h.n+" "+loc)}" target="_blank">⭐ التقييمات والصور في خرائط قوقل</a></small></li>`).join("")}</ul>
  <p class="legend">الفنادق والأسعار من <a href="${r.wv[0]}" target="_blank">دليل ويكي فوياج</a> (دليل سياحي مفتوح) وقد تكون الأسعار قديمة — راجع التقييمات الحالية والسعر في خرائط قوقل قبل الحجز.</p>
- <h3 class="sec">🌴 المنتجعات</h3>${(RES[r.k]||[]).length?`<ul class="ev">${RES[r.k].map(h=>`<li><b>${h.n}</b>${h.a?` <small>· ${h.a}</small>`:""}${h.p?` <small>· ${h.p}</small>`:""}<br>
+ <h3 class="sec">${ic("palm")}المنتجعات</h3>${(RES[r.k]||[]).length?`<ul class="ev">${RES[r.k].map(h=>`<li><b>${h.n}</b>${h.a?` <small>· ${h.a}</small>`:""}${h.p?` <small>· ${h.p}</small>`:""}<br>
   <small>${h.u?`<a href="${h.u}" target="_blank">الموقع الرسمي</a> · `:""}<a href="${gmap(h.q)}" target="_blank">⭐ التقييمات والصور في خرائط قوقل</a></small></li>`).join("")}</ul>
   <p class="legend">المنتجعات من دليل ويكي فوياج، والأسعار فيه قد تكون قديمة.</p>`:`<p class="legend">هذه منطقة مدينة، ولا توجد فيها منتجعات في الدليل الذي نعتمد عليه — اطّلع على الفنادق أعلاه.</p>`}
- <h3 class="sec">🧭 أبرز المعالم</h3><ul class="ev">${(r.s.length?"":"<li>لم نُضف معالم لهذه المنطقة بعد.</li>")+r.s.map(x=>`<li>📍 ${x.n} — <a href="${gmap(x.n+" "+loc)}" target="_blank">على الخريطة</a></li>`).join("")}</ul>`;
+ <h3 class="sec">${ic("pin")}أبرز المعالم</h3><ul class="ev">${(r.s.length?"":"<li>لم نُضف معالم لهذه المنطقة بعد.</li>")+r.s.map(x=>`<li>📍 ${x.n} — <a href="${gmap(x.n+" "+loc)}" target="_blank">على الخريطة</a></li>`).join("")}</ul>`;
  $("#dlg").scrollTop=0;if(!$("#dlg").open)$("#dlg").showModal();}
 function render(){
   const q=$("#q").value.trim(),r=$("#region").value,m=+$("#month").value,ty=$("#type").value,bu=+$("#bud").value,fo=$("#favonly").checked,vz=$("#novisa").checked;
@@ -459,11 +463,11 @@ function openD(i){
   const im=IMG[d.n];
   $("#dbody").innerHTML=`${im?`<div class="hero" style="background-image:url('${im[0]}')"></div><div class="credit">📷 الصورة من ويكيميديا كومنز برخصة حرة — <a href="${im[1]}" target="_blank">المصدر والترخيص</a></div>`:""}
   <p><b>للعرسان:</b> ${d.why} · ${d.ty.map(t=>TI[t]+" "+t).join("، ")}</p>
-  <h3 class="sec">🧳 معلومات السفر</h3><div class="cc">${travelInfo(d)}</div>${TRAVEL_NOTE}<h3 class="sec">🌤️ المناخ على مدار سنة ${y}م</h3>
+  <h3 class="sec">${ic("bag")}معلومات السفر</h3><div class="cc">${travelInfo(d)}</div>${TRAVEL_NOTE}<h3 class="sec">${ic("sun")}المناخ على مدار سنة ${y}م</h3>
   <table><tr><th>الشهر الميلادي</th><th>الشهر الهجري المقابل</th><th>متوسط العظمى</th><th>أيام المطر</th><th>أفضل وقت</th><th>فعاليات</th></tr>${rows}</table>
   <p class="legend">📚 مصدر المناخ: ${d.st} — عبر <a href="${d.u}" target="_blank">جدول المناخ في ويكيبيديا</a>. الحرارة متوسط العظمى اليومية مقرّبًا، وأيام المطر هي الأيام التي يسقط فيها 1 مم أو أكثر.<br>الأشهر الهجرية محسوبة بتقويم أم القرى وتتقدّم نحو 11 يومًا كل سنة — غيّر السنة من الأعلى.${d.bc?"<br>⭐ أفضل الأشهر لهذه الوجهة محسوبة آليًا من المناخ: حرارة معتدلة وقلة الأمطار.":""}</p>
-  <h3 class="sec">🎉 الفعاليات والمهرجانات</h3><ul class="ev">${d.ev.map(e=>`<li><b>${GM[e[0]-1]} (${hijri(y,e[0]-1)})</b><br>${e[1]}<br><small>${e[2]}</small><br><small>${e[3]?`📚 <a href="${e[3]}" target="_blank">المصدر</a>`:`<span style="color:#c0392b">⚠️ لم يُتحقق منه — راجع الموقع الرسمي</span>`}</small></li>`).join("")||"<li>لم نُضف فعاليات موثقة لهذه الوجهة بعد.</li>"}</ul>
-  <h3 class="sec">🧭 الأنشطة والمعالم</h3><ul class="ev">${d.act.map(a=>`<li>📍 ${a}</li>`).join("")}</ul>`;
+  <h3 class="sec">${ic("party")}الفعاليات والمهرجانات</h3><ul class="ev">${d.ev.map(e=>`<li><b>${GM[e[0]-1]} (${hijri(y,e[0]-1)})</b><br>${e[1]}<br><small>${e[2]}</small><br><small>${e[3]?`📚 <a href="${e[3]}" target="_blank">المصدر</a>`:`<span style="color:#c0392b">⚠️ لم يُتحقق منه — راجع الموقع الرسمي</span>`}</small></li>`).join("")||"<li>لم نُضف فعاليات موثقة لهذه الوجهة بعد.</li>"}</ul>
+  <h3 class="sec">${ic("pin")}الأنشطة والمعالم</h3><ul class="ev">${d.act.map(a=>`<li>📍 ${a}</li>`).join("")}</ul>`;
   $("#dlg").showModal();
 }
 ["q","region","month","type","bud","favonly","novisa"].forEach(id=>$("#"+id).addEventListener("input",render));
@@ -520,6 +524,7 @@ body,button,input,select{font-family:"Tajawal","Segoe UI",Tahoma,sans-serif}
 .card:active{transform:scale(.98)}
 .tabs button{transition:background .15s,color .15s}
 .favbtn{display:grid;place-items:center;font-size:22px}
+.tabs button{display:flex;align-items:center;gap:6px}.tabs .ico{width:17px;height:17px}
 </style>
 <nav id="nav">
  <button data-v="home" class="on" onclick="goHome()"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg></i>الرئيسية</button>
@@ -566,7 +571,7 @@ function countryPage(c){const R=REG[c],L=D.map((d,i)=>[d,i]).filter(([d])=>d.c==
  :L.map(([d,i])=>`<div class="card" onclick="openPage('city',${i})"><div class="ph" style="background-image:url('${(IMG[d.n]||[""])[0]}')"></div>
   <div class="bd"><h3>${d.n}</h3><div class="why">${d.why}</div><span class="tag best">⭐ ${d.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</span></div></div>`).join("")}</div>`;}
 // نستخدم دوال التفاصيل الحالية ثم نوزّع أقسامها على تبويبات
-const TABS=[["ov","✨ نظرة عامة"],["cl","🌤️ المناخ"],["st","🏨 الإقامة"],["se","🧭 المعالم والفعاليات"]];
+const TABS=[["ov",ic("star")+"نظرة عامة"],["cl",ic("sun")+"المناخ"],["st",ic("bed")+"الإقامة"],["se",ic("pin")+"المعالم والفعاليات"]];
 function tabOf(h){return /المناخ/.test(h)?"cl":/الفنادق|المنتجعات/.test(h)?"st":/الفعاليات|المعالم|الأنشطة/.test(h)?"se":"ov";}
 function detailPage(fill,title,favName){fill();$("#dlg").close();
  const src=document.createElement("div");src.innerHTML=$("#dbody").innerHTML;
