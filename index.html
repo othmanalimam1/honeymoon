@@ -973,7 +973,7 @@ function costTable(p,U,act,nights){const T=p.tier,R=REG[p.c]||[],hp=[];
  const hot=med?[med*nights,med*nights]:null,liv=[Math.round(day[0]*0.45)*nights,Math.round(day[1]*0.45)*nights];
  const lo=(hot?hot[0]:Math.round(day[0]*0.55)*nights)+liv[0]+tr[0],hi=(hot?hot[1]*1.3:Math.round(day[1]*0.55)*nights)+liv[1]+tr[1];
  const f=v=>Math.round(v).toLocaleString("en");
- return`<table class="sumt"><tr><td>الفنادق (${nights} ليلة)</td><td dir="ltr">${hot?`${f(med*nights)} (~${f(med)} لليلة)`:"تقدير عام"}</td></tr>
+ return`<table class="sumt"><tr><td>الفنادق (${nights} ليلة)</td><td>${hot?`<span dir="ltr">${f(med*nights)}</span><small style="display:block;font-weight:400;color:var(--mute)">${f(med)} لليلة</small>`:"تقدير عام"}</td></tr>
  <tr><td>الأكل والأنشطة والتنقل داخل المدن</td><td dir="ltr">${f(liv[0])} – ${f(liv[1])}</td></tr>
  <tr><td>التنقل بين المدن (أرخص طريقة)</td><td dir="ltr">${f(tr[0])} – ${f(tr[1])}</td></tr>
  <tr class="all"><td>المجموع بدون تذاكر الطيران الدولي</td><td dir="ltr">${f(lo)} – ${f(hi)} ر.س</td></tr></table>
