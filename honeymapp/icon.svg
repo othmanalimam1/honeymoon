@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3aa0ff"/><stop offset="1" stop-color="#bfe6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="44" fill="url(#sky)"/>
+  <g fill="#fff" opacity=".85">
+    <ellipse cx="45" cy="160" rx="28" ry="9"/><ellipse cx="160" cy="45" rx="22" ry="7"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="2.4s" repeatCount="indefinite"/>
+    <!-- plane -->
+    <g transform="translate(100 55) rotate(-8)">
+      <path d="M-45 0 Q-40 -9 0 -8 L38 -6 Q50 0 38 6 L0 8 Q-40 9 -45 0Z" fill="#fff" stroke="#1d4f91" stroke-width="2"/>
+      <path d="M-5 -7 L-20 -32 L-8 -32 L15 -7Z" fill="#ff7a45"/>
+      <path d="M-5 7 L-14 24 L-4 24 L12 7Z" fill="#ff7a45"/>
+      <path d="M-42 -2 L-50 -20 L-40 -20 L-30 -4Z" fill="#ff7a45"/>
+      <circle cx="10" cy="-1" r="2.2" fill="#1d4f91"/><circle cx="19" cy="-1" r="2.2" fill="#1d4f91"/><circle cx="28" cy="-1" r="2.2" fill="#1d4f91"/>
+    </g>
+    <!-- rope + suitcase swinging -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-18 92 62;18 92 62;-18 92 62" dur="2s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+      <path d="M92 62 Q88 100 92 128" fill="none" stroke="#5a3a1a" stroke-width="2.5" stroke-dasharray="4 2"/>
+      <path d="M84 132 v-6 h16 v6" fill="none" stroke="#5a3a1a" stroke-width="3"/>
+      <rect x="70" y="131" width="44" height="32" rx="6" fill="#c0392b" stroke="#7b1f16" stroke-width="2"/>
+      <rect x="80" y="131" width="5" height="32" fill="#f1c40f"/><rect x="99" y="131" width="5" height="32" fill="#f1c40f"/>
+    </g>
+  </g>
+</svg>
