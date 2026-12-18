@@ -76,7 +76,7 @@ ul.ev b{color:var(--pri)}
 <body>
 <header>
   <img src="icon.svg" alt="أيقونة">
-  <div><h1>رحّال 💑</h1><p>دليلكما لوجهات شهر العسل — المناخ بالهجري والميلادي، والفعاليات والأنشطة</p></div>
+  <div><h1>رحّال</h1><p>دليلكما لوجهات شهر العسل — المناخ بالهجري والميلادي، والفعاليات والأنشطة</p></div>
 </header>
 <div class="bar">
   <input id="q" placeholder="ابحث عن مدينة أو دولة…">
@@ -401,7 +401,7 @@ function render(){
    <button class="${CMP.includes(d.n)?"on":""}" title="أضف للمقارنة" onclick="toggleCmp(event,'${d.n}')">⚖️</button></div>
    <div class="ph" style="background-image:url('${(IMG[d.n]||[""])[0]}')"></div><div class="bd">
    <div class="flag">${d.ty.map(t=>TI[t]).join("")||RI[d.reg]}</div><h3>${d.n}</h3><small>${d.c} · ${d.reg}</small>
-   <div class="why">💑 ${d.why}</div>
+   <div class="why">${d.why}</div>
    <span class="tag">🌡️ الآن ${d.t[nowM]}°م</span><span class="tag">${BUD[d.bud]}</span><span class="tag best">⭐ ${d.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</span>
    <span class="tag">${(VS[(CV[d.c]||[])[0]]||["🛂 —"])[0]}</span></div></div>`).join("")||`<p>${fo?"لم تُضف وجهات للمفضلة بعد — اضغط 🤍 على أي وجهة.":"لا توجد نتائج"}</p>`;
   $("#cmpbar").style.display=CMP.length?"flex":"none";
@@ -419,11 +419,11 @@ function initMap(){if(MAP||!window.L){if(!window.L)$("#map").innerHTML="<p style
 function drawMap(list){if(!MAP||!MK)return;MK.clearLayers();
  list.forEach(([d,i])=>{const p=LL[d.n]||d.ll;if(!p)return;
   L.circleMarker(p,{radius:8,color:"#fff",weight:2,fillColor:FAV.has(d.n)?"#e0245e":"#c2477a",fillOpacity:.9}).addTo(MK)
-   .bindPopup(`<b>${d.n}</b> — ${d.c}<br><small>💑 ${d.why}</small><br><button onclick="openD(${i})">التفاصيل</button>`);});}
+   .bindPopup(`<b>${d.n}</b> — ${d.c}<br><small>${d.why}</small><br><button onclick="openD(${i})">التفاصيل</button>`);});}
 function openCmp(){
   const [a,b]=CMP.map(dest), y=+$("#year").value;
   CM=(+$("#month").value||nowM+1)-1;
-  const card=d=>`<div class="cc"><h4>${d.ty.map(t=>TI[t]).join("")} ${d.n}</h4><div class="why">${d.c} · 💑 ${d.why}</div>
+  const card=d=>`<div class="cc"><h4>${d.ty.map(t=>TI[t]).join("")} ${d.n}</h4><div class="why">${d.c} · ${d.why}</div>
     ${travelInfo(d)}
     <div class="kv"><span>أفضل الأشهر</span><b>${d.best.map(x=>GM[x-1]).join("، ")}</b></div>
     <div class="kv"><span>أبرد / أحر شهر</span><b>${Math.min(...d.t)}° / ${Math.max(...d.t)}°</b></div>
@@ -446,7 +446,7 @@ function setCM(k,first){
     <div class="kv"><span>أيام المطر</span><b>${d.r?d.r[k]:"—"}</b></div>
     <div class="kv"><span>من أفضل الأشهر؟</span><b>${d.best.includes(k+1)?"⭐ نعم":"لا"}</b></div>
     <div class="kv"><span>فعاليات</span><b>${ev(d)}</b></div>
-    ${s>o?`<span class="win">💑 الأنسب في هذا الشهر</span>`:s===o?`<span class="win">🤝 متقاربتان</span>`:""}</div>`;
+    ${s>o?`<span class="win">⭐ الأنسب في هذا الشهر</span>`:s===o?`<span class="win">🤝 متقاربتان</span>`:""}</div>`;
   const draw=()=>{box.innerHTML=`<div class="cw">${col(a,sa,sb)}${col(b,sb,sa)}</div>`;box.classList.remove("fade");};
   if(first)return draw(); box.classList.add("fade"); setTimeout(draw,160);
 }
@@ -458,7 +458,7 @@ function openD(i){
     <td>${d.best.includes(k+1)?"⭐":""}</td><td>${d.ev.filter(e=>e[0]===k+1).map(e=>e[1]).join("، ")}</td></tr>`).join("");
   const im=IMG[d.n];
   $("#dbody").innerHTML=`${im?`<div class="hero" style="background-image:url('${im[0]}')"></div><div class="credit">📷 الصورة من ويكيميديا كومنز برخصة حرة — <a href="${im[1]}" target="_blank">المصدر والترخيص</a></div>`:""}
-  <p>💑 <b>للعرسان:</b> ${d.why} · ${d.ty.map(t=>TI[t]+" "+t).join("، ")}</p>
+  <p><b>للعرسان:</b> ${d.why} · ${d.ty.map(t=>TI[t]+" "+t).join("، ")}</p>
   <h3 class="sec">🧳 معلومات السفر</h3><div class="cc">${travelInfo(d)}</div>${TRAVEL_NOTE}<h3 class="sec">🌤️ المناخ على مدار سنة ${y}م</h3>
   <table><tr><th>الشهر الميلادي</th><th>الشهر الهجري المقابل</th><th>متوسط العظمى</th><th>أيام المطر</th><th>أفضل وقت</th><th>فعاليات</th></tr>${rows}</table>
   <p class="legend">📚 مصدر المناخ: ${d.st} — عبر <a href="${d.u}" target="_blank">جدول المناخ في ويكيبيديا</a>. الحرارة متوسط العظمى اليومية مقرّبًا، وأيام المطر هي الأيام التي يسقط فيها 1 مم أو أكثر.<br>الأشهر الهجرية محسوبة بتقويم أم القرى وتتقدّم نحو 11 يومًا كل سنة — غيّر السنة من الأعلى.${d.bc?"<br>⭐ أفضل الأشهر لهذه الوجهة محسوبة آليًا من المناخ: حرارة معتدلة وقلة الأمطار.":""}</p>
