@@ -709,6 +709,13 @@ render();
 .hl details summary{cursor:pointer;font-weight:700;margin:10px 0 6px}
 .planbtn{display:block;width:100%;margin:18px 0 8px;padding:16px;border:none;border-radius:16px;background:var(--grad);color:#fff;font:inherit;font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px #c2477a40}
 .srcn{font-size:12px;color:var(--mute);margin:4px 0 0}
+
+.costs b{font-size:15px;white-space:nowrap}
+.hl li .lk{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.hl li .lk a{display:inline-flex;align-items:center;gap:4px;text-decoration:none;background:var(--soft);color:var(--pri);border-radius:14px;padding:6px 10px;font-size:12px;margin:0}
+.mapwrap{position:relative}
+.maplock{position:absolute;inset:0;z-index:500;display:flex;align-items:flex-end;justify-content:center;padding:12px;background:transparent;border:none;font:inherit;cursor:pointer}
+.maplock span{background:#3a2530cc;color:#fff;border-radius:14px;padding:6px 12px;font-size:13px}
 @media (max-width:600px){.pc{grid-template-columns:1fr}#cmap{height:300px}}
 </style>
 <script>
@@ -741,14 +748,16 @@ function cCost(c){const d=cities(c)[0],T={1:[],2:[],3:[]};
  <p class="srcn">${ic("bag")} المصدر: أسعار الفنادق كما في <a href="https://ar.wikivoyage.org" target="_blank">ويكي فوياج</a> (قد تكون قديمة)، محوّلة بالريال بسعر صرف ${PR.date} من <a href="${PR.src}" target="_blank">open.er-api</a>. تحقق من السعر الحالي قبل الحجز.</p>`;}
 function cHalal(c){const R=REG[c]||[],h=halal(cities(c)[0]);let tot=0;
  const blocks=R.map((r,i)=>{const o=OSM[r.k];if(!o)return"";tot+=o.nh;const city=r.n.split(" — ")[0];
-  const li=o.h.slice(0,8).map(x=>`<li><b>${x.n}</b><small>${x.cu?x.cu+" · ":""}يبعد ${x.d} كم عن وسط المنطقة</small>
-   <a href="${gmap(x.n+" "+city)}" target="_blank">${ic("star")}التقييمات في خرائط قوقل</a>${x.u?`<a href="${x.u}" target="_blank">الموقع</a>`:""}</li>`).join("");
+  const li=o.h.slice(0,6).map(x=>`<li><b>${x.n}</b><small>${cuAr(x.cu)?cuAr(x.cu)+" · ":""}يبعد ${x.d} كم عن وسط المنطقة</small>
+   <div class="lk"><a href="${gmap(x.n+" "+city)}" target="_blank">⭐ التقييمات في قوقل</a>${x.u?`<a href="${x.u}" target="_blank">الموقع</a>`:""}</div></li>`).join("");
   return`<details${i===0?" open":""}><summary>${r.n} — ${o.nh?o.nh+" مطعم حلال مسجّل":"لا توجد مطاعم موسومة حلال"}</summary>${li?`<ul class="hl">${li}</ul>`:""}</details>`}).join("");
  const note=h&&h.p>=50?"في هذه الدولة أغلب المطاعم حلال أصلًا، لذلك قليل منها موسوم في الخريطة.":"البيانات من متطوعي OpenStreetMap: تأكد من شهادة الحلال في المطعم نفسه.";
  return`<p class="srcn">${note}</p>${blocks||"<p>لا توجد بيانات بعد.</p>"}<p class="srcn">المصدر: <a href="https://www.openstreetmap.org" target="_blank">OpenStreetMap</a> (المطاعم الموسومة حلال ضمن 10 كم من كل منطقة)، تاريخ الجلب ${OSM._date||""}.</p>`;}
+const CU={turkish:"تركي",burger:"برجر",pizza:"بيتزا",arab:"عربي",arabic:"عربي",lebanese:"لبناني",indian:"هندي",pakistani:"باكستاني",kebab:"كباب",chicken:"دجاج",italian:"إيطالي",chinese:"صيني",asian:"آسيوي",malaysian:"ماليزي",indonesian:"إندونيسي",thai:"تايلندي",japanese:"ياباني",korean:"كوري",regional:"محلي",local:"محلي",coffee_shop:"مقهى",seafood:"مأكولات بحرية",steak_house:"ستيك",sandwich:"سندويتشات",fried_chicken:"دجاج مقلي",middle_eastern:"شرق أوسطي",mediterranean:"متوسطي",moroccan:"مغربي",persian:"إيراني",afghan:"أفغاني",bangladeshi:"بنغالي",egyptian:"مصري",syrian:"سوري",yemeni:"يمني",somali:"صومالي",african:"أفريقي",international:"عالمي",american:"أمريكي",french:"فرنسي",greek:"يوناني",vietnamese:"فيتنامي",noodle:"نودلز",ice_cream:"آيس كريم",cake:"حلويات",dessert:"حلويات",breakfast:"فطور",grill:"مشويات",bbq:"مشويات",shawarma:"شاورما",falafel:"فلافل",doner:"دونر"};
+const cuAr=x=>CU[x]||"";
 let CMAP=null;
 function cMap(c){if(CMAP){CMAP.remove();CMAP=null;}const el=$("#cmap");if(!el||!window.L)return;
- const R=REG[c]||[],G={};CMAP=L.map(el,{scrollWheelZoom:false});
+ const R=REG[c]||[],G={};CMAP=L.map(el,{scrollWheelZoom:false,dragging:false});
  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:'&copy; OpenStreetMap'}).addTo(CMAP);
  LAY.forEach(([k])=>G[k]=L.layerGroup());const pts=[];
  const dot=(ll,col,r,txt,g)=>{if(!ll||ll.some(v=>typeof v!=="number"))return;L.circleMarker(ll,{radius:r,color:"#fff",weight:2,fillColor:col,fillOpacity:.95}).bindPopup(txt).addTo(G[g]);};
@@ -777,7 +786,7 @@ function countryPage(c){const R=REG[c],Ls=D.map((d,i)=>[d,i]).filter(([d])=>d.c=
  <h3 class="sec">${ic("bag")}التكلفة التقديرية بالريال</h3>${cCost(c)}
  <h3 class="sec">${ic("pin")}الخريطة</h3>
  <div class="mf">${LAY.map(([k,n,col])=>`<label><input type="checkbox" value="${k}" checked><span class="sw" style="background:${col}"></span>${n}</label>`).join("")}</div>
- <div id="cmap"></div>
+ <div class="mapwrap"><div id="cmap"></div><button class="maplock" onclick="this.remove();CMAP&&CMAP.dragging.enable()"><span>اضغط لتحريك الخريطة</span></button></div>
  <h3 class="sec">${ic("leaf")}المطاعم الحلال</h3>${cHalal(c)}
  <h3 class="sec">🗂️ ${R?"المناطق السياحية":"الوجهات"}</h3><div class="rgrid">${R?R.map((r,i)=>{const g=regData(r);return`<div class="card" onclick="openPage('region','${c}',${i})">
   <div class="ph" style="background-image:url('${(g.img||[""])[0]}')"></div><div class="bd"><h3>${r.n}</h3><div class="why">${r.v}</div>
