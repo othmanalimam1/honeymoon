@@ -1,0 +1,5 @@
+# يبني index.html من core.html (البيانات والمنطق) + طبقات الواجهة
+s=open("core.html",encoding="utf-8").read()
+add="".join(open(f,encoding="utf-8").read() for f in ["ui_addon.html","gestures_addon.html"])
+open("index.html","w",encoding="utf-8").write(s.replace("</body>",add+"\n</body>",1))
+print("index.html built")

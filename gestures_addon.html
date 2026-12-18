@@ -1,0 +1,76 @@
+<style>
+/* ===== اللمسات: نقرتان = مفضلة، ضغط مطوّل = مقارنة ===== */
+.card{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+.card .ic{display:none}
+.card .badges{position:absolute;top:8px;left:8px;z-index:3;display:flex;gap:4px;pointer-events:none}
+.card .badges span{background:#fff;border-radius:50%;width:30px;height:30px;display:grid;place-items:center;font-size:16px;box-shadow:0 1px 6px #0003}
+.card.sel{outline:3px solid var(--acc);outline-offset:-3px}
+.card.press{transform:scale(.97);transition:transform .45s}
+.card .pop{position:absolute;inset:0;display:grid;place-items:center;font-size:64px;pointer-events:none;z-index:4;animation:heart .7s ease forwards}
+@keyframes heart{0%{opacity:0;transform:scale(.4)}30%{opacity:1;transform:scale(1.15)}100%{opacity:0;transform:scale(1)}}
+#toast{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);z-index:80;background:#3a2530ee;color:#fff;border-radius:22px;padding:10px 18px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw;text-align:center}
+#toast.on{opacity:1}
+.hint{padding:0 16px 8px;font-size:12px;color:var(--mute)}
+#cmpbar{display:none!important}
+#cmpchip{position:fixed;bottom:76px;right:16px;z-index:56;background:var(--grad);color:#fff;border-radius:22px;padding:8px 14px;font-size:13px;display:none;align-items:center;gap:8px;box-shadow:0 3px 12px #0003}
+#cmpchip button{background:#fff3;border:none;color:#fff;border-radius:50%;width:24px;height:24px;cursor:pointer}
+</style>
+<div id="toast"></div>
+<div id="cmpchip"><span id="cmpchipt"></span><button onclick="CMP=[];render();syncMarks()" aria-label="إلغاء">✕</button></div>
+<script>
+// ---- الوجهات القابلة للمقارنة: مدن D أو مناطق REG ----
+function regionByName(n){for(const c in REG){const i=REG[c].findIndex(r=>r.n===n);if(i>=0)return[c,i];}return null;}
+function dest(n){const d=D.find(x=>x.n===n);if(d)return d;const ci=regionByName(n);if(!ci)return null;
+ const [c,i]=ci,r=REG[c][i],g=regData(r),base=(r.city&&D.find(x=>x.n===r.city))||D.find(x=>x.c===c);
+ return{n:r.n,c,ty:base.ty,why:r.v,t:g.t,r:g.r,best:g.best,ev:g.ev,act:r.f,bud:base.bud,
+  ll:LL[r.city]||base.ll||LL[base.n]||(r.s[0]&&r.s[0].ll)||(r.h[0]&&r.h[0].ll)};}
+const isCountry=k=>D.some(d=>d.c===k)&&!D.some(d=>d.n===k);
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),2200);}
+function keyOf(card){return card.dataset.k||(card.querySelector("h3")||{}).textContent||"";}
+function syncMarks(){document.querySelectorAll(".card").forEach(c=>{const k=keyOf(c);let b=c.querySelector(".badges");
+  if(!b){b=document.createElement("div");b.className="badges";c.appendChild(b);}  const h=(FAV.has(k)?"<span>❤️</span>":"")+(CMP.includes(k)?"<span>⚖️</span>":"");if(b.innerHTML!==h)b.innerHTML=h;
+  if(c.classList.contains("sel")!==CMP.includes(k))c.classList.toggle("sel",CMP.includes(k));});
+ const ch=$("#cmpchip");ch.style.display=CMP.length===1?"flex":"none";
+ setTxt($("#cmpchipt"),CMP.length===1?`⚖️ ${CMP[0]} — اضغط مطولًا على وجهة ثانية`:"");setTxt($("#cmpn"),String(CMP.length||""));}
+function setTxt(e,t){if(e&&e.textContent!==t)e.textContent=t;}
+function favToggle(card){const k=keyOf(card);if(!k)return;const on=!FAV.has(k);on?FAV.add(k):FAV.delete(k);saveFav();
+ const p=document.createElement("div");p.className="pop";p.textContent=on?"❤️":"🤍";card.appendChild(p);setTimeout(()=>p.remove(),700);
+ toast(on?`❤️ أُضيفت «${k}» للمفضلة`:`أُزيلت «${k}» من المفضلة`);syncMarks();}
+function cmpPick(card){const k=keyOf(card);
+ if(isCountry(k)||!dest(k)){toast("⚖️ المقارنة بين الوجهات — افتح الدولة واضغط مطولًا على إحدى وجهاتها");return;}
+ if(navigator.vibrate)navigator.vibrate(30);
+ if(CMP.includes(k)){CMP=CMP.filter(x=>x!==k);toast(`أُلغي تحديد «${k}»`);syncMarks();return;}
+ CMP=[...CMP,k].slice(-2);syncMarks();
+ if(CMP.length===2){toast(`⚖️ ${CMP[0]} مقابل ${CMP[1]}`);setTimeout(()=>{openCmp();},250);}else toast(`⚖️ حُدّدت «${k}» — اضغط مطولًا على وجهة أخرى`);}
+// ---- ربط اللمسات بكل بطاقة ----
+function wire(card){if(card._w)return;card._w=1;const go=card.onclick;card.onclick=null;let t=0,tm=null,lp=null,long=false,sx=0,sy=0;
+ card.addEventListener("contextmenu",e=>e.preventDefault());
+ card.addEventListener("pointerdown",e=>{long=false;sx=e.clientX;sy=e.clientY;card.classList.add("press");
+  lp=setTimeout(()=>{long=true;card.classList.remove("press");cmpPick(card);},550);});
+ const stop=()=>{clearTimeout(lp);card.classList.remove("press");};
+ card.addEventListener("pointermove",e=>{if(Math.abs(e.clientX-sx)+Math.abs(e.clientY-sy)>12)stop();});
+ ["pointerup","pointercancel","pointerleave"].forEach(ev=>card.addEventListener(ev,stop));
+ card.addEventListener("click",e=>{if(e.target.closest("button,a"))return;e.preventDefault();if(long){long=false;return;}
+  const now=Date.now();if(now-t<300){clearTimeout(tm);t=0;favToggle(card);return;}
+  t=now;tm=setTimeout(()=>{t=0;go&&go.call(card,e);},300);});}
+let _mq=0;const MO=new MutationObserver(()=>{if(_mq)return;_mq=setTimeout(()=>{MO.disconnect();document.querySelectorAll(".card").forEach(wire);syncMarks();_mq=0;MO.observe(document.body,{childList:true,subtree:true});},0);});
+MO.observe(document.body,{childList:true,subtree:true});
+// ---- المفضلة: دول ومناطق ووجهات ----
+const _render2=render;
+render=function(){if(MODE!=="fav")return _render2();
+ $("#favonly").checked=false;_render2();MODE="fav";
+ const ks=[...FAV];$("#count").textContent=`❤️ ${ks.length} في المفضلة`;
+ $("#grid").innerHTML=ks.map(k=>{const di=D.findIndex(d=>d.n===k),ri=regionByName(k);let img="",sub="",go="";
+  if(di>=0){img=(IMG[k]||[""])[0];sub=D[di].c;go=`openPage('city',${di})`;}
+  else if(ri){const r=REG[ri[0]][ri[1]];img=(regData(r).img||[""])[0];sub=ri[0]+" · منطقة";go=`openPage('region','${ri[0]}',${ri[1]})`;}
+  else if(isCountry(k)){const d0=D.find(d=>d.c===k);img=(IMG[d0.n]||[""])[0];sub="دولة";go=`openPage('country','${k}')`;}
+  else return"";
+  return`<div class="card" data-k="${k}" onclick="${go}"><div class="ph" style="background-image:url('${img}')"></div><div class="bd"><h3>${k}</h3><small>${sub}</small></div></div>`;}).join("")
+  ||`<p style="padding:0 16px">لا شيء في المفضلة بعد — انقر نقرتين على أي دولة أو وجهة لإضافتها ❤️</p>`;};
+goFav=function(){closePages();MODE="fav";$("#map").style.display="none";setNav("fav");render();scrollTo(0,0);};
+const _goHome=goHome;goHome=function(){MODE="home";_goHome();};
+goCmp=function(){if(CMP.length===2)openCmp();else toast("⚖️ اضغط مطولًا على وجهتين لمقارنتهما");};
+$("#count").insertAdjacentHTML("afterend",'<div class="hint">💡 نقرتان على أي بطاقة = ❤️ مفضلة · ضغط مطوّل على وجهتين = ⚖️ مقارنة</div>');
+$("#count").parentElement.after($(".hint"));
+render();
+</script>
