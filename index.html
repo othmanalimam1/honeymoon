@@ -6,36 +6,44 @@
 <title>رحّال — وجهات السفر</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#3aa0ff">
+<meta name="theme-color" content="#c2477a">
 <style>
-:root{--bg:#f4f8fc;--card:#fff;--ink:#1b2a3a;--mute:#6b7c8f;--pri:#1e7be0;--acc:#ff7a45}
+:root{--bg:#fdf6f7;--card:#fff;--ink:#3a2530;--mute:#8a6f7b;--pri:#c2477a;--acc:#e08a3c;--soft:#fbe9ef;--grad:linear-gradient(90deg,#c2477a,#e889a8)}
 *{box-sizing:border-box}
 body{margin:0;font-family:"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink)}
-header{display:flex;align-items:center;gap:14px;padding:16px 24px;background:linear-gradient(90deg,#1e7be0,#3aa0ff);color:#fff}
+header{display:flex;align-items:center;gap:14px;padding:16px 24px;background:var(--grad);color:#fff}
 header img{width:64px;height:64px}
 header h1{margin:0;font-size:26px}header p{margin:2px 0 0;opacity:.85;font-size:14px}
 .bar{display:flex;flex-wrap:wrap;gap:10px;padding:16px 24px}
-.bar input,.bar select{padding:10px 12px;border:1px solid #cfdbe8;border-radius:10px;font:inherit;background:#fff}
+.bar input,.bar select{padding:10px 12px;border:1px solid #ecd3dc;border-radius:10px;font:inherit;background:#fff}
 .bar input{flex:1;min-width:200px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;padding:0 24px 24px}
-.card{background:var(--card);border-radius:16px;padding:18px;box-shadow:0 2px 10px #0001;cursor:pointer;transition:.2s}
+.card{position:relative;background:var(--card);border-radius:16px;padding:18px;box-shadow:0 2px 10px #c2477a14;cursor:pointer;transition:.2s}
+.card .why{font-size:13px;color:var(--mute);margin-top:8px;line-height:1.5}
+.ic{position:absolute;top:12px;left:12px;display:flex;gap:6px}
+.ic button{border:1px solid #ecd3dc;background:#fff;border-radius:50%;width:34px;height:34px;cursor:pointer;font-size:16px}
+.ic button.on{background:var(--soft);border-color:var(--pri)}
+.chk{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid #ecd3dc;border-radius:10px;padding:0 12px;cursor:pointer}
+#cmpbar{position:sticky;bottom:0;background:var(--grad);color:#fff;padding:12px 24px;display:none;justify-content:space-between;align-items:center;gap:10px}
+#cmpbar button{background:#fff;color:var(--pri);border:none;border-radius:10px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer}
+.cmp td:first-child{font-weight:600;background:var(--soft);text-align:right;padding-right:10px}
 .card:hover{transform:translateY(-3px);box-shadow:0 6px 18px #0002}
 .card .flag{font-size:38px}.card h3{margin:6px 0 2px}.card small{color:var(--mute)}
-.tag{display:inline-block;background:#eaf3ff;color:var(--pri);border-radius:20px;padding:3px 10px;font-size:12px;margin:8px 4px 0 0}
+.tag{display:inline-block;background:var(--soft);color:var(--pri);border-radius:20px;padding:3px 10px;font-size:12px;margin:8px 4px 0 0}
 .best{background:#fff1ea;color:var(--acc)}
 dialog{border:none;border-radius:18px;width:min(960px,95vw);padding:0;box-shadow:0 10px 40px #0004}
 dialog::backdrop{background:#0006}
-.dh{padding:20px 24px;background:linear-gradient(90deg,#1e7be0,#3aa0ff);color:#fff;display:flex;justify-content:space-between;align-items:center}
+.dh{padding:20px 24px;background:var(--grad);color:#fff;display:flex;justify-content:space-between;align-items:center}
 .dh h2{margin:0}.dh button{background:#fff3;border:none;color:#fff;font-size:20px;border-radius:50%;width:36px;height:36px;cursor:pointer}
 .db{padding:20px 24px;max-height:75vh;overflow:auto}
 table{width:100%;border-collapse:collapse;font-size:13px;text-align:center}
 th,td{padding:7px 4px;border-bottom:1px solid #eef2f6}
-th{background:#f6f9fc;font-weight:600}
+th{background:var(--soft);font-weight:600}
 .temp{border-radius:8px;color:#fff;font-weight:700;padding:4px}
 .cur{outline:2px solid var(--acc)}
 .sec{margin:22px 0 8px;font-size:18px}
 ul.ev{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
-ul.ev li{background:#f6f9fc;border-radius:12px;padding:10px 12px}
+ul.ev li{background:var(--soft);border-radius:12px;padding:10px 12px}
 ul.ev b{color:var(--pri)}
 .legend{font-size:12px;color:var(--mute)}
 </style>
@@ -43,15 +51,20 @@ ul.ev b{color:var(--pri)}
 <body>
 <header>
   <img src="icon.svg" alt="أيقونة">
-  <div><h1>رحّال</h1><p>وجهات السفر حول العالم — المناخ بالهجري والميلادي، والفعاليات والأنشطة</p></div>
+  <div><h1>رحّال 💑</h1><p>دليلكما لوجهات شهر العسل — المناخ بالهجري والميلادي، والفعاليات والأنشطة</p></div>
 </header>
 <div class="bar">
   <input id="q" placeholder="ابحث عن مدينة أو دولة…">
   <select id="region"><option value="">كل المناطق</option></select>
+  <select id="type"><option value="">كل الأنواع</option><option>شاطئ</option><option>طبيعة</option><option>مدينة</option></select>
+  <select id="bud"><option value="">كل الميزانيات</option><option value="1">$ اقتصادية</option><option value="2">$$ متوسطة</option><option value="3">$$$ مرتفعة</option></select>
+  <label class="chk"><input type="checkbox" id="favonly"> ❤️ المفضلة فقط</label>
   <select id="month"><option value="">أفضل وقت: أي شهر</option></select>
   <select id="year"></select>
 </div>
 <div class="grid" id="grid"></div>
+<p class="legend" style="padding:0 24px 16px">الميزانية تقدير تقريبي لتكلفة الإقامة والمعيشة مقارنة بين الوجهات، وليست أسعارًا فعلية.</p>
+<div id="cmpbar"><span id="cmptxt"></span><span><button onclick="openCmp()">قارن الآن</button> <button onclick="CMP=[];render()">إلغاء</button></span></div>
 
 <dialog id="dlg"><div class="dh"><h2 id="dt"></h2><button onclick="dlg.close()">✕</button></div><div class="db" id="dbody"></div></dialog>
 
@@ -171,6 +184,42 @@ const D=[
  act:["دار الأوبرا","شاطئ بوندي","تسلق جسر الميناء","الجبال الزرقاء"]}
 ];
 
+// بيانات شهر العسل: [الأنواع، الميزانية التقديرية 1–3، لماذا تناسب العرسان]
+const HM={
+"إسطنبول":[["مدينة"],2,"عشاء على البوسفور وغروب من برج غلطة"],
+"باريس":[["مدينة"],3,"مدينة الرومانسية الكلاسيكية ورحلات السين المسائية"],
+"لندن":[["مدينة"],3,"حدائق واسعة وتسوّق ومسارح"],
+"إنترلاكن":[["طبيعة"],3,"بحيرات فيروزية وجبال ثلجية وهدوء تام"],
+"روما":[["مدينة"],2,"أمسيات في الساحات التاريخية ورحلة سهلة إلى ساحل أمالفي"],
+"برشلونة":[["مدينة","شاطئ"],2,"تجمع بين البحر والعمارة الفريدة"],
+"باكو":[["مدينة"],1,"قريبة واقتصادية، وتسهل الرحلة منها إلى جبال قبالا"],
+"تبليسي":[["مدينة","طبيعة"],1,"اقتصادية، وبالقرب منها جبال كازبيجي الساحرة"],
+"دبي":[["مدينة","شاطئ"],3,"منتجعات فاخرة وتجارب صحراوية قريبة"],
+"العلا":[["طبيعة"],3,"منتجعات صحراوية هادئة وسماء مليئة بالنجوم"],
+"أبها":[["طبيعة"],1,"أجواء صيفية معتدلة وضباب الجبال"],
+"مسقط":[["شاطئ","مدينة"],2,"منتجعات بحرية هادئة وأودية خلابة"],
+"صلالة":[["طبيعة","شاطئ"],1,"خضرة ورذاذ الخريف في عزّ الصيف"],
+"عمّان":[["مدينة"],2,"قريبة من البتراء ومنتجعات البحر الميت"],
+"القاهرة":[["مدينة"],1,"رحلة نيلية وتاريخ عريق بتكلفة معقولة"],
+"مراكش":[["مدينة"],2,"رياضات تقليدية ساحرة وحمّامات مغربية"],
+"زنجبار":[["شاطئ"],2,"شواطئ بيضاء هادئة وغروب على المراكب الشراعية"],
+"كيب تاون":[["طبيعة","شاطئ"],2,"مناظر جبلية وبحرية وجولات سفاري قريبة"],
+"كوالالمبور":[["مدينة"],1,"طعام حلال وفير وانطلاقة إلى لنكاوي"],
+"بالي":[["شاطئ","طبيعة"],2,"فلل بمسابح خاصة ومدرجات أرز خضراء"],
+"بانكوك":[["مدينة"],1,"اقتصادية، وقريبة من جزر بوكيت وكرابي"],
+"طوكيو":[["مدينة"],3,"تجربة مختلفة كليًا وأزهار الكرز في الربيع"],
+"سيول":[["مدينة"],2,"أجواء عصرية وقصور تاريخية وفصول جميلة"],
+"المالديف":[["شاطئ"],3,"الوجهة الأولى للعرسان: فلل فوق الماء وخصوصية تامة"],
+"نيويورك":[["مدينة"],3,"أضواء المدينة والتسوق والعروض"],
+"ريو دي جانيرو":[["شاطئ","مدينة"],2,"شواطئ شهيرة وإطلالات من الجبال"],
+"سيدني":[["مدينة","شاطئ"],3,"ميناء رائع وشواطئ ورحلات طبيعة"]
+};
+D.forEach(d=>{const h=HM[d.n]||[[],2,""];d.ty=h[0];d.bud=h[1];d.why=h[2];});
+const BUD=["","$ اقتصادية","$$ متوسطة","$$$ مرتفعة"], TI={"شاطئ":"🏖️","طبيعة":"🏔️","مدينة":"🏙️"};
+let FAV=new Set(JSON.parse(localStorage.getItem("fav")||"[]")), CMP=[];
+const saveFav=()=>localStorage.setItem("fav",JSON.stringify([...FAV]));
+function toggleFav(e,n){e.stopPropagation();FAV.has(n)?FAV.delete(n):FAV.add(n);saveFav();render();}
+function toggleCmp(e,n){e.stopPropagation();CMP=CMP.includes(n)?CMP.filter(x=>x!==n):[...CMP,n].slice(-2);render();}
 const RI={"أوروبا":"🏰","الشرق الأوسط":"🕌","أفريقيا":"🐪","آسيا":"🏯","الأمريكتان":"🗽","أوقيانوسيا":"🏝️"};
 const $=s=>document.querySelector(s);
 const hijFmt=new Intl.DateTimeFormat("ar-SA-u-ca-islamic-umalqura-nu-latn",{month:"long",year:"numeric"});
@@ -186,26 +235,50 @@ GM.forEach((m,i)=>$("#month").insertAdjacentHTML("beforeend",`<option value="${i
 for(let y=nowY-1;y<=nowY+3;y++)$("#year").insertAdjacentHTML("beforeend",`<option ${y===nowY?"selected":""}>${y}</option>`);
 
 function render(){
-  const q=$("#q").value.trim(),r=$("#region").value,m=+$("#month").value;
-  $("#grid").innerHTML=D.map((d,i)=>[d,i]).filter(([d])=>(!q||(d.n+d.c).includes(q))&&(!r||d.reg===r)&&(!m||d.best.includes(m)))
-  .map(([d,i])=>`<div class="card" onclick="openD(${i})"><div class="flag">${RI[d.reg]||"🌍"}</div><h3>${d.n}</h3><small>${d.c} · ${d.reg}</small><br>
-   <span class="tag">🌡️ الآن ${d.t[nowM]}°م</span><span class="tag best">⭐ ${d.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</span>
-   <span class="tag">🎉 ${d.ev.length} فعاليات</span></div>`).join("")||"<p>لا توجد نتائج</p>";
+  const q=$("#q").value.trim(),r=$("#region").value,m=+$("#month").value,ty=$("#type").value,bu=+$("#bud").value,fo=$("#favonly").checked;
+  $("#grid").innerHTML=D.map((d,i)=>[d,i]).filter(([d])=>(!q||(d.n+d.c).includes(q))&&(!r||d.reg===r)&&(!m||d.best.includes(m))
+    &&(!ty||d.ty.includes(ty))&&(!bu||d.bud===bu)&&(!fo||FAV.has(d.n)))
+  .map(([d,i])=>`<div class="card" onclick="openD(${i})">
+   <div class="ic"><button class="${FAV.has(d.n)?"on":""}" title="المفضلة" onclick="toggleFav(event,'${d.n}')">${FAV.has(d.n)?"❤️":"🤍"}</button>
+   <button class="${CMP.includes(d.n)?"on":""}" title="أضف للمقارنة" onclick="toggleCmp(event,'${d.n}')">⚖️</button></div>
+   <div class="flag">${d.ty.map(t=>TI[t]).join("")||RI[d.reg]}</div><h3>${d.n}</h3><small>${d.c} · ${d.reg}</small>
+   <div class="why">💑 ${d.why}</div>
+   <span class="tag">🌡️ الآن ${d.t[nowM]}°م</span><span class="tag">${BUD[d.bud]}</span><span class="tag best">⭐ ${d.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</span>
+   <span class="tag">🎉 ${d.ev.length} فعاليات</span></div>`).join("")||`<p>${fo?"لم تُضف وجهات للمفضلة بعد — اضغط 🤍 على أي وجهة.":"لا توجد نتائج"}</p>`;
+  $("#cmpbar").style.display=CMP.length?"flex":"none";
+  $("#cmptxt").textContent=CMP.length===2?`⚖️ ${CMP[0]} مقابل ${CMP[1]}`:`⚖️ ${CMP[0]||""} — اختر وجهة ثانية للمقارنة`;
+  $("#cmpbar button").disabled=CMP.length<2;
+}
+function openCmp(){
+  const [a,b]=CMP.map(n=>D.find(d=>d.n===n)), m=+$("#month").value||nowM+1, y=+$("#year").value;
+  const row=(l,f)=>`<tr><td>${l}</td><td>${f(a)}</td><td>${f(b)}</td></tr>`;
+  const tp=d=>`<span class="temp" style="background:${tc(d.t[m-1])}">${d.t[m-1]}°</span>`;
+  $("#dt").textContent=`⚖️ ${a.n} مقابل ${b.n}`;
+  $("#dbody").innerHTML=`<table class="cmp"><tr><th></th><th>${a.n}</th><th>${b.n}</th></tr>
+   ${row("الدولة",d=>d.c)}${row("لماذا للعرسان",d=>d.why)}${row("النوع",d=>d.ty.map(t=>TI[t]+" "+t).join("، "))}${row("الميزانية",d=>BUD[d.bud])}
+   ${row(`الحرارة في ${GM[m-1]} (${hijri(y,m-1)})`,tp)}${row(`أيام المطر في ${GM[m-1]}`,d=>d.r?d.r[m-1]:"—")}
+   ${row(`مناسبة في ${GM[m-1]}؟`,d=>d.best.includes(m)?"⭐ من أفضل الأشهر":"ليست الأفضل")}
+   ${row("أفضل الأشهر",d=>d.best.map(x=>GM[x-1]).join("، "))}
+   ${row("أبرد / أحر شهر",d=>`${Math.min(...d.t)}° / ${Math.max(...d.t)}°`)}
+   ${row("الفعاليات",d=>d.ev.map(e=>GM[e[0]-1]+": "+e[1]).join("<br>"))}
+   ${row("أبرز الأنشطة",d=>d.act.join("<br>"))}</table>
+   <p class="legend">الشهر المقارن هو المختار في «أفضل وقت» أعلى الصفحة، وإلا فالشهر الحالي.</p>`;
+  $("#dlg").showModal();
 }
 function openD(i){
   const d=D[i],y=+$("#year").value;
-  $("#dt").textContent=`${RI[d.reg]} ${d.n} — ${d.c}`;
+  $("#dt").textContent=`${d.ty.map(t=>TI[t]).join("")} ${d.n} — ${d.c}`;
   let rows=GM.map((g,k)=>`<tr class="${k===nowM&&y===nowY?"cur":""}"><td><b>${g}</b></td><td>${hijri(y,k)}</td>
     <td><span class="temp" style="background:${tc(d.t[k])}">${d.t[k]}°</span></td><td>${d.r?(("💧".repeat(Math.min(5,Math.ceil(d.r[k]/4)))||"☀️")+" "+d.r[k]):"—"}</td>
     <td>${d.best.includes(k+1)?"⭐":""}</td><td>${d.ev.filter(e=>e[0]===k+1).map(e=>e[1]).join("، ")}</td></tr>`).join("");
-  $("#dbody").innerHTML=`<h3 class="sec">🌤️ المناخ على مدار سنة ${y}م</h3>
+  $("#dbody").innerHTML=`<p>💑 <b>للعرسان:</b> ${d.why} · ${d.ty.map(t=>TI[t]+" "+t).join("، ")} · ${BUD[d.bud]}</p><h3 class="sec">🌤️ المناخ على مدار سنة ${y}م</h3>
   <table><tr><th>الشهر الميلادي</th><th>الشهر الهجري المقابل</th><th>متوسط العظمى</th><th>أيام المطر</th><th>أفضل وقت</th><th>فعاليات</th></tr>${rows}</table>
   <p class="legend">📚 مصدر المناخ: ${d.st} — عبر <a href="${d.u}" target="_blank">جدول المناخ في ويكيبيديا</a>. الحرارة متوسط العظمى اليومية مقرّبًا، وأيام المطر هي الأيام التي يسقط فيها 1 مم أو أكثر.<br>الأشهر الهجرية محسوبة بتقويم أم القرى وتتقدّم نحو 11 يومًا كل سنة — غيّر السنة من الأعلى.</p>
   <h3 class="sec">🎉 الفعاليات والمهرجانات</h3><ul class="ev">${d.ev.map(e=>`<li><b>${GM[e[0]-1]} (${hijri(y,e[0]-1)})</b><br>${e[1]}<br><small>${e[2]}</small><br><small>${e[3]?`📚 <a href="${e[3]}" target="_blank">المصدر</a>`:`<span style="color:#c0392b">⚠️ لم يُتحقق منه — راجع الموقع الرسمي</span>`}</small></li>`).join("")}</ul>
   <h3 class="sec">🧭 الأنشطة والمعالم</h3><ul class="ev">${d.act.map(a=>`<li>📍 ${a}</li>`).join("")}</ul>`;
   $("#dlg").showModal();
 }
-["q","region","month"].forEach(id=>$("#"+id).addEventListener("input",render));
+["q","region","month","type","bud","favonly"].forEach(id=>$("#"+id).addEventListener("input",render));
 render();
 </script>
 </body>
