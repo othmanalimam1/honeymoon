@@ -72,11 +72,12 @@ ul.ev b{color:var(--pri)}
   <select id="type"><option value="">كل الأنواع</option><option>شاطئ</option><option>طبيعة</option><option>مدينة</option></select>
   <select id="bud"><option value="">كل الميزانيات</option><option value="1">$ اقتصادية</option><option value="2">$$ متوسطة</option><option value="3">$$$ مرتفعة</option></select>
   <label class="chk"><input type="checkbox" id="favonly"> ❤️ المفضلة فقط</label>
+  <label class="chk"><input type="checkbox" id="novisa"> 🛂 بدون تأشيرة مسبقة</label>
   <select id="month"><option value="">أفضل وقت: أي شهر</option></select>
   <select id="year"></select>
 </div>
 <div class="grid" id="grid"></div>
-<p class="legend" style="padding:0 24px 16px">الميزانية تقدير تقريبي لتكلفة الإقامة والمعيشة مقارنة بين الوجهات، وليست أسعارًا فعلية.</p>
+<p class="legend" style="padding:0 24px 16px">الميزانية تقدير تقريبي لتكلفة الإقامة والمعيشة مقارنة بين الوجهات، وليست أسعارًا فعلية. «بدون تأشيرة مسبقة» يشمل الدخول بدون تأشيرة أو بتأشيرة عند الوصول، للمواطن السعودي.</p>
 <div id="cmpbar"><span id="cmptxt"></span><span><button onclick="openCmp()">قارن الآن</button> <button onclick="CMP=[];render()">إلغاء</button></span></div>
 
 <dialog id="dlg"><div class="dh"><h2 id="dt"></h2><button onclick="dlg.close()">✕</button></div><div class="db" id="dbody"></div></dialog>
@@ -228,6 +229,58 @@ const HM={
 "سيدني":[["مدينة","شاطئ"],3,"ميناء رائع وشواطئ ورحلات طبيعة"]
 };
 D.forEach(d=>{const h=HM[d.n]||[[],2,""];d.ty=h[0];d.bud=h[1];d.why=h[2];});
+// المرحلة الثانية — معلومات السفر للمسافر السعودي
+// التأشيرة: صفحة «Visa requirements for Saudi citizens» في ويكيبيديا (مبنية على Timatic) — تاريخ التحقق 18 ديسمبر 2026
+const VISA_SRC="https://en.wikipedia.org/wiki/Visa_requirements_for_Saudi_citizens", VISA_DATE="18 ديسمبر 2026";
+const VS={free:["✅ بدون تأشيرة","#2e8b57"],gcc:["✅ حرية تنقّل (خليجي) — بالهوية","#2e8b57"],voa:["🟡 تأشيرة عند الوصول","#c98a00"],
+ eta:["🟡 تصريح إلكتروني قبل السفر","#c98a00"],evisa:["🟡 تأشيرة إلكترونية","#c98a00"],req:["🔴 تأشيرة مسبقة مطلوبة","#c0392b"],home:["🏠 داخل المملكة","#2e8b57"]};
+// [نوع التأشيرة، مدة الإقامة، ملاحظة]
+const CV={"تركيا":["free","90 يومًا"],"فرنسا":["req","","تأشيرة شنغن"],"المملكة المتحدة":["eta","6 أشهر","ETA صالح سنتين"],"سويسرا":["req","","تأشيرة شنغن"],
+"إيطاليا":["req","","تأشيرة شنغن"],"إسبانيا":["req","","تأشيرة شنغن"],"أذربيجان":["free","30 يومًا","إعفاء مؤقت من 15 فبراير 2026 إلى 15 فبراير 2027"],
+"جورجيا":["free","سنة"],"الإمارات":["gcc",""],"السعودية":["home",""],"عُمان":["gcc",""],"الأردن":["free","90 يومًا"],"مصر":["free","6 أشهر"],
+"المغرب":["free","90 يومًا"],"تنزانيا":["evisa","90 يومًا","تأشيرة إلكترونية أو عند الوصول"],"جنوب أفريقيا":["free","90 يومًا"],
+"ماليزيا":["free","90 يومًا"],"إندونيسيا":["voa","30 يومًا","e-VOA أو عند الوصول، نحو 35 دولارًا"],"تايلاند":["free","60 يومًا"],
+"اليابان":["evisa","90 يومًا"],"كوريا الجنوبية":["eta","30 يومًا","K-ETA"],"المالديف":["voa","30 يومًا","مجانية عند الوصول"],
+"الولايات المتحدة":["req",""],"البرازيل":["req",""],"أستراليا":["evisa","","تأشيرة زائر إلكترونية (600)"]};
+// نسبة المسلمين: صفحة «Islam by country» في ويكيبيديا (مصادر متعددة منها Pew وكتاب حقائق العالم)
+const ISL_SRC="https://en.wikipedia.org/wiki/Islam_by_country";
+const MP={"تركيا":91,"فرنسا":10.4,"المملكة المتحدة":6,"سويسرا":5.9,"إيطاليا":1,"إسبانيا":5,"أذربيجان":97.3,"جورجيا":null,"الإمارات":72,"السعودية":100,
+"عُمان":86,"الأردن":97.2,"مصر":90,"المغرب":99,"تنزانيا":35.2,"جنوب أفريقيا":1.9,"ماليزيا":63.5,"إندونيسيا":87.1,"تايلاند":5.4,"اليابان":0.1,
+"كوريا الجنوبية":null,"المالديف":100,"الولايات المتحدة":1.1,"البرازيل":0.02,"أستراليا":3.2};
+// ملاحظات خاصة بالمدينة نفسها حين تختلف عن الدولة
+const HN={"زنجبار":"زنجبار ذات غالبية مسلمة بخلاف بقية تنزانيا، والطعام الحلال منتشر","بالي":"بالي ذات غالبية هندوسية بخلاف بقية إندونيسيا، فالحلال متوفر لكن يحتاج بحثًا",
+"لندن":"في لندن جالية مسلمة كبيرة ومطاعم حلال كثيرة","باريس":"في باريس أحياء فيها مطاعم حلال كثيرة","نيويورك":"في نيويورك مطاعم حلال كثيرة",
+"سيدني":"في سيدني أحياء فيها مطاعم حلال","تبليسي":"في تبليسي مسجد تاريخي ومطاعم حلال محدودة","سيول":"في سيول مسجد مركزي في حي إيتايوون ومطاعم حلال حوله",
+"طوكيو":"في طوكيو مسجد طوكيو الكبير وعدد متزايد من المطاعم الحلال","بانكوك":"في بانكوك جالية مسلمة ومطاعم حلال في أحياء عدة"};
+const HL={"زنجبار":"🟢 الحلال متوفر بكثرة والمساجد منتشرة","بالي":"🟡 الحلال متوفر في أحياء ومطاعم عديدة"};
+function halal(d){const p=MP[d.c];if(p===undefined)return null;
+ if(HL[d.n])return {p,lvl:HL[d.n],note:HN[d.n]};
+ const lvl=p===null?"غير متوفرة في المصدر":p>=50?"🟢 الحلال متوفر بكثرة والمساجد منتشرة":p>=5?"🟡 الحلال متوفر في أحياء ومطاعم عديدة":"🟠 الحلال محدود ويحتاج بحثًا مسبقًا";
+ return {p,lvl:p===null?"⚪ لا تتوفر نسبة في المصدر":lvl,note:HN[d.n]||""};}
+// مدة الطيران: محسوبة من المسافة المباشرة (دائرة عظمى) بسرعة 830 كم/س + 30 دقيقة للإقلاع والهبوط — تقدير لرحلة مباشرة
+const LL={"إسطنبول":[41.0,28.98],"باريس":[48.86,2.35],"لندن":[51.51,-0.13],"إنترلاكن":[46.69,7.86],"روما":[41.9,12.5],"برشلونة":[41.39,2.17],"باكو":[40.41,49.87],
+"تبليسي":[41.72,44.79],"دبي":[25.2,55.27],"العلا":[26.62,37.92],"أبها":[18.22,42.5],"مسقط":[23.59,58.41],"صلالة":[17.02,54.09],"عمّان":[31.95,35.93],
+"القاهرة":[30.04,31.24],"مراكش":[31.63,-8.0],"زنجبار":[-6.16,39.19],"كيب تاون":[-33.92,18.42],"كوالالمبور":[3.14,101.69],"بالي":[-8.65,115.22],
+"بانكوك":[13.76,100.5],"طوكيو":[35.68,139.69],"سيول":[37.57,126.98],"المالديف":[4.18,73.51],"نيويورك":[40.71,-74.01],"ريو دي جانيرو":[-22.91,-43.17],"سيدني":[-33.87,151.21]};
+const ORG={"الرياض":[24.71,46.68],"جدة":[21.49,39.19]};
+function flight(d,o){const a=ORG[o],b=LL[d.n];if(!b)return "—";const r=x=>x*Math.PI/180;
+ const km=2*6371*Math.asin(Math.sqrt(Math.sin(r(b[0]-a[0])/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(r(b[1]-a[1])/2)**2));
+ if(km<150)return "رحلة برية";const h=km/830+.5,H=Math.floor(h),M=Math.round((h-H)*60/5)*5;
+ return `≈ ${H?H+" س ":""}${M?M+" د":""} (${Math.round(km/10)*10} كم)`;}
+const COST={1:"تقريبًا 100–200 دولار لليوم للشخصين",2:"تقريبًا 200–400 دولار لليوم للشخصين",3:"تقريبًا 400 دولار فأكثر لليوم للشخصين"};
+function travelInfo(d){const v=CV[d.c]||["",""],vs=VS[v[0]],h=halal(d);
+ return `<div class="kv"><span>🛂 التأشيرة للسعودي</span><b style="color:${vs?vs[1]:"inherit"}">${vs?vs[0]:"—"}${v[1]?" · "+v[1]:""}</b></div>
+ ${v[2]?`<div class="kv"><span></span><small>${v[2]}</small></div>`:""}
+ <div class="kv"><span>🕌 الحلال والمساجد</span><b>${h?h.lvl:"—"}</b></div>
+ ${h&&h.p!==null?`<div class="kv"><span></span><small>نسبة المسلمين في ${d.c}: ${h.p}%</small></div>`:""}
+ ${h&&h.note?`<div class="kv"><span></span><small>${h.note}</small></div>`:""}
+ <div class="kv"><span>✈️ من الرياض</span><b>${flight(d,"الرياض")}</b></div>
+ <div class="kv"><span>✈️ من جدة</span><b>${flight(d,"جدة")}</b></div>
+ <div class="kv"><span>💰 التكلفة التقديرية</span><b>${BUD[d.bud]} — ${COST[d.bud]}</b></div>`;}
+const TRAVEL_NOTE=`<p class="legend">🛂 التأشيرة من <a href="${VISA_SRC}" target="_blank">متطلبات التأشيرة للمواطنين السعوديين</a> (ويكيبيديا، مبنية على Timatic) — تحقق في ${VISA_DATE}، وتتغير القواعد فراجع السفارة قبل السفر.
+ 🕌 مستوى الحلال مستنتج من نسبة المسلمين في الدولة حسب <a href="${ISL_SRC}" target="_blank">الإسلام حسب الدولة</a> (ويكيبيديا) مع ملاحظات عامة عن بعض المدن.
+ ✈️ مدة الطيران محسوبة من المسافة لرحلة مباشرة، والرحلات الفعلية قد تكون أطول مع التوقف.
+ 💰 التكلفة تقدير عام للإقامة والأكل والتنقل، وليست أسعارًا فعلية.</p>`;
 const BUD=["","$ اقتصادية","$$ متوسطة","$$$ مرتفعة"], TI={"شاطئ":"🏖️","طبيعة":"🏔️","مدينة":"🏙️"};
 let FAV=new Set(JSON.parse(localStorage.getItem("fav")||"[]")), CMP=[];
 const saveFav=()=>localStorage.setItem("fav",JSON.stringify([...FAV]));
@@ -248,16 +301,16 @@ GM.forEach((m,i)=>$("#month").insertAdjacentHTML("beforeend",`<option value="${i
 for(let y=nowY-1;y<=nowY+3;y++)$("#year").insertAdjacentHTML("beforeend",`<option ${y===nowY?"selected":""}>${y}</option>`);
 
 function render(){
-  const q=$("#q").value.trim(),r=$("#region").value,m=+$("#month").value,ty=$("#type").value,bu=+$("#bud").value,fo=$("#favonly").checked;
+  const q=$("#q").value.trim(),r=$("#region").value,m=+$("#month").value,ty=$("#type").value,bu=+$("#bud").value,fo=$("#favonly").checked,vz=$("#novisa").checked;
   $("#grid").innerHTML=D.map((d,i)=>[d,i]).filter(([d])=>(!q||(d.n+d.c).includes(q))&&(!r||d.reg===r)&&(!m||d.best.includes(m))
-    &&(!ty||d.ty.includes(ty))&&(!bu||d.bud===bu)&&(!fo||FAV.has(d.n)))
+    &&(!ty||d.ty.includes(ty))&&(!bu||d.bud===bu)&&(!fo||FAV.has(d.n))&&(!vz||["free","gcc","home","voa"].includes((CV[d.c]||[])[0])))
   .map(([d,i])=>`<div class="card" onclick="openD(${i})">
    <div class="ic"><button class="${FAV.has(d.n)?"on":""}" title="المفضلة" onclick="toggleFav(event,'${d.n}')">${FAV.has(d.n)?"❤️":"🤍"}</button>
    <button class="${CMP.includes(d.n)?"on":""}" title="أضف للمقارنة" onclick="toggleCmp(event,'${d.n}')">⚖️</button></div>
    <div class="flag">${d.ty.map(t=>TI[t]).join("")||RI[d.reg]}</div><h3>${d.n}</h3><small>${d.c} · ${d.reg}</small>
    <div class="why">💑 ${d.why}</div>
    <span class="tag">🌡️ الآن ${d.t[nowM]}°م</span><span class="tag">${BUD[d.bud]}</span><span class="tag best">⭐ ${d.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</span>
-   <span class="tag">🎉 ${d.ev.length} فعاليات</span></div>`).join("")||`<p>${fo?"لم تُضف وجهات للمفضلة بعد — اضغط 🤍 على أي وجهة.":"لا توجد نتائج"}</p>`;
+   <span class="tag">${(VS[(CV[d.c]||[])[0]]||["🛂 —"])[0]}</span></div>`).join("")||`<p>${fo?"لم تُضف وجهات للمفضلة بعد — اضغط 🤍 على أي وجهة.":"لا توجد نتائج"}</p>`;
   $("#cmpbar").style.display=CMP.length?"flex":"none";
   $("#cmptxt").textContent=CMP.length===2?`⚖️ ${CMP[0]} مقابل ${CMP[1]}`:`⚖️ ${CMP[0]||""} — اختر وجهة ثانية للمقارنة`;
   $("#cmpbar button").disabled=CMP.length<2;
@@ -267,7 +320,7 @@ function openCmp(){
   const [a,b]=CMP.map(n=>D.find(d=>d.n===n)), y=+$("#year").value;
   CM=(+$("#month").value||nowM+1)-1;
   const card=d=>`<div class="cc"><h4>${d.ty.map(t=>TI[t]).join("")} ${d.n}</h4><div class="why">${d.c} · 💑 ${d.why}</div>
-    <div class="kv"><span>الميزانية</span><b>${BUD[d.bud]}</b></div>
+    ${travelInfo(d)}
     <div class="kv"><span>أفضل الأشهر</span><b>${d.best.map(x=>GM[x-1]).join("، ")}</b></div>
     <div class="kv"><span>أبرد / أحر شهر</span><b>${Math.min(...d.t)}° / ${Math.max(...d.t)}°</b></div>
     <div class="kv"><span>أبرز الأنشطة</span><b>${d.act.slice(0,3).join("، ")}</b></div></div>`;
@@ -275,7 +328,7 @@ function openCmp(){
   $("#dbody").innerHTML=`<div class="cw">${card(a)}${card(b)}</div>
    <div class="pick"><label for="cmsel">📅 شهر الرحلة:</label>
    <select id="cmsel" onchange="setCM(+this.value)">${GM.map((g,k)=>`<option value="${k}">${g} — ${hijri(y,k)}</option>`).join("")}</select></div>
-   <div class="mbox" id="mbox"></div>`;
+   <div class="mbox" id="mbox"></div>${TRAVEL_NOTE}`;
   $("#dlg").showModal(); setCM(CM,true);
 }
 function setCM(k,first){
@@ -299,14 +352,15 @@ function openD(i){
   let rows=GM.map((g,k)=>`<tr class="${k===nowM&&y===nowY?"cur":""}"><td><b>${g}</b></td><td>${hijri(y,k)}</td>
     <td><span class="temp" style="background:${tc(d.t[k])}">${d.t[k]}°</span></td><td>${d.r?(("💧".repeat(Math.min(5,Math.ceil(d.r[k]/4)))||"☀️")+" "+d.r[k]):"—"}</td>
     <td>${d.best.includes(k+1)?"⭐":""}</td><td>${d.ev.filter(e=>e[0]===k+1).map(e=>e[1]).join("، ")}</td></tr>`).join("");
-  $("#dbody").innerHTML=`<p>💑 <b>للعرسان:</b> ${d.why} · ${d.ty.map(t=>TI[t]+" "+t).join("، ")} · ${BUD[d.bud]}</p><h3 class="sec">🌤️ المناخ على مدار سنة ${y}م</h3>
+  $("#dbody").innerHTML=`<p>💑 <b>للعرسان:</b> ${d.why} · ${d.ty.map(t=>TI[t]+" "+t).join("، ")}</p>
+  <h3 class="sec">🧳 معلومات السفر</h3><div class="cc">${travelInfo(d)}</div>${TRAVEL_NOTE}<h3 class="sec">🌤️ المناخ على مدار سنة ${y}م</h3>
   <table><tr><th>الشهر الميلادي</th><th>الشهر الهجري المقابل</th><th>متوسط العظمى</th><th>أيام المطر</th><th>أفضل وقت</th><th>فعاليات</th></tr>${rows}</table>
   <p class="legend">📚 مصدر المناخ: ${d.st} — عبر <a href="${d.u}" target="_blank">جدول المناخ في ويكيبيديا</a>. الحرارة متوسط العظمى اليومية مقرّبًا، وأيام المطر هي الأيام التي يسقط فيها 1 مم أو أكثر.<br>الأشهر الهجرية محسوبة بتقويم أم القرى وتتقدّم نحو 11 يومًا كل سنة — غيّر السنة من الأعلى.</p>
   <h3 class="sec">🎉 الفعاليات والمهرجانات</h3><ul class="ev">${d.ev.map(e=>`<li><b>${GM[e[0]-1]} (${hijri(y,e[0]-1)})</b><br>${e[1]}<br><small>${e[2]}</small><br><small>${e[3]?`📚 <a href="${e[3]}" target="_blank">المصدر</a>`:`<span style="color:#c0392b">⚠️ لم يُتحقق منه — راجع الموقع الرسمي</span>`}</small></li>`).join("")}</ul>
   <h3 class="sec">🧭 الأنشطة والمعالم</h3><ul class="ev">${d.act.map(a=>`<li>📍 ${a}</li>`).join("")}</ul>`;
   $("#dlg").showModal();
 }
-["q","region","month","type","bud","favonly"].forEach(id=>$("#"+id).addEventListener("input",render));
+["q","region","month","type","bud","favonly","novisa"].forEach(id=>$("#"+id).addEventListener("input",render));
 render();
 </script>
 </body>
