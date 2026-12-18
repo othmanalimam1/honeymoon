@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رحّال — وجهات السفر (تجريبي)</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c2477a">
+<style>
+:root{--bg:#fdf6f7;--card:#fff;--ink:#3a2530;--mute:#8a6f7b;--pri:#c2477a;--acc:#e08a3c;--soft:#fbe9ef;--grad:linear-gradient(90deg,#c2477a,#e889a8)}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink)}
+header{display:flex;align-items:center;gap:14px;padding:16px 24px;background:var(--grad);color:#fff}
+header img{width:64px;height:64px}
+header h1{margin:0;font-size:26px}header p{margin:2px 0 0;opacity:.85;font-size:14px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;padding:16px 24px}
+.bar input,.bar select{padding:10px 12px;border:1px solid #ecd3dc;border-radius:10px;font:inherit;background:#fff}
+.bar input{flex:1;min-width:200px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;padding:0 24px 24px}
+.card{position:relative;background:var(--card);border-radius:16px;padding:18px;box-shadow:0 2px 10px #c2477a14;cursor:pointer;transition:.2s}
+.card .why{font-size:13px;color:var(--mute);margin-top:8px;line-height:1.5}
+.ic{position:absolute;top:12px;left:12px;display:flex;gap:6px}
+.ic button{border:1px solid #ecd3dc;background:#fff;border-radius:50%;width:34px;height:34px;cursor:pointer;font-size:16px}
+.ic button.on{background:var(--soft);border-color:var(--pri)}
+.chk{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid #ecd3dc;border-radius:10px;padding:0 12px;cursor:pointer}
+#cmpbar{position:sticky;bottom:0;background:var(--grad);color:#fff;padding:12px 24px;display:none;justify-content:space-between;align-items:center;gap:10px}
+#cmpbar button{background:#fff;color:var(--pri);border:none;border-radius:10px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer}
+dialog[open]{animation:pop .25s ease}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.cw{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cc{background:var(--soft);border-radius:14px;padding:14px 16px}
+.cc h4{margin:0 0 4px;font-size:18px;color:var(--pri)}
+.cc .why{font-size:13px;color:var(--mute);margin-bottom:10px}
+.kv{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-top:1px dashed #ecd3dc;font-size:14px}
+.kv span:first-child{color:var(--mute)}
+.pick{display:flex;align-items:center;gap:10px;margin:18px 0 12px;font-weight:700;color:var(--pri)}
+.pick select{flex:1;max-width:340px;padding:10px 12px;border:1px solid #ecd3dc;border-radius:10px;font:inherit;background:#fff}
+.mbox{transition:opacity .2s}.mbox.fade{opacity:.2}
+.big{font-size:30px;font-weight:800}
+.win{display:inline-block;background:#fff;border-radius:20px;padding:2px 10px;font-size:12px;margin-top:6px;color:var(--pri)}
+@media (max-width:600px){.cw{gap:8px}.cc{padding:10px}.big{font-size:22px}}
+.card:hover{transform:translateY(-3px);box-shadow:0 6px 18px #0002}
+.card .flag{font-size:22px}
+.card{padding:0;overflow:hidden}.card .bd{padding:14px 18px 18px}
+.card .ph{height:150px;background:var(--soft) center/cover no-repeat}
+.ic{z-index:2}
+.hero{height:220px;border-radius:14px;background:var(--soft) center/cover no-repeat;margin-bottom:6px}
+.credit{font-size:11px;color:var(--mute)}
+#map{height:420px;margin:0 24px 16px;border-radius:16px;display:none;border:1px solid #ecd3dc}
+.mapbtn{background:var(--pri);color:#fff;border:none;border-radius:10px;padding:10px 14px;font:inherit;cursor:pointer}
+.leaflet-popup-content{font-family:inherit;text-align:right}
+.leaflet-popup-content button{margin-top:6px;background:var(--pri);color:#fff;border:none;border-radius:8px;padding:5px 10px;cursor:pointer;font:inherit}.card h3{margin:6px 0 2px}.card small{color:var(--mute)}
+.tag{display:inline-block;background:var(--soft);color:var(--pri);border-radius:20px;padding:3px 10px;font-size:12px;margin:8px 4px 0 0}
+.best{background:#fff1ea;color:var(--acc)}
+dialog{border:none;border-radius:18px;width:min(960px,95vw);padding:0;box-shadow:0 10px 40px #0004}
+dialog::backdrop{background:#0006}
+.dh{padding:20px 24px;background:var(--grad);color:#fff;display:flex;justify-content:space-between;align-items:center}
+.dh h2{margin:0}.dh button{background:#fff3;border:none;color:#fff;font-size:20px;border-radius:50%;width:36px;height:36px;cursor:pointer}
+.db{padding:20px 24px;max-height:75vh;overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:13px;text-align:center}
+th,td{padding:7px 4px;border-bottom:1px solid #eef2f6}
+th{background:var(--soft);font-weight:600}
+.temp{border-radius:8px;color:#fff;font-weight:700;padding:4px}
+.cur{outline:2px solid var(--acc)}
+.sec{margin:22px 0 8px;font-size:18px}
+ul.ev{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+ul.ev li{background:var(--soft);border-radius:12px;padding:10px 12px}
+ul.ev b{color:var(--pri)}
+.legend{font-size:12px;color:var(--mute)}
+.ctry{padding:0 24px 14px}.ctry .mapbtn{margin:4px 2px}.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:12px}.rgrid .card{cursor:pointer}
+</style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+</head>
+<body>
+<header>
+  <img src="icon.svg" alt="أيقونة">
+  <div><h1>رحّال 💑</h1><p>دليلكما لوجهات شهر العسل — المناخ بالهجري والميلادي، والفعاليات والأنشطة</p></div>
+</header>
+<div class="bar">
+  <input id="q" placeholder="ابحث عن مدينة أو دولة…">
+  <select id="region"><option value="">كل المناطق</option></select>
+  <select id="type"><option value="">كل الأنواع</option><option>شاطئ</option><option>طبيعة</option><option>مدينة</option></select>
+  <select id="bud"><option value="">كل الميزانيات</option><option value="1">$ اقتصادية</option><option value="2">$$ متوسطة</option><option value="3">$$$ مرتفعة</option></select>
+  <label class="chk"><input type="checkbox" id="favonly"> ❤️ المفضلة فقط</label>
+  <label class="chk"><input type="checkbox" id="novisa"> 🛂 بدون تأشيرة مسبقة</label>
+  <select id="month"><option value="">أفضل وقت: أي شهر</option></select>
+  <select id="year"></select>
+</div>
+<div style="padding:0 24px 12px"><button class="mapbtn" id="mapbtn" onclick="toggleMap()">🗺️ عرض الخريطة</button> <span class="legend" id="count"></span></div>
+<div id="map"></div>
+<div class="ctry"><b>🗂️ تصفّح حسب الدولة ومناطقها (تجريبي):</b> <span id="ctrybtns"></span></div>
+<div class="grid" id="grid"></div>
+<p class="legend" style="padding:0 24px 16px">الميزانية تقدير تقريبي لتكلفة الإقامة والمعيشة مقارنة بين الوجهات، وليست أسعارًا فعلية. «بدون تأشيرة مسبقة» يشمل الدخول بدون تأشيرة أو بتأشيرة عند الوصول، للمواطن السعودي.</p>
+<div id="cmpbar"><span id="cmptxt"></span><span><button onclick="openCmp()">قارن الآن</button> <button onclick="CMP=[];render()">إلغاء</button></span></div>
+
+<dialog id="dlg"><div class="dh"><h2 id="dt"></h2><button onclick="dlg.close()">✕</button></div><div class="db" id="dbody"></div></dialog>
+
+<script>
+const GM=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+const W=p=>"https://en.wikipedia.org/wiki/"+p;
+// t: متوسط الحرارة العظمى °م، r: أيام المطر (≥1 مم تقريبًا) أو null، st: المحطة ومصدر جدول ويكيبيديا، u: رابط الصفحة
+// ev: [الشهر، الاسم، الوصف، رابط المصدر أو null إن لم يُتحقق منه]
+const D=[
+{n:"إسطنبول",c:"تركيا",reg:"أوروبا",u:W("Istanbul#Climate"),st:"محطة كيريتشبورنو 1991–2020 — هيئة الأرصاد التركية (MGM)",
+ t:[9,9,12,16,21,26,28,28,25,20,15,11],r:[17,15,13,10,7,7,5,5,8,12,14,18],best:[4,5,9,10],
+ ev:[[4,"مهرجان التوليب","زهور التوليب في حدائق أميرغان وجولهانة",W("Tulip_festival")],[9,"بينالي إسطنبول","معارض فنية معاصرة من منتصف سبتمبر إلى منتصف نوفمبر، كل سنتين",W("Istanbul_Biennial")]],
+ act:["جولة بالقارب في البوسفور","آيا صوفيا والجامع الأزرق","البازار الكبير","جزر الأميرات"]},
+{n:"باريس",c:"فرنسا",reg:"أوروبا",u:W("Paris#Climate"),st:"بارك مونسوري 1991–2020 — Météo-France",
+ t:[8,9,13,17,20,23,26,26,22,17,11,8],r:[10,9,10,9,9,8,7,8,8,10,10,11],best:[4,5,6,9],
+ ev:[[6,"عيد الموسيقى","حفلات مجانية في الشوارع يوم 21 يونيو",W("F%C3%AAte_de_la_Musique")],[7,"العيد الوطني الفرنسي","14 يوليو: استعراض وألعاب نارية",W("Bastille_Day")],[10,"الليلة البيضاء","فنون وعروض طوال الليل، بدأت في باريس أكتوبر 2002",W("Nuit_Blanche")]],
+ act:["برج إيفل","متحف اللوفر","رحلة نهرية في السين","قصر فرساي"]},
+{n:"لندن",c:"المملكة المتحدة",reg:"أوروبا",u:W("London#Climate"),st:"هيثرو 1991–2020 — Met Office",
+ t:[8,9,12,15,18,22,24,23,20,16,12,9],r:[12,10,9,9,8,8,8,8,8,11,11,11],best:[5,6,7,9],
+ ev:[[5,"معرض تشيلسي للزهور","خمسة أيام في مايو منذ 1913",W("Chelsea_Flower_Show")],[8,"كرنفال نوتنغ هيل","عطلة نهاية أغسطس، نحو مليوني زائر",W("Notting_Hill_Carnival")]],
+ act:["المتحف البريطاني","هايد بارك","عين لندن","تسوّق أكسفورد ستريت"]},
+{n:"إنترلاكن",c:"سويسرا",reg:"أوروبا",u:W("Interlaken#Climate"),st:"إنترلاكن 1991–2020 — NOAA/WMO",
+ t:[3,5,11,15,19,22,24,24,19,14,8,4],r:[9,9,10,10,13,13,13,13,10,9,10,10],best:[6,7,8,9],
+ ev:[[8,"العيد الوطني السويسري","1 أغسطس: احتفالات وألعاب نارية",W("Swiss_National_Day")],[1,"موسم التزلج","منحدرات منطقة يونغفراو",null]],
+ act:["قمة يونغفراو","الطيران المظلي","بحيرتا تون وبرينز","القطارات الجبلية"]},
+{n:"روما",c:"إيطاليا",reg:"أوروبا",u:W("Rome#Climate"),st:"مطار روما أوربي 1991–2020",
+ t:[13,14,17,20,25,30,33,33,28,23,17,13],r:[8,7,7,7,6,3,2,2,6,7,9,9],best:[4,5,9,10],
+ ev:[[4,"ذكرى تأسيس روما","21 أبريل: احتفالات واستعراضات تاريخية",W("Natale_di_Roma")]],
+ act:["الكولوسيوم","الفاتيكان","نافورة تريفي","البانثيون"]},
+{n:"برشلونة",c:"إسبانيا",reg:"أوروبا",u:W("Barcelona#Climate"),st:"مطار برشلونة 1991–2020 — AEMET",
+ t:[14,15,16,19,22,26,28,29,26,22,18,15],r:[4,3,4,6,5,3,2,4,6,6,5,4],best:[5,6,9,10],
+ ev:[[9,"مهرجان لا ميرسي","مهرجان المدينة السنوي 23–28 سبتمبر",W("La_Merc%C3%A8")]],
+ act:["كنيسة ساغرادا فاميليا","حديقة غويل","شارع لا رامبلا","شاطئ برشلونيتا"]},
+{n:"باكو",c:"أذربيجان",reg:"آسيا",u:W("Baku#Climate"),st:"ماشتاغا 1991–2020 — NOAA",
+ t:[7,8,11,17,23,28,31,31,26,20,13,9],r:[6,6,5,4,3,2,1,2,2,6,6,6],best:[5,6,9,10],
+ ev:[[9,"جائزة أذربيجان الكبرى (فورمولا 1)","حلبة شوارع باكو، نُقلت إلى سبتمبر منذ 2024",W("Azerbaijan_Grand_Prix")]],
+ act:["المدينة القديمة (إيتشري شهر)","أبراج اللهب","مركز حيدر علييف","كورنيش باكو"]},
+{n:"تبليسي",c:"جورجيا",reg:"آسيا",u:W("Tbilisi#Climate"),st:"تبليسي 1991–2020 — Pogoda.ru.net / NOAA",
+ t:[7,8,13,19,24,29,32,32,26,20,13,8],r:[4,4,5,9,10,8,6,5,5,6,5,4],best:[5,6,9,10],
+ ev:[[10,"تبليسوبا","مهرجان المدينة في النصف الثاني من أكتوبر",W("Tbilisoba")]],
+ act:["البلدة القديمة والحمامات الكبريتية","قلعة ناريكالا","التلفريك","رحلة إلى كازبيجي"]},
+{n:"دبي",c:"الإمارات",reg:"الشرق الأوسط",u:W("Climate_of_Dubai"),st:"مطار دبي الدولي 1991–2020 — NOAA",
+ t:[24,26,29,34,38,40,42,42,40,36,31,27],r:[3,2,3,2,1,0,2,0,1,2,2,3],best:[11,12,1,2,3],
+ ev:[[12,"مهرجان دبي للتسوق","شهر من العروض بين ديسمبر ويناير",W("Dubai_Shopping_Festival")],[11,"القرية العالمية","موسم من أواخر أكتوبر حتى أبريل",W("Global_Village_(Dubai)")]],
+ act:["برج خليفة","سفاري الصحراء","دبي مول ونافورة دبي","الحديقة المعجزة"]},
+{n:"العلا",c:"السعودية",reg:"الشرق الأوسط",u:W("Al-Ula#Climate"),st:"مطار الأمير عبدالمجيد 1991–2020 — NOAA/WMO",
+ t:[20,24,29,33,39,41,43,42,42,37,28,24],r:[1,0,1,0,0,0,0,0,0,0,2,1],best:[11,12,1,2,3],
+ ev:[[12,"شتاء طنطورة","حفلات وفعاليات ثقافية في الشتاء",null],[2,"مهرجان المناطيد","مناطيد فوق التضاريس الصخرية",null]],
+ act:["الحِجر","مرايا","جبل الفيل","رحلات المناطيد والنجوم"]},
+{n:"أبها",c:"السعودية",reg:"الشرق الأوسط",u:W("Abha#Climate"),st:"أبها 1991–2020 — NCEI / المركز الإقليمي للمناخ بجدة",
+ t:[20,22,24,26,29,31,31,31,30,26,23,21],r:[1,1,2,5,4,2,4,4,1,1,1,1],best:[6,7,8],
+ ev:[[7,"موسم الصيف","فعاليات عائلية وترفيهية",null]],
+ act:["منتزه السودة","التلفريك","قرية رجال ألمع","الأسواق الشعبية"]},
+{n:"مسقط",c:"عُمان",reg:"الشرق الأوسط",u:W("Muscat#Climate"),st:"مطار مسقط الدولي 1991–2020 — NOAA (لا يتضمن الجدول أيام المطر)",
+ t:[25,26,29,35,40,39,37,36,36,35,30,27],r:null,best:[11,12,1,2,3],
+ ev:[[1,"ليالي مسقط","فعاليات شتوية ترفيهية",null]],
+ act:["جامع السلطان قابوس الأكبر","دار الأوبرا السلطانية","سوق مطرح","وادي شاب"]},
+{n:"صلالة",c:"عُمان",reg:"الشرق الأوسط",u:W("Salalah#Climate"),st:"مطار صلالة 1991–2020 — NOAA",
+ t:[28,28,30,32,33,32,28,27,30,31,31,29],r:[0,0,1,0,1,1,7,7,1,0,0,0],best:[7,8,9],
+ ev:[[7,"موسم الخريف","رذاذ وخضرة من يونيو حتى أوائل سبتمبر",W("Khareef")]],
+ act:["عين أثوم وعين رزات","شاطئ المغسيل","جبل سمحان","وادي دربات"]},
+{n:"عمّان",c:"الأردن",reg:"الشرق الأوسط",u:W("Amman#Climate"),st:"مطار عمّان المدني 1989–2018 — دائرة الأرصاد الجوية الأردنية",
+ t:[13,14,18,24,28,31,33,33,31,27,20,15],r:[11,11,8,4,2,0,0,0,0,2,5,8],best:[4,5,10,11],
+ ev:[[7,"مهرجان جرش للثقافة والفنون","من أواخر يوليو إلى أوائل أغسطس",W("Jerash_Festival")]],
+ act:["جبل القلعة","المدرج الروماني","رحلة إلى البتراء","البحر الميت"]},
+{n:"القاهرة",c:"مصر",reg:"أفريقيا",u:W("Cairo#Climate"),st:"مطار القاهرة الدولي 1991–2020 — NOAA",
+ t:[19,21,24,28,32,35,35,35,33,30,25,21],r:[1,2,1,1,1,1,1,1,1,0,1,1],best:[10,11,12,1,2,3],
+ ev:[[11,"مهرجان القاهرة السينمائي","منتصف نوفمبر تقريبًا، جائزته الهرم الذهبي",W("Cairo_International_Film_Festival")],[1,"معرض القاهرة للكتاب","أواخر يناير، نحو مليوني زائر",W("Cairo_International_Book_Fair")],[2,"تعامد الشمس بأبوسمبل","22 فبراير ويتكرر 22 أكتوبر",W("Abu_Simbel")]],
+ act:["أهرامات الجيزة","المتحف المصري الكبير","خان الخليلي","رحلة نيلية"]},
+{n:"مراكش",c:"المغرب",reg:"أفريقيا",u:W("Marrakesh#Climate"),st:"مطار المنارة 1991–2020 — NOAA",
+ t:[19,21,24,26,29,34,38,37,33,29,23,20],r:[3,4,5,3,2,1,0,1,1,2,4,4],best:[3,4,5,10,11],
+ ev:[[11,"مهرجان مراكش الدولي للفيلم","من أواخر نوفمبر إلى أوائل ديسمبر",W("Marrakech_International_Film_Festival")],[7,"مهرجان الفنون الشعبية","فرق تراثية من كل المغرب",null]],
+ act:["ساحة جامع الفنا","حدائق ماجوريل","الأسواق القديمة","رحلة إلى جبال الأطلس"]},
+{n:"زنجبار",c:"تنزانيا",reg:"أفريقيا",u:W("Zanzibar_City#Climate"),st:"مدينة زنجبار 1991–2020 — NOAA",
+ t:[33,33,33,31,30,29,29,29,30,31,31,32],r:[6,4,11,18,14,5,4,6,5,7,14,12],best:[6,7,8,9,1,2],
+ ev:[[6,"مهرجان زنجبار السينمائي","أواخر يونيو، ويسمى مهرجان بلدان المراكب الشراعية",W("Zanzibar_International_Film_Festival")],[2,"مهرجان صوت الحكمة","موسيقى أفريقية في القلعة القديمة",W("Sauti_za_Busara")]],
+ act:["ستون تاون","الغطس والسنوركل","جولة التوابل","شاطئ نونغوي"]},
+{n:"كيب تاون",c:"جنوب أفريقيا",reg:"أفريقيا",u:W("Cape_Town#Climate"),st:"مطار كيب تاون 1991–2020 — NOAA / هيئة الأرصاد الجنوب أفريقية",
+ t:[27,27,26,24,21,18,18,18,20,22,24,26],r:[2,2,3,5,7,10,9,9,7,4,4,3],best:[1,2,3,11,12],
+ ev:[[3,"مهرجان كيب تاون الدولي للجاز","أواخر مارس",W("Cape_Town_International_Jazz_Festival")],[9,"مهرجان الحيتان في هيرمانوس","أواخر سبتمبر، وموسم الحيتان من يونيو حتى ديسمبر",W("Hermanus")]],
+ act:["جبل الطاولة","رأس الرجاء الصالح","شاطئ البطاريق","مزارع الكروم"]},
+{n:"كوالالمبور",c:"ماليزيا",reg:"آسيا",u:W("Kuala_Lumpur#Climate"),st:"مطار السلطان عبدالعزيز شاه 1991–2020 — WMO",
+ t:[33,33,34,34,34,33,33,33,33,33,32,32],r:[14,12,15,17,13,10,11,11,13,16,20,16],best:[6,7,8],
+ ev:[[1,"تايبوسام","موكب كهوف باتو في يناير أو فبراير",W("Thaipusam")],[8,"اليوم الوطني","31 أغسطس",null]],
+ act:["برجا بتروناس","كهوف باتو","مرتفعات جنتنج","سوق جالان ألور"]},
+{n:"بالي",c:"إندونيسيا",reg:"آسيا",u:W("Denpasar#Climate"),st:"مطار نغوراه راي 1991–2020 — Starlings Roost Weather",
+ t:[31,31,31,31,31,30,29,29,30,31,32,31],r:[19,17,13,9,7,5,3,2,3,5,10,16],best:[5,6,7,8,9],
+ ev:[[3,"نييبي (يوم الصمت)","يوم هدوء تام ويُغلق المطار",W("Nyepi")],[6,"مهرجان بالي للفنون","شهر من العروض بين يونيو ويوليو",W("Bali_Arts_Festival")]],
+ act:["مدرجات أرز تيغالالانغ","معبد أولوواتو","ركوب الأمواج","غابة القرود في أوبود"]},
+{n:"بانكوك",c:"تايلاند",reg:"آسيا",u:W("Bangkok#Climate"),st:"بانكوك 1991–2020 — NOAA",
+ t:[33,34,35,36,35,34,34,33,33,33,33,32],r:[2,2,3,5,12,13,14,16,18,14,4,1],best:[11,12,1,2],
+ ev:[[4,"سونغكران","رأس السنة التايلاندية 13–15 أبريل",W("Songkran_(Thailand)")],[11,"لوي كراتونغ","إطلاق القوارب المضيئة في البدر، غالبًا نوفمبر",W("Loy_Krathong")]],
+ act:["القصر الكبير","معبد وات أرون","السوق العائم","سوق تشاتوتشاك"]},
+{n:"طوكيو",c:"اليابان",reg:"آسيا",u:W("Tokyo#Climate"),st:"حديقة كيتانومارو 1991–2020 — هيئة الأرصاد اليابانية",
+ t:[10,11,14,19,24,26,30,31,28,22,17,12],r:[5,6,10,11,11,13,12,9,12,12,8,6],best:[3,4,10,11],
+ ev:[[3,"تفتح أزهار الكرز","هانامي من أواخر مارس إلى أوائل أبريل",W("Hanami")],[7,"مهرجان سوميدا للألعاب النارية","أواخر يوليو",null]],
+ act:["تقاطع شيبويا","معبد سينسو-جي","رحلة إلى جبل فوجي","أكيهابارا وشينجوكو"]},
+{n:"سيول",c:"كوريا الجنوبية",reg:"آسيا",u:W("Seoul#Climate"),st:"سيول 1991–2020 — هيئة الأرصاد الكورية",
+ t:[2,5,11,18,24,28,29,30,26,20,12,4],r:[3,3,5,7,7,8,13,12,7,5,6,4],best:[4,5,9,10],
+ ev:[[12,"مهرجان سيول للفوانيس","ديسمبر حتى منتصف يناير على جدول تشيونغيتشون",W("Seoul_Lantern_Festival")],[10,"يوم مواطني سيول","كل أكتوبر منذ 1994",W("Seoul")]],
+ act:["قصر غيونغبوكغونغ","برج نامسان","حي ميونغدونغ","قرية بوكتشون"]},
+{n:"المالديف",c:"المالديف",reg:"آسيا",u:W("Mal%C3%A9#Climate"),st:"مطار فيلانا 1991–2020 — WMO",
+ t:[31,31,32,32,32,31,31,31,31,31,30,30],r:[6,3,5,9,15,13,14,13,15,15,14,12],best:[1,2,3,4],
+ ev:[[7,"يوم الاستقلال","26 يوليو",null]],
+ act:["الفلل فوق الماء","الغوص","مشاهدة الدلافين","رحلات الجزر الرملية"]},
+{n:"نيويورك",c:"الولايات المتحدة",reg:"الأمريكتان",u:W("New_York_City#Climate"),st:"سنترال بارك 1991–2020 — NOAA",
+ t:[4,6,10,17,22,27,29,28,24,18,12,7],r:[11,10,11,11,12,11,11,10,9,10,9,11],best:[4,5,9,10],
+ ev:[[11,"موكب عيد الشكر","استعراض ميسيز منذ 1924",W("Macy%27s_Thanksgiving_Day_Parade")],[12,"ليلة رأس السنة","تايمز سكوير",null]],
+ act:["سنترال بارك","تمثال الحرية","تايمز سكوير","متحف المتروبوليتان"]},
+{n:"ريو دي جانيرو",c:"البرازيل",reg:"الأمريكتان",u:W("Rio_de_Janeiro#Climate"),st:"محطة ساوده 1981–2010 — المعهد الوطني للأرصاد INMET",
+ t:[32,32,31,30,28,27,26,27,27,28,29,30],r:[11,7,8,9,6,6,4,5,7,9,10,11],best:[5,6,7,8,9],
+ ev:[[2,"كرنفال ريو","الأسبوع السابق لأربعاء الرماد، غالبًا فبراير",W("Rio_Carnival")]],
+ act:["تمثال المسيح الفادي","جبل السكر","شاطئ كوباكابانا","غابة تيجوكا"]},
+{n:"سيدني",c:"أستراليا",reg:"أوقيانوسيا",u:W("Sydney#Climate"),st:"مرصد سيدني 1991–2020 — مكتب الأرصاد الأسترالي",
+ t:[27,27,26,24,21,18,18,19,22,23,24,26],r:[8,9,10,8,8,9,7,6,6,8,9,8],best:[9,10,11,3,4],
+ ev:[[12,"ألعاب رأس السنة النارية","31 ديسمبر فوق جسر الميناء",W("Sydney_New_Year%27s_Eve")],[5,"فيفيد سيدني","إضاءات فنية من أواخر مايو حتى منتصف يونيو",W("Vivid_Sydney")]],
+ act:["دار الأوبرا","شاطئ بوندي","تسلق جسر الميناء","الجبال الزرقاء"]}
+];
+
+// المرحلة الثالثة — وجهات جديدة: المناخ من جداول ويكيبيديا، وأفضل الأشهر محسوبة من المناخ (bc)
+const NEW=[
+{"n": "سانتوريني", "c": "اليونان", "reg": "أوروبا", "u": "https://en.wikipedia.org/wiki/Santorini#Climate", "st": "Santorini 183 m a.s.l. — National Observatory of Athens Monthly Bulletins (Jul 2013-Mar 2025)", "t": [14, 15, 16, 20, 23, 28, 30, 30, 27, 23, 19, 16], "r": null, "best": [4, 5, 6, 7, 8], "bc": 1, "ev": [], "act": ["غروب أويا", "رحلة بحرية حول البركان", "شواطئ الرمل الأسود", "قرية فيرا"], "ty": ["شاطئ"], "bud": 3, "why": "غروب أويا الشهير والبيوت البيضاء فوق البحر", "ll": [36.42, 25.43]},
+{"n": "أثينا", "c": "اليونان", "reg": "أوروبا", "u": "https://en.wikipedia.org/wiki/Athens#Climate", "st": "downtown Athens (1991–2020 normals, extremes 1890–present) — Cosmos, scientific magazine of the National Observatory of Athens", "t": [13, 14, 17, 21, 27, 32, 34, 34, 30, 24, 19, 14], "r": null, "best": [4, 5, 9, 10], "bc": 1, "ev": [], "act": ["الأكروبوليس", "حي بلاكا", "رأس سونيون", "رحلة إلى جزيرة قريبة"], "ty": ["مدينة"], "bud": 2, "why": "تاريخ عريق وانطلاقة إلى الجزر اليونانية", "ll": [37.98, 23.73]},
+{"n": "فيينا", "c": "النمسا", "reg": "أوروبا", "u": "https://en.wikipedia.org/wiki/Vienna#Climate", "st": "Vienna (Innere Stadt), 1991–2020 normals, extremes 1775–present — Central Institute for Meteorology and Geodynamics", "t": [4, 7, 11, 17, 21, 26, 27, 27, 22, 15, 10, 5], "r": [8, 6, 8, 6, 9, 9, 9, 8, 7, 7, 7, 8], "best": [4, 5, 6, 7, 8], "bc": 1, "ev": [], "act": ["قصر شونبرون", "كاتدرائية القديس ستيفن", "حديقة براتر", "مقاهي فيينا"], "ty": ["مدينة"], "bud": 3, "why": "قصور إمبراطورية وأمسيات موسيقية راقية", "ll": [48.21, 16.37]},
+{"n": "براغ", "c": "التشيك", "reg": "أوروبا", "u": "https://en.wikipedia.org/wiki/Prague#Climate", "st": "Clementinum, Prague WMO ID: 11515; 1991–2020 normals, extremes 1775–present — Czech Hydrometeorological Institute", "t": [4, 6, 10, 16, 21, 24, 27, 26, 20, 14, 9, 5], "r": null, "best": [5, 6, 7, 8, 9], "bc": 1, "ev": [], "act": ["جسر تشارلز", "قلعة براغ", "الساعة الفلكية", "رحلة نهرية في فلتافا"], "ty": ["مدينة"], "bud": 2, "why": "مدينة القصص الخيالية وجسورها الحجرية", "ll": [50.08, 14.44]},
+{"n": "بودابست", "c": "المجر", "reg": "أوروبا", "u": "https://en.wikipedia.org/wiki/Budapest#Climate", "st": "Budapest (WMO station number:12840), (1991–2020 normals, extremes 1870–present) — NCEI (dew point and sun 1961-1990 )", "t": [5, 7, 12, 19, 23, 27, 29, 29, 23, 17, 11, 5], "r": [6, 6, 6, 6, 8, 7, 6, 6, 6, 7, 7, 7], "best": [7, 8, 9], "bc": 1, "ev": [], "act": ["مبنى البرلمان", "حصن الصيادين", "حمامات سيتشيني", "رحلة الدانوب الليلية"], "ty": ["مدينة"], "bud": 1, "why": "رحلة ليلية على الدانوب وحمّامات حرارية بتكلفة معقولة", "ll": [47.5, 19.04]},
+{"n": "لشبونة", "c": "البرتغال", "reg": "أوروبا", "u": "https://en.wikipedia.org/wiki/Lisbon#Climate", "st": "Lisbon (Instituto Geofísico D. Luís) (1991–2020 normals, extremes 1854–present) — Instituto Português do Mar e da Atmosfera,", "t": [15, 16, 19, 20, 23, 26, 28, 29, 27, 23, 18, 15], "r": [10, 8, 8, 8, 6, 2, 1, 1, 4, 9, 10, 10], "best": [5, 6, 7, 8, 9], "bc": 1, "ev": [], "act": ["برج بيليم", "الترام 28", "قصر سينترا", "شواطئ كاشكايش"], "ty": ["مدينة", "شاطئ"], "bud": 2, "why": "تلال ملونة وإطلالات على المحيط وطقس معتدل", "ll": [38.72, -9.14]},
+{"n": "سراييفو", "c": "البوسنة والهرسك", "reg": "أوروبا", "u": "https://en.wikipedia.org/wiki/Sarajevo#Climate", "st": "Sarajevo (1991–2020 normals), extremes 1901-present — WMO", "t": [4, 7, 12, 17, 21, 25, 28, 28, 23, 17, 11, 4], "r": [10, 10, 9, 11, 11, 10, 9, 7, 9, 9, 9, 10], "best": [5, 6, 7, 8, 9], "bc": 1, "ev": [], "act": ["سوق باشتشارشيا", "مسجد الغازي خسرو بك", "جبل تريبيفيتش", "رحلة إلى موستار"], "ty": ["طبيعة", "مدينة"], "bud": 1, "why": "طبيعة خضراء وطابع إسلامي عريق وتكلفة منخفضة", "ll": [43.86, 18.41]},
+{"n": "طرابزون", "c": "تركيا", "reg": "أوروبا", "u": "https://en.wikipedia.org/wiki/Trabzon#Climate", "st": "Trabzon (1991–2020, extremes 1927–2023) — Turkish State Meteorological Service", "t": [11, 11, 13, 16, 20, 25, 28, 28, 25, 21, 17, 13], "r": [13, 12, 14, 14, 13, 12, 8, 10, 11, 13, 12, 13], "best": [5, 6, 7, 8, 9], "bc": 1, "ev": [], "act": ["بحيرة أوزنجول", "دير سوميلا", "هضبة آيدر", "هضبة حيدر نبي"], "ty": ["طبيعة"], "bud": 1, "why": "هضاب خضراء وضباب وأكواخ خشبية في أوزنجول", "ll": [41.0, 39.72]},
+{"n": "أنطاليا", "c": "تركيا", "reg": "أوروبا", "u": "https://en.wikipedia.org/wiki/Antalya#Climate", "st": "Antalya (1991–2020, extremes 1930–present) — Turkish State Meteorological Service", "t": [15, 16, 18, 22, 26, 32, 35, 35, 32, 27, 22, 17], "r": [12, 10, 8, 6, 5, 2, 1, 1, 2, 5, 7, 10], "best": [4, 5, 10], "bc": 1, "ev": [], "act": ["البلدة القديمة كاليتشي", "شلالات دودن", "شاطئ كونيالتي", "تلفريك توناكتبه"], "ty": ["شاطئ"], "bud": 2, "why": "منتجعات شاملة على البحر وشلالات قريبة", "ll": [36.9, 30.7]},
+{"n": "بودروم", "c": "تركيا", "reg": "أوروبا", "u": "https://en.wikipedia.org/wiki/Bodrum#Climate", "st": "Bodrum (1991–2020) — NOAA", "t": [16, 16, 18, 22, 27, 32, 35, 35, 31, 26, 21, 17], "r": [10, 9, 7, 5, 3, 2, 1, 1, 2, 4, 6, 10], "best": [4, 5, 10, 11], "bc": 1, "ev": [], "act": ["قلعة بودروم", "رحلات اليخوت", "شواطئ غوموشلوك", "الطواحين البيضاء"], "ty": ["شاطئ"], "bud": 2, "why": "خلجان زرقاء ويخوت وأجواء هادئة", "ll": [37.03, 27.43]},
+{"n": "باتومي", "c": "جورجيا", "reg": "آسيا", "u": "https://en.wikipedia.org/wiki/Batumi#Climate", "st": "Batumi Airport (normals for 1981-2010) — NCEI", "t": [7, 8, 12, 19, 23, 28, 31, 31, 26, 19, 12, 8], "r": [14, 13, 13, 10, 10, 10, 10, 12, 11, 12, 12, 13], "best": [5, 6, 9], "bc": 1, "ev": [], "act": ["كورنيش باتومي", "الحديقة النباتية", "تلفريك أرغو", "تمثال علي ونينو"], "ty": ["شاطئ", "مدينة"], "bud": 1, "why": "كورنيش على البحر الأسود وحدائق نباتية", "ll": [41.64, 41.63]},
+{"n": "قبالا", "c": "أذربيجان", "reg": "آسيا", "u": "https://en.wikipedia.org/wiki/Qabala#Climate", "st": "Qabala — NOAA", "t": [4, 5, 9, 17, 21, 26, 30, 29, 25, 17, 11, 7], "r": [8, 8, 11, 9, 11, 8, 6, 4, 5, 9, 8, 8], "best": [7, 8, 9], "bc": 1, "ev": [], "act": ["تلفريك توفنداغ", "بحيرة نوهور", "شلالات يدّي غوزل", "منتجعات الغابات"], "ty": ["طبيعة"], "bud": 1, "why": "غابات وجبال وتلفريك على بعد ساعات من باكو", "ll": [40.98, 47.85]},
+{"n": "بوكيت", "c": "تايلاند", "reg": "آسيا", "u": "https://en.wikipedia.org/wiki/Phuket_%28city%29#Climate", "st": "Phuket (1991–2020, extremes 1951-present) — World Meteorological Organization", "t": [33, 34, 34, 34, 33, 33, 32, 32, 32, 32, 32, 32], "r": [4, 2, 6, 10, 16, 16, 16, 17, 19, 19, 13, 8], "best": [1, 2, 3, 4, 7], "bc": 1, "ev": [], "act": ["جزر في في", "خليج فانغ نغا", "شاطئ كاتا", "البلدة القديمة"], "ty": ["شاطئ"], "bud": 2, "why": "شواطئ ورحلات إلى جزر في في وخليج فانغ نغا", "ll": [7.88, 98.39]},
+{"n": "لنكاوي", "c": "ماليزيا", "reg": "آسيا", "u": "https://en.wikipedia.org/wiki/Langkawi#Climate", "st": "Pulau Langkawi — Malaysian Meteorological Department", "t": [33, 33, 33, 32, 32, 32, 31, 31, 31, 31, 31, 32], "r": [3, 5, 10, 15, 18, 17, 19, 19, 21, 23, 16, 8], "best": [1, 2, 3, 4, 5], "bc": 1, "ev": [], "act": ["جسر السماء والتلفريك", "شاطئ تشينانغ", "جولة غابات المانغروف", "جزيرة الحامل"], "ty": ["شاطئ", "طبيعة"], "bud": 2, "why": "جزيرة استوائية هادئة وطعام حلال وفير", "ll": [6.35, 99.8]},
+{"n": "بينانغ", "c": "ماليزيا", "reg": "آسيا", "u": "https://en.wikipedia.org/wiki/George_Town%2C_Penang#Climate", "st": "George Town (Penang International Airport) (1991–2020 normals, extremes 1934–present) — World Meteorological Organization", "t": [32, 32, 33, 32, 32, 32, 32, 31, 31, 31, 31, 31], "r": [7, 6, 10, 14, 13, 10, 10, 13, 16, 18, 16, 11], "best": [1, 2, 6, 7], "bc": 1, "ev": [], "act": ["جداريات جورج تاون", "تل بينانغ", "شاطئ باتو فرينغي", "مسجد كابيتان كيلينغ"], "ty": ["مدينة", "شاطئ"], "bud": 1, "why": "مدينة تراثية وأكل شوارع حلال وشواطئ قريبة", "ll": [5.41, 100.33]},
+{"n": "موريشيوس", "c": "موريشيوس", "reg": "أفريقيا", "u": "https://en.wikipedia.org/wiki/Port_Louis#Climate", "st": "Port Louis — World Meteorological Organization.", "t": [32, 31, 32, 31, 29, 28, 27, 27, 28, 29, 30, 31], "r": [9, 10, 8, 7, 6, 4, 4, 5, 3, 3, 3, 6], "best": [5, 6, 7, 8, 9], "bc": 1, "ev": [], "act": ["أرض الألوان السبعة", "شلالات شاماريل", "جزيرة الطيور", "الغطس في البحيرات"], "ty": ["شاطئ"], "bud": 3, "why": "بحيرات فيروزية ومنتجعات فاخرة وخصوصية", "ll": [-20.16, 57.5]},
+{"n": "سيشل", "c": "سيشل", "reg": "أفريقيا", "u": "https://en.wikipedia.org/wiki/Victoria%2C_Seychelles#Climate", "st": "Victoria (Seychelles International Airport) 1991–2020 — World Meteorological Organization", "t": [30, 31, 31, 32, 31, 30, 29, 29, 29, 30, 30, 31], "r": null, "best": [1, 6, 7, 8, 9], "bc": 1, "ev": [], "act": ["شاطئ أنس سورس دارجون", "جزيرة براسلين", "الحديقة البحرية", "فاليه دي ماي"], "ty": ["شاطئ"], "bud": 3, "why": "شواطئ صخرية جرانيتية من أجمل شواطئ العالم", "ll": [-4.62, 55.45]},
+{"n": "كولومبو", "c": "سريلانكا", "reg": "آسيا", "u": "https://en.wikipedia.org/wiki/Colombo#Climate", "st": "Colombo, Sri Lanka (1991–2020 normals, extremes 1961–2020) — NOAA (humidity, sun 1961–1990)", "t": [31, 32, 32, 32, 32, 31, 30, 30, 30, 30, 31, 31], "r": [5, 5, 8, 13, 17, 15, 10, 10, 15, 19, 16, 9], "best": [1, 2, 7, 8, 9], "bc": 1, "ev": [], "act": ["غال فيس غرين", "المسجد الأحمر", "رحلة إلى غالي", "قطار المرتفعات"], "ty": ["مدينة", "شاطئ"], "bud": 1, "why": "بوابة سريلانكا: شواطئ ومزارع شاي وتكلفة منخفضة", "ll": [6.93, 79.86]},
+{"n": "نوارا إليا", "c": "سريلانكا", "reg": "آسيا", "u": "https://en.wikipedia.org/wiki/Nuwara_Eliya#Climate", "st": "Nuwara Eliya, elevation , (1991–2020, extremes 1869–present) — World Meteorological Organization", "t": [20, 21, 22, 23, 22, 19, 19, 19, 20, 20, 20, 19], "r": [10, 7, 7, 13, 13, 15, 16, 14, 15, 19, 18, 15], "best": [1, 2, 3, 4, 5], "bc": 1, "ev": [], "act": ["مزارع الشاي", "بحيرة غريغوري", "سهول هورتون", "شلالات رامبودا"], "ty": ["طبيعة"], "bud": 1, "why": "مزارع شاي خضراء وجو ربيعي طوال العام", "ll": [6.97, 80.78]},
+{"n": "شرم الشيخ", "c": "مصر", "reg": "أفريقيا", "u": "https://en.wikipedia.org/wiki/Sharm_El_Sheikh#Climate", "st": "Sharm El Sheikh — World Meteorological Organization, Climate-Data.org for mean temperatures", "t": [22, 22, 25, 30, 34, 37, 38, 38, 35, 32, 27, 23], "r": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0], "best": [1, 2, 3, 4, 11], "bc": 1, "ev": [], "act": ["محمية رأس محمد", "خليج نعمة", "الغوص والسنوركل", "رحلة إلى جبل موسى"], "ty": ["شاطئ"], "bud": 1, "why": "شعاب مرجانية وغوص ومنتجعات بأسعار معقولة", "ll": [27.92, 34.33]},
+{"n": "الغردقة", "c": "مصر", "reg": "أفريقيا", "u": "https://en.wikipedia.org/wiki/Hurghada#Climate", "st": "Hurghada (Hurghada International Airport) 1991–2020 normals, extremes 1990–present — NOAA", "t": [22, 24, 26, 30, 34, 36, 37, 38, 35, 32, 28, 24], "r": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "best": [1, 2, 3, 4, 11], "bc": 1, "ev": [], "act": ["جزيرة الجفتون", "الغوص", "المارينا", "سفاري الصحراء"], "ty": ["شاطئ"], "bud": 1, "why": "شمس دافئة شتاءً وجزر ورحلات بحرية", "ll": [27.26, 33.81]},
+{"n": "الدوحة", "c": "قطر", "reg": "الشرق الأوسط", "u": "https://en.wikipedia.org/wiki/Doha#Climate", "st": "Doha (1992–2021, extremes 1962–2013) — Qatar Meteorological Department (Climate Normals 1992–2021)", "t": [23, 24, 28, 33, 39, 42, 42, 41, 39, 36, 30, 25], "r": null, "best": [1, 2, 3, 11, 12], "bc": 1, "ev": [], "act": ["متحف الفن الإسلامي", "سوق واقف", "اللؤلؤة", "كورنيش الدوحة"], "ty": ["مدينة"], "bud": 3, "why": "قريبة ومريحة ومتاحف وكورنيش راقٍ", "ll": [25.29, 51.53]},
+{"n": "جيجو", "c": "كوريا الجنوبية", "reg": "آسيا", "u": "https://en.wikipedia.org/wiki/Jeju_City#Climate", "st": "Ildo 1-dong, Jeju City (1991–2020 normals, extremes 1923–present) — Korea Meteorological Administration (percent sunshine 1981–2010)", "t": [9, 10, 13, 18, 22, 25, 29, 30, 26, 22, 16, 11], "r": [12, 10, 10, 9, 10, 12, 12, 13, 11, 7, 10, 12], "best": [5, 6, 7, 8, 9], "bc": 1, "ev": [], "act": ["قمة سيونغسان إلتشولبونغ", "جبل هالاسان", "شاطئ هيوبجاي", "شلالات تشونجيون"], "ty": ["طبيعة", "شاطئ"], "bud": 2, "why": "جزيرة بركانية تُعرف بجزيرة شهر العسل في كوريا", "ll": [33.5, 126.53]},
+{"n": "دانانغ", "c": "فيتنام", "reg": "آسيا", "u": "https://en.wikipedia.org/wiki/Da_Nang#Climate", "st": "Da Nang — Vietnam Institute for Building Science and Technology", "t": [25, 26, 28, 31, 33, 35, 34, 34, 32, 30, 27, 25], "r": [12, 6, 5, 5, 9, 8, 9, 12, 15, 20, 20, 19], "best": [2, 3], "bc": 1, "ev": [], "act": ["الجسر الذهبي في با نا", "شاطئ ماي كي", "مدينة هوي آن القديمة", "جبال الرخام"], "ty": ["شاطئ", "مدينة"], "bud": 1, "why": "شواطئ طويلة وجسر اليد الذهبية وتكلفة منخفضة", "ll": [16.05, 108.2]},
+{"n": "كيوتو", "c": "اليابان", "reg": "آسيا", "u": "https://en.wikipedia.org/wiki/Kyoto#Climate", "st": "Kyoto (1991−2020 normals, extremes 1880−present) — Japan Meteorological Agency", "t": [9, 10, 14, 20, 25, 28, 32, 34, 29, 23, 17, 12], "r": [8, 9, 11, 11, 11, 13, 13, 9, 11, 9, 7, 8], "best": [4, 5, 6, 9, 10], "bc": 1, "ev": [], "act": ["معبد كينكاكو-جي", "غابة الخيزران في أراشياما", "فوشيمي إيناري", "حي غيون"], "ty": ["مدينة", "طبيعة"], "bud": 3, "why": "معابد وحدائق يابانية وأزهار الكرز والخريف", "ll": [35.01, 135.77]}
+];
+NEW.forEach(d=>D.push(d));
+// الصور: الصورة الرئيسية لمقالة كل وجهة في ويكيبيديا (رخصة حرة) — الرابط يفتح صفحة الملف وترخيصه في ويكيميديا كومنز
+const IMG={"أبها": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Abha_city.png/960px-Abha_city.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Abha_city.png"], "العلا": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Al_Ula_%286748577917%29.jpg/960px-Al_Ula_%286748577917%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Al_Ula_%286748577917%29.jpg"], "عمّان": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/New_Abdali_2024.png/960px-New_Abdali_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:New_Abdali_2024.png"], "باكو": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Baku_city_at_night.jpg/960px-Baku_city_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Baku_city_at_night.jpg"], "بالي": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Bali_in_Indonesia_%28special_marker%29.svg/960px-Bali_in_Indonesia_%28special_marker%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Bali_in_Indonesia_%28special_marker%29.svg"], "برشلونة": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Evening_light_over_Barcelona.jpg/960px-Evening_light_over_Barcelona.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Evening_light_over_Barcelona.jpg"], "القاهرة": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Cairo_From_Tower_%28cropped%29.jpg/960px-Cairo_From_Tower_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Cairo_From_Tower_%28cropped%29.jpg"], "كيب تاون": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Camps_bay_%2853460319478%29_%28cropped%29.jpg/960px-Camps_bay_%2853460319478%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Camps_bay_%2853460319478%29_%28cropped%29.jpg"], "دبي": ["https://thumb.wikimedia.org/wikipedia/en/thumb/c/c7/Burj_Khalifa_2021.jpg/960px-Burj_Khalifa_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_2021.jpg"], "إنترلاكن": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Goldswil-Viadukt_Panorama_mit_Interlaken_im_Hintergrund_2.jpg/960px-Goldswil-Viadukt_Panorama_mit_Interlaken_im_Hintergrund_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Goldswil-Viadukt_Panorama_mit_Interlaken_im_Hintergrund_2.jpg"], "إسطنبول": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/960px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg"], "كوالالمبور": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Bukit_Bintang_Junction_in_2023.jpg/960px-Bukit_Bintang_Junction_in_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Bukit_Bintang_Junction_in_2023.jpg"], "لندن": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/960px-London_Skyline_%28125508655%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:London_Skyline_%28125508655%29.jpeg"], "مراكش": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%22Ein_lebendiger_Ort%2C_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg/960px-%22Ein_lebendiger_Ort%2C_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:%22Ein_lebendiger_Ort%2C_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg"], "مسقط": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Al_Alam_Palace.jpg/960px-Al_Alam_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Al_Alam_Palace.jpg"], "باريس": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/960px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg"], "روما": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg/960px-Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg"], "صلالة": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Dunst_Oman_scan0322_-_Burj_al_Nahda.jpg/960px-Dunst_Oman_scan0322_-_Burj_al_Nahda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Dunst_Oman_scan0322_-_Burj_al_Nahda.jpg"], "تبليسي": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg/960px-View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg"], "زنجبار": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Malawi_Rd%2C_Zanzibar_Town%2C_Tanzania_-_panoramio.jpg/960px-Malawi_Rd%2C_Zanzibar_Town%2C_Tanzania_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Malawi_Rd%2C_Zanzibar_Town%2C_Tanzania_-_panoramio.jpg"], "أنطاليا": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Falezlerden_Antalya_Konyaalt%C4%B1_Plaj%C4%B1na_do%C4%9Fru_bir_g%C3%B6r%C3%BCn%C3%BCm.jpg/960px-Falezlerden_Antalya_Konyaalt%C4%B1_Plaj%C4%B1na_do%C4%9Fru_bir_g%C3%B6r%C3%BCn%C3%BCm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Falezlerden_Antalya_Konyaalt%C4%B1_Plaj%C4%B1na_do%C4%9Fru_bir_g%C3%B6r%C3%BCn%C3%BCm.jpg"], "أثينا": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Athens_Acropolis_at_Daybreak.jpg/960px-Athens_Acropolis_at_Daybreak.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_at_Daybreak.jpg"], "بانكوك": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/4Y1A1159_Bangkok_%2833536795515%29.jpg/960px-4Y1A1159_Bangkok_%2833536795515%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:4Y1A1159_Bangkok_%2833536795515%29.jpg"], "باتومي": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/USS_Oak_Hill%2C_26th_MEU_Marines_Visit_Batumi%2C_Georgia_%2840817303032%29.jpg/960px-USS_Oak_Hill%2C_26th_MEU_Marines_Visit_Batumi%2C_Georgia_%2840817303032%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:USS_Oak_Hill%2C_26th_MEU_Marines_Visit_Batumi%2C_Georgia_%2840817303032%29.jpg"], "بودروم": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sunset_over_Bodrum_I.jpg/960px-Sunset_over_Bodrum_I.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Sunset_over_Bodrum_I.jpg"], "بودابست": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/View_from_Gell%C3%A9rt_Hill_to_the_Danube%2C_Hungary_-_Budapest_%2828493220635%29.jpg/960px-View_from_Gell%C3%A9rt_Hill_to_the_Danube%2C_Hungary_-_Budapest_%2828493220635%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:View_from_Gell%C3%A9rt_Hill_to_the_Danube%2C_Hungary_-_Budapest_%2828493220635%29.jpg"], "لشبونة": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lisbon_%2836831596786%29_%28cropped%29.jpg/960px-Lisbon_%2836831596786%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Lisbon_%2836831596786%29_%28cropped%29.jpg"], "المالديف": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Maldives.svg/960px-Flag_of_Maldives.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg"], "نيويورك": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg"], "بوكيت": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Phuket_City.jpg/960px-Phuket_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Phuket_City.jpg"], "براغ": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Prague_%286365119737%29.jpg/960px-Prague_%286365119737%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Prague_%286365119737%29.jpg"], "قبالا": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Q%C9%99b%C9%99l%C9%99_%C5%9F%C9%99h%C9%99rinin_Tufanda%C4%9Fdan_g%C3%B6r%C3%BCn%C3%BC%C5%9F%C3%BC.jpg/960px-Q%C9%99b%C9%99l%C9%99_%C5%9F%C9%99h%C9%99rinin_Tufanda%C4%9Fdan_g%C3%B6r%C3%BCn%C3%BC%C5%9F%C3%BC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Q%C9%99b%C9%99l%C9%99_%C5%9F%C9%99h%C9%99rinin_Tufanda%C4%9Fdan_g%C3%B6r%C3%BCn%C3%BC%C5%9F%C3%BC.jpg"], "ريو دي جانيرو": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cidade_Maravilhosa.jpg/960px-Cidade_Maravilhosa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg"], "سانتوريني": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2011_Dimos_Thiras.png/960px-2011_Dimos_Thiras.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:2011_Dimos_Thiras.png"], "سراييفو": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Sarajevo_City_Panorama.JPG/960px-Sarajevo_City_Panorama.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Sarajevo_City_Panorama.JPG"], "سيول": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg/960px-%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg"], "سيدني": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg/960px-Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg"], "طوكيو": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/960px-Skyscrapers_of_Shinjuku_2009_January.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg"], "طرابزون": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Trebisonda%2C_ex-chiesa_della_panagia_Chrysokephalos%2C_oggi_moschea_fatih%2C_esterno_01.jpg/960px-Trebisonda%2C_ex-chiesa_della_panagia_Chrysokephalos%2C_oggi_moschea_fatih%2C_esterno_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Trebisonda%2C_ex-chiesa_della_panagia_Chrysokephalos%2C_oggi_moschea_fatih%2C_esterno_01.jpg"], "فيينا": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Palais_Schwarzenberg_Wien_Sept_2020_1.jpg/960px-Palais_Schwarzenberg_Wien_Sept_2020_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Palais_Schwarzenberg_Wien_Sept_2020_1.jpg"], "كولومبو": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Colombo_city_skyline_at_night.png/960px-Colombo_city_skyline_at_night.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Colombo_city_skyline_at_night.png"], "دانانغ": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Dragon_Bridge%2C_Da_Nang_during_day_-_20230819_%28cropped%29.jpg/960px-Dragon_Bridge%2C_Da_Nang_during_day_-_20230819_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Dragon_Bridge%2C_Da_Nang_during_day_-_20230819_%28cropped%29.jpg"], "الدوحة": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/The_Pearl_Marina_in_Nov_2013.jpg/960px-The_Pearl_Marina_in_Nov_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:The_Pearl_Marina_in_Nov_2013.jpg"], "بينانغ": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg/960px-Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg"], "الغردقة": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Hurghada_corniche.jpg/960px-Hurghada_corniche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Hurghada_corniche.jpg"], "جيجو": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Jeju_-_Hallasan.JPG/960px-Jeju_-_Hallasan.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Jeju_-_Hallasan.JPG"], "كيوتو": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg/960px-Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg"], "لنكاوي": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Eagle_square_at_Kuah_Langkawi.jpg/960px-Eagle_square_at_Kuah_Langkawi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Eagle_square_at_Kuah_Langkawi.jpg"], "نوارا إليا": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/NuwaraEliya_from_top.jpg/960px-NuwaraEliya_from_top.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:NuwaraEliya_from_top.jpg"], "موريشيوس": ["https://upload.wikimedia.org/wikipedia/commons/d/d9/Port_Louis_Skyline.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled", "https://commons.wikimedia.org/wiki/File:Port_Louis_Skyline.JPG"], "شرم الشيخ": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Sharm_El_Sheikh_-_panoramio_%2815%29.jpg/960px-Sharm_El_Sheikh_-_panoramio_%2815%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Sharm_El_Sheikh_-_panoramio_%2815%29.jpg"], "سيشل": ["https://upload.wikimedia.org/wikipedia/commons/f/f0/Victoria_clock_tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled", "https://commons.wikimedia.org/wiki/File:Victoria_clock_tower.jpg"]};
+// بيانات شهر العسل: [الأنواع، الميزانية التقديرية 1–3، لماذا تناسب العرسان]
+const HM={
+"إسطنبول":[["مدينة"],2,"عشاء على البوسفور وغروب من برج غلطة"],
+"باريس":[["مدينة"],3,"مدينة الرومانسية الكلاسيكية ورحلات السين المسائية"],
+"لندن":[["مدينة"],3,"حدائق واسعة وتسوّق ومسارح"],
+"إنترلاكن":[["طبيعة"],3,"بحيرات فيروزية وجبال ثلجية وهدوء تام"],
+"روما":[["مدينة"],2,"أمسيات في الساحات التاريخية ورحلة سهلة إلى ساحل أمالفي"],
+"برشلونة":[["مدينة","شاطئ"],2,"تجمع بين البحر والعمارة الفريدة"],
+"باكو":[["مدينة"],1,"قريبة واقتصادية، وتسهل الرحلة منها إلى جبال قبالا"],
+"تبليسي":[["مدينة","طبيعة"],1,"اقتصادية، وبالقرب منها جبال كازبيجي الساحرة"],
+"دبي":[["مدينة","شاطئ"],3,"منتجعات فاخرة وتجارب صحراوية قريبة"],
+"العلا":[["طبيعة"],3,"منتجعات صحراوية هادئة وسماء مليئة بالنجوم"],
+"أبها":[["طبيعة"],1,"أجواء صيفية معتدلة وضباب الجبال"],
+"مسقط":[["شاطئ","مدينة"],2,"منتجعات بحرية هادئة وأودية خلابة"],
+"صلالة":[["طبيعة","شاطئ"],1,"خضرة ورذاذ الخريف في عزّ الصيف"],
+"عمّان":[["مدينة"],2,"قريبة من البتراء ومنتجعات البحر الميت"],
+"القاهرة":[["مدينة"],1,"رحلة نيلية وتاريخ عريق بتكلفة معقولة"],
+"مراكش":[["مدينة"],2,"رياضات تقليدية ساحرة وحمّامات مغربية"],
+"زنجبار":[["شاطئ"],2,"شواطئ بيضاء هادئة وغروب على المراكب الشراعية"],
+"كيب تاون":[["طبيعة","شاطئ"],2,"مناظر جبلية وبحرية وجولات سفاري قريبة"],
+"كوالالمبور":[["مدينة"],1,"طعام حلال وفير وانطلاقة إلى لنكاوي"],
+"بالي":[["شاطئ","طبيعة"],2,"فلل بمسابح خاصة ومدرجات أرز خضراء"],
+"بانكوك":[["مدينة"],1,"اقتصادية، وقريبة من جزر بوكيت وكرابي"],
+"طوكيو":[["مدينة"],3,"تجربة مختلفة كليًا وأزهار الكرز في الربيع"],
+"سيول":[["مدينة"],2,"أجواء عصرية وقصور تاريخية وفصول جميلة"],
+"المالديف":[["شاطئ"],3,"الوجهة الأولى للعرسان: فلل فوق الماء وخصوصية تامة"],
+"نيويورك":[["مدينة"],3,"أضواء المدينة والتسوق والعروض"],
+"ريو دي جانيرو":[["شاطئ","مدينة"],2,"شواطئ شهيرة وإطلالات من الجبال"],
+"سيدني":[["مدينة","شاطئ"],3,"ميناء رائع وشواطئ ورحلات طبيعة"]
+};
+D.forEach(d=>{const h=HM[d.n];if(h){d.ty=h[0];d.bud=h[1];d.why=h[2];}});
+// المرحلة الثانية — معلومات السفر للمسافر السعودي
+// التأشيرة: صفحة «Visa requirements for Saudi citizens» في ويكيبيديا (مبنية على Timatic) — تاريخ التحقق 18 ديسمبر 2026
+const VISA_SRC="https://en.wikipedia.org/wiki/Visa_requirements_for_Saudi_citizens", VISA_DATE="18 ديسمبر 2026";
+const VS={free:["✅ بدون تأشيرة","#2e8b57"],gcc:["✅ حرية تنقّل (خليجي) — بالهوية","#2e8b57"],voa:["🟡 تأشيرة عند الوصول","#c98a00"],
+ eta:["🟡 تصريح إلكتروني قبل السفر","#c98a00"],evisa:["🟡 تأشيرة إلكترونية","#c98a00"],req:["🔴 تأشيرة مسبقة مطلوبة","#c0392b"],season:["🟡 بدون تأشيرة موسميًا فقط","#c98a00"],home:["🏠 داخل المملكة","#2e8b57"]};
+// [نوع التأشيرة، مدة الإقامة، ملاحظة]
+const CV={"تركيا":["free","90 يومًا"],"فرنسا":["req","","تأشيرة شنغن"],"المملكة المتحدة":["eta","6 أشهر","ETA صالح سنتين"],"سويسرا":["req","","تأشيرة شنغن"],
+"إيطاليا":["req","","تأشيرة شنغن"],"إسبانيا":["req","","تأشيرة شنغن"],"أذربيجان":["free","30 يومًا","إعفاء مؤقت من 15 فبراير 2026 إلى 15 فبراير 2027"],
+"جورجيا":["free","سنة"],"الإمارات":["gcc",""],"السعودية":["home",""],"عُمان":["gcc",""],"الأردن":["free","90 يومًا"],"مصر":["free","6 أشهر"],
+"المغرب":["free","90 يومًا"],"تنزانيا":["evisa","90 يومًا","تأشيرة إلكترونية أو عند الوصول"],"جنوب أفريقيا":["free","90 يومًا"],
+"ماليزيا":["free","90 يومًا"],"إندونيسيا":["voa","30 يومًا","e-VOA أو عند الوصول، نحو 35 دولارًا"],"تايلاند":["free","60 يومًا"],
+"اليابان":["evisa","90 يومًا"],"كوريا الجنوبية":["eta","30 يومًا","K-ETA"],"المالديف":["voa","30 يومًا","مجانية عند الوصول"],
+"الولايات المتحدة":["req",""],"البرازيل":["req",""],"أستراليا":["evisa","","تأشيرة زائر إلكترونية (600)"],
+"اليونان":["req","","تأشيرة شنغن"],"النمسا":["req","","تأشيرة شنغن"],"التشيك":["req","","تأشيرة شنغن"],"المجر":["req","","تأشيرة شنغن"],"البرتغال":["req","","تأشيرة شنغن"],
+"البوسنة والهرسك":["season","","حسب المصدر: إعفاء موسمي من 1 يونيو إلى 30 سبتمبر، وبدون تأشيرة لحاملي تأشيرة شنغن أو أمريكية سارية"],
+"موريشيوس":["free","180 يومًا"],"سيشل":["eta","","تسجيل في نظام الحدود الإلكتروني قبل السفر"],"سريلانكا":["voa","30 يومًا","ETA إلكتروني أو عند الوصول"],
+"قطر":["gcc",""],"فيتنام":["evisa",""]};
+// نسبة المسلمين: صفحة «Islam by country» في ويكيبيديا (مصادر متعددة منها Pew وكتاب حقائق العالم)
+const ISL_SRC="https://en.wikipedia.org/wiki/Islam_by_country";
+const MP={"تركيا":91,"فرنسا":10.4,"المملكة المتحدة":6,"سويسرا":5.9,"إيطاليا":1,"إسبانيا":5,"أذربيجان":97.3,"جورجيا":null,"الإمارات":72,"السعودية":100,
+"عُمان":86,"الأردن":97.2,"مصر":90,"المغرب":99,"تنزانيا":35.2,"جنوب أفريقيا":1.9,"ماليزيا":63.5,"إندونيسيا":87.1,"تايلاند":5.4,"اليابان":0.1,
+"كوريا الجنوبية":null,"المالديف":100,"الولايات المتحدة":1.1,"البرازيل":0.02,"أستراليا":3.2,
+"اليونان":3.7,"النمسا":8.3,"التشيك":0.1,"المجر":0.5,"البرتغال":0.4,"البوسنة والهرسك":50.7,"موريشيوس":17.3,"سيشل":1.1,"سريلانكا":9.7,"قطر":77.5,"فيتنام":0.07};
+// ملاحظات خاصة بالمدينة نفسها حين تختلف عن الدولة
+const HN={"زنجبار":"زنجبار ذات غالبية مسلمة بخلاف بقية تنزانيا، والطعام الحلال منتشر","بالي":"بالي ذات غالبية هندوسية بخلاف بقية إندونيسيا، فالحلال متوفر لكن يحتاج بحثًا",
+"لندن":"في لندن جالية مسلمة كبيرة ومطاعم حلال كثيرة","باريس":"في باريس أحياء فيها مطاعم حلال كثيرة","نيويورك":"في نيويورك مطاعم حلال كثيرة",
+"سيدني":"في سيدني أحياء فيها مطاعم حلال","تبليسي":"في تبليسي مسجد تاريخي ومطاعم حلال محدودة","سيول":"في سيول مسجد مركزي في حي إيتايوون ومطاعم حلال حوله",
+"طوكيو":"في طوكيو مسجد طوكيو الكبير وعدد متزايد من المطاعم الحلال","بانكوك":"في بانكوك جالية مسلمة ومطاعم حلال في أحياء عدة"};
+const HL={"زنجبار":"🟢 الحلال متوفر بكثرة والمساجد منتشرة","بالي":"🟡 الحلال متوفر في أحياء ومطاعم عديدة"};
+function halal(d){const p=MP[d.c];if(p===undefined)return null;
+ if(HL[d.n])return {p,lvl:HL[d.n],note:HN[d.n]};
+ const lvl=p===null?"غير متوفرة في المصدر":p>=50?"🟢 الحلال متوفر بكثرة والمساجد منتشرة":p>=5?"🟡 الحلال متوفر في أحياء ومطاعم عديدة":"🟠 الحلال محدود ويحتاج بحثًا مسبقًا";
+ return {p,lvl:p===null?"⚪ لا تتوفر نسبة في المصدر":lvl,note:HN[d.n]||""};}
+// مدة الطيران: محسوبة من المسافة المباشرة (دائرة عظمى) بسرعة 830 كم/س + 30 دقيقة للإقلاع والهبوط — تقدير لرحلة مباشرة
+const LL={"إسطنبول":[41.0,28.98],"باريس":[48.86,2.35],"لندن":[51.51,-0.13],"إنترلاكن":[46.69,7.86],"روما":[41.9,12.5],"برشلونة":[41.39,2.17],"باكو":[40.41,49.87],
+"تبليسي":[41.72,44.79],"دبي":[25.2,55.27],"العلا":[26.62,37.92],"أبها":[18.22,42.5],"مسقط":[23.59,58.41],"صلالة":[17.02,54.09],"عمّان":[31.95,35.93],
+"القاهرة":[30.04,31.24],"مراكش":[31.63,-8.0],"زنجبار":[-6.16,39.19],"كيب تاون":[-33.92,18.42],"كوالالمبور":[3.14,101.69],"بالي":[-8.65,115.22],
+"بانكوك":[13.76,100.5],"طوكيو":[35.68,139.69],"سيول":[37.57,126.98],"المالديف":[4.18,73.51],"نيويورك":[40.71,-74.01],"ريو دي جانيرو":[-22.91,-43.17],"سيدني":[-33.87,151.21]};
+const ORG={"الرياض":[24.71,46.68],"جدة":[21.49,39.19]};
+function flight(d,o){const a=ORG[o],b=LL[d.n]||d.ll;if(!b)return "—";const r=x=>x*Math.PI/180;
+ const km=2*6371*Math.asin(Math.sqrt(Math.sin(r(b[0]-a[0])/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(r(b[1]-a[1])/2)**2));
+ if(km<150)return "رحلة برية";const h=km/830+.5,H=Math.floor(h),M=Math.round((h-H)*60/5)*5;
+ return `≈ ${H?H+" س ":""}${M?M+" د":""} (${Math.round(km/10)*10} كم)`;}
+const COST={1:"تقريبًا 100–200 دولار لليوم للشخصين",2:"تقريبًا 200–400 دولار لليوم للشخصين",3:"تقريبًا 400 دولار فأكثر لليوم للشخصين"};
+function travelInfo(d){const v=CV[d.c]||["",""],vs=VS[v[0]],h=halal(d);
+ return `<div class="kv"><span>🛂 التأشيرة للسعودي</span><b style="color:${vs?vs[1]:"inherit"}">${vs?vs[0]:"—"}${v[1]?" · "+v[1]:""}</b></div>
+ ${v[2]?`<div class="kv"><span></span><small>${v[2]}</small></div>`:""}
+ <div class="kv"><span>🕌 الحلال والمساجد</span><b>${h?h.lvl:"—"}</b></div>
+ ${h&&h.p!==null?`<div class="kv"><span></span><small>نسبة المسلمين في ${d.c}: ${h.p}%</small></div>`:""}
+ ${h&&h.note?`<div class="kv"><span></span><small>${h.note}</small></div>`:""}
+ <div class="kv"><span>✈️ من الرياض</span><b>${flight(d,"الرياض")}</b></div>
+ <div class="kv"><span>✈️ من جدة</span><b>${flight(d,"جدة")}</b></div>
+ <div class="kv"><span>💰 التكلفة التقديرية</span><b>${BUD[d.bud]} — ${COST[d.bud]}</b></div>`;}
+const TRAVEL_NOTE=`<p class="legend">🛂 التأشيرة من <a href="${VISA_SRC}" target="_blank">متطلبات التأشيرة للمواطنين السعوديين</a> (ويكيبيديا، مبنية على Timatic) — تحقق في ${VISA_DATE}، وتتغير القواعد فراجع السفارة قبل السفر.
+ 🕌 مستوى الحلال مستنتج من نسبة المسلمين في الدولة حسب <a href="${ISL_SRC}" target="_blank">الإسلام حسب الدولة</a> (ويكيبيديا) مع ملاحظات عامة عن بعض المدن.
+ ✈️ مدة الطيران محسوبة من المسافة لرحلة مباشرة، والرحلات الفعلية قد تكون أطول مع التوقف.
+ 💰 التكلفة تقدير عام للإقامة والأكل والتنقل، وليست أسعارًا فعلية.</p>`;
+const BUD=["","$ اقتصادية","$$ متوسطة","$$$ مرتفعة"], TI={"شاطئ":"🏖️","طبيعة":"🏔️","مدينة":"🏙️"};
+let FAV=new Set(JSON.parse(localStorage.getItem("fav")||"[]")), CMP=[];
+const saveFav=()=>localStorage.setItem("fav",JSON.stringify([...FAV]));
+function toggleFav(e,n){e.stopPropagation();FAV.has(n)?FAV.delete(n):FAV.add(n);saveFav();render();}
+function toggleCmp(e,n){e.stopPropagation();CMP=CMP.includes(n)?CMP.filter(x=>x!==n):[...CMP,n].slice(-2);render();}
+const RI={"أوروبا":"🏰","الشرق الأوسط":"🕌","أفريقيا":"🐪","آسيا":"🏯","الأمريكتان":"🗽","أوقيانوسيا":"🏝️"};
+const $=s=>document.querySelector(s);
+const hijFmt=new Intl.DateTimeFormat("ar-SA-u-ca-islamic-umalqura-nu-latn",{month:"long",year:"numeric"});
+function hijri(y,m){ // الأشهر الهجرية التي تقع ضمن الشهر الميلادي
+  const a=hijFmt.format(new Date(y,m,1)), b=hijFmt.format(new Date(y,m+1,0));
+  return a===b?a:a.replace(/\s*\d+.*$/,"")+" / "+b;
+}
+const tc=t=>t<=5?"#5b8def":t<=12?"#4fb3d9":t<=20?"#3cba8b":t<=27?"#f0b429":t<=33?"#f07a29":"#d63b3b";
+const nowY=new Date().getFullYear(), nowM=new Date().getMonth();
+
+GM.forEach((m,i)=>$("#month").insertAdjacentHTML("beforeend",`<option value="${i+1}">${m}</option>`));
+[...new Set(D.map(d=>d.reg))].forEach(r=>$("#region").insertAdjacentHTML("beforeend",`<option>${r}</option>`));
+for(let y=nowY-1;y<=nowY+3;y++)$("#year").insertAdjacentHTML("beforeend",`<option ${y===nowY?"selected":""}>${y}</option>`);
+
+const REG={"تركيا": [{"k": "istanbul", "n": "إسطنبول — شبه الجزيرة التاريخية", "city": "إسطنبول", "f": ["جوامع ومعالم عثمانية وبيزنطية متقاربة يمكن زيارتها مشيًا", "رحلات البوسفور والمطاعم المطلّة على الماء", "أسواق تاريخية مثل البازار الكبير"], "v": "مدينة نابضة ومزدحمة، مزيج من التاريخ والحياة الحديثة، تناسب العرسان المحبين للمشي والاستكشاف.", "pro": [], "con": [], "src": [], "h": [{"n": "Star Holiday Hotel", "tier": 1, "p": "B&B double 2500 TL", "u": "https://www.hotelstarholiday.com", "ll": [41.00796066, 28.97700919]}, {"n": "Nomade Old City Hotel", "tier": 2, "p": "B&B double 3000 TL", "u": "https://www.hotelnomade.com.tr/", "ll": [41.00835331319802, 28.976204919065765]}, {"n": "Tulip House", "tier": 2, "p": "B&B double 3000 TL", "u": "https://www.hoteltuliphouse.com", "ll": [41.00549339236756, 28.971693246641337]}, {"n": "Hotel Sultania", "tier": 3, "p": "B&B double 4000 TL", "u": "https://hotelsultania.com/", "ll": [41.0125, 28.9774]}, {"n": "Hotel Yasmak Sultan", "tier": 3, "p": "", "u": "https://hotelyasmaksultan.com/", "ll": [41.012333, 28.977631]}], "s": [{"n": "Sultanahmet Mosque", "ll": [41.0054, 28.9768]}, {"n": "Hagia Sophia", "ll": [41.0085, 28.9799]}, {"n": "Topkapı Palace", "ll": [41.013, 28.984]}, {"n": "Basilica Cistern", "ll": [41.0081, 28.9778]}, {"n": "Museum of Archaeology", "ll": [41.0107, 28.9812]}, {"n": "Museum of the History of Science and Technology in Islam", "ll": [41.0138, 28.9796]}], "wv": ["https://en.wikivoyage.org/wiki/Istanbul/Sultanahmet-Old_City", "https://en.wikivoyage.org/wiki/Istanbul/Beyoğlu"]}, {"k": "cappadocia", "n": "كابادوكيا (غوريمه)", "city": null, "f": ["رحلات المنطاد عند الشروق فوق المداخن الصخرية", "فنادق الكهوف المنحوتة في الصخر مع شرفات مطلة", "أودية للمشي ومتحف غوريمه المفتوح"], "v": "هادئة ورومانسية، مشهد المناطيد صباحًا هو أبرز ما يذكره الزوار.", "pro": ["رحلة المنطاد عند الشروق أبرز تجربة، وكثير من الفنادق تحجزها مع النقل", "غرف الكهوف بمدافئ وجاكوزي خاص في بعض الأجنحة", "الربيع والخريف أجواؤهما معتدلة للمشي والمنطاد"], "con": ["المنطاد قد يُلغى بسبب الطقس، فاترك يومًا احتياطيًا", "ازدحام كبير بالمناطيد فوق الأودية الشهيرة", "الصيف حار نهارًا والشتاء بارد جدًا"], "src": ["https://lonelyplanet.com/articles/things-to-know-before-traveling-to-cappadocia", "https://www.theknot.com/content/cappadocia-honeymoon-weather-travel-guide"], "h": [{"n": "Panorama Camping", "tier": 1, "p": "500 TL ppn", "u": "http://www.goremepanorama-camping.com/", "ll": [38.6471, 34.8221]}, {"n": "Çiner Hotel", "tier": 1, "p": "B&B room 1000 TL", "u": "https://www.cinerhotel.com/", "ll": [38.6495, 34.8339]}, {"n": "Kookaburra Pension", "tier": 1, "p": "B&B double 1500 TL", "u": "http://www.kookaburrapension.com/en", "ll": [38.6417, 34.8281]}, {"n": "Arch Palace", "tier": 2, "p": "B&B double 2000 TL", "u": "https://www.archpalacehotel.com/", "ll": [38.6413, 34.83]}, {"n": "Local Cave House Hotel", "tier": 3, "p": "B&B double 8000 TL", "u": "https://localcavehouse.com/", "ll": [38.6428, 34.8321]}], "s": [{"n": "Göreme Open Air Museum", "ll": [38.6408, 34.8448]}, {"n": "El Nazar Church", "ll": [38.6387, 34.839]}], "wv": ["https://en.wikivoyage.org/wiki/Göreme", "https://en.wikivoyage.org/wiki/Cappadocia"], "t": [4, 6, 11, 16, 21, 26, 29, 29, 25, 19, 12, 6], "r": [12, 12, 13, 12, 13, 8, 2, 2, 4, 7, 8, 12], "st": "Nevşehir (1991–2020, extremes 1959–2023) — Turkish State Meteorological Service", "u": "https://en.wikipedia.org/wiki/Nevşehir#Climate", "img": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/G%C3%B6reme_town_and_valley_2015.JPG/960px-G%C3%B6reme_town_and_valley_2015.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:G%C3%B6reme_town_and_valley_2015.JPG"]}, {"k": "antalya", "n": "أنطاليا", "city": "أنطاليا", "f": ["منتجعات شاملة كثيرة على شاطئي لارا وكونيالتي", "البلدة القديمة (كاليتشي) والميناء الروماني", "آثار ومواقع تاريخية قريبة للرحلات اليومية"], "v": "وجهة شاطئية كبيرة ومريحة، تناسب من يريد منتجعًا شاملًا بسعر أقل من بودروم.", "pro": ["خيارات كبيرة من المنتجعات الشاملة، وأسعارها أقل من بودروم", "مواقع أثرية ورحلات يومية أكثر"], "con": ["ازدحام كبير في الصيف خصوصًا في لارا", "كثير من الشواطئ حصوية", "المنتجعات الكبيرة قد تكون مكتظة"], "src": ["https://www.chasingthedonkey.com/bodrum-or-antalya-vs-bodrum-guide", "https://www.budgetyourtrip.com/compare/bodrum-vs-antalya-320995-323777"], "h": [{"n": "DoubleTree by Hilton", "tier": 2, "p": "B&B double 2000 TL", "u": "https://www.hilton.com/en/hotels/aytccdi-doubletree-antalya-city-centre/", "ll": [36.8963, 30.7107]}, {"n": "Pearly Hotel", "tier": 2, "p": "B&B double 3000 TL", "u": "http://www.pearlyhotel.com/", "ll": [36.8708, 30.6509]}, {"n": "Megasaray Westbeach", "tier": 2, "p": "B&B double 2500 TL", "u": "https://www.megasaraywestbeach.com/index_eng.html", "ll": [36.8598, 30.6336]}, {"n": "Akra Hotels", "tier": 2, "p": "B&B double 3000 TL", "u": "https://akrahotels.com/tr/", "ll": [36.8643, 30.7259]}, {"n": "Holiday Inn Lara", "tier": 2, "p": "B&B double 2000 TL", "u": "https://www.ihg.com/holidayinn/hotels/gb/en/antalya/aytlg/hoteldetail", "ll": [36.8533, 30.8028]}], "s": [{"n": "Fluted Minaret Mosque", "ll": [36.8864, 30.7044]}, {"n": "Sehzade Korkut Mosque", "ll": [36.8826, 30.7061]}, {"n": "Hıdırlık Tower", "ll": [36.8813, 30.7036]}, {"n": "Antalya Museum", "ll": [36.8856, 30.6797]}, {"n": "Antalya Aquarium", "ll": [36.8789, 30.6607]}], "wv": ["https://en.wikivoyage.org/wiki/Antalya"]}, {"k": "bodrum", "n": "بودروم", "city": "بودروم", "f": ["خلجان وقوارب ورحلات بحرية بين الجزر", "قلعة بودروم ومتحف الآثار البحرية", "فنادق بوتيك ومنتجعات على بحر إيجه"], "v": "أنيقة وحيوية، أكثر رومانسية من أنطاليا لكنها أغلى.", "pro": ["تُعدّ من أنسب الوجهات التركية للأزواج والرحلات البحرية", "مناظر بيضاء على البحر وفنادق بوتيك"], "con": ["أغلى من أنطاليا", "تكتظ جدًا في يوليو وأغسطس", "حياة ليلية صاخبة في بعض المناطق مثل غومبيت"], "src": ["https://www.chasingthedonkey.com/bodrum-or-antalya-vs-bodrum-guide", "https://www.tripbase.com/compare/bodrum-turkey-vs-antalya-turkey/"], "h": [{"n": "Atrium Hotel", "tier": 1, "p": "B&B double 1000 TL", "u": "https://www.atriumbodrum.com", "ll": [37.0359, 27.4358]}, {"n": "Hotel İstanköy", "tier": 1, "p": "B&B double 1500 TL", "u": "https://www.hotelistankoy.com.tr/", "ll": [37.0331, 27.4381]}, {"n": "El Vino Hotel", "tier": 1, "p": "B&B double 1500 TL", "u": "http://www.elvinobodrum.com/", "ll": [37.0398, 27.4393]}, {"n": "Su Hotel", "tier": 2, "p": "B&B double 2000 TL", "u": "https://www.suhotelbodrum.com/", "ll": [37.0382, 27.4276]}, {"n": "Kavala Studios", "tier": 2, "p": "", "u": "https://www.facebook.com/HotelKavala/", "ll": [37.0353, 27.4383]}], "s": [{"n": "Bodrum Castle / Museum of Underwater Archaeology", "ll": [37.0317, 27.4294]}, {"n": "Mausoleum of Halikarnassos", "ll": [37.0379, 27.4241]}, {"n": "Bodrum Amphitheatre", "ll": [37.0401, 27.4215]}, {"n": "Bodrum Aquapark", "ll": [37.0365, 27.3944]}], "wv": ["https://en.wikivoyage.org/wiki/Bodrum"]}, {"k": "trabzon", "n": "طرابزون وأوزنجول", "city": "طرابزون", "f": ["طبيعة خضراء وجبال وضباب على البحر الأسود", "بحيرة أوزنجول والهضاب الجبلية مثل حدرنبي", "دير سوميلا ومزارع الشاي"], "v": "خضراء وباردة نسبيًا، محبوبة جدًا لدى السياح الخليجيين والسعوديين.", "pro": ["طبيعة خضراء وأجواء لطيفة صيفًا", "معتادة على السياح الخليجيين، والطعام الحلال متوفر"], "con": ["أمطار وضباب متكرر، فخذ مظلة", "ازدحام كبير صيفًا وامتلاء الفنادق", "المسافات بين المناطق الجبلية طويلة"], "src": ["https://www.dailysabah.com/business/tourism/summer-in-full-swing-as-turkish-black-sea-gem-packed-with-gulf-tourists", "https://www.roughguides.com/destinations/europe/turkey/black-sea-coast/eastern-black-sea/trabzon/uzungol-lake"], "h": [{"n": "Şanlı Otel", "tier": 1, "p": "B&B double 2000 TL", "u": "", "ll": null}, {"n": "Ural Otel", "tier": 2, "p": "", "u": "https://www.otelural.com/", "ll": [41.0059, 39.7335]}, {"n": "Cephanelik Hotel", "tier": 2, "p": "B&B double 3000 TL", "u": "https://www.cephanelik.com.tr/", "ll": [40.9927, 39.7225]}, {"n": "Ramada Plaza", "tier": 3, "p": "B&B double 5000 TL", "u": "https://www.wyndhamhotels.com/tr-tr/ramada/trabzon-turkiye/ramada-plaza-trabzon/overview", "ll": [40.9856, 39.8172]}, {"n": "Novotel", "tier": 3, "p": "B&B double 5000 TL", "u": "https://all.accor.com/hotel/6710/index.en.shtml", "ll": [40.9692, 39.8392]}], "s": [{"n": "Santa Maria Church", "ll": [41.0072, 39.7318]}, {"n": "Kalepark Fortress", "ll": [41.0075, 39.7341]}, {"n": "Kudrettin Mosque", "ll": [41.0008, 39.7341]}, {"n": "Hüsnü Köktuğ Mosque", "ll": [41.0023, 39.735]}, {"n": "St Anne's Church", "ll": [41.0061, 39.7233]}, {"n": "Bazaar Mosque", "ll": [41.0075, 39.7234]}], "wv": ["https://en.wikivoyage.org/wiki/Trabzon", "https://en.wikivoyage.org/wiki/Uzungöl"]}], "جورجيا": [{"k": "tbilisi", "n": "تبليسي", "city": "تبليسي", "f": ["البلدة القديمة بشرفاتها الخشبية وحمامات الكبريت", "قلعة ناريكالا والتلفريك المطل على المدينة", "مطاعم ومقاهٍ بأسعار مناسبة"], "v": "مدينة جميلة وآمنة نسبيًا بأسعار معقولة، وتلالها تحتاج مشيًا كثيرًا.", "pro": ["آمنة نسبيًا مع الحذر المعتاد", "تطبيق Bolt هو الأشهر للتنقل وأسعاره واضحة", "المدينة القديمة صغيرة ويمكن استكشافها مشيًا"], "con": ["المدينة مليئة بالتلال وتحتاج حذاء مريحًا", "لا يوجد مترو في المدينة القديمة", "سيارات الأجرة من الشارع بلا عداد، فاتفق على السعر"], "src": ["https://wander-lush.org/taxi-tbilisi/", "https://thatadventurer.co.uk/visiting-tbilisi-georgia-14-best-travel-tips/"], "h": [{"n": "George Apartment", "tier": 1, "p": "", "u": "https://george-apartment.business.site/", "ll": [41.70747, 44.80232]}, {"n": "Beaumonde", "tier": 2, "p": "Double B&B from US$50", "u": "http://hotelbeaumonde.com/", "ll": [41.69956, 44.79272]}, {"n": "Betsy's Hotel", "tier": 2, "p": "Doubles from US$80", "u": "http://betsyshotel.com", "ll": [41.7014, 44.78705]}, {"n": "Courtyard by Marriott Tbilisi", "tier": 3, "p": "Doubles (room only) from US$170", "u": "https://www.marriott.com/property/propertypage/TBSCY", "ll": [41.69346, 44.80081]}, {"n": "Mercure Tbilisi Old Town", "tier": 3, "p": "Doubles from US$100", "u": "https://all.accor.com/hotel/9417/index.en.shtml", "ll": [41.6886, 44.81341]}], "s": [{"n": "Open Air Museum of Ethnography", "ll": [41.702, 44.743]}, {"n": "Museum of Fine Arts", "ll": [41.69512, 44.80209]}, {"n": "Museum of Georgia", "ll": [41.69605, 44.80026]}, {"n": "Tbilisi Art Gallery", "ll": [41.6982, 44.7988]}], "wv": ["https://en.wikivoyage.org/wiki/Tbilisi"]}, {"k": "batumi", "n": "باتومي", "city": "باتومي", "f": ["كورنيش بحري طويل ونافورة موسيقية ليلية", "حديقة باتومي النباتية", "أبراج حديثة وشلالات قريبة للرحلات"], "v": "مصيف ساحلي حيوي في الصيف، والآراء عنه منقسمة.", "pro": ["أسعار منخفضة وشقق بإطلالة بحرية بسعر مناسب", "الكورنيش والشاطئ مجانيان", "الطعام المحلي جيد وبسعر جيد"], "con": ["الشاطئ حصى وليس رملًا", "أكثر مدن جورجيا مطرًا، حتى في الصيف", "زحمة مرورية وقيادة متهورة وكثرة البناء", "كثير من الأماكن تُغلق خارج الصيف"], "src": ["https://www.indietraveller.co/batumi-not-my-favorite-place/", "https://nomads.com/batumi"], "h": [{"n": "Batumi Hostel", "tier": 1, "p": "Dorm 20 lari", "u": "https://www.facebook.com/batumihostel", "ll": [41.650621, 41.639771]}, {"n": "Hotel Black Sea Star", "tier": 2, "p": "46 lari", "u": "http://www.blackseastar.ge/", "ll": null}, {"n": "Hotel Ritsa", "tier": 2, "p": "60-100 lari for two people, breakfast included", "u": "https://www.facebook.com/HOTEL-RITSA-101012277921908/", "ll": null}, {"n": "Sheraton Batumi Hotel", "tier": 3, "p": "", "u": "https://www.marriott.com/hotels/travel/bussi-sheraton-batumi-hotel/", "ll": [41.6509, 41.6304]}, {"n": "Intourist Palace", "tier": 3, "p": "From US$110", "u": "https://www.intouristpalace.com/", "ll": [41.65168, 41.63068]}], "s": [{"n": "Music fountain", "ll": [41.65408, 41.63527]}, {"n": "Batumi Botanical Garden", "ll": [41.6918, 41.7073]}, {"n": "Medea statue", "ll": [41.651111, 41.636889]}, {"n": "Archaeological Museum", "ll": [41.6431922, 41.6300058]}, {"n": "Adjara Art Museum", "ll": [41.6486, 41.6339]}, {"n": "Makhuntseti Bridge and Waterfall", "ll": [41.57183, 41.85996]}], "wv": ["https://en.wikivoyage.org/wiki/Batumi"]}, {"k": "kazbegi", "n": "كازبيغي (ستيبانتسميندا)", "city": null, "f": ["كنيسة غيرغيتي على قمة تطل على جبل كازبيك", "طريق جورجيا العسكري بمناظره الجبلية", "قرى وأودية مثل سنو وجوتا"], "v": "جبلية وهادئة بمناظر مذهلة، على بعد نحو 3 ساعات من تبليسي.", "pro": ["مناظر جبلية خلابة يذكرها أغلب الزوار", "محطات جميلة على الطريق مثل قلعة أنانوري"], "con": ["الطريق جبلي متعرج وقد يُغلق في الشتاء بسبب الثلوج", "الطقس متقلب", "زحام في موسم الذروة"], "src": ["https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/", "https://wander-lush.org/georgian-military-highway-road/"], "h": [{"n": "Rhezo Guest House", "tier": 1, "p": "35 lari", "u": "", "ll": null}, {"n": "Alpenhaus", "tier": 3, "p": "US$70+", "u": "http://alpenhaus-b-amp-b-ge.book.direct/", "ll": null}, {"n": "Rooms Hotel Kazbegi", "tier": 3, "p": "US$150+. Keep an eye out for discount codes", "u": "https://roomshotels.com/kazbegi/", "ll": null}], "s": [{"n": "Gergeti Trinity Church", "ll": [42.6625, 44.620278]}, {"n": "Mineral Spring Pool", "ll": [42.646329, 44.629442]}, {"n": "Sno Valley", "ll": [42.605615, 44.63685]}], "wv": ["https://en.wikivoyage.org/wiki/Stepantsminda"], "t": [-2, -1, 3, 9, 14, 18, 20, 20, 16, 11, 4, 0], "r": null, "st": "Stepantsminda — Climate-Data.org", "u": "https://en.wikipedia.org/wiki/Stepantsminda#Climate", "img": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/View_of_Stepantsminda_09.23.jpg/960px-View_of_Stepantsminda_09.23.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:View_of_Stepantsminda_09.23.jpg"]}], "ماليزيا": [{"k": "kl", "n": "كوالالمبور — المثلث الذهبي", "city": "كوالالمبور", "f": ["برجا بتروناس وحديقة KLCC", "مراكز تسوق ضخمة مثل بافيليون", "مطاعم حلال في كل مكان"], "v": "مدينة حديثة ومريحة للمسلمين، مناسبة كبداية أو نهاية للرحلة.", "pro": [], "con": [], "src": [], "h": [{"n": "Rainforest Bed & Breakfast", "tier": 1, "p": "Dorms RM39, rooms from RM115", "u": "http://www.rainforestbnbhotel.com/", "ll": [3.148572, 101.708781]}, {"n": "Bintang Garden Hotel", "tier": 2, "p": "From RM161.39", "u": "http://www.bintangwarisanhotel.com/", "ll": [3.1448, 101.70857]}, {"n": "Bintang Warisan Hotel", "tier": 2, "p": "", "u": "http://www.bintangwarisanhotel.com/", "ll": [3.14563, 101.7096]}, {"n": "Ascott Kuala Lumpur", "tier": 3, "p": "", "u": "https://www.the-ascott.com/en/malaysia/kuala-lumpur/ascott-kuala-lumpur.html", "ll": [3.15468, 101.71044]}, {"n": "Berjaya Times Square Hotel", "tier": 3, "p": "", "u": "http://www.berjayahotel.com/kualalumpur/index.asp", "ll": [3.1426284, 101.7101426]}], "s": [{"n": "Petronas Twin Towers", "ll": [3.157778, 101.711667]}, {"n": "Kuala Lumpur Tower", "ll": [3.15281, 101.70392]}, {"n": "Aquaria KLCC", "ll": [3.153393, 101.713078]}, {"n": "Berjaya Times Square Theme Park", "ll": [3.14218, 101.711]}], "wv": ["https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle", "https://en.wikivoyage.org/wiki/Kuala_Lumpur"]}, {"k": "langkawi", "n": "لنكاوي", "city": "لنكاوي", "f": ["شواطئ هادئة ومنتجعات بين الغابة والبحر", "التلفريك والجسر المعلق فوق الغابة", "جولات المانغروف وشلالات الآبار السبعة"], "v": "جزيرة استوائية هادئة، مناسبة للعرسان والعائلات.", "pro": ["طبيعة بين الغابة والبحر ومنتجعات راقية", "الأسعار أقل من وجهات مشابهة", "أسواق ليلية بطعام رخيص"], "con": ["الرحلة تحتاج غالبًا توقفًا في كوالالمبور", "يناسب العائلات أيضًا، فقد لا يكون هادئًا تمامًا"], "src": ["https://loveandroad.com/reasons-langkawi-malaysia-romantic-getaway/", "https://www.audleytravel.com/us/malaysia/country-guides/malaysia-honeymoons"], "h": [{"n": "Chandek Kura Hotel", "tier": 1, "p": "RM89-120", "u": "", "ll": [6.330587, 99.748857]}, {"n": "Bayview Langkawi", "tier": 2, "p": "RM240-530 w/breakfast", "u": "http://www.bayviewhotels.com/langkawi/", "ll": [6.323057, 99.849156]}, {"n": "Best Star Resort", "tier": 2, "p": "RM180-270", "u": "http://www.beststarresort.com", "ll": [6.291177, 99.72643]}, {"n": "Berjaya Langkawi Resort", "tier": 3, "p": "", "u": "http://www.berjayahotel.com/langkawi/", "ll": [6.36675, 99.66726]}, {"n": "Century Suria Suites", "tier": 3, "p": "", "u": "http://www.anytimeholidays.com.my/", "ll": [6.32682, 99.83495]}], "s": [{"n": "Telaga Tujuh Waterfalls aka Seven Wells", "ll": [6.381765, 99.672886]}, {"n": "Gunung Raya", "ll": [6.3689, 99.81852]}, {"n": "Laman Padi Rice Garden", "ll": [6.29861, 99.72248]}, {"n": "Taman Lagenda", "ll": [6.311141, 99.854548]}, {"n": "Eagle Square", "ll": [6.30884, 99.85143]}, {"n": "Oriental Village", "ll": [6.371, 99.6721]}], "wv": ["https://en.wikivoyage.org/wiki/Langkawi"]}, {"k": "penang", "n": "بينانغ (جورج تاون)", "city": "بينانغ", "f": ["مدينة تراثية (يونسكو) بجداريات وشوارع ملونة", "من أشهر مدن آسيا في الطعام", "تل بينانغ وشاطئ باتو فرينغي"], "v": "تراثية ودافئة، جنة للأكل، والجو حار ورطب.", "pro": ["الطعام ممتاز ورخيص", "المنطقة التراثية سهلة المشي", "أسعار معقولة"], "con": ["حر ورطوبة شديدان", "الأرصفة غير مستوية أحيانًا", "يناسبها البقاء أيامًا قليلة"], "src": ["https://www.lonelyplanet.com/articles/guide-to-george-town-penang-malaysia", "https://nomads.com/george-town"], "h": [{"n": "Friendship Motel", "tier": 1, "p": "", "u": "http://www.friendship-motel.com.my", "ll": [5.418054, 100.331231]}, {"n": "Berjaya Penang", "tier": 2, "p": "Rooms from RM250/night", "u": "https://www.berjayahotel.com/hotels-and-resorts/malaysia/penang.html", "ll": [5.44306, 100.30694]}, {"n": "Sunway Hotel Georgetown", "tier": 2, "p": "RM140-460 per night", "u": "http://georgetown.sunwayhotels.com/", "ll": [5.4142, 100.3259]}, {"n": "Cheong Fatt Tze Mansion", "tier": 3, "p": "RM420", "u": "http://www.cheongfatttzemansion.com", "ll": [5.42151, 100.33513]}, {"n": "Eastern & Oriental Hotel Penang", "tier": 3, "p": "Rooms from RM400", "u": "https://www.eohotels.com/", "ll": [5.42336, 100.33553]}], "s": [{"n": "Armenian Street", "ll": [5.415421, 100.3345]}, {"n": "Gurney Drive", "ll": [5.439165, 100.309897]}, {"n": "Penang Hill", "ll": [5.424582, 100.269027]}, {"n": "Penang Botanic Gardens", "ll": [5.439991, 100.287194]}, {"n": "Entopia Butterfly Farm", "ll": [5.4474, 100.21517]}, {"n": "Tropical Spice Garden", "ll": [5.463627, 100.229252]}], "wv": ["https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"]}, {"k": "cameron", "n": "مرتفعات كاميرون", "city": null, "f": ["مزارع الشاي على التلال الخضراء", "الغابة الطحلبية على جبل برينتشانغ", "جو بارد نسبيًا طوال السنة (حوالي 22°)"], "v": "باردة وهادئة، هروب من حر المدن الماليزية.", "pro": ["جو لطيف طوال السنة", "مزارع شاي بإطلالات جميلة", "هادئة ومريحة"], "con": ["زحام مروري شديد في عطلات نهاية الأسبوع، فاذهب وسط الأسبوع", "المواصلات العامة محدودة، فاستأجر سيارة أو خذ جولة", "أمطار كثيرة"], "src": ["https://www.lonelyplanet.com/articles/how-to-plan-a-trip-to-malaysias-cameron-highlands", "https://www.nomadicmatt.com/travel-guides/malaysia-travel-tips/cameron-highlands/"], "h": [{"n": "Kang Traveller's Lodge", "tier": 1, "p": "Dorm: RM12-15, rooms: RM20-120 (RM45 for a double June 2017)", "u": "http://www.daniels.cameronhighlands.com", "ll": [4.472507, 101.376104]}, {"n": "Westwood Highland", "tier": 2, "p": "Dorm: RM60, single private room w/ shared bathroom: RM90, do", "u": "http://www.westwoodhighland.com", "ll": [4.55667, 101.41761]}, {"n": "Bala's Holiday Chalet", "tier": 2, "p": "Cottage style rooms RM120, from RM380 for suites", "u": "http://balaschalet.com.my", "ll": [4.47778, 101.37911]}, {"n": "Cameron Highlands Resort", "tier": 3, "p": "US$200+", "u": "http://www.cameronhighlandsresort.com", "ll": null}, {"n": "Century Pines Resort", "tier": 3, "p": "", "u": "http://www.centurypinesresort.com.my/", "ll": null}], "s": [{"n": "Gunung (Mount) Brinchang", "ll": [4.5174, 101.38308]}, {"n": "Mossy Forest", "ll": [4.52533, 101.3805]}, {"n": "Robinson Waterfall", "ll": [4.46467, 101.38667]}, {"n": "Boh Tea Centre and Sg Palas Plantation", "ll": [4.448375, 101.42307]}, {"n": "Cameron Bharat Tea Plantation", "ll": [4.45409, 101.368616]}, {"n": "Sam Poh Temple", "ll": [4.488543, 101.390696]}], "wv": ["https://en.wikivoyage.org/wiki/Cameron_Highlands"], "t": [21, 22, 23, 23, 23, 23, 22, 22, 22, 22, 22, 21], "r": [14, 12, 17, 20, 21, 15, 16, 18, 22, 25, 24, 20], "st": "Cameron Highlands — Malaysian Meteorological Department", "u": "https://en.wikipedia.org/wiki/Cameron_Highlands#Climate", "img": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tea_fields_%28Will_Ellis%29.jpg/960px-Tea_fields_%28Will_Ellis%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "https://commons.wikimedia.org/wiki/File:Tea_fields_%28Will_Ellis%29.jpg"]}]};
+const RES={"cappadocia": [{"n": "Kelebek Special Cave Hotel", "p": "B&B double 7000 TL", "u": "https://www.kelebekhotel.com/en", "a": "غوريمه", "d": "", "wv": "https://en.wikivoyage.org/wiki/Göreme", "q": "Kelebek Special Cave Hotel Göreme"}, {"n": "Şah Saray Cave Suites", "p": "Deluxe Cave Room with Jacuzzi - €236", "u": "https://sahsaraycavesuites.com/", "a": "غوريمه", "d": "", "wv": "https://en.wikivoyage.org/wiki/Göreme", "q": "Şah Saray Cave Suites Göreme"}, {"n": "Gamirasu Cave Hotel", "p": "B&B double 15,000 TL", "u": "https://www.gamirasu.com/", "a": "أورغوب (قرب غوريمه)", "d": "", "wv": "https://en.wikivoyage.org/wiki/Ürgüp", "q": "Gamirasu Cave Hotel Ürgüp"}, {"n": "Yunak Evleri", "p": "B&B double 6000 TL", "u": "https://www.yunak.com/en", "a": "أورغوب (قرب غوريمه)", "d": "", "wv": "https://en.wikivoyage.org/wiki/Ürgüp", "q": "Yunak Evleri Ürgüp"}], "antalya": [{"n": "Concorde De Luxe Resort", "p": "B&B double 4000 TL", "u": "https://www.concordehotels.com.tr/", "a": "لارا", "d": "", "wv": "https://en.wikivoyage.org/wiki/Antalya", "q": "Concorde De Luxe Resort Antalya"}, {"n": "Aska Lara Resort", "p": "B&B double 4000 TL", "u": "https://www.askahotels.com/aska-lara-resort-spa/", "a": "لارا", "d": "", "wv": "https://en.wikivoyage.org/wiki/Antalya", "q": "Aska Lara Resort Antalya"}, {"n": "Calista Resort", "p": "B&B double 6000 TL", "u": "https://www.calista.com.tr", "a": "بيليك (نحو 40 كم شرقًا)", "d": "", "wv": "https://en.wikivoyage.org/wiki/Belek", "q": "Calista Resort Belek"}, {"n": "Cornelia Diamond Resort", "p": "B&B double 5000 TL", "u": "https://www.corneliaresort.com/EN/Cornelia-Diamond-Luxury-Golf-Resort-Spa-Hotel-Belek-Antalya", "a": "بيليك (نحو 40 كم شرقًا)", "d": "", "wv": "https://en.wikivoyage.org/wiki/Belek", "q": "Cornelia Diamond Resort Belek"}, {"n": "Ela Excellence Resort", "p": "B&B double 4000 TL", "u": "https://www.elahotels.com/", "a": "بيليك (نحو 40 كم شرقًا)", "d": "", "wv": "https://en.wikivoyage.org/wiki/Belek", "q": "Ela Excellence Resort Belek"}], "bodrum": [{"n": "Rixos Premium", "p": "B&B double 5000 TL", "u": "https://www.rixos.com/en/hotel-resort/rixos-premium-bodrum", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Bodrum", "q": "Rixos Premium Bodrum"}, {"n": "Vogue Hotel", "p": "B&B double 6000 TL", "u": "https://www.voguehotelsupreme.com/", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Bodrum", "q": "Vogue Hotel Bodrum"}, {"n": "Işil Club Resort", "p": "B&B double 3000 TL", "u": "https://www.hilton.com/en/hotels/bjvtrdi-doubletree-bodrum-isil-club-resort/", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Bodrum", "q": "Işil Club Resort Bodrum"}, {"n": "Lujo Hotel", "p": "B&B double 5000 TL", "u": "https://www.lujohotel.com/", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Bodrum", "q": "Lujo Hotel Bodrum"}, {"n": "Salmakis Resort", "p": "B&B double 2000 TL", "u": "https://salmakishotel.com/", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Bodrum", "q": "Salmakis Resort Bodrum"}], "langkawi": [{"n": "Berjaya Langkawi Resort", "p": "", "u": "http://www.berjayahotel.com/langkawi/", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Langkawi", "q": "Berjaya Langkawi Resort Langkawi"}, {"n": "Bon Ton", "p": "RM490-1,190", "u": "http://www.bontonresort.com.my/", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Langkawi", "q": "Bon Ton Langkawi"}, {"n": "Mutiara Burau Bay", "p": "RM270-1,700", "u": "http://www.langkawi-resorts.com/burau/", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Langkawi", "q": "Mutiara Burau Bay Langkawi"}, {"n": "Holiday Villa Resort", "p": "RM300-1,400", "u": "http://www.holidayvillalangkawi.com/", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Langkawi", "q": "Holiday Villa Resort Langkawi"}, {"n": "Sandy Beach Resort", "p": "", "u": "https://sandybeachresort.maktiranahotel.com/", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Langkawi", "q": "Sandy Beach Resort Langkawi"}], "penang": [{"n": "Shangri-La's Rasa Sayang Resort & Spa", "p": "", "u": "http://www.shangri-la.com/en/property/penang/rasasayangresort", "a": "باتو فرينغي (شاطئ شمال الجزيرة)", "d": "", "wv": "https://en.wikivoyage.org/wiki/Batu_Ferringhi", "q": "Shangri-La's Rasa Sayang Resort & Spa Batu Ferringhi"}, {"n": "Shangri-La's Golden Sands Resort", "p": "", "u": "http://www.shangri-la.com/penang/goldensandsresort", "a": "باتو فرينغي (شاطئ شمال الجزيرة)", "d": "", "wv": "https://en.wikivoyage.org/wiki/Batu_Ferringhi", "q": "Shangri-La's Golden Sands Resort Batu Ferringhi"}, {"n": "DoubleTree Resort by Hilton Penang", "p": "RM 240+", "u": "https://www.hilton.com/en/hotels/penmbdi-doubletree-resort-penang/", "a": "باتو فرينغي (شاطئ شمال الجزيرة)", "d": "", "wv": "https://en.wikivoyage.org/wiki/Batu_Ferringhi", "q": "DoubleTree Resort by Hilton Penang Batu Ferringhi"}, {"n": "Bayview Beach Resort Penang", "p": "", "u": "", "a": "باتو فرينغي (شاطئ شمال الجزيرة)", "d": "", "wv": "https://en.wikivoyage.org/wiki/Batu_Ferringhi", "q": "Bayview Beach Resort Penang Batu Ferringhi"}], "cameron": [{"n": "Cameron Highlands Resort", "p": "US$200+", "u": "http://www.cameronhighlandsresort.com", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Cameron_Highlands", "q": "Cameron Highlands Resort Cameron Highlands"}, {"n": "Century Pines Resort", "p": "", "u": "http://www.centurypinesresort.com.my/", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Cameron_Highlands", "q": "Century Pines Resort Cameron Highlands"}, {"n": "Equatorial Cameron Highlands", "p": "", "u": "http://www.equatorial.com", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Cameron_Highlands", "q": "Equatorial Cameron Highlands Cameron Highlands"}, {"n": "Strawberry Park Resort", "p": "", "u": "http://www.strawberry-cameronhighlands.com/", "a": "", "d": "", "wv": "https://en.wikivoyage.org/wiki/Cameron_Highlands", "q": "Strawberry Park Resort Cameron Highlands"}]};
+const TIER=["","💚 اقتصادي","💛 متوسط","💎 فاخر"];
+const gmap=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+function regData(r){const d=r.city&&D.find(x=>x.n===r.city);
+ if(d)return{t:d.t,r:d.r,best:d.best,ev:d.ev,st:d.st,u:d.u,img:IMG[d.n],bc:d.bc};
+ const sc=r.t.map((t,k)=>(t>=20&&t<=30?3:t>=17&&t<=32?1:0)+(r.r?(r.r[k]<=6?2:r.r[k]<=10?1:0):1));
+ const mx=Math.max(...sc);return{t:r.t,r:r.r,best:sc.map((v,k)=>v>=mx-1&&v>0?k+1:0).filter(Boolean),ev:[],st:r.st,u:r.u,img:r.img,bc:1};}
+function openCountry(c){const L=REG[c];
+ $("#dt").textContent=`🗂️ ${c} — ${L.length} مناطق سياحية`;
+ $("#dbody").innerHTML=`<div class="travel">${travelInfo(D.find(d=>d.c===c))}</div>
+ <div class="rgrid">${L.map((r,i)=>{const g=regData(r);return`<div class="card" onclick="openRegion('${c}',${i})">
+  <div class="ph" style="background-image:url('${(g.img||[""])[0]}')"></div><div class="bd"><h3>${r.n}</h3><div class="why">${r.v}</div>
+  <span class="tag best">⭐ ${g.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</span><span class="tag">🏨 ${r.h.length} فنادق</span>${(RES[r.k]||[]).length?`<span class="tag">🌴 ${RES[r.k].length} منتجعات</span>`:""}</div></div>`}).join("")}</div>`;
+ $("#dlg").showModal();$("#dlg").scrollTop=0;}
+function openRegion(c,i){const r=REG[c][i],g=regData(r),y=+$("#year").value,loc=decodeURIComponent(r.wv[0].split("/wiki/")[1]).replace(/_/g," ");
+ $("#dt").textContent=`📍 ${r.n} — ${c}`;
+ const rows=GM.map((m,k)=>`<tr class="${k===nowM&&y===nowY?"cur":""}"><td><b>${m}</b></td><td>${hijri(y,k)}</td>
+  <td><span class="temp" style="background:${tc(g.t[k])}">${g.t[k]}°</span></td><td>${g.r?(("💧".repeat(Math.min(5,Math.ceil(g.r[k]/4)))||"☀️")+" "+g.r[k]):"—"}</td>
+  <td>${g.best.includes(k+1)?"⭐":""}</td><td>${g.ev.filter(e=>e[0]===k+1).map(e=>e[1]).join("، ")}</td></tr>`).join("");
+ const op=r.pro.length?`<div class="cc"><div><b>👍 ما يمدحه الزوار</b><ul>${r.pro.map(x=>`<li>${x}</li>`).join("")}</ul></div>
+  <div><b>👎 ما يشتكون منه</b><ul>${r.con.map(x=>`<li>${x}</li>`).join("")}</ul></div></div>
+  <p class="legend">ملخص بأسلوبنا من آراء ومراجعات منشورة: ${r.src.map((u,j)=>`<a href="${u}" target="_blank">مصدر ${j+1}</a>`).join(" · ")}</p>`:`<p class="legend">لم نجمع آراء الزوار لهذه المنطقة بعد.</p>`;
+ $("#dbody").innerHTML=`<p><a href="#" onclick="openCountry('${c}');return false">→ رجوع إلى مناطق ${c}</a></p>
+ ${g.img?`<div class="hero" style="background-image:url('${g.img[0]}')"></div><div class="credit">📷 ويكيميديا كومنز — <a href="${g.img[1]}" target="_blank">المصدر والترخيص</a></div>`:""}
+ <h3 class="sec">✨ بماذا تتميز</h3><ul class="ev">${r.f.map(x=>`<li>${x}</li>`).join("")}</ul>
+ <h3 class="sec">🌿 الأجواء وكلام الناس</h3><p>${r.v}</p>${op}
+ <h3 class="sec">🌤️ المناخ على مدار سنة ${y}م</h3>
+ <table><tr><th>الشهر الميلادي</th><th>الشهر الهجري المقابل</th><th>متوسط العظمى</th><th>أيام المطر</th><th>أفضل وقت</th><th>فعاليات</th></tr>${rows}</table>
+ <p class="legend">📚 مصدر المناخ: ${g.st} — <a href="${g.u}" target="_blank">ويكيبيديا</a>.${g.bc?" ⭐ أفضل الأشهر محسوبة آليًا من المناخ.":""}</p>
+ <h3 class="sec">🎉 الفعاليات</h3><ul class="ev">${g.ev.map(e=>`<li><b>${GM[e[0]-1]} (${hijri(y,e[0]-1)})</b> — ${e[1]}<br><small>${e[2]}</small> ${e[3]?`<small>📚 <a href="${e[3]}" target="_blank">المصدر</a></small>`:`<small style="color:#c0392b">⚠️ لم يُتحقق منه</small>`}</li>`).join("")||"<li>لم نُضف فعاليات موثقة لهذه المنطقة بعد.</li>"}</ul>
+ <h3 class="sec">🏨 الفنادق</h3><ul class="ev">${r.h.map(h=>`<li><b>${TIER[h.tier]}</b> — ${h.n}${h.p?` <small>· ${h.p}</small>`:""}<br>
+  <small>${h.u?`<a href="${h.u}" target="_blank">الموقع الرسمي</a> · `:""}<a href="${gmap(h.n+" "+loc)}" target="_blank">⭐ التقييمات والصور في خرائط قوقل</a></small></li>`).join("")}</ul>
+ <p class="legend">الفنادق والأسعار من <a href="${r.wv[0]}" target="_blank">دليل ويكي فوياج</a> (دليل سياحي مفتوح) وقد تكون الأسعار قديمة — راجع التقييمات الحالية والسعر في خرائط قوقل قبل الحجز.</p>
+ <h3 class="sec">🌴 المنتجعات</h3>${(RES[r.k]||[]).length?`<ul class="ev">${RES[r.k].map(h=>`<li><b>${h.n}</b>${h.a?` <small>· ${h.a}</small>`:""}${h.p?` <small>· ${h.p}</small>`:""}<br>
+  <small>${h.u?`<a href="${h.u}" target="_blank">الموقع الرسمي</a> · `:""}<a href="${gmap(h.q)}" target="_blank">⭐ التقييمات والصور في خرائط قوقل</a></small></li>`).join("")}</ul>
+  <p class="legend">المنتجعات من دليل ويكي فوياج، والأسعار فيه قد تكون قديمة.</p>`:`<p class="legend">هذه منطقة مدينة، ولا توجد فيها منتجعات في الدليل الذي نعتمد عليه — اطّلع على الفنادق أعلاه.</p>`}
+ <h3 class="sec">🧭 أبرز المعالم</h3><ul class="ev">${r.s.map(x=>`<li>📍 ${x.n} — <a href="${gmap(x.n+" "+loc)}" target="_blank">على الخريطة</a></li>`).join("")}</ul>`;
+ $("#dlg").scrollTop=0;if(!$("#dlg").open)$("#dlg").showModal();}
+function render(){
+  const q=$("#q").value.trim(),r=$("#region").value,m=+$("#month").value,ty=$("#type").value,bu=+$("#bud").value,fo=$("#favonly").checked,vz=$("#novisa").checked;
+  const L=D.map((d,i)=>[d,i]).filter(([d])=>(!q||(d.n+d.c).includes(q))&&(!r||d.reg===r)&&(!m||d.best.includes(m))
+    &&(!ty||d.ty.includes(ty))&&(!bu||d.bud===bu)&&(!fo||FAV.has(d.n))&&(!vz||["free","gcc","home","voa"].includes((CV[d.c]||[])[0])));
+  $("#count").textContent=`${L.length} وجهة من ${D.length}`; drawMap(L);
+  $("#grid").innerHTML=L.map(([d,i])=>`<div class="card" onclick="openD(${i})">
+   <div class="ic"><button class="${FAV.has(d.n)?"on":""}" title="المفضلة" onclick="toggleFav(event,'${d.n}')">${FAV.has(d.n)?"❤️":"🤍"}</button>
+   <button class="${CMP.includes(d.n)?"on":""}" title="أضف للمقارنة" onclick="toggleCmp(event,'${d.n}')">⚖️</button></div>
+   <div class="ph" style="background-image:url('${(IMG[d.n]||[""])[0]}')"></div><div class="bd">
+   <div class="flag">${d.ty.map(t=>TI[t]).join("")||RI[d.reg]}</div><h3>${d.n}</h3><small>${d.c} · ${d.reg}</small>
+   <div class="why">💑 ${d.why}</div>
+   <span class="tag">🌡️ الآن ${d.t[nowM]}°م</span><span class="tag">${BUD[d.bud]}</span><span class="tag best">⭐ ${d.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</span>
+   <span class="tag">${(VS[(CV[d.c]||[])[0]]||["🛂 —"])[0]}</span></div></div>`).join("")||`<p>${fo?"لم تُضف وجهات للمفضلة بعد — اضغط 🤍 على أي وجهة.":"لا توجد نتائج"}</p>`;
+  $("#cmpbar").style.display=CMP.length?"flex":"none";
+  $("#cmptxt").textContent=CMP.length===2?`⚖️ ${CMP[0]} مقابل ${CMP[1]}`:`⚖️ ${CMP[0]||""} — اختر وجهة ثانية للمقارنة`;
+  $("#cmpbar button").disabled=CMP.length<2;
+}
+let CM=0; // الشهر المختار في المقارنة (0–11)
+let MAP=null, MK=null;
+function toggleMap(){const el=$("#map"),show=el.style.display!=="block";el.style.display=show?"block":"none";
+ $("#mapbtn").textContent=show?"✖ إخفاء الخريطة":"🗺️ عرض الخريطة"; if(show){initMap();setTimeout(()=>MAP&&MAP.invalidateSize(),50);render();}}
+function initMap(){if(MAP||!window.L){if(!window.L)$("#map").innerHTML="<p style='padding:20px'>تعذّر تحميل الخريطة — تحتاج اتصالًا بالإنترنت.</p>";return;}
+ MAP=L.map("map",{worldCopyJump:true}).setView([25,40],2);
+ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(MAP);
+ MK=L.layerGroup().addTo(MAP);}
+function drawMap(list){if(!MAP||!MK)return;MK.clearLayers();
+ list.forEach(([d,i])=>{const p=LL[d.n]||d.ll;if(!p)return;
+  L.circleMarker(p,{radius:8,color:"#fff",weight:2,fillColor:FAV.has(d.n)?"#e0245e":"#c2477a",fillOpacity:.9}).addTo(MK)
+   .bindPopup(`<b>${d.n}</b> — ${d.c}<br><small>💑 ${d.why}</small><br><button onclick="openD(${i})">التفاصيل</button>`);});}
+function openCmp(){
+  const [a,b]=CMP.map(n=>D.find(d=>d.n===n)), y=+$("#year").value;
+  CM=(+$("#month").value||nowM+1)-1;
+  const card=d=>`<div class="cc"><h4>${d.ty.map(t=>TI[t]).join("")} ${d.n}</h4><div class="why">${d.c} · 💑 ${d.why}</div>
+    ${travelInfo(d)}
+    <div class="kv"><span>أفضل الأشهر</span><b>${d.best.map(x=>GM[x-1]).join("، ")}</b></div>
+    <div class="kv"><span>أبرد / أحر شهر</span><b>${Math.min(...d.t)}° / ${Math.max(...d.t)}°</b></div>
+    <div class="kv"><span>أبرز الأنشطة</span><b>${d.act.slice(0,3).join("، ")}</b></div></div>`;
+  $("#dt").textContent=`⚖️ ${a.n} مقابل ${b.n}`;
+  $("#dbody").innerHTML=`<div class="cw">${card(a)}${card(b)}</div>
+   <div class="pick"><label for="cmsel">📅 شهر الرحلة:</label>
+   <select id="cmsel" onchange="setCM(+this.value)">${GM.map((g,k)=>`<option value="${k}">${g} — ${hijri(y,k)}</option>`).join("")}</select></div>
+   <div class="mbox" id="mbox"></div>${TRAVEL_NOTE}`;
+  $("#dlg").showModal(); setCM(CM,true);
+}
+function setCM(k,first){
+  CM=k; const [a,b]=CMP.map(n=>D.find(d=>d.n===n)), y=+$("#year").value, box=$("#mbox");
+  $("#cmsel").value=k;
+  const sc=d=>(d.best.includes(k+1)?3:0)+(d.r?Math.max(0,2-d.r[k]/6):1)+(d.t[k]>=18&&d.t[k]<=32?2:d.t[k]>=12&&d.t[k]<=36?1:0);
+  const sa=sc(a),sb=sc(b);
+  const ev=d=>d.ev.filter(e=>e[0]===k+1).map(e=>e[1]).join("، ")||"لا فعاليات مسجلة";
+  const col=(d,s,o)=>`<div class="cc"><h4>${d.n}</h4>
+    <div class="big"><span class="temp" style="background:${tc(d.t[k])};padding:2px 12px">${d.t[k]}°</span></div>
+    <div class="kv"><span>أيام المطر</span><b>${d.r?d.r[k]:"—"}</b></div>
+    <div class="kv"><span>من أفضل الأشهر؟</span><b>${d.best.includes(k+1)?"⭐ نعم":"لا"}</b></div>
+    <div class="kv"><span>فعاليات</span><b>${ev(d)}</b></div>
+    ${s>o?`<span class="win">💑 الأنسب في هذا الشهر</span>`:s===o?`<span class="win">🤝 متقاربتان</span>`:""}</div>`;
+  const draw=()=>{box.innerHTML=`<div class="cw">${col(a,sa,sb)}${col(b,sb,sa)}</div>`;box.classList.remove("fade");};
+  if(first)return draw(); box.classList.add("fade"); setTimeout(draw,160);
+}
+function openD(i){
+  const d=D[i],y=+$("#year").value;
+  $("#dt").textContent=`${d.ty.map(t=>TI[t]).join("")} ${d.n} — ${d.c}`;
+  let rows=GM.map((g,k)=>`<tr class="${k===nowM&&y===nowY?"cur":""}"><td><b>${g}</b></td><td>${hijri(y,k)}</td>
+    <td><span class="temp" style="background:${tc(d.t[k])}">${d.t[k]}°</span></td><td>${d.r?(("💧".repeat(Math.min(5,Math.ceil(d.r[k]/4)))||"☀️")+" "+d.r[k]):"—"}</td>
+    <td>${d.best.includes(k+1)?"⭐":""}</td><td>${d.ev.filter(e=>e[0]===k+1).map(e=>e[1]).join("، ")}</td></tr>`).join("");
+  const im=IMG[d.n];
+  $("#dbody").innerHTML=`${im?`<div class="hero" style="background-image:url('${im[0]}')"></div><div class="credit">📷 الصورة من ويكيميديا كومنز برخصة حرة — <a href="${im[1]}" target="_blank">المصدر والترخيص</a></div>`:""}
+  <p>💑 <b>للعرسان:</b> ${d.why} · ${d.ty.map(t=>TI[t]+" "+t).join("، ")}</p>
+  <h3 class="sec">🧳 معلومات السفر</h3><div class="cc">${travelInfo(d)}</div>${TRAVEL_NOTE}<h3 class="sec">🌤️ المناخ على مدار سنة ${y}م</h3>
+  <table><tr><th>الشهر الميلادي</th><th>الشهر الهجري المقابل</th><th>متوسط العظمى</th><th>أيام المطر</th><th>أفضل وقت</th><th>فعاليات</th></tr>${rows}</table>
+  <p class="legend">📚 مصدر المناخ: ${d.st} — عبر <a href="${d.u}" target="_blank">جدول المناخ في ويكيبيديا</a>. الحرارة متوسط العظمى اليومية مقرّبًا، وأيام المطر هي الأيام التي يسقط فيها 1 مم أو أكثر.<br>الأشهر الهجرية محسوبة بتقويم أم القرى وتتقدّم نحو 11 يومًا كل سنة — غيّر السنة من الأعلى.${d.bc?"<br>⭐ أفضل الأشهر لهذه الوجهة محسوبة آليًا من المناخ: حرارة معتدلة وقلة الأمطار.":""}</p>
+  <h3 class="sec">🎉 الفعاليات والمهرجانات</h3><ul class="ev">${d.ev.map(e=>`<li><b>${GM[e[0]-1]} (${hijri(y,e[0]-1)})</b><br>${e[1]}<br><small>${e[2]}</small><br><small>${e[3]?`📚 <a href="${e[3]}" target="_blank">المصدر</a>`:`<span style="color:#c0392b">⚠️ لم يُتحقق منه — راجع الموقع الرسمي</span>`}</small></li>`).join("")||"<li>لم نُضف فعاليات موثقة لهذه الوجهة بعد.</li>"}</ul>
+  <h3 class="sec">🧭 الأنشطة والمعالم</h3><ul class="ev">${d.act.map(a=>`<li>📍 ${a}</li>`).join("")}</ul>`;
+  $("#dlg").showModal();
+}
+["q","region","month","type","bud","favonly","novisa"].forEach(id=>$("#"+id).addEventListener("input",render));
+$("#ctrybtns").innerHTML=Object.keys(REG).map(c=>`<button class="mapbtn" onclick="openCountry('${c}')">${c} (${REG[c].length})</button>`).join(" ");
+render();
+</script>
+<style>
+/* ===== النسخة التجريبية v2 ===== */
+body{padding-bottom:76px}
+header{padding:12px 16px}header img{width:48px;height:48px}header h1{font-size:22px}
+.ctry,#mapbtn{display:none!important}
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);padding:10px 16px}
+.bar>*:not(#q):not(#fbtn){display:none}
+.bar.open>*{display:flex}.bar.open>select{display:block}
+#fbtn{background:#fff;border:1px solid #ecd3dc;border-radius:10px;padding:0 14px;font:inherit;cursor:pointer;white-space:nowrap}
+#fbtn.on{background:var(--soft);border-color:var(--pri);color:var(--pri)}
+.grid{padding:0 16px 16px}
+.card .bd .tag:nth-of-type(n+3),.card .flag{display:none}
+.cnt{display:inline-block;margin-top:6px;font-size:12px;color:var(--mute)}
+#nav{position:fixed;bottom:0;left:0;right:0;z-index:60;background:#fff;display:flex;justify-content:space-around;box-shadow:0 -2px 12px #c2477a22;padding:6px 0 calc(6px + env(safe-area-inset-bottom))}
+#nav button{flex:1;background:none;border:none;font:inherit;font-size:12px;color:var(--mute);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px}
+#nav button i{font-style:normal;font-size:22px}#nav button.on{color:var(--pri);font-weight:700}
+#nav sup{background:var(--pri);color:#fff;border-radius:10px;padding:0 6px;font-size:10px}
+#cmpbar{bottom:64px}
+#page{position:fixed;inset:0 0 64px 0;z-index:50;background:var(--bg);overflow:auto;display:none}
+#page .ph2{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--grad);color:#fff}
+#page .ph2 button{background:#fff3;border:none;color:#fff;font-size:20px;border-radius:50%;width:38px;height:38px;cursor:pointer;flex:none}
+#page .ph2 h2{margin:0;font-size:18px;flex:1}
+#page .pb{padding:14px 16px;max-width:960px;margin:auto}
+.tabs{display:flex;gap:6px;overflow-x:auto;position:sticky;top:62px;z-index:4;background:var(--bg);padding:8px 0;scrollbar-width:none}
+.tabs button{flex:none;border:1px solid #ecd3dc;background:#fff;border-radius:20px;padding:8px 16px;font:inherit;cursor:pointer}
+.tabs button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+.tp{animation:pop .2s ease}
+.months{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 12px;scroll-snap-type:x mandatory}
+.mc{flex:none;width:132px;scroll-snap-align:start;background:#fff;border-radius:14px;padding:12px;text-align:center;box-shadow:0 2px 8px #c2477a14;font-size:13px}
+.mc b{display:block;font-size:15px}.mc .h{color:var(--mute);font-size:11px;min-height:28px}
+.mc .temp{display:inline-block;margin:6px 0;font-size:16px;padding:4px 10px}
+.mc.cur{outline:2px solid var(--acc)}.mc.bst{background:#fff7f0}
+.mc .e{font-size:11px;color:var(--pri);margin-top:4px}
+.info{margin-top:8px}.info summary{cursor:pointer;color:var(--mute);font-size:13px}
+.favbtn{position:fixed;bottom:80px;left:16px;z-index:55;width:52px;height:52px;border-radius:50%;border:none;background:#fff;box-shadow:0 3px 12px #0003;font-size:24px;cursor:pointer}
+@media (max-width:600px){header p{display:none}.grid{grid-template-columns:1fr 1fr;gap:10px}.card .ph{height:110px}.card .bd{padding:10px}.card h3{font-size:15px}.card .why{display:none}
+ .card .bd .tag{font-size:11px}#map{margin:0 16px 12px;height:60vh}ul.ev{grid-template-columns:1fr}}
+</style>
+<nav id="nav">
+ <button data-v="home" class="on" onclick="goHome()"><i>🏠</i>الرئيسية</button>
+ <button data-v="map" onclick="goMap()"><i>🗺️</i>الخريطة</button>
+ <button data-v="fav" onclick="goFav()"><i>❤️</i>المفضلة</button>
+ <button data-v="cmp" onclick="goCmp()"><i>⚖️</i>المقارنة <sup id="cmpn"></sup></button>
+</nav>
+<div id="page"><div class="ph2"><button onclick="history.back()" aria-label="رجوع">→</button><h2 id="ptitle"></h2></div><div class="pb" id="pbody"></div></div>
+<script>
+// ===== النسخة التجريبية v2: طبقة واجهة فوق نفس البيانات =====
+let MODE="home";
+$(".bar").insertAdjacentHTML("beforeend",'<button id="fbtn" onclick="$(\'.bar\').classList.toggle(\'open\')">⚙️ تصفية</button>');
+const _render=render;
+const fActive=()=>!!($("#q").value.trim()||$("#region").value||$("#month").value||$("#type").value||$("#bud").value||$("#novisa").checked);
+function setNav(v){document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.v===v));}
+render=function(){_render();
+ const n=[$("#region").value,$("#month").value,$("#type").value,$("#bud").value,$("#novisa").checked].filter(Boolean).length;
+ $("#fbtn").textContent=n?`⚙️ تصفية (${n})`:"⚙️ تصفية";$("#fbtn").classList.toggle("on",!!n);
+ $("#cmpn").textContent=CMP.length||"";
+ if(MODE==="home"&&!fActive()&&!$("#favonly").checked)renderCountries();};
+["q","region","month","type","bud","favonly","novisa"].forEach(id=>$("#"+id).addEventListener("input",()=>render()));
+function renderCountries(){const cs=[...new Set(D.map(d=>d.c))];
+ $("#count").textContent=`${cs.length} دولة · ${D.length} وجهة`;
+ $("#grid").innerHTML=cs.map(c=>{const L=D.filter(d=>d.c===c),R=REG[c];return`<div class="card" onclick="openPage('country','${c}')">
+  <div class="ph" style="background-image:url('${(IMG[L[0].n]||[""])[0]}')"></div><div class="bd">
+  <h3>${c}</h3><span class="tag">${(VS[(CV[c]||[])[0]]||["🛂 —"])[0]}</span><br>
+  <span class="cnt">${R?`🗂️ ${R.length} مناطق سياحية`:`📍 ${L.map(d=>d.n).join("، ")}`}</span></div></div>`}).join("");}
+// ---- الصفحات ----
+const STK=[];
+function openPage(type,a,b,push=true){STK.push([type,a,b]);if(push)history.pushState({p:STK.length},"");showTop();}
+window.addEventListener("popstate",()=>{STK.pop();showTop();});
+function showTop(){const t=STK[STK.length-1],pg=$("#page");
+ if(!t){pg.style.display="none";return;}
+ pg.style.display="block";pg.scrollTop=0;
+ if(t[0]==="country")countryPage(t[1]);else if(t[0]==="region")detailPage(()=>openRegion(t[1],t[2]),`📍 ${REG[t[1]][t[2]].n}`);
+ else detailPage(()=>openD(t[1]),`📍 ${D[t[1]].n} — ${D[t[1]].c}`,D[t[1]].n);}
+function closePages(){const n=STK.length;STK.length=0;$("#page").style.display="none";if(n)history.go(-n);}
+function countryPage(c){const R=REG[c],L=D.map((d,i)=>[d,i]).filter(([d])=>d.c===c);
+ $("#ptitle").textContent=c;
+ $("#pbody").innerHTML=`<div class="cc">${travelInfo(L[0][0])}</div>
+ <h3 class="sec">${R?"🗂️ المناطق السياحية":"📍 الوجهات"}</h3><div class="rgrid">${R?R.map((r,i)=>{const g=regData(r);return`<div class="card" onclick="openPage('region','${c}',${i})">
+  <div class="ph" style="background-image:url('${(g.img||[""])[0]}')"></div><div class="bd"><h3>${r.n}</h3><div class="why">${r.v}</div>
+  <span class="tag best">⭐ ${g.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</span></div></div>`}).join("")
+ :L.map(([d,i])=>`<div class="card" onclick="openPage('city',${i})"><div class="ph" style="background-image:url('${(IMG[d.n]||[""])[0]}')"></div>
+  <div class="bd"><h3>${d.n}</h3><div class="why">${d.why}</div><span class="tag best">⭐ ${d.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</span></div></div>`).join("")}</div>`;}
+// نستخدم دوال التفاصيل الحالية ثم نوزّع أقسامها على تبويبات
+const TABS=[["ov","✨ نظرة عامة"],["cl","🌤️ المناخ"],["st","🏨 الإقامة"],["se","🧭 المعالم والفعاليات"]];
+function tabOf(h){return /المناخ/.test(h)?"cl":/الفنادق|المنتجعات/.test(h)?"st":/الفعاليات|المعالم|الأنشطة/.test(h)?"se":"ov";}
+function detailPage(fill,title,favName){fill();$("#dlg").close();
+ const src=document.createElement("div");src.innerHTML=$("#dbody").innerHTML;
+ src.querySelectorAll("a[onclick^='openCountry']").forEach(a=>a.closest("p").remove());
+ const parts={ov:[],cl:[],st:[],se:[]};let cur="ov";
+ [...src.children].forEach(el=>{if(el.matches("h3.sec"))cur=tabOf(el.textContent);parts[cur].push(el);});
+ // المصادر والملاحظات تُطوى
+ Object.values(parts).forEach(arr=>arr.forEach((el,k)=>{if(el.matches("p.legend")){const d=document.createElement("details");d.className="info";d.innerHTML="<summary>ℹ️ المصادر والملاحظات</summary>";d.appendChild(el.cloneNode(true));arr[k]=d;}}));
+ // جدول المناخ ← بطاقات أشهر تمرَّر أفقيًا
+ parts.cl.forEach((el,k)=>{if(el.tagName==="TABLE"){const w=document.createElement("div");w.className="months";
+  [...el.querySelectorAll("tr")].slice(1).forEach(tr=>{const td=tr.children,c=document.createElement("div");
+   c.className="mc"+(tr.classList.contains("cur")?" cur":"")+(td[4].textContent.trim()?" bst":"");
+   c.innerHTML=`<b>${td[0].textContent}${td[4].textContent.trim()?" ⭐":""}</b><div class="h">${td[1].innerHTML}</div>${td[2].innerHTML}<div>${td[3].textContent==="—"?"":"🌧️ "+td[3].textContent.replace(/[💧☀️\s]/gu,"")+" يوم"}</div>${td[5].textContent?`<div class="e">🎉 ${td[5].textContent}</div>`:""}`;w.appendChild(c);});
+  parts.cl[k]=w;}});
+ const tabs=TABS.filter(([k])=>parts[k].length);
+ $("#ptitle").textContent=title;
+ $("#pbody").innerHTML=`<div class="tabs">${tabs.map(([k,l],j)=>`<button class="${j?"":"on"}" onclick="showTab('${k}',this)">${l}</button>`).join("")}</div>`+
+  tabs.map(([k],j)=>`<div class="tp" data-t="${k}" style="display:${j?"none":"block"}"></div>`).join("")+
+  (favName?`<button class="favbtn" onclick="toggleFav(event,'${favName}');this.textContent=FAV.has('${favName}')?'❤️':'🤍'">${FAV.has(favName)?"❤️":"🤍"}</button>`:"");
+ tabs.forEach(([k])=>parts[k].forEach(el=>$(`.tp[data-t="${k}"]`).appendChild(el)));
+ const m=$("#pbody .months .cur")||$("#pbody .months .bst");if(m)setTimeout(()=>m.scrollIntoView({inline:"center",block:"nearest"}),0);}
+function showTab(k,b){document.querySelectorAll("#pbody .tp").forEach(p=>p.style.display=p.dataset.t===k?"block":"none");
+ document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x===b));
+ if(k==="cl"){const m=$("#pbody .months .cur")||$("#pbody .months .bst");if(m)m.scrollIntoView({inline:"center",block:"nearest"});}}
+// ---- الشريط السفلي ----
+function goHome(){closePages();MODE="home";$("#favonly").checked=false;$("#map").style.display="none";setNav("home");render();scrollTo(0,0);}
+function goMap(){closePages();setNav("map");MODE="list";const el=$("#map");el.style.display="block";initMap();setTimeout(()=>MAP&&MAP.invalidateSize(),50);render();scrollTo(0,0);}
+function goFav(){closePages();MODE="list";$("#map").style.display="none";$("#favonly").checked=true;setNav("fav");render();scrollTo(0,0);}
+function goCmp(){if(CMP.length===2)openCmp();else{goHome();$("#count").textContent="⚖️ للمقارنة: افتح «الخريطة» أو ابحث، ثم اضغط ⚖️ على وجهتين.";}}
+// زر التفاصيل في نافذة الخريطة يفتح الصفحة الجديدة
+const _openD=openD;openD=function(i){if(detailPage._busy)return _openD(i);if(MAP)MAP.closePopup();openPage("city",i);};
+const _dp=detailPage;detailPage=function(f,t,n){detailPage._busy=1;try{_dp(f,t,n);}finally{detailPage._busy=0;}};
+render();
+</script>
+
+</body>
+</html>
