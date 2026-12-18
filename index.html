@@ -993,6 +993,99 @@ const _st=showTop;
 showTop=function(){const t=STK[STK.length-1];if(t&&t[0]==="plan"){const pg=$("#page");pg.style.display="block";pg.scrollTop=0;planPage(t[1]);return;}_st();};
 </script>
 <style>
+/* ===== المرحلة الرابعة: مشاركة، PDF، تقويم، بدون إنترنت ===== */
+.tools{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.tools button{flex:1;min-width:96px;border:1px solid #ecd3dc;background:#fff;border-radius:14px;padding:10px 6px;font:inherit;font-size:13px;font-weight:700;color:var(--pri);cursor:pointer}
+.tools .main{background:var(--grad);color:#fff;border:none}
+.startd{display:flex;align-items:center;gap:8px;font-size:14px;margin-top:10px}
+.startd input{font:inherit;border:1px solid #ecd3dc;border-radius:10px;padding:6px 8px}
+#shbar{margin:0 16px 12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#shbar button{border:none;border-radius:14px;padding:9px 14px;font:inherit;font-weight:700;cursor:pointer;background:var(--grad);color:#fff}
+.both{position:absolute;top:8px;right:8px;background:#fff;color:var(--pri);border-radius:10px;padding:2px 8px;font-size:11px;font-weight:700;box-shadow:0 1px 4px #0002}
+.card{position:relative}
+.psec{grid-column:1/-1;margin:14px 0 2px}
+#inbox{position:fixed;inset:0;z-index:90;background:#3a253066;display:flex;align-items:center;justify-content:center;padding:20px}
+#inbox>div{background:#fff;border-radius:20px;padding:20px;max-width:380px;width:100%;box-shadow:0 10px 40px #0003}
+#inbox h3{margin:0 0 8px}#inbox ul{padding-inline-start:20px;line-height:1.9;font-size:14px}
+#inbox .row{display:flex;gap:8px;margin-top:12px}#inbox .row button{flex:1;border:none;border-radius:14px;padding:11px;font:inherit;font-weight:700;cursor:pointer}
+#inbox .ok{background:var(--grad);color:#fff}#inbox .no{background:var(--soft);color:var(--pri)}
+@media print{
+ body{padding:0!important;background:#fff}
+ body>*:not(#page){display:none!important}
+ #page{display:block!important;position:static!important;inset:auto!important;overflow:visible!important;background:#fff}
+ #page .ph2{position:static;background:none;color:#000;padding:0 0 8px}#page .ph2 button{display:none}
+ .tools,.seg,.mv,.stp button,.it .ac,.add,.leg a,.note a,.startd,.noprint{display:none!important}
+ .day,.leg,.pl-box{box-shadow:none;border:1px solid #ddd;break-inside:avoid}
+ a{color:#000;text-decoration:none}
+}
+</style>
+<script>
+/* ---- ترميز المشاركة داخل الرابط (مضغوط، بدون خادم وبدون حساب) ---- */
+const b64u={enc:u=>{let s="";u.forEach(b=>s+=String.fromCharCode(b));return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");},
+ dec:t=>{const s=atob(t.replace(/-/g,"+").replace(/_/g,"/"));return Uint8Array.from(s,c=>c.charCodeAt(0));}};
+async function packShare(o){const raw=new TextEncoder().encode(JSON.stringify(o));
+ if(window.CompressionStream){const z=await new Response(new Blob([raw]).stream().pipeThrough(new CompressionStream("deflate-raw"))).arrayBuffer();return"z"+b64u.enc(new Uint8Array(z));}
+ return"j"+b64u.enc(raw);}
+async function unpackShare(t){const k=t[0],u=b64u.dec(t.slice(1));
+ const raw=k==="z"?new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).arrayBuffer()):u;
+ return JSON.parse(new TextDecoder().decode(raw));}
+function myPlans(){const P={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(/^rahhal_plan_/.test(k)&&!/_backup$/.test(k)){try{const p=JSON.parse(localStorage.getItem(k));if(p&&p.stops)P[p.c]=p;}catch(e){}}}return P;}
+async function shareAll(onlyC){const plans=myPlans(),o={v:1,fav:[...FAV],plans:onlyC?{[onlyC]:plans[onlyC]}:plans};
+ if(onlyC&&!plans[onlyC])delete o.plans[onlyC];
+ const url=location.origin+location.pathname+"#s="+await packShare(o);
+ const txt=onlyC?`خطة رحلتنا إلى ${onlyC} على رحّال 💍`:"مفضلتي على رحّال — افتح الرابط وأضف مفضلتك 💍";
+ if(navigator.share){try{await navigator.share({title:"رحّال",text:txt,url});return;}catch(e){if(e.name==="AbortError")return;}}
+ try{await navigator.clipboard.writeText(url);toast("نُسخ الرابط — أرسله لشريكك");}catch(e){prompt("انسخ هذا الرابط وأرسله:",url);}}
+/* ---- استقبال المشاركة ---- */
+const PFAV=()=>{try{return JSON.parse(localStorage.getItem("fav_partner")||"[]")}catch(e){return[]}};
+async function checkInbox(){const m=location.hash.match(/^#s=([zj][\w-]+)/);if(!m)return;let o;
+ try{o=await unpackShare(m[1]);}catch(e){toast("رابط المشاركة غير صالح");return;}
+ history.replaceState(null,"",location.pathname+location.search);
+ const pc=Object.keys(o.plans||{}),fv=(o.fav||[]).filter(k=>D.some(d=>d.n===k||d.c===k)||regionByName(k));
+ const box=document.createElement("div");box.id="inbox";
+ box.innerHTML=`<div><h3>💌 وصلتك مشاركة من شريكك</h3><ul>${fv.length?`<li>${fv.length} في مفضلته: ${fv.slice(0,4).join("، ")}${fv.length>4?"…":""}</li>`:""}
+ ${pc.map(c=>`<li>خطة رحلة إلى <b>${c}</b> (${o.plans[c].stops.filter(s=>s.days).reduce((a,s)=>a+s.days,0)} ليلة)</li>`).join("")}</ul>
+ <p class="note">مفضلته تظهر في صفحة «المفضلة» منفصلة عن مفضلتك.${pc.length?" والخطة تحل محل خطتك لنفس الدولة (نحتفظ بنسخة من خطتك القديمة).":""}</p>
+ <div class="row"><button class="ok">استقبال</button><button class="no">تجاهل</button></div></div>`;
+ document.body.appendChild(box);
+ box.querySelector(".no").onclick=()=>box.remove();
+ box.querySelector(".ok").onclick=()=>{localStorage.setItem("fav_partner",JSON.stringify(fv));
+  pc.forEach(c=>{const old=localStorage.getItem(PK(c));if(old)localStorage.setItem(PK(c)+"_backup",old);localStorage.setItem(PK(c),JSON.stringify(o.plans[c]));});
+  box.remove();if(pc.length===1)openPage("plan",pc[0]);else goFav();toast("تم الاستقبال ✓");};}
+/* ---- المفضلة: زر المشاركة + مفضلة الشريك + علامة «الاثنين» ---- */
+const _render4=render;
+render=function(){_render4();let bar=$("#shbar");
+ if(MODE!=="fav"){if(bar)bar.remove();return;}
+ if(!bar){bar=document.createElement("div");bar.id="shbar";$("#grid").before(bar);}
+ const P=PFAV();bar.innerHTML=`<button onclick="shareAll()">↗ شارك مفضلتي مع شريكي</button>${P.length?`<span class="note">مفضلة شريكك: ${P.length}</span>`:""}`;
+ const g=$("#grid");g.querySelectorAll(".card[data-k]").forEach(cd=>{if(P.includes(cd.dataset.k)&&!cd.querySelector(".both"))cd.insertAdjacentHTML("beforeend",'<span class="both">❤️ الاثنين</span>');});
+ const only=P.filter(k=>!FAV.has(k));if(!only.length)return;
+ g.insertAdjacentHTML("beforeend",`<h3 class="sec psec">💌 مفضلة شريكك</h3>`+only.map(k=>{const di=D.findIndex(d=>d.n===k),ri=regionByName(k);let img="",sub="",go="";
+  if(di>=0){img=(IMG[k]||[""])[0];sub=D[di].c;go=`openPage('city',${di})`;}
+  else if(ri){const r=REG[ri[0]][ri[1]];img=(regData(r).img||[""])[0];sub=ri[0]+" · منطقة";go=`openPage('region','${ri[0]}',${ri[1]})`;}
+  else if(isCountry(k)){const d0=D.find(d=>d.c===k);img=(IMG[d0.n]||[""])[0];sub="دولة";go=`openPage('country','${k}')`;}else return"";
+  return`<div class="card" data-k="${k}" onclick="${go}"><div class="ph" style="background-image:url('${img}')"></div><div class="bd"><h3>${k}</h3><small>${sub} · من شريكك</small></div></div>`;}).join(""));};
+/* ---- أدوات الخطة: مشاركة، PDF، تقويم ---- */
+const _draw4=drawPlan;
+drawPlan=function(){_draw4();const p=PL,def=p.start||(typeof WHEN!=="undefined"&&WHEN&&WHEN.m?`${WHEN.y}-${String(WHEN.m).padStart(2,"0")}-01`:"");
+ $("#pbody").insertAdjacentHTML("afterbegin",`<div class="tools"><button class="main" onclick="shareAll(PL.c)">↗ شارك الخطة</button><button onclick="printPlan()">⎙ حفظ PDF</button><button onclick="icsPlan()">📅 أضف للتقويم</button></div>
+ <div class="pl-box noprint startd"><label for="pstart">تاريخ أول يوم:</label><input type="date" id="pstart" value="${def}" onchange="PL.start=this.value;savePlan(PL)"></div>`);
+ if(p.start||def)$(".ph2 h2")&&0;};
+function printPlan(){const t=document.title;document.title=`خطة رحلة ${PL.c} — رحّال`;window.print();setTimeout(()=>document.title=t,500);}
+function icsPlan(){const st=PL.start||($("#pstart")||{}).value;if(!st){toast("اختر تاريخ أول يوم أولًا");$("#pstart")&&$("#pstart").focus();return;}
+ const U=units(PL.c),esc=s=>String(s).replace(/\\/g,"\\\\").replace(/[,;]/g,m=>"\\"+m).replace(/\n/g,"\\n"),d0=new Date(st+"T00:00:00");
+ const f=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,"0")}${String(d.getDate()).padStart(2,"0")}`,now=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
+ const ev=PL.days.map((d,i)=>{const a=new Date(d0);a.setDate(a.getDate()+i);const b=new Date(a);b.setDate(b.getDate()+1);const u=U.find(x=>x.id===d.u)||{n:""};
+  return["BEGIN:VEVENT",`UID:rahhal-${PL.c}-${i}-${f(a)}@rahhal`,`DTSTAMP:${now}`,`DTSTART;VALUE=DATE:${f(a)}`,`DTEND;VALUE=DATE:${f(b)}`,
+   `SUMMARY:${esc(`شهر العسل — اليوم ${i+1}: ${u.n}`)}`,`DESCRIPTION:${esc(d.it.map(x=>`${x.tm}: ${x.txt}${x.sub?` (${x.sub})`:""}`).join("\n"))}`,`LOCATION:${esc(u.n+"، "+PL.c)}`,"END:VEVENT"].join("\r\n");});
+ const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//rahhal//trip//AR","CALSCALE:GREGORIAN",...ev,"END:VCALENDAR"].join("\r\n");
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar;charset=utf-8"}));a.download=`rahhal-${PL.c}.ics`;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1000);
+ toast(`تم تجهيز ${PL.days.length} يوم للتقويم`);}
+/* ---- العمل بدون إنترنت ---- */
+if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+checkInbox();window.addEventListener("hashchange",checkInbox);
+</script>
+<style>
 .ei{display:inline-block;width:1.1em;height:1.1em;vertical-align:-.18em;margin-inline-end:.15em}
 .ei.dot{width:.7em;height:.7em;vertical-align:-.02em}
 </style>
