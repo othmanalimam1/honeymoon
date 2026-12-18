@@ -60,7 +60,7 @@ function cCost(c){const d=cities(c)[0],T={1:[],2:[],3:[]};
  const hot=[1,2,3].map(t=>{const v=T[t].sort((a,b)=>a-b);return`<div><small>فندق ${nm[t]}</small><b dir="ltr">${v.length?(v.length>1?`${v[0]} – ${v[v.length-1]}`:v[0]):"—"}</b><small>${v.length?`ريال لليلة · ${v.length} فندق`:"لا توجد أسعار مسجّلة"}</small></div>`}).join("");
  return`<p class="srcn">ميزانية اليوم الكاملة (سكن وأكل وتنقل) — تقدير عام حسب فئة الوجهة: <b>${BUD[d.bud]||""}</b></p><div class="costs">${day}</div>
  <p class="srcn" style="margin-top:12px">أسعار الليلة في الفنادق المذكورة بهذه الدولة:</p><div class="costs">${hot}</div>
- <p class="srcn">${ic("bag")} المصدر: أسعار الفنادق كما في <a href="https://ar.wikivoyage.org" target="_blank">ويكي فوياج</a> (قد تكون قديمة)، محوّلة بالريال بسعر صرف ${PR.date} من <a href="${PR.src}" target="_blank">open.er-api</a>. تحقق من السعر الحالي قبل الحجز.</p>`;}
+ <p class="srcn">${ic("bag")} المصدر: أسعار الفنادق من <a href="https://ar.wikivoyage.org" target="_blank">ويكي فوياج</a> ومن الأدلة ومواقع الحجز المذكورة في صفحة كل منطقة (قد تكون قديمة)، محوّلة بالريال بسعر صرف ${PR.date} من <a href="${PR.src}" target="_blank">open.er-api</a>. تحقق من السعر الحالي قبل الحجز.</p>`;}
 function cHalal(c){const R=REG[c]||[],h=halal(cities(c)[0]);let tot=0;
  const blocks=R.map((r,i)=>{const o=OSM[r.k];if(!o)return"";tot+=o.nh;const city=r.n.split(" — ")[0];
   const li=o.h.slice(0,6).map(x=>`<li><b>${x.n}</b><small>${cuAr(x.cu)?cuAr(x.cu)+" · ":""}يبعد ${x.d} كم عن وسط المنطقة</small>

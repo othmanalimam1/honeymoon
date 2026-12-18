@@ -19,6 +19,7 @@ EP=["https://overpass.kumi.systems/api/interpreter","https://overpass-api.de/api
 FIX={"venice":(45.4371,12.3326),"seychelles":(-4.6191,55.4513)}
 def center(r):
   if r["k"] in FIX:return FIX[r["k"]]
+  if r.get("ll"):return r["ll"]
   if r.get("city") in LL:return LL[r["city"]]
   pts=[x["ll"] for x in r.get("h",[])+r.get("s",[]) if x.get("ll") and all(isinstance(v,(int,float)) for v in x["ll"])]
   if r.get("ll"):return r["ll"]

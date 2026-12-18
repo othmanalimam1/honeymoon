@@ -1,0 +1,2034 @@
+[
+ {
+  "c": "موريشيوس",
+  "k": "mu_north",
+  "n": "موريشيوس — الشمال: غراند باي وترو أو بيش",
+  "city": "موريشيوس",
+  "ll": [
+   -20.02,
+   57.56
+  ],
+  "img": "Grand Baie",
+  "f": [
+   "المركز السياحي الأول بأكثر الفنادق والمطاعم والمحلات",
+   "ترو أو بيش قرية هادئة لشهر العسل والغطس على الشعاب",
+   "غروب جميل ومطاعم حلال معتمدة في غراند باي"
+  ],
+  "v": "غراند باي حيوية يغلب عليها السهر، وترو أو بيش المجاورة هادئة ورومانسية؛ مناسبة للزيارة الأولى.",
+  "pro": [
+   "سهولة التنقل وكثرة الخيارات",
+   "مطاعم حلال بشهادة JUM في غراند باي",
+   "مناسبة لمن يزور الجزيرة أول مرة"
+  ],
+  "con": [
+   "غراند باي صاخبة وأقل خصوصية",
+   "ترو أو بيش قليلة الأنشطة الليلية",
+   "سائقو الأجرة يغالون مع السياح: اتفق على السعر قبل الركوب"
+  ],
+  "src": [
+   "https://misstourist.com/where-to-stay-in-mauritius/",
+   "https://halalspy.com/halal-food-guide/africa/mauritius/",
+   "https://www.travelwithhello.com/blog/mauritius-transport-guide"
+  ],
+  "bm": [
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "hl": "Saffron Grill (مول مون شوازي) وThe Fisherman Lounge (سوبر يو غراند باي) بشهادة الهيئة الإسلامية JUM — تحقق من تجديد الشهادة. لا يوجد فندق خمس نجوم بشهادة JUM، فادعاءات المنتجعات عن الحلال اجتهاد منها.",
+  "tr": "من المطار: سيارة أجرة رسمية بنحو 2,800 روبية (≈ 61 دولارًا).",
+  "hotels": [
+   {
+    "n": "Easy Stay Residence",
+    "tier": 1,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "Residence Peramal",
+    "tier": 1,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "Azure Beach Boutique Hotel",
+    "tier": 2,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "Voile Bleue Boutique Hotel",
+    "tier": 2,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "Le Cardinal Exclusive Resort",
+    "tier": 3,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "LUX* Grand Baie",
+    "tier": 3,
+    "su": "https://www.lastminute.com/travel-inspiration/africa/mauritius/best-places-to-stay"
+   },
+   {
+    "n": "Hôtel 20 Degrés Sud",
+    "tier": 3,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   }
+  ],
+  "wv": [
+   "Grand Baie"
+  ]
+ },
+ {
+  "c": "موريشيوس",
+  "k": "mu_east",
+  "n": "موريشيوس — الشرق: بيل مار وإيل أو سيرف",
+  "city": "موريشيوس",
+  "ll": [
+   -20.19,
+   57.77
+  ],
+  "img": "Île aux Cerfs",
+  "f": [
+   "نحو 10 كم من الرمل الأبيض بين أشجار الكازوارينا",
+   "مياه ضحلة هادئة تحميها الشعاب المرجانية",
+   "بوابة القوارب إلى جزيرة إيل أو سيرف"
+  ],
+  "v": "ساحل فاخر هادئ يوصف بأنه أفضل مناطق الشرق للأزواج، وفيه فنادق للبالغين فقط.",
+  "pro": [
+   "من أفضل منتجعات الجزيرة",
+   "سباحة محمية وكاياك وغطس",
+   "فنادق للبالغين فقط"
+  ],
+  "con": [
+   "الساحل الشرقي عاصف خصوصًا في يوليو وأغسطس",
+   "شواطئ ترو دو دوس صغيرة",
+   "لا مطاعم حلال مسمّاة في المنطقة"
+  ],
+  "src": [
+   "https://misstourist.com/where-to-stay-in-mauritius/",
+   "https://www.outrigger.com/travel-resources/mauritius/couples/place-to-stay-mauritius-couples",
+   "https://weather.metoffice.gov.uk/travel/holiday-weather/africa/mauritius-weather"
+  ],
+  "bm": [
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "hl": "لا مطاعم حلال مسمّاة هنا. اسأل فريق المطعم في المنتجع عن الجهة التي تعتمد لحومه، وJUM لا تعتمد القشريات (الروبيان والسلطعون واللوبستر).",
+  "tr": "لا تسعيرة مذكورة من المطار؛ الأجرة العامة ≈ 1.6 دولار عند الركوب + 1.7 دولار لكل كم، واستئجار سيارة ≈ 48 دولارًا لليوم.",
+  "hotels": [
+   {
+    "n": "Nirachel",
+    "tier": 1,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "SM Lodge",
+    "tier": 1,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "Salt of Palmar",
+    "tier": 2,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "La Koquillishe",
+    "tier": 2,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "Tropical Attitude",
+    "tier": 3,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "The Residence Mauritius",
+    "tier": 3,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "Shangri-La Le Touessrok",
+    "tier": 3,
+    "su": "https://al-ain.com/article/best-hotels-in-mauritius-for-honeymoon"
+   },
+   {
+    "n": "One&Only Le Saint Géran",
+    "tier": 3,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   }
+  ],
+  "wv": [
+   "Belle Mare",
+   "Trou d'Eau Douce"
+  ]
+ },
+ {
+  "c": "موريشيوس",
+  "k": "mu_southwest",
+  "n": "موريشيوس — الجنوب الغربي: لو مورن وشاماريل",
+  "city": "موريشيوس",
+  "ll": [
+   -20.44,
+   57.35
+  ],
+  "img": "Le Morne Brabant",
+  "f": [
+   "جبل لو مورن برابان المدرج في التراث العالمي يرتفع من البحر مباشرة",
+   "أرض الألوان السبعة وشلال شاماريل",
+   "حديقة بلاك ريفر جورجز الوطنية على بعد أقل من ساعة"
+  ],
+  "v": "شبه جزيرة هادئة فيها منتجعات فاخرة وطبيعة جبلية، تناسب العرسان الباحثين عن الهدوء والمناظر.",
+  "pro": [
+   "هدوء وفخامة",
+   "تنوع طبيعي بين الجبل والشلالات",
+   "منتجعات كبرى"
+  ],
+  "con": [
+   "تيارات قوية في شاطئ لو مورن فلا يصلح للسباحة",
+   "المعالم متباعدة وتحتاج سيارة",
+   "لا نقل عام إلى شاماريل"
+  ],
+  "src": [
+   "https://misstourist.com/where-to-stay-in-mauritius/",
+   "https://www.outrigger.com/travel-resources/mauritius/couples/place-to-stay-mauritius-couples",
+   "https://al-ain.com/article/best-hotels-in-mauritius-for-honeymoon"
+  ],
+  "bm": [
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "hl": "لا مطاعم حلال مسمّاة في المنطقة؛ الأقرب في بورت لويس وكوريبيب.",
+  "tr": "من لو مورن إلى شاماريل ≈ 20 دقيقة بالأجرة ولا نقل عام؛ يُنصح باستئجار سيارة (≈ 48 دولارًا لليوم).",
+  "hotels": [
+   {
+    "n": "Boutik Le Morne",
+    "tier": 2,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "Résidence au bout du Morne",
+    "tier": 2,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "JW Marriott Mauritius Resort",
+    "tier": 3,
+    "p": "USD 500+ (مقال عربي غير مؤرخ)",
+    "su": "https://al-ain.com/article/best-hotels-in-mauritius-for-honeymoon"
+   },
+   {
+    "n": "The St. Regis Mauritius",
+    "tier": 3,
+    "su": "https://al-ain.com/article/best-hotels-in-mauritius-for-honeymoon"
+   }
+  ],
+  "wv": [
+   "Le Morne",
+   "Chamarel"
+  ]
+ },
+ {
+  "c": "موريشيوس",
+  "k": "mu_southeast",
+  "n": "موريشيوس — الجنوب الشرقي: بلو باي",
+  "city": "موريشيوس",
+  "ll": [
+   -20.44,
+   57.71
+  ],
+  "img": "Blue Bay Marine Park",
+  "f": [
+   "من أجمل شواطئ الجزيرة",
+   "محمية بلو باي البحرية وقوارب القاع الزجاجي",
+   "قريبة من المطار"
+  ],
+  "v": "منطقة أهدأ بطابع محلي، مناسبة لأول ليلة أو آخر ليلة قبل الطيران.",
+  "pro": [
+   "قرب المطار",
+   "حياة بحرية غنية للغطس",
+   "مطعم حلال في ماهيبورغ"
+  ],
+  "con": [
+   "غائمة أو ممطرة من يونيو إلى أغسطس",
+   "أنشطة قليلة خارج الشاطئ",
+   "السباحة في ماهيبورغ نفسها ليست جيدة"
+  ],
+  "src": [
+   "https://misstourist.com/where-to-stay-in-mauritius/",
+   "https://halalspy.com/halal-food-guide/africa/mauritius/",
+   "https://www.expat.com/en/forum/africa/mauritius/28386-cost-of-transport-from-airport.html"
+  ],
+  "bm": [
+   5,
+   9,
+   10,
+   11
+  ],
+  "hl": "مطعم Pyramid Briani في ماهيبورغ مدرج في دليل HalalSpy.",
+  "tr": "من المطار: أجرة بين 500 و800 روبية (أسعار 2025).",
+  "hotels": [
+   {
+    "n": "Talamba Blue",
+    "tier": 1,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "Le Clos des Bains",
+    "tier": 2,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   },
+   {
+    "n": "Anantara Iko Mauritius",
+    "tier": 3,
+    "su": "https://misstourist.com/where-to-stay-in-mauritius/"
+   }
+  ],
+  "wv": [
+   "Mahébourg",
+   "Blue Bay"
+  ]
+ },
+ {
+  "c": "سيشل",
+  "k": "sc_praslin",
+  "n": "سيشل — براسلين",
+  "city": "سيشل",
+  "ll": [
+   -4.33,
+   55.73
+  ],
+  "img": "Praslin",
+  "f": [
+   "توصف بأنها أقوى جزيرة لشهر العسل من كل النواحي",
+   "وادي دي ماي المدرج في التراث العالمي",
+   "شاطئ أنس لازيو وغطسه الممتاز صباحًا"
+  ],
+  "v": "جزيرة مسترخية فيها منتجعات راقية، وصغيرة بما يكفي للتنقل بالتاكسي. الخطة الشائعة: 4 ليالٍ ماهي ثم 4 براسلين ثم 3 لاديغ.",
+  "pro": [
+   "شواطئ وطبيعة ومنتجعات فاخرة",
+   "سهولة التنقل",
+   "قريبة من لاديغ"
+  ],
+  "con": [
+   "طحالب على بعض الشواطئ (أنس لا كور من نوفمبر إلى أبريل)",
+   "لا مسجد ولا مطعم حلال موثّق (مصدر واحد يذكر مسجدًا)",
+   "غطس أنس فولبير مخيّب بحسب أحد التقارير"
+  ],
+  "src": [
+   "https://northabroad.com/seychelles-honeymoon/",
+   "https://www.seyvillas.com/en/journals/402/2-weeks-on-praslin-and-la-digue",
+   "https://halalspy.com/halal-food-guide/africa/seychelles/"
+  ],
+  "bm": [
+   4,
+   5,
+   10,
+   11
+  ],
+  "hl": "لا مطعم حلال موثّق؛ السمك والمأكولات البحرية خيار آمن (كاري السمك أو الأخطبوط 150–300 روبية للطبق). تجنب كاري الخفافيش (kari sousouri) واسأل عن الكحول في الصلصات.",
+  "tr": "من ماهي: عبّارة Cat Cocos ≈ ساعة، من ≈ 35 دولارًا للشخص (سعر موزّع)، أولى الرحلات 08:00.",
+  "hotels": [
+   {
+    "n": "Constance Lémuria",
+    "tier": 3,
+    "su": "https://www.expertafrica.com/seychelles/praslin-island/constance-lemuria-resort"
+   },
+   {
+    "n": "Six Senses Zil Pasyon",
+    "tier": 3,
+    "su": "https://halalbooking.com/en/six-senses-zil-pasyon-seychelles/p/30372"
+   }
+  ],
+  "wv": [
+   "Praslin"
+  ]
+ },
+ {
+  "c": "سيشل",
+  "k": "sc_ladigue",
+  "n": "سيشل — لاديغ",
+  "city": "سيشل",
+  "ll": [
+   -4.36,
+   55.84
+  ],
+  "img": "La Digue",
+  "f": [
+   "أكثر جزر سيشل استرخاءً",
+   "التنقل بالدراجات على طرق شبه خالية من السيارات",
+   "من أجمل شواطئ الأرخبيل مثل أنس سورس دارجان"
+  ],
+  "v": "هدوء محلي بسيط، وأرخص قاعدة للإقامة في سيشل دون الحاجة إلى سيارة.",
+  "pro": [
+   "هدوء تام",
+   "أرخص قاعدة في سيشل",
+   "لا حاجة إلى سيارة"
+  ],
+  "con": [
+   "لا مسجد ولا مطعم حلال",
+   "طحالب في بعض الشواطئ في يونيو",
+   "إعادة حجز العبّارة قد تعني دفع رحلة براسلين–لاديغ مرة أخرى لأن شركة أخرى تشغّلها"
+  ],
+  "src": [
+   "https://www.seyvillas.com/en/journals/102/our-island-hopping-honeymoon",
+   "https://destinationlesstravel.com/where-to-stay-in-seychelles/",
+   "https://halalspy.com/halal-food-guide/africa/seychelles/"
+  ],
+  "bm": [
+   4,
+   5,
+   10,
+   11
+  ],
+  "hl": "الاعتماد على المأكولات البحرية فقط، وأقرب مسجد في ماهي.",
+  "tr": "من ماهي: عبّارة Cat Cocos ≈ ساعة و15 دقيقة (قد تمر ببراسلين)، ≈ 63 يورو للشخص للاتجاه الواحد (سعر موزّع).",
+  "hotels": [
+   {
+    "n": "Le Nautique Waterfront Hotel",
+    "tier": 2,
+    "su": "https://destinationlesstravel.com/where-to-stay-in-seychelles/"
+   },
+   {
+    "n": "Le Domaine de L'Orangeraie",
+    "tier": 3,
+    "su": "https://lesdeuxpiedsdehors.com/en/best-hotels-seychelles/"
+   }
+  ],
+  "wv": [
+   "La Digue"
+  ]
+ },
+ {
+  "c": "المالديف",
+  "k": "mv_northmale",
+  "n": "المالديف — أتول شمال ماليه",
+  "city": "المالديف",
+  "ll": [
+   4.45,
+   73.5
+  ],
+  "img": "North Malé Atoll",
+  "f": [
+   "الأقرب إلى المطار: قارب سريع 15–45 دقيقة",
+   "أرخص انتقال ويناسب الوصول المتأخر",
+   "منتجعات بشعاب منزلية وباقات شاملة"
+  ],
+  "v": "منتجعات جزيرية خاصة قريبة من المطار، مثالية للرحلات القصيرة (5 ليالٍ فأقل).",
+  "pro": [
+   "انتقال سريع ورخيص نسبيًا",
+   "بعض المنتجعات تقدّم الانتقال مجانًا",
+   "مناسب للرحلات القصيرة"
+  ],
+  "con": [
+   "أسعار فاخرة: 300–1,500 دولار لليلة في الموسم",
+   "أسعار الانتقال تختلف من منتجع لآخر",
+   "من مايو إلى أكتوبر رياح موسمية (لكن أرخص بـ20–40%)"
+  ],
+  "src": [
+   "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html",
+   "https://www.mightytravels.com/2026/12/maldives-2026-how-to-verify-seaplane-vs-domestic-flight-transfers/"
+  ],
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "hl": "المالديف دولة مسلمة والطعام المحلي حلال؛ في المنتجعات اسأل عن مصدر اللحوم.",
+  "tr": "من ماليه: قارب سريع 15–45 دقيقة، 100–300 دولار للشخص ذهابًا وإيابًا.",
+  "hotels": [
+   {
+    "n": "OBLU Xperience Ailafushi",
+    "tier": 2,
+    "p": "USD 250–400 خارج الموسم · مايو 2026",
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html"
+   },
+   {
+    "n": "OBLU NATURE Helengeli",
+    "tier": 3,
+    "p": "USD 300–1,500 في الموسم · مايو 2026",
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html"
+   },
+   {
+    "n": "Centara Ras Fushi",
+    "tier": 3,
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html"
+   },
+   {
+    "n": "VARU by Atmosphere",
+    "tier": 3,
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html"
+   },
+   {
+    "n": "Hilton Maldives Amingiri",
+    "tier": 3,
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html"
+   }
+  ],
+  "wv": [
+   "North Malé Atoll",
+   "Malé Atoll"
+  ]
+ },
+ {
+  "c": "المالديف",
+  "k": "mv_southari",
+  "n": "المالديف — جنوب أري: ديغوراه وماميغيلي",
+  "city": "المالديف",
+  "ll": [
+   3.53,
+   72.92
+  ],
+  "img": "Ari Atoll",
+  "f": [
+   "موطن أسماك قرش الحوت طوال العام",
+   "منتجعات فاخرة وبيوت ضيافة محلية معًا",
+   "بديل اقتصادي عبر رحلة داخلية قصيرة"
+  ],
+  "v": "تجربة بحرية مغامرة، بين عزلة المنتجعات وحياة الجزيرة المحلية.",
+  "pro": [
+   "السباحة مع قرش الحوت",
+   "خيارات اقتصادية في ديغوراه",
+   "خصم على الطائرة المائية في بعض المنتجعات للإقامات الطويلة"
+  ],
+  "con": [
+   "الطائرة المائية غالية ولا تطير إلا نهارًا",
+   "قيود اللباس في الجزر المحلية",
+   "منتجعات الخمس نجوم 450–1,800 دولار لليلة"
+  ],
+  "src": [
+   "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html",
+   "https://amaldives.com/guesthouses/tides-dhigurah",
+   "https://www.hostelworld.com/blog/?p=1305012"
+  ],
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "hl": "الجزر المحلية خالية من الكحول بحكم القانون، وWhale Shark Inn مدرج على HalalBooking.",
+  "tr": "من ماليه: طائرة مائية 25–35 دقيقة (250–600+ دولار للشخص ذهابًا وإيابًا)، أو رحلة داخلية ≈ 20 دقيقة إلى ماميغيلي ثم قارب 10–15 دقيقة.",
+  "hotels": [
+   {
+    "n": "Whale Shark Inn",
+    "tier": 1,
+    "su": "https://us.halalbooking.com/whale-shark-inn-maldives/p/403201"
+   },
+   {
+    "n": "Whaleshark Beach Dhigurah",
+    "tier": 1,
+    "p": "USD 162 (تاريخ غير واضح)",
+    "su": "https://za.hotels.com/ho3153239840/whaleshark-beach-dhigurah-maldives"
+   },
+   {
+    "n": "Dhiguveli Maldives",
+    "tier": 2,
+    "p": "USD 191 (255 مع الضرائب، السنة غير واضحة)",
+    "su": "https://www.bluewaterdivetravel.com/resort/dhiguveli-maldives"
+   },
+   {
+    "n": "Centara Grand Island Resort (Machchafushi)",
+    "tier": 3,
+    "p": "USD 450–1,800 في الموسم · مايو 2026",
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html"
+   }
+  ],
+  "wv": [
+   "Ari Atoll",
+   "Dhigurah"
+  ]
+ },
+ {
+  "c": "المالديف",
+  "k": "mv_baa",
+  "n": "المالديف — أتول با: خليج هانيفارو",
+  "city": "المالديف",
+  "ll": [
+   5.16,
+   73.13
+  ],
+  "img": "Baa Atoll",
+  "f": [
+   "محمية محيط حيوي مسجلة في اليونسكو",
+   "تجمعات أسماك المانتا في خليج هانيفارو",
+   "منتجعات راقية جدًا"
+  ],
+  "v": "فخامة هادئة مع تجربة طبيعية فريدة، ومعها بيوت ضيافة اقتصادية في جزيرة داراڤاندو.",
+  "pro": [
+   "أشهر تجربة مانتا في المالديف (تقريبًا يونيو–نوفمبر)",
+   "منتجعات فاخرة",
+   "بيوت ضيافة في داراڤاندو"
+  ],
+  "con": [
+   "الأغلى: 7 ليالٍ لشخصين 9,500 إلى أكثر من 22,000 دولار",
+   "زيارة هانيفارو بتذكرة وعبر منشأة مرخّصة",
+   "موسم المانتا هو موسم الأمطار"
+  ],
+  "src": [
+   "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html",
+   "https://maldivesfinest.com/hanifaru-bay"
+  ],
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "hl": "الجزر المحلية مثل داراڤاندو خالية من الكحول بحكم القانون.",
+  "tr": "من ماليه: طائرة مائية 35–45 دقيقة، 350–800 دولار للشخص ذهابًا وإيابًا.",
+  "hotels": [
+   {
+    "n": "Aveyla Manta Village",
+    "tier": 1,
+    "su": "https://travel.padi.com/dive-resort/maldives/aveyla-manta-village"
+   },
+   {
+    "n": "Hanifaru Transit Inn",
+    "tier": 1,
+    "su": "https://nz.trip.com/hotels/dharavandhoo-island-hotel-detail-9031662/hanifaru-transit-inn"
+   },
+   {
+    "n": "منتجعات الخمس نجوم في أتول با",
+    "tier": 3,
+    "p": "USD 550–2,000+ في الموسم · مايو 2026",
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html"
+   }
+  ],
+  "wv": [
+   "Baa Atoll",
+   "Dharavandhoo"
+  ]
+ },
+ {
+  "c": "المالديف",
+  "k": "mv_local",
+  "n": "المالديف — الجزر المحلية: مافوشي وغولهي",
+  "city": "المالديف",
+  "ll": [
+   3.94,
+   73.49
+  ],
+  "img": "Maafushi",
+  "f": [
+   "الخيار الاقتصادي في المالديف",
+   "جزر مسلمة يُحظر فيها الكحول بحكم القانون",
+   "وجبات محلية بين 3 و7 دولارات"
+  ],
+  "v": "حياة جزيرة محلية مشتركة لا عزلة منتجع، وملابس السباحة فقط في «شواطئ البكيني» المخصصة.",
+  "pro": [
+   "أرخص بكثير: 150–250 دولارًا لليوم للزوجين مع الرحلات",
+   "بيئة إسلامية خالية من الكحول",
+   "عبّارات عامة رخيصة"
+  ],
+  "con": [
+   "خصوصية أقل من المنتجعات (ملاءمتها لشهر العسل محل خلاف)",
+   "مافوشي مكتظة بالعمران",
+   "لا صرافات في غولهي، ولا عبّارات عامة يوم الجمعة"
+  ],
+  "src": [
+   "https://maldives-magazine.com/budget/maldives-budget-guide-south-male-local-islands-maafushi-gulhi-guraidhoo.html",
+   "https://360degreeworld.com/blogs/maldives-travel-journal/local-island-or-resort-island-what-your-money-actually-buys-in-the-maldives",
+   "https://mira.gov.mv/Pages/View/FAQ_GreenTax"
+  ],
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "hl": "الطعام المحلي حلال والبيئة خالية من الكحول (بعض بيوت الضيافة تقدّمه على قوارب راسية في البحر). ضريبة خضراء 3 دولارات للشخص يوميًا في بيوت الضيافة الصغيرة.",
+  "tr": "من ماليه: عبّارة عامة إلى مافوشي 1.5–2 دولار في ≈ 90 دقيقة (نقدًا، لا رحلات الجمعة)، أو قارب سريع مجدول 25–35 دولارًا في ≈ ساعة.",
+  "hotels": [
+   {
+    "n": "Sandy Heaven Gulhi",
+    "tier": 1,
+    "p": "USD 50 · ديسمبر 2025",
+    "su": "https://maldives-magazine.com/budget/maldives-budget-guide-south-male-local-islands-maafushi-gulhi-guraidhoo.html"
+   },
+   {
+    "n": "Sun Shine View Maafushi",
+    "tier": 1,
+    "p": "USD 40–120 (نطاق مافوشي)",
+    "su": "https://www.booking.com/guest-house/city/mv/maafushi.html"
+   },
+   {
+    "n": "Arora View Maafushi",
+    "tier": 1,
+    "su": "https://www.booking.com/guest-house/city/mv/maafushi.html"
+   },
+   {
+    "n": "Alaika Maafushi",
+    "tier": 2,
+    "su": "https://www.booking.com/guest-house/city/mv/maafushi.html"
+   }
+  ],
+  "wv": [
+   "Maafushi",
+   "Gulhi"
+  ]
+ },
+ {
+  "c": "تنزانيا",
+  "k": "tz_serengeti",
+  "n": "تنزانيا — سيرينغيتي",
+  "clim": [
+   "Serengeti National Park",
+   "Arusha"
+  ],
+  "ll": [
+   -2.45,
+   34.82
+  ],
+  "img": "Serengeti National Park",
+  "f": [
+   "الهجرة الكبرى للحيوانات (يوليو إلى أكتوبر)",
+   "عروض شهر عسل في بعض النُّزُل مثل ليلة رابعة مجانية",
+   "تُجمع عادة مع نغورونغورو وزنجبار"
+  ],
+  "v": "سفاري رومانسية في نُزُل ومخيمات فاخرة وسط أشهر محمية في أفريقيا.",
+  "pro": [
+   "تجربة حياة برية استثنائية",
+   "عروض خاصة للعرسان",
+   "منظمون محليون يقدمون برامج بالعربية"
+  ],
+  "con": [
+   "مكلفة: رسوم الحديقة 70 دولارًا للشخص يوميًا + 18% ضريبة",
+   "لا حلال موثّق في النُّزُل — اطلبه مسبقًا",
+   "الطيران الداخلي غالٍ"
+  ],
+  "src": [
+   "https://www.dumaexplorer.com/blog/tanzania-honeymoon-cost-prices-guide",
+   "https://www.fourseasons.com/serengeti/offers/serengeti-romance",
+   "https://www.safari.com/four-seasons-serengeti"
+  ],
+  "bm": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   1,
+   2
+  ],
+  "hl": "لا توثيق للحلال في نُزُل السفاري؛ اطلب وجبات حلال أو بحرية أو نباتية مسبقًا من منظم الرحلة.",
+  "tr": "من أروشا: طيران داخلي 200–400 دولار للشخص للاتجاه الواحد.",
+  "hotels": [
+   {
+    "n": "بيوت ضيافة قرب بوابات الحديقة",
+    "tier": 1,
+    "p": "USD 150",
+    "su": "https://www.dumaexplorer.com/blog/tanzania-honeymoon-cost-prices-guide"
+   },
+   {
+    "n": "Serengeti Explorer",
+    "tier": 2,
+    "p": "USD 690 للشخص شاملة الوجبات",
+    "su": "https://www.safari.com/serengeti-explorer"
+   },
+   {
+    "n": "Four Seasons Safari Lodge Serengeti",
+    "tier": 3,
+    "p": "USD 865 للشخص",
+    "su": "https://www.safari.com/four-seasons-serengeti"
+   },
+   {
+    "n": "andBeyond Grumeti Serengeti River Lodge",
+    "tier": 3,
+    "p": "USD 2,500 للشخص (عرض منظم)",
+    "su": "https://www.safari.com/grumeti-serengeti-river"
+   }
+  ],
+  "wv": [
+   "Serengeti National Park"
+  ]
+ },
+ {
+  "c": "تنزانيا",
+  "k": "tz_ngorongoro",
+  "n": "تنزانيا — فوهة نغورونغورو وتارانغيري",
+  "clim": [
+   "Ngorongoro Conservation Area",
+   "Karatu",
+   "Arusha"
+  ],
+  "ll": [
+   -3.2,
+   35.55
+  ],
+  "img": "Ngorongoro Conservation Area",
+  "f": [
+   "النزول إلى فوهة نغورونغورو المليئة بالحيوانات",
+   "جزء من «الدائرة الشمالية» عبر أروشا",
+   "نُزُل لكل الميزانيات من المتوسط فما فوق"
+  ],
+  "v": "سفاري مكثفة قصيرة، وكثيرًا ما تُجمع مع سيرينغيتي في باقة واحدة.",
+  "pro": [
+   "أسعار متوسطة متاحة (سيرينا)",
+   "قريبة من أروشا",
+   "باقات مدمجة مع سيرينغيتي"
+  ],
+  "con": [
+   "رسوم المنطقة 71 دولارًا للشخص يوميًا، والنزول إلى الفوهة 295 دولارًا للمركبة",
+   "لا حلال موثّق في النُّزُل",
+   "مكلفة مقارنة بالشاطئ"
+  ],
+  "src": [
+   "https://www.dumaexplorer.com/blog/tanzania-honeymoon-cost-prices-guide",
+   "https://www.safari.com/ngorongoro-serena-safari-lodge"
+  ],
+  "bm": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   1,
+   2
+  ],
+  "hl": "كما في سيرينغيتي، اطلب الوجبات الحلال مسبقًا.",
+  "tr": "من سيرينغيتي: طيران 200–400 دولار للشخص، أو برًا ضمن جولة السفاري.",
+  "hotels": [
+   {
+    "n": "Ngorongoro Serena Safari Lodge",
+    "tier": 2,
+    "p": "USD 220 للشخص شاملة الوجبات · ديسمبر 2026",
+    "su": "https://www.safari.com/ngorongoro-serena-safari-lodge"
+   },
+   {
+    "n": "Ngorongoro Lodge Meliá Collection",
+    "tier": 3,
+    "p": "USD 585 للشخص",
+    "su": "https://www.safari.com/ngorongoro-lodge-melia-collection"
+   },
+   {
+    "n": "andBeyond Ngorongoro Crater Lodge",
+    "tier": 3,
+    "p": "USD 2,000 للشخص (عرض منظم)",
+    "su": "https://www.safari.com/serengeti-under-canvas"
+   }
+  ],
+  "wv": [
+   "Ngorongoro Conservation Area",
+   "Tarangire National Park"
+  ]
+ },
+ {
+  "c": "تنزانيا",
+  "k": "tz_paje",
+  "n": "تنزانيا — زنجبار: الساحل الشرقي (باجي وجامبياني)",
+  "city": "زنجبار",
+  "ll": [
+   -6.27,
+   39.53
+  ],
+  "img": "Paje",
+  "f": [
+   "بحيرة ضحلة يُمشى فيها عند الجزر",
+   "مزارع الأعشاب البحرية مشهد يومي على الشاطئ",
+   "مركز لركوب الأمواج بالطائرات الورقية (كايت سيرف)"
+  ],
+  "v": "ساحل هادئ ومشرق، ويصف بعض العرسان فنادقه بأنها ساحرة. للسباحة طوال اليوم الشمال (كندوا ونونغوي) أفضل.",
+  "pro": [
+   "أسعار اقتصادية ومتوسطة جيدة",
+   "هدوء",
+   "فنادق جيدة التقييم"
+  ],
+  "con": [
+   "لا سباحة إلا قرب المدّ",
+   "أعشاب بحرية على الشاطئ",
+   "تجنب أبريل ومايو (الأمطار الطويلة)"
+  ],
+  "src": [
+   "https://www.safaribookings.com/zanzibar/beaches",
+   "https://www.dumaexplorer.com/blog/zanzibar-best-beaches-guide",
+   "https://thecitizen.co.tz/tanzania/zanzibar/dar-zanzibar-ferry-fares-rise-amid-fuel-price-surge-5451226"
+  ],
+  "bm": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "hl": "زنجبار ذات طابع إسلامي، لكن لا مصدر يوثّق الحلال في المنتجعات نفسها؛ اسأل الفندق.",
+  "tr": "من دار السلام: عبّارة إلى زنجبار 40,000 شلن اقتصادي أو 80,000 VIP (2026)، ثم برًا إلى الساحل الشرقي.",
+  "hotels": [
+   {
+    "n": "Villa Serenity Zanzibar",
+    "tier": 1,
+    "p": "USD 84",
+    "su": "https://uk.hotels.com/de1374154/hotels-paje-tanzania/"
+   },
+   {
+    "n": "Cezere The Palm Hotel",
+    "tier": 1,
+    "p": "USD 58–149",
+    "su": "https://www.budgetyourtrip.com/hotels/tanzania/paje-p243421-t_couples"
+   },
+   {
+    "n": "The Garten Living",
+    "tier": 2,
+    "p": "USD 195 لشخصين",
+    "su": "https://www.booking.com/city/tz/paje.html"
+   },
+   {
+    "n": "Samawa Living Hotel",
+    "tier": 2,
+    "su": "https://uk.hotels.com/de1374154/hotels-paje-tanzania/"
+   },
+   {
+    "n": "Zanzibar White Sand Luxury Villas & Spa",
+    "tier": 3,
+    "p": "USD 647",
+    "su": "https://in.hotels.com/de1374154-qu4/luxury-hotels-in-paje-tanzania"
+   }
+  ],
+  "wv": [
+   "Paje",
+   "Jambiani"
+  ]
+ },
+ {
+  "c": "السعودية",
+  "k": "sa_redsea",
+  "n": "السعودية — البحر الأحمر وأمالا",
+  "clim": [
+   "Umluj",
+   "Al Wajh",
+   "Yanbu"
+  ],
+  "ll": [
+   25.55,
+   36.95
+  ],
+  "img": "Red Sea Global",
+  "f": [
+   "أكثر من 90 جزيرة وشعاب فيها أكثر من 300 نوع من المرجان",
+   "تسعة منتجعات فاخرة مفتوحة حتى مارس 2026",
+   "فلل فوق الماء وخدمة خادم شخصي"
+  ],
+  "v": "عزلة جزيرية فاخرة جدًا في بحر بكر، داخل المملكة ودون جواز سفر.",
+  "pro": [
+   "فخامة عالمية داخل المملكة",
+   "الأسعار تشمل غالبًا الانتقال والإفطار",
+   "مطار خاص (البحر الأحمر الدولي)"
+  ],
+  "con": [
+   "باهظة: 800–2,600 دولار لليلة",
+   "بعض الجزر لا تُبلغ إلا بطائرة مائية أو قارب",
+   "سقف بمليون زائر سنويًا، فالحجز مبكر"
+  ],
+  "src": [
+   "https://raghdan.sa/en/news/the-red-sea-project-2026-the-complete-guide-to-resorts-islands-prices-and-how-to-get-there/",
+   "https://houseofsaud.com/travel/saudi-arabia-honeymoon/",
+   "https://whatsonsaudiarabia.com/2026/03/the-best-hotels-in-the-red-sea/"
+  ],
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "hl": "داخل المملكة: كل الطعام حلال ولا يقدَّم الكحول.",
+  "tr": "من جدة: طيران السعودية إلى مطار البحر الأحمر الدولي رحلتان أسبوعيًا (≈ 60 دقيقة)، أو بالسيارة ≈ 6 ساعات ثم قارب. الطائرة المائية 870 ريالًا للاتجاه الواحد.",
+  "hotels": [
+   {
+    "n": "Six Senses Southern Dunes",
+    "tier": 3,
+    "p": "5,734 ريال · 2026",
+    "su": "https://raghdan.sa/en/news/the-red-sea-project-2026-the-complete-guide-to-resorts-islands-prices-and-how-to-get-there/"
+   },
+   {
+    "n": "Desert Rock",
+    "tier": 3,
+    "p": "USD 1,200–1,500",
+    "su": "https://raghdan.sa/en/news/the-red-sea-project-2026-the-complete-guide-to-resorts-islands-prices-and-how-to-get-there/"
+   },
+   {
+    "n": "The St. Regis Red Sea Resort",
+    "tier": 3,
+    "p": "7,000 ريال · مارس 2026",
+    "su": "https://raghdan.sa/en/news/the-red-sea-project-2026-the-complete-guide-to-resorts-islands-prices-and-how-to-get-there/"
+   },
+   {
+    "n": "Nujuma, a Ritz-Carlton Reserve",
+    "tier": 3,
+    "p": "8,400 ريال · مارس 2026",
+    "su": "https://raghdan.sa/en/news/the-red-sea-project-2026-the-complete-guide-to-resorts-islands-prices-and-how-to-get-there/"
+   },
+   {
+    "n": "Shebara Resort",
+    "tier": 3,
+    "p": "6,000–9,000 ريال (أدلة)",
+    "su": "https://www.thesaudiguides.com/hotels/red-sea-resorts/"
+   },
+   {
+    "n": "منتجعات جزيرة شورى (Rosewood وFaena وJumeirah وSLS)",
+    "tier": 3,
+    "p": "USD 800–2,000 حسب الموسم",
+    "su": "https://raghdan.sa/en/news/the-red-sea-project-2026-the-complete-guide-to-resorts-islands-prices-and-how-to-get-there/"
+   }
+  ],
+  "wv": [
+   "Umluj"
+  ]
+ },
+ {
+  "c": "السعودية",
+  "k": "sa_jeddah",
+  "n": "السعودية — جدة: الكورنيش والبلد",
+  "clim": [
+   "Jeddah"
+  ],
+  "ll": [
+   21.51,
+   39.17
+  ],
+  "img": "Al-Balad, Jeddah",
+  "f": [
+   "الكورنيش على البحر الأحمر",
+   "حي البلد التاريخي المسجل في اليونسكو",
+   "أوسع نطاق ميزانيات: 41–434 دولارًا لليلة"
+  ],
+  "v": "مدينة ساحلية مسترخية تجمع التراث بالمطاعم الراقية، وجهة عسل وعطلات طوال العام.",
+  "pro": [
+   "خيارات لكل الميزانيات",
+   "قريبة من الحرمين وقطار الحرمين",
+   "مطاعم راقية مثل Kuuru"
+  ],
+  "con": [
+   "حرارة ورطوبة الصيف",
+   "أسعار فنادق البلد تتقلب بشدة حسب الموسم"
+  ],
+  "src": [
+   "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/",
+   "https://houseofsaud.com/travel/saudi-arabia-honeymoon/",
+   "https://www.sayidaty.net/node/1137626"
+  ],
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "hl": "داخل المملكة: كل الطعام حلال. يلزم إثبات الزواج لمشاركة الغرفة.",
+  "tr": "جدة نقطة الانطلاق. من الرياض: طيران اقتصادي 150–350 ريالًا تقريبًا، أو حافلة ≈ 135 ريالًا في 9–10 ساعات.",
+  "hotels": [
+   {
+    "n": "City Center Plaza Aparthotel",
+    "tier": 1,
+    "p": "USD 41 · Wego سبتمبر 2026",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/"
+   },
+   {
+    "n": "Aluya Hotel",
+    "tier": 1,
+    "p": "USD 84 · Wego سبتمبر 2026",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/"
+   },
+   {
+    "n": "Prime Al Corniche",
+    "tier": 1,
+    "p": "USD 112 · Wego سبتمبر 2026",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/"
+   },
+   {
+    "n": "voco Jeddah Gate",
+    "tier": 2,
+    "p": "USD 145 · Wego سبتمبر 2026",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/"
+   },
+   {
+    "n": "Four Points by Sheraton Jeddah Corniche",
+    "tier": 2,
+    "p": "USD 174 · Wego سبتمبر 2026",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/"
+   },
+   {
+    "n": "Radisson Blu Jeddah Corniche",
+    "tier": 3,
+    "p": "USD 273 · Wego سبتمبر 2026",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/"
+   },
+   {
+    "n": "The Ritz-Carlton Jeddah",
+    "tier": 3,
+    "p": "USD 294 · Wego سبتمبر 2026",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/"
+   },
+   {
+    "n": "Rixos Obhur Jeddah Resort & Villas",
+    "tier": 3,
+    "p": "USD 434 · Wego سبتمبر 2026",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/"
+   },
+   {
+    "n": "Park Hyatt Jeddah",
+    "tier": 3,
+    "su": "https://houseofsaud.com/travel/saudi-arabia-honeymoon/"
+   }
+  ],
+  "wv": [
+   "Jeddah"
+  ]
+ },
+ {
+  "c": "السعودية",
+  "k": "sa_taif",
+  "n": "السعودية — الطائف: الهدا والشفا",
+  "clim": [
+   "Taif"
+  ],
+  "ll": [
+   21.3,
+   40.38
+  ],
+  "img": "Taif",
+  "f": [
+   "جبال السروات على ارتفاع نحو 2,000 م",
+   "موسم الورد الطائفي: مزارع وتقطير وسوق ورد",
+   "مصيف بارد ومشهورة بالعنب والتين والعسل"
+  ],
+  "v": "أجواء جبلية منعشة، وأجمل أوقاتها صباح موسم الورد، والمساء قد يبرد.",
+  "pro": [
+   "ساعتان فقط من جدة",
+   "موسم ورد فريد في الربيع",
+   "صيف معتدل"
+  ],
+  "con": [
+   "منتجعات الأزواج فيها قليلة وتقييماتها متوسطة",
+   "قائمة الفنادق المسعّرة غير متوفرة بعد",
+   "مواعيد مهرجان الورد 2027 لم تُعلن"
+  ],
+  "src": [
+   "https://blog.wego.com/taif-rose-festival/",
+   "https://www.arabnews.com/node/2637885/amp",
+   "https://www.flynas.com/ar/travel-ideas/honeymoon"
+  ],
+  "bm": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "ev": [
+   [
+    4,
+    "مهرجان الورد الطائفي",
+    "أُقيم 2026 من 29 مارس إلى 11 أبريل، ومواعيد 2027 لم تُعلن بعد",
+    "https://blog.wego.com/taif-rose-festival/"
+   ]
+  ],
+  "hl": "داخل المملكة: كل الطعام حلال.",
+  "tr": "من جدة: بالسيارة ≈ ساعتان عبر مكة، أو طيران أقل من ساعة إلى مطار الطائف.",
+  "hotels": [
+   {
+    "n": "Meral Oasis Resort",
+    "tier": 2,
+    "su": "https://www.tripadvisor.com/HotelsList-Saudi_Arabia-Honeymoon-Resorts-zfp31416685.html"
+   }
+  ],
+  "wv": [
+   "Taif"
+  ]
+ },
+ {
+  "c": "السعودية",
+  "k": "sa_riyadh",
+  "n": "السعودية — الرياض والدرعية (لموسم الرياض)",
+  "clim": [
+   "Riyadh"
+  ],
+  "ll": [
+   24.72,
+   46.64
+  ],
+  "img": "Diriyah",
+  "f": [
+   "موسم الرياض (انطلق 21 أكتوبر 2026 لنحو 10 أسابيع)",
+   "مطاعم راقية مثل Zuma Riyadh مطعم العام 2025",
+   "رحلات صحراوية مثل حافة العالم"
+  ],
+  "v": "مدينة فعاليات وترفيه أكثر منها محطة رومانسية رئيسية؛ تصلح إضافة في أكتوبر–ديسمبر.",
+  "pro": [
+   "فعاليات كبرى في الموسم",
+   "مطاعم راقية",
+   "رحلات صحراوية قريبة"
+  ],
+  "con": [
+   "ليست محطة رومانسية رئيسية",
+   "حرارة الصيف فوق 40 درجة",
+   "لم نجمع أسعار فنادق الدرعية بعد"
+  ],
+  "src": [
+   "https://gulfnews.com/world/gulf/saudi/riyadh-season-2026-to-begin-on-october-21-with-10-weeks-of-entertainment-1.500689955",
+   "https://destinationksa.com/en/riyadh-season-2026-guide/",
+   "https://houseofsaud.com/travel/saudi-arabia-honeymoon/"
+  ],
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "ev": [
+   [
+    10,
+    "موسم الرياض",
+    "انطلق 21 أكتوبر 2026 لنحو 10 أسابيع",
+    "https://gulfnews.com/world/gulf/saudi/riyadh-season-2026-to-begin-on-october-21-with-10-weeks-of-entertainment-1.500689955"
+   ]
+  ],
+  "hl": "داخل المملكة: كل الطعام حلال.",
+  "tr": "من جدة: طيران ≈ ساعة ونصف، اقتصادي 150–350 ريالًا تقريبًا.",
+  "hotels": [],
+  "wv": [
+   "Riyadh",
+   "Diriyah"
+  ]
+ },
+ {
+  "c": "قطر",
+  "k": "qa_banana",
+  "n": "قطر — جزيرة البنانا",
+  "city": "الدوحة",
+  "ll": [
+   25.3,
+   51.62
+  ],
+  "img": "Banana Island Resort Doha by Anantara",
+  "f": [
+   "منتجع جزيري خاص (أنانتارا)",
+   "فلل بمسابح خاصة وخصوصية للأزواج",
+   "عبّارة فاخرة من الدوحة"
+  ],
+  "v": "عزلة جزيرية هادئة على مقربة من المدينة، وأرخص من منتجعات المالديف والبحر الأحمر.",
+  "pro": [
+   "خصوصية",
+   "قريبة من الدوحة",
+   "أسعار أقل من منتجعات الجزر الأخرى"
+  ],
+  "con": [
+   "خيار إقامة واحد فقط",
+   "مدة العبّارة (≈ 25 دقيقة) من مصدر واحد"
+  ],
+  "src": [
+   "https://tripxl.com/blog/honeymoon-places-in-qatar/",
+   "https://www.hotelscombined.com/Hotel/Banana_Island_Resort_Doha_by_Anantara.htm"
+  ],
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "hl": "قطر بلد مسلم والطعام حلال عمومًا.",
+  "tr": "من الدوحة: عبّارة المنتجع ≈ 25 دقيقة.",
+  "hotels": [
+   {
+    "n": "Banana Island Resort Doha by Anantara",
+    "tier": 3,
+    "p": "USD 279–466 (مواقع الحجز، غير مؤرخ)",
+    "su": "https://www.hotelscombined.com/Hotel/Banana_Island_Resort_Doha_by_Anantara.htm"
+   }
+  ],
+  "wv": [
+   "Doha"
+  ]
+ },
+ {
+  "c": "قطر",
+  "k": "qa_pearl",
+  "n": "قطر — اللؤلؤة ولوسيل",
+  "city": "الدوحة",
+  "ll": [
+   25.38,
+   51.53
+  ],
+  "img": "The Pearl-Qatar",
+  "f": [
+   "عمارة متوسطية وممشى ومقاهٍ على الماء",
+   "رحلات يخوت",
+   "حلبة لوسيل: جائزة قطر الكبرى للفورمولا 1"
+  ],
+  "v": "جزيرة مدينة أنيقة على الماء، يغلب عليها التسوق والحيوية.",
+  "pro": [
+   "قريبة من الدوحة",
+   "فعاليات شتوية كثيرة",
+   "فنادق فاخرة بأسعار معتدلة"
+  ],
+  "con": [
+   "الإفطار في كمبينسكي إضافي بـ250 ريالًا قطريًا للشخص",
+   "تذاكر الفعاليات الكبرى تنفد مبكرًا",
+   "لا فنادق اقتصادية موثّقة في اللؤلؤة"
+  ],
+  "src": [
+   "https://hotelscombined.com/Hotel/Marsa_Malaz_Kempinski_The_Pearl_Doha.htm",
+   "https://www.euronews.com/2026/08/30/events-in-qatar-worth-travelling-for-whats-coming-up-in-winter-2026-2027",
+   "https://www.qatarliving.com/en/article/qatar-winter-events-november-december-calendar"
+  ],
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "ev": [
+   [
+    11,
+    "جائزة قطر الكبرى للفورمولا 1 — حلبة لوسيل",
+    "29 نوفمبر 2026",
+    "https://www.euronews.com/2026/08/30/events-in-qatar-worth-travelling-for-whats-coming-up-in-winter-2026-2027"
+   ],
+   [
+    1,
+    "مهرجان قطر الدولي للأغذية",
+    "13–23 يناير 2027",
+    "https://www.euronews.com/2026/08/30/events-in-qatar-worth-travelling-for-whats-coming-up-in-winter-2026-2027"
+   ]
+  ],
+  "hl": "قطر بلد مسلم والطعام حلال عمومًا.",
+  "tr": "قريبة من وسط الدوحة (أسعار التاكسي والمترو غير متوفرة في المصادر).",
+  "hotels": [
+   {
+    "n": "Hilton Doha",
+    "tier": 2,
+    "p": "USD 152+",
+    "su": "https://www.trip.com/hotels/resorts/city/qa/doha.html"
+   },
+   {
+    "n": "Marsa Malaz Kempinski, The Pearl",
+    "tier": 3,
+    "p": "USD 269–408 · يونيو 2026",
+    "su": "https://hotelscombined.com/Hotel/Marsa_Malaz_Kempinski_The_Pearl_Doha.htm"
+   },
+   {
+    "n": "Waldorf Astoria Doha Lusail",
+    "tier": 3,
+    "p": "USD 319+",
+    "su": "https://www.trip.com/hotels/resorts/city/qa/doha.html"
+   }
+  ],
+  "wv": [
+   "Lusail",
+   "Doha"
+  ]
+ },
+ {
+  "c": "قطر",
+  "k": "qa_sealine",
+  "n": "قطر — سيلين وخور العديد",
+  "city": "الدوحة",
+  "ll": [
+   24.82,
+   51.45
+  ],
+  "img": "Khor Al Adaid",
+  "f": [
+   "ملتقى الصحراء بالبحر الداخلي",
+   "مخيمات فاخرة على الطراز العربي",
+   "سفاري الكثبان وركوب الجمال والتزلج على الرمال"
+  ],
+  "v": "مغامرة صحراوية ليلية، رومانسية تحت النجوم.",
+  "pro": [
+   "تجربة مختلفة عن المدينة",
+   "مخيمات مرخّصة لا تحتاج تصريح تخييم",
+   "رحلات يومية بأسعار معقولة"
+  ],
+  "con": [
+   "لا تُبلغ إلا بسيارة دفع رباعي",
+   "الباقات كثيرًا لا تشمل النقل والوجبات",
+   "أسعار الباقات الكاملة من صفحة واحدة"
+  ],
+  "src": [
+   "https://www.qatarliving.com/en/article/autumn-qatar-outdoor-season-camping-beach-dhow-cruise",
+   "https://www.qatarliving.com/en/article/camel-trekking-desert-safari-qatar-operators-prices"
+  ],
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "hl": "قطر بلد مسلم والطعام حلال عمومًا.",
+  "tr": "من الدوحة: سفاري يومية من ≈ 220 ريالًا قطريًا للشخص في مجموعة، أو 330 للشخص إذا تقاسم اثنان سيارة.",
+  "hotels": [
+   {
+    "n": "دخول مخيم مشترك أساسي",
+    "tier": 1,
+    "p": "250 ريال قطري",
+    "su": "https://doha.platinumlist.net/event-tickets/overnight-desert-camping-experience"
+   },
+   {
+    "n": "باقة مبيت كاملة (نقل وكثبان ووجبات وخيمة)",
+    "tier": 2,
+    "p": "800–900 ريال قطري للشخص",
+    "su": "https://www.qatarliving.com/en/article/autumn-qatar-outdoor-season-camping-beach-dhow-cruise"
+   },
+   {
+    "n": "Regency Sealine Camp",
+    "tier": 3,
+    "su": "https://www.regencyholidays.com/packages/qatar-honeymoon-packages/"
+   }
+  ],
+  "wv": [
+   "Khor Al Adaid"
+  ]
+ },
+ {
+  "c": "التشيك",
+  "k": "cz_karlovyvary",
+  "n": "التشيك — كارلوفي فاري",
+  "clim": [
+   "Karlovy Vary"
+  ],
+  "ll": [
+   50.23,
+   12.87
+  ],
+  "img": "Karlovy Vary",
+  "f": [
+   "أكثر من 80 نبعًا حارًا وأعمدة الينابيع المسقوفة",
+   "برج ديانا بالقطار الجبلي، المفضل لدى العائلات الخليجية",
+   "مدينة منتجعات علاجية يقصدها الخليجيون منذ عقود"
+  ],
+  "v": "مدينة منتجعات علاجية أنيقة وهادئة، يألفها الزائر الخليجي ويجد فيها خدمات تناسبه.",
+  "pro": [
+   "خبرة طويلة في خدمة الزوار الخليجيين",
+   "مطعم حلال وفنادق صديقة للمسلمين",
+   "ساعتان فقط من براغ"
+  ],
+  "con": [
+   "لا مسجد ولا مصلى موثّق في المدينة",
+   "أسعار بعض الفنادق متضاربة بين مواقع الحجز",
+   "أعداد الخليجيين تراجعت في 2026"
+  ],
+  "src": [
+   "https://www.ajnet.me/travel/2026/7/23/سياحة-واستشفاء-بمياه-الينابيع-رحلة-في",
+   "https://www.zabihah.com/biz/Karlovy-Vary/Saffron/CjQDhFXhsB",
+   "https://halalbooking.com/en/spa-hotel-imperial/p/343479"
+  ],
+  "bm": [
+   4,
+   5,
+   6,
+   9
+  ],
+  "hl": "مطعم Saffron (هندي باكستاني، حلال بالكامل بلا كحول بحسب الإدارة — تحقق من العنوان). فنادق Spa Hotel Imperial وSavoy Westend مدرجة صديقة للحلال على HalalBooking.",
+  "tr": "من براغ: حافلة RegioJet ≈ ساعتان، من ≈ 7 يورو.",
+  "hotels": [
+   {
+    "n": "Olympia Wellness Hotel",
+    "tier": 1,
+    "p": "USD 79–91 · ديسمبر 2026",
+    "su": "https://hotel.routard.com/city/cz/karlovy-vary.en-gb.html"
+   },
+   {
+    "n": "Hotel Heluan",
+    "tier": 1,
+    "p": "USD 78+ · ديسمبر 2026",
+    "su": "https://hotel.routard.com/city/cz/karlovy-vary.en-gb.html"
+   },
+   {
+    "n": "Spa Hotel Imperial",
+    "tier": 2,
+    "p": "USD 172–238 · ديسمبر 2026",
+    "su": "https://halalbooking.com/en/spa-hotel-imperial/p/343479"
+   },
+   {
+    "n": "Grandhotel Pupp",
+    "tier": 3,
+    "p": "USD 143–284 · ديسمبر 2026",
+    "su": "https://www.priceline.com/hotel-deals/en-us/P5000495549/H7132603/grandhotel-pupp.ssp"
+   },
+   {
+    "n": "Savoy Westend Hotel",
+    "tier": 3,
+    "su": "https://halalbooking.com/en/savoy-westend-hotel/p/343642"
+   }
+  ],
+  "wv": [
+   "Karlovy Vary"
+  ]
+ },
+ {
+  "c": "التشيك",
+  "k": "cz_krumlov",
+  "n": "التشيك — تشيسكي كروملوف",
+  "clim": [
+   "Český Krumlov",
+   "České Budějovice"
+  ],
+  "ll": [
+   48.81,
+   14.32
+  ],
+  "img": "Český Krumlov",
+  "f": [
+   "بلدة «الحكايات الخيالية» الرومانسية على نهر فلتافا",
+   "من الوجهات المفضلة للمتزوجين حديثًا",
+   "قلعة ومطاعم رومانسية"
+  ],
+  "v": "بلدة قديمة ساحرة صغيرة تناسب ليلة أو ليلتين.",
+  "pro": [
+   "رومانسية عالية",
+   "حافلات مباشرة يومية من براغ",
+   "فنادق مدرجة على HalalBooking"
+  ],
+  "con": [
+   "لا مطعم حلال",
+   "زحام في يوليو وأغسطس",
+   "لم نجد أسعار فنادق حالية"
+  ],
+  "src": [
+   "https://www.bring-you.info/en/destinations/cesky-krumlov",
+   "https://twodrifters.us/blog/find-fairytale-magic-on-a-czech-republic-honeymoon.html",
+   "https://www.checkmybus.com/prague/cesky-krumlov"
+  ],
+  "bm": [
+   4,
+   5,
+   6,
+   9
+  ],
+  "hl": "لا مطعم حلال ولا مسجد موثّق؛ اعتمد على إفطار الفندق والسمك والنباتي، أو خذ معك من حلال براغ.",
+  "tr": "من براغ: حافلة RegioJet ≈ ساعتان و40 دقيقة، من ≈ 14 دولارًا.",
+  "hotels": [
+   {
+    "n": "Bellevue Hotel Český Krumlov",
+    "tier": 2,
+    "su": "https://halalbooking.com/en/bellevue-hotel-%C4%8Desk%C3%BD-krumlov/p/343451"
+   },
+   {
+    "n": "Hotel Peregrin",
+    "tier": 2,
+    "su": "https://halalbooking.com/en/hotel-peregrin/p/343716"
+   },
+   {
+    "n": "Boutique Hotel Romantick",
+    "tier": 2,
+    "su": "https://halalbooking.com/en/boutique-hotel-romantick/p/343767"
+   },
+   {
+    "n": "Hotel Zlatý Anděl",
+    "tier": 2,
+    "su": "https://halalbooking.com/en/hotel-zlaty-andel/p/343700"
+   }
+  ],
+  "wv": [
+   "Český Krumlov"
+  ]
+ },
+ {
+  "c": "التشيك",
+  "k": "cz_bohemian",
+  "n": "التشيك — سويسرا البوهيمية",
+  "clim": [
+   "Děčín",
+   "Ústí nad Labem"
+  ],
+  "ll": [
+   50.87,
+   14.24
+  ],
+  "img": "Pravčická brána",
+  "f": [
+   "أكبر قوس صخري رملي طبيعي في أوروبا (برافتشيتسكا برانا)",
+   "رحلات القوارب في مضيق إدموند",
+   "حديقة وطنية أعيد فتحها بالكامل في 2026"
+  ],
+  "v": "طبيعة صخرية وغابات، ورحلة يوم مغامرة من براغ.",
+  "pro": [
+   "قريبة من براغ",
+   "مفتوحة بلا قيود بحسب إعلان مايو 2026",
+   "مشهد طبيعي فريد"
+  ],
+  "con": [
+   "قوارب إدموند محدودة بـ50 زائرًا يوميًا والتذاكر حضوريًا",
+   "مشي ≈ 60 دقيقة إلى القوس",
+   "لا فنادق ولا حلال موثّق — خذ طعامك من براغ"
+  ],
+  "src": [
+   "https://www.idecin.cz/en/novinky/current-information-from-the-national-park-bohemian-switzerland",
+   "https://www.idecin.cz/en/pravcicka-brana",
+   "https://www.prague-trip.com/blog/bohemian-switzerland-reopened/"
+  ],
+  "bm": [
+   4,
+   5,
+   6,
+   9
+  ],
+  "hl": "لا حلال؛ الأفضل أخذ الطعام من براغ.",
+  "tr": "من براغ: قطار إلى ديتشين ≈ ساعة، ثم حافلة إلى هرشينسكو ≈ 25 دقيقة.",
+  "hotels": [],
+  "wv": [
+   "Bohemian Switzerland National Park",
+   "Hřensko"
+  ]
+ },
+ {
+  "c": "المجر",
+  "k": "hu_heviz",
+  "n": "المجر — هيفيز وبحيرة بالاتون",
+  "clim": [
+   "Keszthely",
+   "Siófok"
+  ],
+  "ll": [
+   46.79,
+   17.19
+  ],
+  "img": "Lake Hévíz",
+  "f": [
+   "ثاني أكبر بحيرة حرارية طبيعية في العالم (24–37 درجة)",
+   "سباحة في البحيرة طوال العام",
+   "فنادق علاجية لكل الميزانيات"
+  ],
+  "v": "استرخاء علاجي رومانسي، والماء دافئ حتى في الشتاء.",
+  "pro": [
+   "ميزانية معقولة",
+   "دفء الماء شتاءً",
+   "فنادق للبالغين فقط"
+  ],
+  "con": [
+   "لا حلال قرب بالاتون",
+   "كثير من المطاعم موسمية (أبريل–أكتوبر)",
+   "أسعار الفنادق المتوفرة قديمة"
+  ],
+  "src": [
+   "https://en.wikivoyage.org/wiki/H%C3%A9v%C3%ADz",
+   "https://halalspy.com/muslim-travel/europe/hungary/",
+   "https://theculturetrip.com/europe/hungary/articles/the-8-best-places-to-have-your-honeymoon-in-hungary"
+  ],
+  "bm": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "hl": "لا حلال. اختر سمك بالاتون واسأل عن شحم الخنزير (zsír). تذكرة البحيرة ليوم كامل 5,200 فورنت.",
+  "tr": "من بودابست: حافلة مباشرة ≈ ساعتان ونصف بـ3,705 فورنت.",
+  "hotels": [
+   {
+    "n": "Aal Guesthouse",
+    "tier": 1,
+    "p": "9,000 فورنت (ويكي فوياج، غير مؤرخ)",
+    "su": "https://en.wikivoyage.org/wiki/H%C3%A9v%C3%ADz"
+   },
+   {
+    "n": "Hotel Alba",
+    "tier": 1,
+    "p": "10,400 فورنت (غير مؤرخ)",
+    "su": "https://en.wikivoyage.org/wiki/H%C3%A9v%C3%ADz"
+   },
+   {
+    "n": "Ágnes Hotel",
+    "tier": 2,
+    "p": "30,900 فورنت (غير مؤرخ)",
+    "su": "https://en.wikivoyage.org/wiki/H%C3%A9v%C3%ADz"
+   },
+   {
+    "n": "Hotel Fit",
+    "tier": 2,
+    "p": "22,000 فورنت (غير مؤرخ)",
+    "su": "https://en.wikivoyage.org/wiki/H%C3%A9v%C3%ADz"
+   },
+   {
+    "n": "Danubius Health Spa Resort Aqua",
+    "tier": 3,
+    "p": "51,500 فورنت (غير مؤرخ)",
+    "su": "https://en.wikivoyage.org/wiki/H%C3%A9v%C3%ADz"
+   },
+   {
+    "n": "NaturMed Hotel Carbona",
+    "tier": 3,
+    "p": "61,600 فورنت (غير مؤرخ)",
+    "su": "https://en.wikivoyage.org/wiki/H%C3%A9v%C3%ADz"
+   }
+  ],
+  "wv": [
+   "Hévíz",
+   "Keszthely"
+  ]
+ },
+ {
+  "c": "المجر",
+  "k": "hu_eger",
+  "n": "المجر — إيغر",
+  "clim": [
+   "Eger"
+  ],
+  "ll": [
+   47.9,
+   20.37
+  ],
+  "img": "Eger",
+  "f": [
+   "أقصى مئذنة عثمانية باقية شمالًا، رُفع منها الأذان عام 2016",
+   "قلعة إيغر",
+   "حمّام تركي من القرن السابع عشر"
+  ],
+  "v": "مدينة تاريخية صغيرة تحمل إرثًا عثمانيًا، تصلح ليلة واحدة أو رحلة يوم.",
+  "pro": [
+   "بُعد تاريخي إسلامي",
+   "قطار مباشر كل ساعة من بودابست",
+   "مناسبة لرحلة قصيرة"
+  ],
+  "con": [
+   "لا مطاعم حلال معروفة وأماكن الصلاة صعبة",
+   "أشهر معالمها (وادي الحسناوات) لتذوق النبيذ فلا يناسب"
+  ],
+  "src": [
+   "https://www.halaltrip.com/city-guide-details/514/eger/",
+   "https://www.rome2rio.com/Train/Budapest/Eger"
+  ],
+  "hl": "لا حلال معروف؛ السمك أو النباتي وسؤال الفندق. الحمّام التركي ≈ 4,600 فورنت.",
+  "tr": "من بودابست: قطار كل ساعة من محطة Keleti ≈ ساعة و52 دقيقة، 2,400–2,800 فورنت.",
+  "hotels": [
+   {
+    "n": "Hotel Minaret",
+    "tier": 2,
+    "su": "https://halalbooking.com/en/hotel-minaret/p/510202"
+   },
+   {
+    "n": "Hotel Eger & Park",
+    "tier": 2,
+    "su": "https://halalbooking.com/en/hotel-eger-park/p/673975"
+   },
+   {
+    "n": "Hotel Unicornis",
+    "tier": 2,
+    "su": "https://halalbooking.com/en/hotel-unicornis/p/771509"
+   }
+  ],
+  "wv": [
+   "Eger"
+  ]
+ },
+ {
+  "c": "المجر",
+  "k": "hu_szentendre",
+  "n": "المجر — منعطف الدانوب: سنتندره",
+  "city": "بودابست",
+  "ll": [
+   47.67,
+   19.07
+  ],
+  "img": "Szentendre",
+  "f": [
+   "بلدة ضفافية على نهر الدانوب",
+   "نصف يوم سهل من بودابست بقطار ضواحٍ متكرر",
+   "مدخل إلى منطقة منعطف الدانوب"
+  ],
+  "v": "بلدة ضفافية هادئة لرحلة قصيرة دون مبيت.",
+  "pro": [
+   "قريبة جدًا ورخيصة",
+   "قطارات من 04:30 إلى منتصف الليل",
+   "لا تحتاج مبيتًا"
+  ],
+  "con": [
+   "لا قطار منتظم إلى فيشيغراد",
+   "لا حلال — الحلال في بودابست"
+  ],
+  "src": [
+   "https://www.budapest-trip.com/guides/szentendre-day-trip/",
+   "https://bkk.hu/en/tickets-and-passes/prices/suburban-railway-extension-ticket-15-km/",
+   "https://halalspy.com/muslim-travel/europe/hungary/"
+  ],
+  "hl": "الحلال في بودابست (ZAIQA وAl-Amir)، ومصلى المركز الإسلامي في Buday László u. 12 تقام فيه الجمعة.",
+  "tr": "من بودابست: قطار HÉV H5 من Batthyány tér كل 10–20 دقيقة، ≈ 40 دقيقة، ≈ 700 فورنت.",
+  "hotels": [],
+  "wv": [
+   "Szentendre"
+  ]
+ },
+ {
+  "c": "البرازيل",
+  "k": "br_foz",
+  "n": "البرازيل — فوز دو إيغواسو",
+  "clim": [
+   "Foz do Iguaçu"
+  ],
+  "ll": [
+   -25.54,
+   -54.58
+  ],
+  "img": "Iguazu Falls",
+  "f": [
+   "شلالات إيغواسو، من أعظم شلالات العالم",
+   "نحو 20 ألف عربي ومسجد عمر بن الخطاب",
+   "برنامج رسمي «Muslim Friendly» ودليل للسياحة الحلال"
+  ],
+  "v": "مدينة طبيعة على حدود ثلاث دول، فيها حضور عربي إسلامي ملموس.",
+  "pro": [
+   "مسجد ومطاعم عربية",
+   "برنامج حلال رسمي",
+   "عجيبة طبيعية"
+  ],
+  "con": [
+   "لا أسعار فنادق اقتصادية أو متوسطة موثّقة",
+   "تحذيرات أمن عامة في البرازيل",
+   "تأشيرة البرازيل للسعوديين غير محسومة — تحقق من السفارة"
+  ],
+  "src": [
+   "https://www.arabnews.com/node/1961561",
+   "https://anba.com.br/en/foz-do-iguacu-launches-muslim-friendly-program/",
+   "https://www.budgetyourtrip.com/brazil/foz-do-iguacu"
+  ],
+  "hl": "Castelo Libanês (لبناني، ملّاكه مسلمون، حلال مؤكد) ومسجد عمر بن الخطاب. الدليل الرسمي «Muslim Friendly» يدرج فنادق ومطاعم.",
+  "tr": "من ريو: طيران داخلي ذهابًا وإيابًا 400–900 ريال برازيلي (≈ 80–180 دولارًا) عند الحجز المبكر.",
+  "hotels": [
+   {
+    "n": "Belmond Hotel das Cataratas",
+    "tier": 3,
+    "p": "USD 544–1,111 · يونيو–أغسطس 2026",
+    "su": "https://www.kayak.com/Foz-do-Iguacu-Hotels-Belmond-Hotel-das-Cataratas.184916.ksp"
+   }
+  ],
+  "wv": [
+   "Foz do Iguaçu"
+  ]
+ },
+ {
+  "c": "البرازيل",
+  "k": "br_noronha",
+  "n": "البرازيل — فرناندو دي نورونيا",
+  "clim": [
+   "Fernando de Noronha"
+  ],
+  "ll": [
+   -3.85,
+   -32.42
+  ],
+  "img": "Fernando de Noronha",
+  "f": [
+   "جزيرة محمية في المحيط الأطلسي",
+   "شواطئ داخل حديقة وطنية مثل شاطئ سانشو",
+   "حصرية بسبب الرسوم وقيود عدد الزوار"
+  ],
+  "v": "جزيرة رومانسية طبيعية هادئة، وكلفتها مرتفعة.",
+  "pro": [
+   "طبيعة بكر",
+   "خصوصية",
+   "مناسبة للميزانية العالية"
+  ],
+  "con": [
+   "رسم بيئي 105.79 ريال برازيلي يوميًا (740.53 لأسبوع) + دخول الحديقة 384 للأجنبي",
+   "لا حلال مؤكد",
+   "أسعار بيوت الضيافة تتفاوت كثيرًا حسب الموسم"
+  ],
+  "src": [
+   "https://brasilturis.com.br/2026/01/02/taxa-de-preservacao-ambiental-em-fernando-de-noronha-tem-reajuste-de-44-em-2026/",
+   "https://travel.com.br/novidades/taxa-preservacao-ambiental-noronha-2026/",
+   "https://meutudo.com.br/blog/quanto-custa-uma-viagem-para-fernando-de-noronha/"
+  ],
+  "hl": "لا حلال مؤكد؛ المأكولات البحرية والنباتي هي الخيار الأقرب.",
+  "tr": "بالطيران من ريسيفي أو ناتال؛ البطاقات الأجنبية تدفع الرسم البيئي في كاونتر مطار الجزيرة.",
+  "hotels": [],
+  "wv": [
+   "Fernando de Noronha"
+  ]
+ },
+ {
+  "c": "جنوب أفريقيا",
+  "k": "za_durban",
+  "n": "جنوب أفريقيا — ديربان وأومهلانغا",
+  "clim": [
+   "Durban"
+  ],
+  "ll": [
+   -29.78,
+   31.06
+  ],
+  "img": "Umhlanga",
+  "f": [
+   "أغنى مشهد حلال في البلد: مطاعم كثيرة حلال بالكامل",
+   "جالية مسلمة كبيرة وطابع هندي إسلامي في المطبخ",
+   "منتجع The Oyster Box الفاخر على شاطئ أومهلانغا"
+  ],
+  "v": "مدينة ساحلية دافئة، أسهل وجهة للحلال اليومي في جنوب أفريقيا.",
+  "pro": [
+   "أسهل وجهة للحلال اليومي",
+   "قريبة من محمية فيندا للسفاري",
+   "شواطئ المحيط الهندي الدافئة"
+  ],
+  "con": [
+   "تحذيرات جرائم: سرقة سيارات بالإكراه وجرائم عند الصرافات",
+   "لا أسعار فنادق اقتصادية أو متوسطة موثّقة",
+   "اعتماد المطاعم لدى MJC أو SANHA لم يُتحقق منه"
+  ],
+  "src": [
+   "https://www.zabihah.com/restaurants/c9e30ece-7767-11ef-95ae-6045bdeb9f57/caf-madina-durban-kwazulu-natal",
+   "https://www.halaltrip.com/trip-planning/travel-guides/blog/halal-food-durban-south-africa-locals-guide",
+   "https://www.gov.uk/foreign-travel-advice/south-africa/safety-and-security"
+  ],
+  "hl": "Café Madina (باكستاني، حلال بالكامل بلا كحول) وCasablanca (مأكولات بحرية، حلال بالكامل) وKebabish Tikka وChippewa Spur. المطاعم تتجمع في Florida Road وKensington Drive.",
+  "tr": "من جدة: الإثيوبية عبر أديس أبابا من ≈ 3,022 ريالًا (صفحة حجز). رتّب الاستقبال من المطار مع الفندق.",
+  "hotels": [
+   {
+    "n": "The Oyster Box",
+    "tier": 3,
+    "p": "R 7,052–8,182 لشخصين مع الإفطار",
+    "su": "https://www.lekkeslaap.co.za/accommodation/the-oyster-box/rates"
+   }
+  ],
+  "wv": [
+   "Durban",
+   "Umhlanga"
+  ]
+ },
+ {
+  "c": "جنوب أفريقيا",
+  "k": "za_kruger",
+  "n": "جنوب أفريقيا — كروغر والمحميات الخاصة",
+  "clim": [
+   "Skukuza",
+   "Mbombela",
+   "Kruger National Park"
+  ],
+  "ll": [
+   -24.99,
+   31.59
+  ],
+  "img": "Kruger National Park",
+  "f": [
+   "سفاري في أشهر حدائق أفريقيا",
+   "نُزُل خاصة تقدّم الحلال، بعضها بالكامل",
+   "خصوصية للعرسان في النُّزُل الفاخرة"
+  ],
+  "v": "مغامرة برية خاصة وهادئة.",
+  "pro": [
+   "نُزُل حلال بالكامل بلا كحول (Buckler's)",
+   "نُزُل فاخرة صديقة للحلال",
+   "يمكن جمعها مع ديربان"
+  ],
+  "con": [
+   "تجنب بوابة Numbi (حادث قتل سائحين في مايو 2026)",
+   "الحلال في النُّزُل الفاخرة يُطلب مسبقًا",
+   "لم نجد أسعارًا موثّقة"
+  ],
+  "src": [
+   "https://www.go2africa.com/african-travel-blog/halal-friendly-safaris-in-africa",
+   "https://www.mahlatini.com/blog/a-guide-to-halal-safaris",
+   "https://secretafrica.com/the-best-halal-honeymoons-in-south-africa/"
+  ],
+  "bm": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "hl": "Buckler's Africa Lodge: كل الطعام حلال ولا كحول. Cambalala وLukimbi وLa Kruger: حلال بطلب مسبق. Timbavati Safari Lodge لا حلال فيه.",
+  "tr": "من جوهانسبرغ: رتّب الاستقبال من مطار O.R. Tambo مع النُّزُل (تحذير بريطاني من ملاحقة المسافرين من المطار).",
+  "hotels": [
+   {
+    "n": "Buckler's Africa Lodge",
+    "tier": 2,
+    "su": "https://halalbooking.com/buckler-s-africa-lodge-kruger-park/p/168798"
+   },
+   {
+    "n": "Cambalala Kruger Park Lodge",
+    "tier": 2,
+    "su": "https://halalbooking.com/en/cambalala-kruger-park-lodge/p/223832"
+   },
+   {
+    "n": "Lukimbi Safari Lodge",
+    "tier": 3,
+    "su": "https://us.halalbooking.com/lukimbi-safari-lodge/p/227187"
+   },
+   {
+    "n": "Londolozi",
+    "tier": 3,
+    "su": "https://secretafrica.com/the-best-halal-honeymoons-in-south-africa/"
+   }
+  ],
+  "wv": [
+   "Kruger National Park"
+  ]
+ },
+ {
+  "c": "جنوب أفريقيا",
+  "k": "za_gardenroute",
+  "n": "جنوب أفريقيا — طريق الحدائق: كنيسنا وبليتنبرغ",
+  "clim": [
+   "Knysna",
+   "George, Western Cape"
+  ],
+  "ll": [
+   -34.04,
+   23.05
+  ],
+  "img": "Knysna",
+  "f": [
+   "رحلة بحرية في بحيرة كنيسنا",
+   "مشاهدة الحيتان (يونيو–أكتوبر)",
+   "انزلاق بالحبال (زيبلاين) في بليتنبرغ"
+  ],
+  "v": "رحلة برية ساحلية خضراء على مهل، تكمّل زيارة كيب تاون.",
+  "pro": [
+   "أكثر من 130 منشأة لشهر العسل",
+   "أنشطة متنوعة",
+   "تكمّل كيب تاون"
+  ],
+  "con": [
+   "لا مصادر حلال مؤكدة",
+   "تحتاج قيادة سيارة",
+   "لم نجد أسعار فنادق"
+  ],
+  "src": [
+   "https://www.mahlatini.com/us/south-africa/garden-route",
+   "https://www.sa-venues.com/weddings/gardenroute/honeymoons.php",
+   "https://www.capetownmagazine.com/halaal"
+  ],
+  "bm": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "hl": "الحلال غير مؤكد هنا؛ الأقرب مطاعم كيب تاون الحلال.",
+  "tr": "من كيب تاون: بالسيارة عادةً (المدة والسعر غير متوفرين في المصادر).",
+  "hotels": [],
+  "wv": [
+   "Knysna",
+   "Plettenberg Bay"
+  ]
+ }
+]
