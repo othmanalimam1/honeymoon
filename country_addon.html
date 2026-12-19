@@ -32,6 +32,10 @@
 .maplock{position:absolute;inset:0;z-index:500;display:flex;align-items:flex-end;justify-content:center;padding:12px;background:transparent;border:none;font:inherit;cursor:pointer}
 .maplock span{background:#3a2530cc;color:#fff;border-radius:14px;padding:6px 12px;font-size:13px}
 @media (max-width:600px){.pc{grid-template-columns:1fr}#cmap{height:300px}}
+.wdg{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin:8px 0}
+.wdc{display:block;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 6px #3a253014;text-decoration:none;color:inherit}
+.wdc img,.wdc .noimg{display:block;width:100%;height:92px;object-fit:cover;background:linear-gradient(135deg,#f6dbe5,#fbe9d2)}
+.wdc b{display:block;padding:7px 9px;font-size:13px;line-height:1.4}
 </style>
 <script>
 /* ===== صفحة الدولة: الملخص ← الإيجابيات والسلبيات ← أفضل وقت ← التكلفة ← الخريطة ← المناطق ← خطط رحلتك ===== */
@@ -111,4 +115,13 @@ function countryPage(c){const R=REG[c],Ls=D.map((d,i)=>[d,i]).filter(([d])=>d.c=
  <button class="planbtn" onclick="openPage('plan','${c}')">✈️ خطط رحلتك في ${c}</button>
  <details class="info"><summary>معلومات السفر التفصيلية</summary><div class="cc">${travelInfo(d)}</div></details>`;
  setTimeout(()=>cMap(c),50);}
+
+// أشهر المعالم من Wikidata: تُضاف لمعالم المنطقة (الخريطة والمخطط) وتُعرض في صفحة المنطقة
+if(typeof WD!=="undefined")for(const c in REG)REG[c].forEach(r=>{const w=WD[r.k];if(!w||!w.length)return;
+ const have=new Set((r.s||[]).map(x=>x.n));r.s=[...w.filter(x=>!have.has(x.en)).map(x=>({n:x.ar||x.en,ll:x.ll})),...(r.s||[])].slice(0,14);});
+const _openRegionWD=openRegion;openRegion=function(c,i){_openRegionWD(c,i);
+ const r=REG[c][i],w=(typeof WD!=="undefined"&&WD[r.k])||[];if(!w.length)return;
+ const h=[...document.querySelectorAll("#dbody h3.sec")].find(x=>x.textContent.includes("الأجواء"));if(!h)return;
+ h.insertAdjacentHTML("beforebegin",`<h3 class="sec">${ic("pin")}أشهر المعالم</h3><div class="wdg">${w.slice(0,8).map(x=>`<a class="wdc" href="${x.arw?"https://ar.wikipedia.org/wiki/"+encodeURIComponent(x.arw):"https://www.wikidata.org/wiki/"+x.id}" target="_blank" rel="noopener">${x.img?`<img loading="lazy" src="${x.img}" alt="">`:`<span class="noimg"></span>`}<b>${x.ar||x.en}</b></a>`).join("")}</div>
+ <p class="legend">مرتّبة حسب شهرتها (عدد لغات ويكيبيديا التي كُتبت فيها عنها). المصدر: <a href="https://www.wikidata.org" target="_blank">Wikidata</a> وويكيبيديا، والصور بترخيص حر من ويكيميديا كومنز.</p>`);};
 </script>
