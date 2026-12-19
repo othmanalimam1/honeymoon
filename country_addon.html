@@ -85,7 +85,7 @@ function cMap(c){if(CMAP){CMAP.remove();CMAP=null;}const el=$("#cmap");if(!el||!
   (r.s||[]).forEach(s=>dot(s.ll,"#e07b30",6,`<b>${s.n}</b><br><a href="${gmap(s.n+" "+city)}" target="_blank">في خرائط قوقل</a>`,"sight"));
   r.h.forEach(h=>dot(h.ll,"#7a5cc2",6,`<b>${h.n}</b> · ${TIER[h.tier]}${PR.hotel[h.n+"|"+r.k]?`<br>~${PR.hotel[h.n+"|"+r.k]} ريال لليلة`:""}<br><a href="${gmap(h.n+" "+city)}" target="_blank">التقييمات</a>`,"hotel"));
   if(o){o.h.forEach(x=>dot(x.ll,"#2e9e6a",5,`<b>${x.n}</b> · حلال<br><a href="${gmap(x.n+" "+city)}" target="_blank">التقييمات</a>${x.u?` · <a href="${x.u}" target="_blank">الموقع</a>`:""}`,"halal"));}
-  const d=r.city&&D.find(x=>x.n===r.city),ev=(d?d.ev:r.ev)||[];
+  const d=r.city&&D.find(x=>x.n===r.city),ev=(r.ev||[]).concat(d?d.ev:[]);
   if(ce&&ev.length)L.marker([ce[0]+.01,ce[1]+.01],{icon:L.divIcon({className:"",html:`<div style="background:#d0453f;color:#fff;border-radius:10px;padding:2px 7px;font-size:11px;white-space:nowrap">${ev.length} فعاليات</div>`})})
    .bindPopup(ev.map(e=>`<b>${e[1]}</b> — ${GM[e[0]-1]}`).join("<br>")).addTo(G.ev);});
  LAY.forEach(([k])=>G[k].addTo(CMAP));

@@ -36,7 +36,7 @@ function drawWhen(){let el=$("#when");if(!el){el=document.createElement("div");e
 // ملاءمة الدولة لشهر معيّن (1–12)
 function fit(c,m){const cs=D.filter(d=>d.c===c),k=m-1;
  const ok=cs.filter(d=>d.best.includes(m)).length/cs.length,t=cs.reduce((s,d)=>s+d.t[k],0)/cs.length,r=cs.reduce((s,d)=>s+(d.r?d.r[k]:0),0)/cs.length;
- const ev=cs.reduce((s,d)=>s+d.ev.filter(e=>e[0]===m).length,0)+(REG[c]||[]).filter(x=>!x.city).reduce((s,x)=>s+(x.ev||[]).filter(e=>e[0]===m).length,0);
+ const ev=cs.reduce((s,d)=>s+d.ev.filter(e=>e[0]===m).length,0)+(REG[c]||[]).reduce((s,x)=>s+(x.ev||[]).filter(e=>e[0]===m).length,0);
  let sc=ok*3+(ev?.5:0)-(t>=35?2:t>=32?1:0)-(t<=6?1.5:t<=10?.5:0)-(r>=15?1:0);
  const lab=t>=35?["حار جدًا","f2"]:t<=6?["بارد جدًا","f1"]:sc>=2.5?["ممتاز في موعدكم","f5"]:ok>0&&sc>=1?["مناسب","f4"]:r>=15?["موسم أمطار","f1"]:ok>0?["مقبول","f3"]:["ليس أفضل وقت","f0"];
  return{sc,lab,t:Math.round(t),ev};}
