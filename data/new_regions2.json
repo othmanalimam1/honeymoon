@@ -1,0 +1,1938 @@
+[
+ {
+  "c": "الأردن",
+  "k": "jo_deadsea",
+  "n": "البحر الميت — منتجعات سويمة على الشاطئ الأردني",
+  "city": null,
+  "clim": [
+   "Jericho"
+  ],
+  "ll": [
+   31.72,
+   35.59
+  ],
+  "img": "Dead Sea",
+  "f": [
+   "الطفو في أخفض بقعة على وجه الأرض",
+   "علاجات الطين ومنتجعات السبا على الشاطئ",
+   "قريب من عمّان ويُختم به مسار الأسبوع في الأردن"
+  ],
+  "v": "منتجعات هادئة للاسترخاء بعد التنقل، وتصفها سيدتي بأنها من أكثر الأماكن راحة للعرسان.",
+  "pro": [
+   "قرب المطار وعمّان (نحو ساعة بالطريق)",
+   "منتجعات فاخرة بشواطئ خاصة وسبا",
+   "بلد مسلم والحلال هو الأصل"
+  ],
+  "con": [
+   "الصيف شديد الحرارة",
+   "السباحة طفوًا فقط وتجنّب وصول الماء للعينين",
+   "المنتجعات الدولية تقدّم الكحول في مطاعمها",
+   "أسعار الفنادق في مواقع الحجز لقطات متغيرة"
+  ],
+  "src": [
+   "https://www.sayidaty.net/node/1032696",
+   "https://theknot.com/content/jordan-travel-guide-couples",
+   "https://www.agoda.com/city/dead-sea-jo.html",
+   "https://12go.asia/en/travel/amman/dead-sea?z=376010"
+  ],
+  "bm": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "hl": "الأردن بلد مسلم والطعام حلال عمومًا والمساجد متوفرة في القرى المجاورة. المنتجعات الدولية على الشاطئ تقدّم الكحول، فاسأل المطعم عن مصدر اللحوم إن رغبت.",
+  "tr": "من مطار الملكة علياء: نقل خاص إلى فنادق البحر الميت يبدأ من نحو 41 دولارًا (موقع حجز)، والطريق من عمّان نحو ساعة. وتتوقف حافلات JETT عند منطقة البحر الميت (سويمة).",
+  "hotels": [
+   {
+    "n": "Holiday Inn Resort Dead Sea",
+    "tier": 1,
+    "su": "https://www.agoda.com/city/dead-sea-jo.html"
+   },
+   {
+    "n": "Hilton Dead Sea Resort & Spa",
+    "tier": 2,
+    "su": "https://www.agoda.com/city/dead-sea-jo.html"
+   },
+   {
+    "n": "Mövenpick Resort & Spa Dead Sea",
+    "tier": 2,
+    "su": "https://theculturetrip.com/asia/jordan/articles/hotels-in-dead-sea-2"
+   },
+   {
+    "n": "Kempinski Hotel Ishtar Dead Sea",
+    "tier": 3,
+    "su": "https://expedia.com/Sweimeh-Hotels-Kempinski-Hotel-Ishtar-Dead-Sea.h1489538.Hotel-Information"
+   }
+  ],
+  "wv": [
+   "Dead Sea"
+  ]
+ },
+ {
+  "c": "الأردن",
+  "k": "jo_wadirum",
+  "n": "وادي رم — مخيمات الصحراء والقباب الشفافة",
+  "city": null,
+  "clim": [
+   "Aqaba",
+   "Ma'an"
+  ],
+  "ll": [
+   29.58,
+   35.42
+  ],
+  "img": "Wadi Rum",
+  "f": [
+   "مخيمات بدوية وقباب شفافة للنوم تحت النجوم",
+   "جولات خاصة بالجمال وسيارات الدفع الرباعي",
+   "مناظر صحراوية حمراء فريدة"
+  ],
+  "v": "ليلة أو ليلتان في الصحراء تحت سماء صافية، وهي المحطة الأكثر رومانسية في مسار الأردن.",
+  "pro": [
+   "خصوصية وهدوء تام",
+   "تجربة مختلفة عن الفنادق",
+   "تُجمع بسهولة مع البتراء"
+  ],
+  "con": [
+   "المخيمات بسيطة عمومًا بحسب Scott Dunn، فاختر الخيمة المريخية أو القبة",
+   "برد الليل في الشتاء",
+   "الخدمات والإنترنت محدودة"
+  ],
+  "src": [
+   "https://www.kimkim.com/c/honeymoon-in-jordan",
+   "https://traveltriangle.com/blog/honeymoon-in-jordan",
+   "https://scottdunn.com/jordan/hotels",
+   "https://busbud.com/en/bus-company/jett-jordan"
+  ],
+  "bm": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "hl": "الطعام في المخيمات بدوي محلي وحلال عمومًا (بلد مسلم). لا مساجد داخل الصحراء، والصلاة في المخيم.",
+  "tr": "حافلة JETT من عمّان إلى قرية وادي رم بنحو 29 دولارًا (موقع حجز).",
+  "hotels": [
+   {
+    "n": "Memories Aicha Luxury Camp",
+    "tier": 2,
+    "su": "https://www.booking.com/camp/country/jo.en-gb.html"
+   },
+   {
+    "n": "Wadi Rum Bubble Luxotel",
+    "tier": 2,
+    "su": "https://booking.com/hotel/jo/rum-desert-camp-qry-wdy-rm1.html"
+   },
+   {
+    "n": "Seven Wonders Luxury Camp",
+    "tier": 3,
+    "su": "https://www.hotels.com/ho1180032224"
+   }
+  ],
+  "wv": [
+   "Wadi Rum"
+  ]
+ },
+ {
+  "c": "الأردن",
+  "k": "jo_petra",
+  "n": "البتراء — وادي موسى والمدينة الوردية",
+  "city": null,
+  "clim": [
+   "Wadi Musa",
+   "Ma'an"
+  ],
+  "ll": [
+   30.33,
+   35.44
+  ],
+  "img": "Petra",
+  "f": [
+   "إحدى عجائب الدنيا السبع الجديدة",
+   "البتراء ليلًا على ضوء الشموع",
+   "فنادق فاخرة عند بوابة الموقع"
+  ],
+  "v": "مدينة نبطية محفورة في الصخر، والمبيت عند بوابتها يتيح زيارتها صباحًا قبل الزحام.",
+  "pro": [
+   "تجربة تاريخية لا تتكرر",
+   "فندق قباب شفافة قرب البتراء الصغيرة",
+   "محطة وسط بين عمّان ووادي رم"
+  ],
+  "con": [
+   "مشي طويل وصعود سلالم",
+   "زحام منتصف النهار وحر الصيف",
+   "تحتاج يومين على الأقل"
+  ],
+  "src": [
+   "https://theknot.com/content/jordan-travel-guide-couples",
+   "https://www.kimkim.com/c/honeymoon-in-jordan",
+   "https://en.visitjordan.com/blog/external/7644/petra-jordan-how-to-get-there",
+   "https://theculturetrip.com/articles/the-best-hotels-and-stays-in-petra"
+  ],
+  "bm": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "hl": "وادي موسى بلدة أردنية مسلمة والطعام حلال عمومًا والمساجد قريبة.",
+  "tr": "من مطار الملكة علياء 2.5–3 ساعات بالطريق بسيارة أجرة أو نقل خاص أو حافلة JETT (هيئة تنشيط السياحة). حافلة JETT من عمّان إلى وادي موسى نحو 3.5 ساعات بنحو 26 دولارًا (موقع حجز).",
+  "hotels": [
+   {
+    "n": "Petra Bubble Luxotel",
+    "tier": 2,
+    "su": "https://www.scottdunn.com/jordan/hotels/bubble-luxotel-petra"
+   },
+   {
+    "n": "Mövenpick Resort Petra",
+    "tier": 3,
+    "su": "https://scottdunn.com/jordan/hotels"
+   }
+  ],
+  "wv": [
+   "Petra"
+  ]
+ },
+ {
+  "c": "مصر",
+  "k": "eg_luxoraswan",
+  "n": "الأقصر وأسوان — رحلة نيلية بين المعابد",
+  "city": null,
+  "clim": [
+   "Luxor",
+   "Aswan"
+  ],
+  "ll": [
+   25.69,
+   32.64
+  ],
+  "img": "Philae temple complex",
+  "f": [
+   "رحلة نيلية فاخرة بين المدينتين",
+   "وادي الملوك ومعابد الكرنك والأقصر وفيلة",
+   "فنادق تاريخية مثل أولد كتراكت وونتر بالاس"
+  ],
+  "v": "شتاء دافئ ومعابد فرعونية على ضفاف النيل، مع ظاهرتي تعامد الشمس في أبو سمبل والكرنك.",
+  "pro": [
+   "أجمل ما يكون في الشتاء",
+   "مزيج من التاريخ والرحلة النهرية الهادئة",
+   "بلد مسلم والحلال هو الأصل"
+  ],
+  "con": [
+   "الصيف شديد الحرارة",
+   "قد تُقدَّم المشروبات الكحولية على البواخر والفنادق الكبرى",
+   "بعض المصادر العربية قديمة (2019)"
+  ],
+  "src": [
+   "https://al-ain.com/article/best-honeymoon-places-egypt",
+   "https://front-desk.theculturetrip.com/africa/egypt/articles/the-best-honeymoon-destinations-in-egypt",
+   "https://www.originaltravel.co.uk/travel-blog/luxury-hotels-in-luxor-aswan-and-on-the-nile",
+   "https://www.audleytravel.com/us/egypt/country-guides/honeymoons-in-egypt"
+  ],
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "ev": [
+   [
+    2,
+    "تعامد الشمس على رمسيس الثاني (فبراير)",
+    "أبو سمبل بأسوان: الشمس تضيء قدس الأقداس نحو 20 دقيقة؛ 22 فبراير تقريبًا",
+    "https://www.egypttelegraph.com/article/84020/الشمس-تتعامد-على-معبد-أبوسمبل-ظاهرة-تتكرر"
+   ],
+   [
+    10,
+    "تعامد الشمس على رمسيس الثاني (أكتوبر)",
+    "أبو سمبل بأسوان: ظاهرة 22 أكتوبر مع احتفالات شعبية؛ ازدحام كبير",
+    "https://www.masrawy.com/news/news_regions/details/2026/10/22/3066813"
+   ],
+   [
+    12,
+    "تعامد الشمس على معبد الكرنك",
+    "الأقصر: شمس الانقلاب الشتوي تتعامد على محور المعبد؛ 21 ديسمبر",
+    "https://www.myegypttravel.com/events/category/historical-festivals-cultural-events/"
+   ]
+  ],
+  "hl": "مصر بلد مسلم والطعام حلال عمومًا والمساجد في كل مكان. على البواخر النيلية اسأل عن الطعام إن رغبت التأكد.",
+  "tr": "البواخر النيلية تبحر بين الأقصر وأسوان، ومنها باخرتا أوبروي فيلة وزهرة (رحلات تصل إلى سبعة أيام بحسب Audley).",
+  "hotels": [
+   {
+    "n": "Pavillon Winter Luxor",
+    "tier": 2,
+    "su": "https://www.travelmyth.ie/Egypt/Hotels/luxury-honeymoon-historic"
+   },
+   {
+    "n": "Sofitel Winter Palace Luxor",
+    "tier": 3,
+    "su": "https://www.originaltravel.co.uk/travel-blog/luxury-hotels-in-luxor-aswan-and-on-the-nile"
+   },
+   {
+    "n": "Sofitel Legend Old Cataract Aswan",
+    "tier": 3,
+    "su": "https://www.originaltravel.co.uk/travel-blog/luxury-hotels-in-luxor-aswan-and-on-the-nile"
+   },
+   {
+    "n": "Oberoi Philae (باخرة نيلية)",
+    "tier": 3,
+    "su": "https://www.audleytravel.com/us/egypt/country-guides/honeymoons-in-egypt"
+   }
+  ],
+  "wv": [
+   "Luxor",
+   "Aswan"
+  ]
+ },
+ {
+  "c": "مصر",
+  "k": "eg_dahab",
+  "n": "دهب — جنوب سيناء الهادئ",
+  "city": null,
+  "clim": [
+   "Dahab",
+   "Sharm El Sheikh"
+  ],
+  "ll": [
+   28.5,
+   34.51
+  ],
+  "img": "Dahab",
+  "f": [
+   "غوص وغطس على شعاب البحر الأحمر",
+   "هدوء وميزانية متوسطة",
+   "نزهات صحراوية بين الجبل والبحر"
+  ],
+  "v": "بلدة ساحلية بسيطة أهدأ من شرم الشيخ، رشحتها هيئة تنشيط السياحة المصرية للعرسان في 2019.",
+  "pro": [
+   "أسعار أقل من المنتجعات الكبرى",
+   "طبيعة بحرية وجبلية معًا",
+   "بلد مسلم والحلال هو الأصل"
+  ],
+  "con": [
+   "فخامة أقل من شرم الشيخ والغردقة",
+   "لا مطار في دهب (أقرب مطار شرم الشيخ)",
+   "فيها حياة ليلية قرب بعض الفنادق",
+   "بعض المصادر من 2019"
+  ],
+  "src": [
+   "https://www.nawy.com/blog/ar/118437-اماكن-شهر-العسل-في-مصر",
+   "https://www.youm7.com/story/2019/12/7/رشحتها-تنشيط-السياحة-لمتابعيها-دهب-وسهل-حشيش-أفضل-وجهات-شهر/4535330",
+   "https://www.thehotelguru.com/beste-hotels-in/agypten/dahab",
+   "https://kiwitaxi.com/en/egypt/taxi-from-sharm-el-sheikh-airport-to-dahab"
+  ],
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "hl": "مصر بلد مسلم والطعام حلال عمومًا والمساجد متوفرة.",
+  "tr": "من مطار شرم الشيخ نحو 90 كم، قرابة ساعة بسيارة الأجرة. لا تسعيرة رسمية؛ النقل الخاص المحجوز مسبقًا من نحو 55 دولارًا (Kiwitaxi). لا حافلة مباشرة من المطار.",
+  "hotels": [
+   {
+    "n": "Dive Urge",
+    "tier": 1,
+    "p": "USD 40 · The Hotel Guru ديسمبر 2026",
+    "su": "https://www.thehotelguru.com/beste-hotels-in/agypten/dahab"
+   },
+   {
+    "n": "Acacia Dahab Hotel",
+    "tier": 1,
+    "p": "USD 53 · The Hotel Guru ديسمبر 2026",
+    "su": "https://www.thehotelguru.com/beste-hotels-in/agypten/dahab"
+   },
+   {
+    "n": "Dahab Paradise",
+    "tier": 2,
+    "p": "USD 109 · The Hotel Guru ديسمبر 2026",
+    "su": "https://www.thehotelguru.com/beste-hotels-in/agypten/dahab"
+   },
+   {
+    "n": "Retac Qunay Dahab Resort & Spa",
+    "tier": 2,
+    "su": "https://www.expedia.com/Dahab-Hotels-Romantic-Hotel.0-0-d11942-tRomanticHotel.Travel-Guide-Filter-Hotels"
+   },
+   {
+    "n": "Jaz Dahabeya",
+    "tier": 3,
+    "p": "USD 200 · The Hotel Guru ديسمبر 2026",
+    "su": "https://www.thehotelguru.com/beste-hotels-in/agypten/dahab"
+   }
+  ],
+  "wv": [
+   "Dahab"
+  ]
+ },
+ {
+  "c": "عُمان",
+  "k": "om_jebelakhdar",
+  "n": "الجبل الأخضر — منتجعات الجبل فوق الأخاديد",
+  "city": null,
+  "clim": [
+   "Saiq"
+  ],
+  "ll": [
+   23.07,
+   57.65
+  ],
+  "img": "Jebel Akhdar (Oman)",
+  "f": [
+   "عزلة جبلية هادئة وجو أبرد من مسقط",
+   "منتجعان فاخران على حافة الأخدود",
+   "جزء من برامج «جبل وبحر» لشهر العسل"
+  ],
+  "v": "هضبة جبلية هادئة بإطلالات على الأخاديد، تكمّل رحلة مسقط بالبرودة والخصوصية.",
+  "pro": [
+   "قريب من مسقط (نحو ساعتين)",
+   "منتجعات راقية بخصوصية عالية",
+   "بلد مسلم والحلال هو الأصل"
+  ],
+  "con": [
+   "الطريق إلى الجبل يتطلب سيارة دفع رباعي بحسب Lonely Planet",
+   "الخيارات قليلة ومعظمها مرتفع السعر",
+   "برد شديد ليلًا في الشتاء"
+  ],
+  "src": [
+   "https://www.lnkoman.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D8%B3%D9%84-%D9%81%D9%8A-%D8%B9%D9%8F%D9%85%D8%A7%D9%86/",
+   "https://www.originaltravel.co.uk/collections/oman-honeymoon",
+   "https://www.originaltravel.co.uk/travel-blog/luxury-hotels-in-nizwa-the-mountains-the-wahiba-sands",
+   "https://www.lonelyplanet.com/articles/arabian-sights-road-tripping-in-oman"
+  ],
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "hl": "عُمان بلد مسلم والطعام حلال عمومًا والمساجد في قرى الجبل.",
+  "tr": "منتجع أنانتارا على بعد نحو ساعتين بالسيارة من مطار مسقط الدولي. الصعود إلى الجبل بسيارة دفع رباعي.",
+  "hotels": [
+   {
+    "n": "Hotel Indigo Jabal Akhdar",
+    "tier": 2,
+    "su": "https://www.audleytravel.com/us/oman/places-to-go/jebel-akhdar"
+   },
+   {
+    "n": "Alila Jabal Akhdar",
+    "tier": 3,
+    "su": "https://audleytravel.com/oman/accommodation/alila-jabal-akhdar"
+   },
+   {
+    "n": "Anantara Al Jabal Al Akhdar Resort",
+    "tier": 3,
+    "su": "https://www.originaltravel.co.uk/travel-blog/luxury-hotels-in-nizwa-the-mountains-the-wahiba-sands"
+   }
+  ],
+  "wv": [
+   "Nizwa"
+  ]
+ },
+ {
+  "c": "عُمان",
+  "k": "om_wahiba",
+  "n": "رمال الشرقية (وهيبة) — مخيمات الصحراء الفاخرة",
+  "city": null,
+  "clim": [
+   "Ibra",
+   "Sur, Oman"
+  ],
+  "ll": [
+   22.35,
+   58.7
+  ],
+  "img": "Wadi Bani Khalid",
+  "f": [
+   "مخيمات صحراوية فاخرة وليالي النجوم",
+   "خصوصية تامة بعيدًا عن المدن",
+   "«لا يكتمل برنامج شهر العسل دون ليلة في الصحراء»"
+  ],
+  "v": "كثبان ذهبية جنوب مسقط، تُقضى فيها ليلة أو ليلتان في خيمة مكيفة على الطراز البدوي.",
+  "pro": [
+   "تجربة صحراوية أصيلة",
+   "مخيمات بخيام مكيفة",
+   "نزل بيئي على بعد ساعتين فقط من مسقط"
+  ],
+  "con": [
+   "القيادة في الرمال بالدفع الرباعي فقط",
+   "المخيمات تختلف كثيرًا في الجودة",
+   "الصيف شديد الحرارة"
+  ],
+  "src": [
+   "https://www.lnkoman.com/ar/%D8%A3%D9%81%D8%B6%D9%84-%D9%88%D8%AC%D9%87%D8%A7%D8%AA-%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D8%B3%D9%84-%D9%81%D9%8A-%D8%B9%D9%8F%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84/",
+   "https://www.sayidaty.net/node/1220931",
+   "https://scottdunn.com/us/oman/hotels",
+   "https://www.lonelyplanet.com/articles/arabian-sights-road-tripping-in-oman"
+  ],
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "hl": "الطعام في المخيمات عُماني وحلال عمومًا (بلد مسلم)، والصلاة في المخيم.",
+  "tr": "مخيم ليالي الصحراء على بعد نحو 3 ساعات من مسقط، ونزل سما الواصل نحو ساعتين. القيادة داخل الرمال تتطلب دفعًا رباعيًا، ومن لا يملكه يطلب من المخيم أن يقلّه من البلدات القريبة (Lonely Planet).",
+  "hotels": [
+   {
+    "n": "Thousand Nights Camp",
+    "tier": 2,
+    "su": "https://www.audleytravel.com/ca/oman/accommodation"
+   },
+   {
+    "n": "Sama Al Wasil Desert Camp",
+    "tier": 2,
+    "su": "https://theculturetrip.com/asia/oman/articles/heres-why-oman-is-perfect-for-going-off-the-grid"
+   },
+   {
+    "n": "Desert Nights Camp",
+    "tier": 3,
+    "su": "https://scottdunn.com/us/oman/hotels"
+   }
+  ],
+  "wv": [
+   "Wahiba Sands"
+  ]
+ },
+ {
+  "c": "الإمارات",
+  "k": "ae_rak",
+  "n": "رأس الخيمة — جبل جيس ومنتجعات الصحراء والبحر",
+  "city": null,
+  "clim": [
+   "Ras Al Khaimah"
+  ],
+  "ll": [
+   25.8,
+   55.98
+  ],
+  "img": "Jebel Jais",
+  "f": [
+   "جبل جيس أعلى قمة في الإمارات (نحو 1,934 م) وأبرد بنحو 10 درجات",
+   "أطول خط انزلاق (زيب لاين) في العالم",
+   "منتجعات صحراوية وشاطئية للأزواج"
+  ],
+  "v": "وجهة إماراتية قريبة تجمع الجبل والصحراء والبحر، وهي الأسرع نموًا لدى العرسان الإماراتيين بحسب Expedia.",
+  "pro": [
+   "قريبة من دبي (نحو ساعة)",
+   "تنوع بين الجبل والصحراء والشاطئ",
+   "بلد مسلم والحلال هو الأصل"
+  ],
+  "con": [
+   "الطابع مغامرات أكثر منه رومانسي",
+   "الفنادق الدولية تقدّم الكحول",
+   "الصيف حار جدًا"
+  ],
+  "src": [
+   "https://visitrasalkhaimah.com/ar/location/place/jebel-jais/",
+   "https://www.albayan.ae/economy/tourism/2023-01-08-1.4594067",
+   "https://www.expedia.com/newsroom/your-forever-fairytale-starts-here-expedia-reveals-top-uae-honeymoon-trends",
+   "https://visitrasalkhaimah.com/blog/most-romantic-hotels-in-ras-al-khaimah"
+  ],
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "hl": "الإمارات بلد مسلم والطعام حلال عمومًا والمساجد متوفرة. الفنادق الدولية تقدّم الكحول في بعض مطاعمها.",
+  "tr": "من مطار دبي إلى رأس الخيمة نحو 96 كم وقرابة ساعة بالسيارة (Shuttle Direct). فندقا ريتز كارلتون يوفران نقلًا من المطار.",
+  "hotels": [
+   {
+    "n": "Anantara Mina Al Arab Ras Al Khaimah Resort",
+    "tier": 3,
+    "su": "https://visitrasalkhaimah.com/blog/most-romantic-hotels-in-ras-al-khaimah"
+   },
+   {
+    "n": "The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert",
+    "tier": 3,
+    "su": "https://www.emea.marriott.com/en/travel-tips/a-guide-to-ras-al-khaimah-what-to-do-and-where-to-stay"
+   },
+   {
+    "n": "Waldorf Astoria Ras Al Khaimah",
+    "tier": 3,
+    "su": "https://visitrasalkhaimah.com/blog/most-romantic-hotels-in-ras-al-khaimah"
+   }
+  ],
+  "wv": [
+   "Ras al Khaimah"
+  ]
+ },
+ {
+  "c": "النمسا",
+  "k": "at_zellamsee",
+  "n": "زيلامسي وكابرون — بحيرة الألب ونهر الجليد",
+  "city": null,
+  "clim": [
+   "Kaprun"
+  ],
+  "ll": [
+   47.32,
+   12.8
+  ],
+  "img": "Zell am See",
+  "f": [
+   "بحيرة ألبية صافية برحلات قوارب وممشى",
+   "تلفريك إلى ثلج دائم على جليد كيتسشتاينهورن",
+   "أكثر وجهات النمسا تهيئة للزوار الخليجيين"
+  ],
+  "v": "وجهة الصيف الخليجية الأشهر في النمسا: نحو 350 ألف زائر خليجي كل يوليو وأغسطس قبل الجائحة.",
+  "pro": [
+   "مطاعم وسوبرماركت حلال",
+   "فنادق تُخلي الغرف من الكحول وموظفون يتحدثون العربية",
+   "خريطة سياحية رسمية بالعربية"
+  ],
+  "con": [
+   "حظر النقاب في النمسا يُطبَّق على السائحات هنا (غرامة)",
+   "زحام شديد في يوليو وأغسطس",
+   "تقارير محلية عن تراجع أعداد الزوار العرب"
+  ],
+  "src": [
+   "https://www.thenationalnews.com/news/uae/2025/07/26/lake-zell-destination-gulf-tourists-arabs/",
+   "https://gulfnews.com/amp/story/world%2Fgulf%2Farabs-face-another-kind-of-heat-in-alpine-idyll-1.1896524",
+   "https://webview.zellamsee-kaprun.com/dokumente/sommerkarte/2025/ZASK-Sommerkarte_Handout-A4_2025_arab.pdf",
+   "https://www.arabnews.com/node/1382291",
+   "https://www.zellamsee-kaprun.com/en/service/arrival"
+  ],
+  "bm": [
+   7,
+   8
+  ],
+  "hl": "مطاعم حلال: علي بابا وشيراز والخليج، وسوبرماركت أيدين الحلال (The National 2025). بعض الفنادق تُخلي الغرف من الكحول. تحقّق من استمرار المطاعم قبل السفر.",
+  "tr": "على بعد نحو 80 كم من مطار سالزبورغ، والحافلة رقم 260 تصل من المطار. ونزلاء الفنادق يحصلون على تذكرة نقل عام مجانية في ولاية سالزبورغ (الموقع الرسمي).",
+  "hotels": [
+   {
+    "n": "Romantik Hotel Zell am See",
+    "tier": 2,
+    "su": "https://www.travelocity.com/Zell-Am-See-Kaprun-Hotels.d6157744.Travel-Guide-Hotels"
+   },
+   {
+    "n": "Alpin – Das Sporthotel",
+    "tier": 2,
+    "su": "https://www.travelocity.com/Zell-Am-See-Kaprun-Hotels.d6157744.Travel-Guide-Hotels"
+   },
+   {
+    "n": "Tauern Spa Zell am See-Kaprun",
+    "tier": 3,
+    "su": "https://www.orbitz.com/Zell-Am-See-Kaprun-Hotels.d6157744.Travel-Guide-Hotels"
+   },
+   {
+    "n": "Grand Hotel Zell am See",
+    "tier": 3,
+    "su": "https://www.expedia.com/Zell-Am-See-Kaprun-Hotels-Hotels-With-Free-Airport-Shuttle.0-0-d6157744-tHotelswithFreeAirportShuttle.Travel-Guide-Filter-Hotels"
+   }
+  ],
+  "wv": [
+   "Zell am See",
+   "Kaprun"
+  ]
+ },
+ {
+  "c": "إسبانيا",
+  "k": "es_sevillecordoba",
+  "n": "إشبيلية وقرطبة — قلب الأندلس",
+  "city": null,
+  "clim": [
+   "Seville",
+   "Córdoba, Spain"
+  ],
+  "ll": [
+   37.39,
+   -5.99
+  ],
+  "img": "Plaza de España, Seville",
+  "f": [
+   "إرث أندلسي: قصر إشبيلية والخيرالدا والمسجد الجامع بقرطبة",
+   "أفنية مزهرة وأزقة تاريخية",
+   "43 دقيقة فقط بالقطار السريع بين المدينتين"
+  ],
+  "v": "رحلة في التاريخ الإسلامي بالأندلس، ولها مسار رسمي بالعربية لزوار الخليج من هيئة السياحة الإسبانية.",
+  "pro": [
+   "تراث إسلامي يهم الزوجين",
+   "مطاعم حلال ومسجد",
+   "قطار AVE سريع ومريح"
+  ],
+  "con": [
+   "الصيف شديد الحرارة جدًا",
+   "المسجد الجامع بقرطبة كاتدرائية اليوم ولا يُسمح بالصلاة فيه",
+   "الحلال محدود خارج أماكن معدودة"
+  ],
+  "src": [
+   "https://www.spain.info/gcc/ar/route/11-days-madrid-andalusia-itinerary",
+   "https://www.spain.info/gcc/ar/route/andalusia-by-train-luxury-hotel-al-andalus/",
+   "https://www.sayidaty.net/node/1283436",
+   "https://www.kimkim.com/c/planning-your-perfect-honeymoon-in-spain",
+   "https://issuu.com/spain.info/docs/andalusia_for_muslim_travelers",
+   "https://esra-a.squarespace.com/blog/muslim-friendly-guide-to-seville"
+  ],
+  "bm": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "ev": [
+   [
+    5,
+    "مهرجان أفنية قرطبة",
+    "قرطبة: أفنية بيوت مزهرة تُفتح للزوار حول المسجد الجامع؛ أوائل مايو (تراث يونسكو)",
+    "https://www.turismodecordoba.org/-en-1-1"
+   ]
+  ],
+  "hl": "إشبيلية: مسجد الهداية (أول مسجد دائم فيها، 2003) ومطعم Jimios الحلال للطلبات الخارجية. قرطبة: Damasquino Halal (حلال بلا كحول) ومطعم Los Almendros الحاصل على شهادة حلال، وBocaíto Andalusí في دليل السياحة الإسبانية. تحقّق من الشهادات قبل الذهاب.",
+  "tr": "القطار السريع AVE بين إشبيلية وقرطبة نحو 43 دقيقة.",
+  "hotels": [
+   {
+    "n": "Hotel Casa 1800 Sevilla",
+    "tier": 2,
+    "su": "https://www.oyster.com/articles/best-hotels-in-seville/"
+   },
+   {
+    "n": "Hotel Alfonso XIII, a Luxury Collection Hotel",
+    "tier": 3,
+    "su": "https://halalbooking.com/en/hotel-alfonso-xiii-a-luxury-collection-hotel-seville/p/55184"
+   },
+   {
+    "n": "Hospes Palacio del Bailío (قرطبة)",
+    "tier": 3,
+    "su": "https://fodors.com/world/europe/spain/andalusia/hotels"
+   }
+  ],
+  "wv": [
+   "Seville",
+   "Córdoba (city, Spain)"
+  ]
+ },
+ {
+  "c": "إيطاليا",
+  "k": "it_como",
+  "n": "بحيرة كومو — بيلاجيو وفارينا",
+  "city": null,
+  "clim": [
+   "Como"
+  ],
+  "ll": [
+   45.99,
+   9.26
+  ],
+  "img": "Lake Como",
+  "f": [
+   "فيلات وحدائق على البحيرة مثل ديل بالبيانيلو وميلزي",
+   "التنقل بالعبّارات بين القرى",
+   "قوارب خاصة وإطلالات جبلية"
+  ],
+  "v": "بحيرة ألبية راقية تتناولها الصحافة السعودية وجهةً صيفية فاخرة، وفارينا أهدأ وأرخص من بيلاجيو.",
+  "pro": [
+   "قريبة من ميلانو بالقطار",
+   "مناظر رومانسية هادئة",
+   "خيارات من بيوت ضيافة إلى فنادق فاخرة جدًا"
+  ],
+  "con": [
+   "لا بيانات حلال موثقة في المصادر",
+   "أسعار الفنادق الفاخرة مرتفعة جدًا",
+   "زحام في الصيف"
+  ],
+  "src": [
+   "https://ajel.sa/tourism/lake-como-the-kiss-of-the-stars-and-the-rich",
+   "https://www.sayidaty.net/node/1232676",
+   "https://www.excursionmania.com/ar/lake-como-villa-del-balbianello-villa-melzi-bellagio-full-day-tour-e4311",
+   "https://theknot.com/content/lake-como-honeymoon",
+   "https://timeout.com/milan/travel/milan-to-lake-como-guide",
+   "https://www.thehotelguru.com/en-gb/best-hotels-in/italy/varenna"
+  ],
+  "bm": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "hl": "لم نجد في مصادرنا مطاعم حلال موثقة حول البحيرة؛ اعتمد على المأكولات البحرية والنباتية أو اسأل الفندق.",
+  "tr": "القطار من ميلانو إلى فارينا نحو ساعة بنحو 7.5 يورو (Time Out)، والعبّارة بين فارينا وبيلاجيو نحو 15 دقيقة.",
+  "hotels": [
+   {
+    "n": "Casa Contrada Bella",
+    "tier": 1,
+    "p": "USD 139 · The Hotel Guru ديسمبر 2026",
+    "su": "https://www.thehotelguru.com/en-gb/best-hotels-in/italy/varenna"
+   },
+   {
+    "n": "Albergo Milano",
+    "tier": 2,
+    "p": "USD 161 · The Hotel Guru ديسمبر 2026",
+    "su": "https://www.thehotelguru.com/en-gb/best-hotels-in/italy/varenna"
+   },
+   {
+    "n": "Albergo Olivedo",
+    "tier": 2,
+    "p": "USD 408 · The Hotel Guru ديسمبر 2026",
+    "su": "https://www.thehotelguru.com/en-gb/best-hotels-in/italy/varenna"
+   },
+   {
+    "n": "Casa du Lac R Collection",
+    "tier": 3,
+    "p": "USD 1,028 · The Hotel Guru ديسمبر 2026",
+    "su": "https://www.thehotelguru.com/en-gb/best-hotels-in/italy/varenna"
+   },
+   {
+    "n": "Royal Victoria Hotel",
+    "tier": 3,
+    "p": "USD 1,241 · The Hotel Guru ديسمبر 2026",
+    "su": "https://www.thehotelguru.com/en-gb/best-hotels-in/italy/varenna"
+   }
+  ],
+  "wv": [
+   "Lake Como",
+   "Bellagio",
+   "Varenna"
+  ]
+ },
+ {
+  "c": "المغرب",
+  "k": "ma_chefchaouen",
+  "n": "شفشاون — المدينة الزرقاء في جبال الريف",
+  "city": null,
+  "clim": [
+   "Tétouan"
+  ],
+  "ll": [
+   35.17,
+   -5.27
+  ],
+  "img": "Chefchaouen",
+  "f": [
+   "أزقة زرقاء تُقارن بسانتوريني",
+   "شلالات أقشور على بعد نحو 45 دقيقة",
+   "رياضات تقليدية بإطلالات جبلية"
+  ],
+  "v": "بلدة جبلية هادئة ملونة بالأزرق، ذكرتها العين ضمن قائمة ناشيونال جيوغرافيك لأكثر الوجهات رومانسية في 2025.",
+  "pro": [
+   "هدوء وأسعار معتدلة",
+   "طبيعة جبلية وشلالات قريبة",
+   "بلد مسلم والحلال هو الأصل"
+  ],
+  "con": [
+   "بعيدة عن المطارات (أكثر من ساعتين من طنجة ونحو أربع من فاس)",
+   "سلالم وأزقة منحدرة",
+   "الفنادق صغيرة وبسيطة غالبًا"
+  ],
+  "src": [
+   "https://www.sayidaty.net/node/871241",
+   "https://al-ain.com/article/world-s-most-romantic-destinations",
+   "https://theknot.com/content/honeymoon-in-morocco",
+   "https://www.kimkim.com/c/ultimate-guide-to-chefchaouen"
+  ],
+  "bm": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "hl": "المغرب بلد مسلم والطعام حلال والمساجد في كل حي.",
+  "tr": "بالسيارة أكثر من ساعتين بقليل من طنجة ونحو أربع ساعات من فاس (kimkim). حافلات CTM من طنجة نحو ساعتين ونصف بـ45–80 درهمًا.",
+  "hotels": [
+   {
+    "n": "Casa Perleta",
+    "tier": 1,
+    "su": "https://www.kimkim.com/c/ultimate-guide-to-chefchaouen"
+   },
+   {
+    "n": "Casa Hassan / Dar Baibou",
+    "tier": 1,
+    "su": "https://www.kimkim.com/c/ultimate-guide-to-chefchaouen"
+   },
+   {
+    "n": "Riad El Palacio Spa",
+    "tier": 2,
+    "su": "https://www.adventure-life.com/morocco/chefchaouen/hotels/riad-el-palacio-spa-chefchaouen"
+   },
+   {
+    "n": "Lina Ryad & Spa",
+    "tier": 3,
+    "su": "https://www.kimkim.com/c/ultimate-guide-to-chefchaouen"
+   }
+  ],
+  "wv": [
+   "Chefchaouen"
+  ]
+ },
+ {
+  "c": "المغرب",
+  "k": "ma_essaouira",
+  "n": "الصويرة — مدينة الرياح على الأطلسي",
+  "city": null,
+  "clim": [
+   "Essaouira"
+  ],
+  "ll": [
+   31.51,
+   -9.77
+  ],
+  "img": "Essaouira",
+  "f": [
+   "مدينة ساحلية هادئة بأسوار تاريخية",
+   "رياضات داخل المدينة القديمة وأخرى ريفية بمسابح",
+   "سهلة الوصول من مراكش"
+  ],
+  "v": "بلدة أطلسية هادئة تُضاف إلى رحلة مراكش، أجواؤها أهدأ من المدن الكبرى.",
+  "pro": [
+   "قريبة من مراكش",
+   "رياضات رومانسية بأسعار معتدلة",
+   "بلد مسلم والحلال هو الأصل"
+  ],
+  "con": [
+   "الرياح قوية والمدينة معروفة برياضات ركوب الأمواج بالطائرة الورقية",
+   "المدينة القديمة مزدحمة نهارًا",
+   "الرياضات الريفية بعيدة عن المدينة"
+  ],
+  "src": [
+   "https://www.sayidaty.net/node/871241",
+   "https://www.originaltravel.co.uk/collections/honeymoon-morocco",
+   "https://theculturetrip.com/africa/morocco/articles/a-couples-travel-guide-to-morocco",
+   "https://www.thehotelguru.com/best-hotels-in/morocco/essaouira",
+   "https://www.oyster.com/fr/essaouira/hotels/roundups/most-romantic-hotels-in-essaouira-morocco/"
+  ],
+  "bm": [
+   3,
+   4,
+   5
+  ],
+  "hl": "المغرب بلد مسلم والطعام حلال والمساجد في كل حي.",
+  "tr": "حافلات منتظمة من مراكش نحو ثلاث ساعات.",
+  "hotels": [
+   {
+    "n": "Dar Maya",
+    "tier": 2,
+    "su": "https://www.oyster.com/fr/essaouira/hotels/roundups/most-romantic-hotels-in-essaouira-morocco/"
+   },
+   {
+    "n": "Ryad Watier & Spa",
+    "tier": 2,
+    "su": "https://www.booking.com/romantic/city/ma/essaouira.html?aid=377798"
+   },
+   {
+    "n": "Dar Adul",
+    "tier": 2,
+    "su": "https://www.thehotelguru.com/best-hotels-in/morocco/essaouira"
+   },
+   {
+    "n": "Le Jardin des Douars",
+    "tier": 3,
+    "su": "https://theculturetrip.com/articles/where-to-stay-in-essaouira-moroccos-windy-city"
+   },
+   {
+    "n": "Riad Baoussala",
+    "tier": 3,
+    "su": "https://www.oyster.com/fr/essaouira/hotels/roundups/most-romantic-hotels-in-essaouira-morocco/"
+   }
+  ],
+  "wv": [
+   "Essaouira"
+  ]
+ },
+ {
+  "c": "إندونيسيا",
+  "k": "id_lombok",
+  "n": "لومبوك — جزيرة الألف مسجد",
+  "city": null,
+  "clim": [
+   "Mataram (city)"
+  ],
+  "ll": [
+   -8.49,
+   116.04
+  ],
+  "img": "Lombok",
+  "f": [
+   "شواطئ هادئة منعزلة",
+   "فازت بجائزة «أفضل وجهة شهر عسل حلال في العالم»",
+   "مطاعم بشهادة حلال ومساجد في كل مكان"
+  ],
+  "v": "بديل أهدأ من بالي بأغلبية مسلمة، وتُعرف بـ«أرض الألف مسجد».",
+  "pro": [
+   "بيئة مسلمة والحلال هو الأصل",
+   "منتجع بلا كحول مثل كاتامران",
+   "شواطئ أقل ازدحامًا"
+  ],
+  "con": [
+   "تجنّب جيلي تراوانغان (جزيرة حفلات)، واختر جيلي مينو أو جيلي إير",
+   "الخدمات أقل تطورًا من بالي",
+   "لم نجد مصدرًا لأفضل الأشهر (المذكورة تقدير من المناخ)"
+  ],
+  "src": [
+   "https://www.thejakartapost.com/news/2015/10/22/lombok-named-best-halal-tourism-destination",
+   "https://www.thejakartapost.com/news/2019/04/09/lombok-dubbed-indonesias-best-halal-destination.html",
+   "https://www.arabnews.com/travel/lombok-aims-to-be-the-new-bali-2619700",
+   "https://www.sayidaty.net/node/1830237",
+   "https://halalbooking.com/en/blog/explore-the-magnificent-island-of-lombok-in-indonesia-2"
+  ],
+  "bm": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "hl": "أغلبية مسلمة ومطاعم بشهادة حلال. منتجع Katamaran قرب سنغيغي خالٍ من الكحول ويقدّم الحلال فقط (HalalBooking). جزر جيلي أقل جاهزية للحلال من سنغيغي.",
+  "tr": "منتجع بولمان في كوتا ماندليكا على بعد نحو 20 دقيقة من مطار لومبوك الدولي، وسنغيغي نحو ساعة بالسيارة.",
+  "hotels": [
+   {
+    "n": "Qunci Villas Resort",
+    "tier": 2,
+    "su": "https://www.expedia.com/lp/theme-vacations/honeymoon-vacations/11999/Lombok"
+   },
+   {
+    "n": "Novotel Lombok Resort & Villas",
+    "tier": 2,
+    "su": "https://au.trip.com/hotels/luxury/city/id/lombok.html"
+   },
+   {
+    "n": "Katamaran Resort",
+    "tier": 3,
+    "su": "https://halalbooking.com/en/blog/explore-the-magnificent-island-of-lombok-in-indonesia-2"
+   },
+   {
+    "n": "Pullman Lombok Merujani Mandalika Beach Resort",
+    "tier": 3,
+    "su": "https://au.trip.com/hotels/luxury/city/id/lombok.html"
+   }
+  ],
+  "wv": [
+   "Lombok",
+   "Senggigi"
+  ]
+ },
+ {
+  "c": "إندونيسيا",
+  "k": "id_bandung",
+  "n": "باندونق وبونشاك — مرتفعات جاوة الباردة",
+  "city": null,
+  "clim": [
+   "Bandung"
+  ],
+  "ll": [
+   -6.91,
+   107.61
+  ],
+  "img": "Bandung",
+  "f": [
+   "جو معتدل على ارتفاع نحو 768 م",
+   "تل موكو وغابة صنوبر بونشاك بينتانغ بإطلالات الغروب",
+   "بحيرة كاوه بوتيه البركانية ومنتجعات الغابة في ليمبانغ"
+  ],
+  "v": "«مدينة الزهور» الباردة، وكتبت عنها وزارة السياحة الإندونيسية صفحة بالعربية موجّهة للسعوديين.",
+  "pro": [
+   "بيئة مسلمة والحلال هو الأصل",
+   "قريبة من جاكرتا بالقطار السريع",
+   "أسعار معتدلة"
+  ],
+  "con": [
+   "البقاء عند كاوه بوتيه لا يتجاوز 15 دقيقة بسبب الكبريت",
+   "لا محطة للقطار السريع داخل باندونق نفسها",
+   "لم نجد مصدرًا لأفضل الأشهر (المذكورة تقدير من المناخ)"
+  ],
+  "src": [
+   "https://www.indonesia.travel/sa-ar/travel-ideas/adventure/honeymoon-destinations-in-bandung/",
+   "https://www.okaz.com.sa/local/na/2225952",
+   "https://sg.trip.com/guide/transport/whoosh-train.html",
+   "https://en.antaranews.com/amp/news/298830/whoosh-fast-train-covers-jakarta-bandung-distance-in-40-minutes-vp"
+  ],
+  "bm": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "hl": "منطقة أغلبيتها مسلمة والطعام حلال عمومًا والمساجد في كل مكان.",
+  "tr": "قطار Whoosh السريع من محطة حليم في جاكرتا نحو 40–46 دقيقة، ثم قطار مكوكي من بادالارانغ إلى باندونق؛ تذكرة الدرجة الاقتصادية المميزة نحو 150,000 روبية (تسعير متغير). بالطريق أو القطار العادي نحو 3 ساعات.",
+  "hotels": [
+   {
+    "n": "Grafika Cikole",
+    "tier": 1,
+    "p": "IDR 850,000 · Indonesia.travel (تاريخ السعر غير مذكور)",
+    "su": "https://www.indonesia.travel/sa-ar/travel-ideas/adventure/honeymoon-destinations-in-bandung/"
+   },
+   {
+    "n": "Dulang Resort and Resto",
+    "tier": 2,
+    "p": "IDR 900,000–1,500,000 · Indonesia.travel (تاريخ السعر غير مذكور)",
+    "su": "https://www.indonesia.travel/sa-ar/travel-ideas/adventure/honeymoon-destinations-in-bandung/"
+   },
+   {
+    "n": "InterContinental Bandung Dago Pakar",
+    "tier": 3,
+    "p": "IDR 1,000,000–4,000,000 · Indonesia.travel (تاريخ السعر غير مذكور)",
+    "su": "https://www.indonesia.travel/sa-ar/travel-ideas/adventure/honeymoon-destinations-in-bandung/"
+   }
+  ],
+  "wv": [
+   "Bandung",
+   "Puncak"
+  ]
+ },
+ {
+  "c": "ماليزيا",
+  "k": "my_kotakinabalu",
+  "n": "كوتا كينابالو — صباح في بورنيو",
+  "city": null,
+  "clim": [
+   "Labuan"
+  ],
+  "ll": [
+   5.98,
+   116.07
+  ],
+  "img": "Kota Kinabalu",
+  "f": [
+   "منتجعات شاطئية فاخرة",
+   "بوابة متنزه كينابالو وجبل كينابالو",
+   "مسجد مدينة كوتا كينابالو على الماء معلم بارز"
+  ],
+  "v": "مدينة ساحلية في بورنيو تجمع الشاطئ والغابة والجبل، والحلال فيها سهل.",
+  "pro": [
+   "الحلال متوفر بسهولة",
+   "منتجع تانجونغ آرو على بعد 10 دقائق من المطار",
+   "طبيعة متنوعة"
+  ],
+  "con": [
+   "نوفمبر إلى يناير موسم أمطار",
+   "منتجع راسا ريا بعيد عن المطار (نحو 53 دقيقة)",
+   "الخيارات الموثقة لدينا فاخرة فقط"
+  ],
+  "src": [
+   "https://www.sayidaty.net/node/1301021",
+   "https://says.com/my/lifestyle/malaysia-all-year-travel-calendar",
+   "https://www.tripzilla.com/excellence-awards/2026/dmo/best-muslim-friendly-destination",
+   "https://www.shangri-la.com/kotakinabalu/tanjungaruresort/about"
+  ],
+  "bm": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "hl": "الحلال سهل والمساجد متوفرة. ابحث عن فنادق حاصلة على اعتراف ITC MFAR الماليزي الصديق للمسلمين.",
+  "tr": "شانغريلا تانجونغ آرو نحو 10 دقائق بالطريق من مطار كوتا كينابالو الدولي، وشانغريلا راسا ريا نحو 53 دقيقة.",
+  "hotels": [
+   {
+    "n": "Shangri-La Tanjung Aru, Kota Kinabalu",
+    "tier": 3,
+    "su": "https://www.shangri-la.com/kotakinabalu/tanjungaruresort/about"
+   },
+   {
+    "n": "Shangri-La Rasa Ria, Kota Kinabalu",
+    "tier": 3,
+    "su": "https://www.hotels.com/ho142966"
+   }
+  ],
+  "wv": [
+   "Kota Kinabalu"
+  ]
+ },
+ {
+  "c": "تايلاند",
+  "k": "th_samui",
+  "n": "كوه ساموي — جزيرة بقرى مسلمة",
+  "city": null,
+  "clim": [
+   "Ko Samui"
+  ],
+  "ll": [
+   9.51,
+   100.01
+  ],
+  "img": "Ko Samui",
+  "f": [
+   "قريتان مسلمتان بمسجدين: هوا ثانون وبانغ راك",
+   "منتجعات فاخرة يقدّم بعضها الحلال",
+   "شواطئ ماي نام الهادئة"
+  ],
+  "v": "جزيرة استوائية فيها مجتمع مسلم قديم، فيسهل على الزوجين إيجاد الطعام والمسجد.",
+  "pro": [
+   "مطاعم حلال معروفة في القرى المسلمة",
+   "منتجعات تُخلي الغرف من الكحول عند الحجز عبر HalalBooking",
+   "خيارات واسعة من المنتجعات"
+  ],
+  "con": [
+   "تشاوينغ فيها حياة ليلية صاخبة",
+   "حساء توم يام قد يحتوي مرق الخنزير: اطلبه من مطاعم مسلمة فقط",
+   "لم نجد مصدرًا لأفضل الأشهر (المذكورة تقدير من المناخ)"
+  ],
+  "src": [
+   "https://salaamthailand.com/ar/wiki/city/koh-samui/",
+   "https://halalspy.com/halal-food-guide/asia/koh-samui/",
+   "https://halalbooking.com/en/halal-friendly-holidays-ko-samui/l/946"
+  ],
+  "bm": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "hl": "قرية هوا ثانون (الساحل الشرقي) وبانغ راك (الشمال) فيهما مسجدان. مطاعم حلال: Ihsan في هوا ثانون وFaria Halal. ابحث عن شعار الحلال التايلندي CICOT.",
+  "tr": "منتجع كونراد على بعد نحو 51 دقيقة (32 كم) من مطار ساموي (HalalBooking).",
+  "hotels": [
+   {
+    "n": "Samui Paradise Chaweng Beach Resort & Spa",
+    "tier": 2,
+    "su": "https://halalbooking.com/en/samui-paradise-chaweng-beach-resort-spa/p/24905"
+   },
+   {
+    "n": "Santiburi Koh Samui",
+    "tier": 3,
+    "su": "https://halalbooking.com/en/santiburi-koh-samui/p/32000"
+   },
+   {
+    "n": "Banyan Tree Samui",
+    "tier": 3,
+    "su": "https://halalbooking.com/en/banyan-tree-samui/p/32372"
+   },
+   {
+    "n": "Conrad Koh Samui",
+    "tier": 3,
+    "su": "https://halalbooking.com/en/conrad-koh-samui/p/24391"
+   }
+  ],
+  "wv": [
+   "Ko Samui"
+  ]
+ },
+ {
+  "c": "اليابان",
+  "k": "jp_hokkaido",
+  "n": "هوكايدو — سابورو وفورانو",
+  "city": null,
+  "clim": [
+   "Sapporo",
+   "Furano, Hokkaido"
+  ],
+  "ll": [
+   43.06,
+   141.35
+  ],
+  "img": "Furano, Hokkaido",
+  "f": [
+   "مهرجان الثلج في سابورو كل فبراير",
+   "حقول اللافندر في فورانو في يوليو",
+   "صفحة حلال رسمية من سياحة سابورو"
+  ],
+  "v": "جزيرة الشمال الباردة: ثلج ومنحوتات جليدية شتاءً وحقول لافندر صيفًا.",
+  "pro": [
+   "موسمان مميزان صيفًا وشتاءً",
+   "مطاعم حلال مدرجة رسميًا (رامن حلال وكاري الحساء)",
+   "مصلى في مزرعة توميتا للافندر"
+  ],
+  "con": [
+   "برد قارس في الشتاء",
+   "المسافات بين المدن طويلة",
+   "الحلال خارج سابورو محدود"
+  ],
+  "src": [
+   "https://www.sapporo.travel/en/info/useful_information/halal_restaurants_in_sapporo/",
+   "https://halalmedia.jp/en/archives/27239/prayer-room-established-lavender-field-farm-tomita-hokkaido/",
+   "https://halalmedia.jp/archives/35493/sapporo-hotelmystayspremiersapporo-prayer/"
+  ],
+  "bm": [
+   2,
+   7
+  ],
+  "ev": [
+   [
+    2,
+    "مهرجان سابورو للثلج",
+    "سابورو (هوكايدو): منحوتات ثلج وجليد عملاقة؛ 4–11 فبراير 2027",
+    "https://www.sapporo.travel/en/event/event-list/?cssn%5B%5D=s-winter"
+   ],
+   [
+    7,
+    "موسم اللافندر في فورانو",
+    "فورانو (هوكايدو): حقول لافندر يوليو حتى منتصف أغسطس؛ مزرعة توميتا فيها مصلى",
+    "https://halalmedia.jp/en/archives/27239/prayer-room-established-lavender-field-farm-tomita-hokkaido/"
+   ]
+  ],
+  "hl": "موقع سياحة سابورو الرسمي يدرج مطاعم حلال. مزرعة توميتا في فورانو فيها مصلى (2017). فندق MYSTAYS PREMIER Sapporo Park فيه مصلى وميضأة وقائمة طعام بلحم حلال.",
+  "tr": "لا تفاصيل نقل موثقة في مصادرنا.",
+  "hotels": [
+   {
+    "n": "Hotel Nets Sapporo",
+    "tier": 1,
+    "su": "https://halalbooking.com/en-us/hotel-nets-sapporo/p/81460"
+   },
+   {
+    "n": "KEIO PRELIA HOTEL SAPPORO",
+    "tier": 2,
+    "su": "https://halalbooking.com/en/keio-prelia-hotel-sapporo/p/83371"
+   },
+   {
+    "n": "HOTEL MYSTAYS PREMIER Sapporo Park",
+    "tier": 2,
+    "su": "https://halalmedia.jp/archives/35493/sapporo-hotelmystayspremiersapporo-prayer/"
+   }
+  ],
+  "wv": [
+   "Sapporo",
+   "Furano"
+  ]
+ },
+ {
+  "c": "كوريا الجنوبية",
+  "k": "kr_busan",
+  "n": "بوسان — هيونداي وشاطئ غوانغالي",
+  "city": null,
+  "clim": [
+   "Busan"
+  ],
+  "ll": [
+   35.16,
+   129.16
+  ],
+  "img": "Busan",
+  "f": [
+   "كبسولات السماء في حديقة هيونداي بلولاين، يصفها Klook بالمكان الرومانسي للأزواج",
+   "عرض الألعاب النارية فوق غوانغالي في نوفمبر",
+   "مطاعم حلال قرب هيونداي"
+  ],
+  "v": "مدينة ساحلية حيوية تكمّل رحلة سيول، وفيها مسجد ومطاعم حلال.",
+  "pro": [
+   "مسجد الفتح قرب محطة دوسيل",
+   "مطاعم حلال تركية وهندية في هيونداي",
+   "فنادق يُخلي بعضها الغرف من الكحول"
+  ],
+  "con": [
+   "بعض المطاعم الحلال تقدّم الكحول",
+   "المسجد مصلى متواضع",
+   "الصيف رطب ومزدحم"
+  ],
+  "src": [
+   "https://klook.com/en-MY/blog/muslim-friendly-busan-itinerary",
+   "https://my.trip.com/guide/muslim-travel/muslim-friendly-destinations-in-korea.html",
+   "https://www.pelago.com/en/articles/halal-food-in-busan/",
+   "https://www.gulf-times.com/article/697176/international/korea/halal-travel-in-korea-a-guide-to-muslim-friendly-destinations/amp"
+  ],
+  "bm": [
+   9,
+   10,
+   11
+  ],
+  "ev": [
+   [
+    11,
+    "مهرجان بوسان للألعاب النارية",
+    "بوسان، شاطئ غوانغالي: عرض ألعاب نارية؛ أوائل نوفمبر؛ مقاعد مدفوعة",
+    "https://www.busan.go.kr/eng/bsevents/1752782"
+   ]
+  ],
+  "hl": "مسجد الفتح قرب محطة دوسيل (مصلى متواضع مع ميضأة). مطاعم حلال تركية وهندية قربه وفي هيونداي، وبعضها يقدّم الكحول. تصدر هيئة سياحة بوسان دليلًا فيه مطاعم ومصليات للمسلمين.",
+  "tr": "فندق Shilla Stay Haeundae على بعد نحو 20 كم من مطار غيمهاي (HalalBooking).",
+  "hotels": [
+   {
+    "n": "Shilla Stay Haeundae Beach BEXCO",
+    "tier": 2,
+    "su": "https://halalbooking.com/en/shilla-stay-busan-haeundae/p/81299"
+   },
+   {
+    "n": "Sunset Hotel",
+    "tier": 2,
+    "su": "https://halalbooking.com/en/sunset-hotel/p/80408"
+   },
+   {
+    "n": "Ananti Hotel Busan",
+    "tier": 3,
+    "su": "https://klook.com/en-MY/blog/muslim-friendly-busan-itinerary"
+   }
+  ],
+  "wv": [
+   "Busan"
+  ]
+ },
+ {
+  "c": "فيتنام",
+  "k": "vn_phuquoc",
+  "n": "فو كوك — جزيرة المنتجعات",
+  "city": null,
+  "clim": [
+   "Phú Quốc"
+  ],
+  "ll": [
+   10.23,
+   103.96
+  ],
+  "img": "Phú Quốc",
+  "f": [
+   "منتجعات شاطئية بأسعار متنوعة",
+   "مطاعم حلال في دونغ دونغ",
+   "منتجعات فينبيرل بزوايا حلال في البوفيه"
+  ],
+  "v": "جزيرة استوائية في جنوب فيتنام تتجه لاستقطاب السياح المسلمين.",
+  "pro": [
+   "مطعم حلال معتمد ومطعم ماليزي",
+   "منتجعات تقدّم الحلال عند الطلب",
+   "منتجعات تُخلي الغرف من الكحول عند الحجز عبر HalalBooking"
+  ],
+  "con": [
+   "لا مساجد كبيرة؛ بعض الفنادق تهيّئ مكانًا للصلاة",
+   "ادعاءات الحلال في المنتجعات منها هي",
+   "لم نجد مصدرًا لأفضل الأشهر (المذكورة تقدير من المناخ)"
+  ],
+  "src": [
+   "https://vinpearl.com/en/halal-food-in-phu-quoc",
+   "https://news.tuoitre.vn/vietnams-phu-quoc-urged-to-welcome-growing-muslim-tourist-market-103250925163451221.htm",
+   "https://halalbooking.com/en/blog/from-emerald-bays-to-golden-sands-vietnam-awaits",
+   "https://muslimtravelvietnam.com/articles/muslim-travel-vietnam-recommended-muslim-friendly-hotels-in-phu-quoc-island/"
+  ],
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "hl": "Halal Phu Quoc Restaurant (معتمد) وSri Mutiara الماليزي في دونغ دونغ. فينبيرل تقول إن في بوفيهاتها زوايا حلال (ادعاء المنتجع). لا مساجد كبيرة في الجزيرة.",
+  "tr": "منتجع The Shells يوفر نقلًا مجانيًا من المطار بحسب HalalBooking.",
+  "hotels": [
+   {
+    "n": "Sea Sense Resort",
+    "tier": 2,
+    "p": "EUR 106 · HalalBooking ديسمبر 2026",
+    "su": "https://halalbooking.com/en/sea-sense-resort/p/309388"
+   },
+   {
+    "n": "The Shells Resort & Spa",
+    "tier": 2,
+    "p": "EUR 109 · HalalBooking ديسمبر 2026",
+    "su": "https://halalbooking.com/en/the-shells-resort-spa-phu-quoc/p/8895"
+   },
+   {
+    "n": "Sheraton Phu Quoc Long Beach Resort",
+    "tier": 3,
+    "p": "EUR 152 · HalalBooking ديسمبر 2026",
+    "su": "https://halalbooking.com/en/sheraton-phu-quoc-long-beach-resort/p/309606"
+   },
+   {
+    "n": "New World Phu Quoc Resort",
+    "tier": 3,
+    "p": "EUR 282 · HalalBooking ديسمبر 2026",
+    "su": "https://halalbooking.com/en/new-world-phu-quoc-resort/p/309698"
+   }
+  ],
+  "wv": [
+   "Phu Quoc"
+  ]
+ },
+ {
+  "c": "أستراليا",
+  "k": "au_melbourne",
+  "n": "ملبورن وطريق المحيط العظيم",
+  "city": null,
+  "clim": [
+   "Melbourne",
+   "Lorne, Victoria"
+  ],
+  "ll": [
+   -37.81,
+   144.96
+  ],
+  "img": "The Twelve Apostles (Victoria)",
+  "f": [
+   "طريق المحيط العظيم رحلة قيادة ساحلية شهيرة",
+   "مطاعم ومعارض فنية في ملبورن",
+   "دليل رسمي للمسلمين من سياحة أستراليا"
+  ],
+  "v": "مدينة ثقافية فيها شارع كامل من المطاعم الحلال، تتبعها رحلة قيادة ساحلية إلى صخور الحواريين الاثني عشر.",
+  "pro": [
+   "شارع سيدني رود في برنزويك مليء بالمطاعم الحلال",
+   "متحف أستراليا الإسلامي",
+   "مسار قيادة ساحلي صديق للمسلمين من سياحة أستراليا"
+  ],
+  "con": [
+   "القيادة على اليسار في الطريق الساحلي",
+   "لم نجد فنادق موثقة على الطريق الساحلي نفسه",
+   "بعيدة جدًا عن الخليج"
+  ],
+  "src": [
+   "https://www.australia.com/en-sg/places/melbourne-and-surrounds/halal-friendly-guide.html",
+   "https://australia.com/en-my/trips-and-itineraries/melbourne-and-surrounds/muslim-friendly-guide-melbourne-to-sydney-coastal-drive.html",
+   "https://www.theknot.com/content/australia-honeymoon-weather-travel-guide",
+   "https://halalbooking.com/en/miami-hotel-melbourne/p/391839"
+  ],
+  "bm": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "hl": "متحف أستراليا الإسلامي في ثورنبري، وشارع سيدني رود في برنزويك فيه مطاعم حلال كثيرة، ومطعم Chinta Ria Soul الماليزي فيه خيارات حلال (سياحة أستراليا).",
+  "tr": "لسياحة أستراليا مسار قيادة ساحلي صديق للمسلمين من ملبورن إلى سيدني. فندق Grand Chancellor على بعد نحو 19 كم من مطار ملبورن.",
+  "hotels": [
+   {
+    "n": "Miami Hotel Melbourne",
+    "tier": 1,
+    "su": "https://halalbooking.com/en/miami-hotel-melbourne/p/391839"
+   },
+   {
+    "n": "Hotel Grand Chancellor Melbourne",
+    "tier": 2,
+    "su": "https://halalbooking.com/en/hotel-grand-chancellor-melbourne/p/181424"
+   },
+   {
+    "n": "Hyatt Centric Melbourne",
+    "tier": 3,
+    "su": "https://halalbooking.com/en/hyatt-centric-melbourne/p/396370"
+   },
+   {
+    "n": "Sheraton Melbourne Hotel",
+    "tier": 3,
+    "su": "https://halalbooking.com/en/sheraton-melbourne-hotel/p/181445"
+   }
+  ],
+  "wv": [
+   "Melbourne",
+   "Great Ocean Road"
+  ]
+ },
+ {
+  "c": "سريلانكا",
+  "k": "lk_kandyella",
+  "n": "كاندي وإيلا — العاصمة الثقافية ومرتفعات الشاي",
+  "city": null,
+  "clim": [
+   "Kandy",
+   "Badulla"
+  ],
+  "ll": [
+   7.29,
+   80.63
+  ],
+  "img": "Nine Arch Bridge",
+  "f": [
+   "رحلة القطار من كاندي إلى إيلا من أجمل رحلات القطار",
+   "كاندي العاصمة الثقافية",
+   "إيلا قرية جبلية هادئة للعرسان"
+  ],
+  "v": "مسار جبلي أخضر بين مزارع الشاي، يكمل نوارا إليا ويناسب من يحب الطبيعة الهادئة.",
+  "pro": [
+   "طبيعة خضراء وجو معتدل",
+   "رحلة قطار شهيرة",
+   "منتجعات بإطلالات جبلية في إيلا"
+  ],
+  "con": [
+   "لا بيانات حلال موثقة في مصادرنا لهذه المنطقة",
+   "لم نجد فنادق موثقة داخل كاندي",
+   "لم نجد مصدرًا لأفضل الأشهر للمرتفعات (المذكورة تقدير من المناخ)"
+  ],
+  "src": [
+   "https://www.timbuktutravel.com/blog/?p=11013",
+   "https://traveltriangle.com/blog/?p=286569",
+   "https://traveltriangle.com/blog/honeymoon-places-in-sri-lanka/",
+   "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka",
+   "https://www.theknot.com/content/sri-lanka-honeymoon-guide"
+  ],
+  "bm": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "hl": "لم نجد في مصادرنا مطاعم حلال مسمّاة هنا؛ اسأل الفندق عن مصدر اللحوم أو اختر المأكولات النباتية والبحرية.",
+  "tr": "قطار جبلي سياحي من كاندي إلى إيلا.",
+  "hotels": [
+   {
+    "n": "Jetwing Kaduruketha",
+    "tier": 2,
+    "p": "USD 155–350 · Destinationless Travel ديسمبر 2026",
+    "su": "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka"
+   },
+   {
+    "n": "98 Acres Resort and Spa",
+    "tier": 3,
+    "p": "USD 200–519 · Destinationless Travel ديسمبر 2026",
+    "su": "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka"
+   }
+  ],
+  "wv": [
+   "Kandy",
+   "Ella"
+  ]
+ },
+ {
+  "c": "سريلانكا",
+  "k": "lk_southcoast",
+  "n": "الساحل الجنوبي — بنتوتا وغالي وميريسا",
+  "city": null,
+  "clim": [
+   "Galle"
+  ],
+  "ll": [
+   6.03,
+   80.22
+  ],
+  "img": "Galle Fort",
+  "f": [
+   "بحيرات هادئة ورياضات مائية في بنتوتا",
+   "فنادق بوتيك داخل أسوار قلعة غالي",
+   "موسم الحيتان الزرقاء في ميريسا"
+  ],
+  "v": "شواطئ الجنوب والغرب في أفضل حالها من ديسمبر إلى أبريل، مع قلعة غالي التاريخية.",
+  "pro": [
+   "قريب من كولومبو بالسيارة",
+   "شواطئ وحيتان وتاريخ في مكان واحد",
+   "تأشيرة إلكترونية مجانية لمواطني الخليج بحسب رحّال/ويجو (يونيو 2026)"
+  ],
+  "con": [
+   "الساحل الشرقي هو الأنسب من مايو إلى أكتوبر لا الجنوبي",
+   "لا بيانات حلال موثقة في مصادرنا لهذه المنطقة",
+   "معلومة التأشيرة من مصدر واحد: تحقق من الموقع الرسمي"
+  ],
+  "src": [
+   "https://www.resplendentceylon.com/our-journal/five-reasons-why-you-should-choose-sri-lanka-for-your-honeymoon/",
+   "https://traveltriangle.com/blog/?p=286569",
+   "https://rahhal.wego.com/blog/%D8%A7%D8%B1%D8%AE%D8%B5-%D9%88%D8%AC%D9%87%D8%A7%D8%AA-%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D8%B3%D9%84-2026/",
+   "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka"
+  ],
+  "bm": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "ev": [
+   [
+    11,
+    "موسم الحيتان الزرقاء في ميريسا",
+    "ميريسا (الساحل الجنوبي): نوفمبر–أبريل والذروة ديسمبر–مارس",
+    "https://www.lakpura.com/pages/whale-watching"
+   ]
+  ],
+  "hl": "لم نجد في مصادرنا مطاعم حلال مسمّاة على الساحل الجنوبي؛ اسأل الفندق عن مصدر اللحوم أو اختر المأكولات البحرية والنباتية.",
+  "tr": "بنتوتا على مسافة قصيرة بالسيارة من كولومبو وغالي، وكيب ويليغاما نحو 30 دقيقة من قلعة غالي.",
+  "hotels": [
+   {
+    "n": "Sergeant House (أوناواتونا)",
+    "tier": 1,
+    "p": "USD 100–200 · Destinationless Travel ديسمبر 2026",
+    "su": "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka"
+   },
+   {
+    "n": "Sri Sharavi Beach Villas (ميريسا)",
+    "tier": 2,
+    "p": "USD 144–317 · Destinationless Travel ديسمبر 2026",
+    "su": "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka"
+   },
+   {
+    "n": "Sielen Diva (أوناواتونا)",
+    "tier": 2,
+    "p": "USD 290–420 · Destinationless Travel ديسمبر 2026",
+    "su": "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka"
+   },
+   {
+    "n": "Cape Weligama",
+    "tier": 3,
+    "p": "USD 500–830 · Destinationless Travel ديسمبر 2026",
+    "su": "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka"
+   }
+  ],
+  "wv": [
+   "Bentota",
+   "Galle",
+   "Mirissa"
+  ]
+ },
+ {
+  "c": "تركيا",
+  "k": "tr_bursa",
+  "n": "بورصة وأولوداغ — العاصمة العثمانية الأولى وجبلها",
+  "city": null,
+  "clim": [
+   "Bursa"
+  ],
+  "ll": [
+   40.19,
+   29.06
+  ],
+  "img": "Uludağ",
+  "f": [
+   "أول عاصمة عثمانية ومدرجة في اليونسكو منذ 2014 مع قرية جوماليكيزيك",
+   "تلفريك أولوداغ يعمل طوال العام",
+   "فنادق سبا بمياه حرارية في حي تشكرغة"
+  ],
+  "v": "مدينة إسلامية تاريخية قريبة من إسطنبول، مع جبل ثلجي شتاءً.",
+  "pro": [
+   "مدينة مسلمة والحلال هو الأصل",
+   "سهلة الوصول من إسطنبول",
+   "تصلح في الربيع والخريف والشتاء"
+  ],
+  "con": [
+   "مهرجان أولوداغ الشتوي حفلات موسيقية فلا يناسب",
+   "بعض الفنادق الكبرى تقدّم الكحول",
+   "ترتيب الفنادق في مواقع المقارنة قد يتأثر بالعمولات"
+  ],
+  "src": [
+   "https://rahhal.wego.com/blog/%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D9%81%D9%8A-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%B1/",
+   "https://al-ain.com/article/honeymoon-destinations-t-rkiye-best-hotels-cost",
+   "https://www.travelmyth.com/Uludag/Hotels/romantic"
+  ],
+  "bm": [
+   4,
+   5,
+   9,
+   10,
+   12,
+   1,
+   2
+  ],
+  "hl": "بورصة مدينة تركية مسلمة والطعام حلال عمومًا والمساجد التاريخية كثيرة.",
+  "tr": "قريبة وسهلة الوصول من إسطنبول، وتلفريك أولوداغ يعمل طوال العام (رحّال/ويجو).",
+  "hotels": [
+   {
+    "n": "Hilton Bursa Convention Center & Spa",
+    "tier": 2,
+    "su": "https://www.travelmyth.com/Uludag/Hotels/romantic"
+   },
+   {
+    "n": "Oksijen Zone Hotel & Spa (أولوداغ)",
+    "tier": 2,
+    "su": "https://www.travelmyth.co.uk/Uludag/Hotels"
+   },
+   {
+    "n": "Swissotel Uludag Bursa",
+    "tier": 3,
+    "su": "https://www.travelmyth.com/Uludag/Hotels/romantic"
+   },
+   {
+    "n": "Mövenpick Hotel & Thermal Spa Bursa",
+    "tier": 3,
+    "su": "https://www.travelmyth.com/Uludag/Hotels/romantic"
+   }
+  ],
+  "wv": [
+   "Bursa",
+   "Uludağ"
+  ]
+ },
+ {
+  "c": "تركيا",
+  "k": "tr_fethiye",
+  "n": "فتحية وأولودنيز — البحيرة الزرقاء",
+  "city": null,
+  "clim": [
+   "Fethiye"
+  ],
+  "ll": [
+   36.55,
+   29.12
+  ],
+  "img": "Ölüdeniz",
+  "f": [
+   "البحيرة الزرقاء محمية طبيعية بمياه هادئة دافئة",
+   "الطيران الشراعي من جبل باباداغ",
+   "صفحة رسمية بالعربية من GoTürkiye"
+  ],
+  "v": "خليج فيروزي هادئ على الساحل التركي الجنوبي الغربي.",
+  "pro": [
+   "مياه هادئة دافئة",
+   "طبيعة جبلية وبحرية",
+   "بلد مسلم والحلال متوفر"
+  ],
+  "con": [
+   "الشواطئ مختلطة ومزدحمة صيفًا",
+   "المنتجعات الشاملة تقدّم الكحول ضمن الباقة",
+   "الطيران الشراعي مغامرة ليست للجميع"
+  ],
+  "src": [
+   "https://development.goturkiye.com/ar/fethiye/oludeniz",
+   "https://www.turkeytourorganizer.com/blog/ar-turkish-dead-sea-oludeniz/",
+   "https://www.dailysabah.com/life/lost-in-blue-10-must-see-spots-in-turkeys-fethiye/news"
+  ],
+  "bm": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "hl": "تركيا بلد مسلم والطعام حلال عمومًا، لكن المنتجعات الشاملة تقدّم الكحول ضمن الباقة.",
+  "tr": "أقرب مطار هو دالامان، على بعد نحو 37 كم من منتجع Liberty Lykia (موقع حجز).",
+  "hotels": [
+   {
+    "n": "Kibele Hotel",
+    "tier": 1,
+    "su": "https://ie.hotels.com/ho622749856/kibele-hotel-fethiye-turkey"
+   },
+   {
+    "n": "Club & Hotel Letoonia",
+    "tier": 3,
+    "su": "https://ms.hotels.com/en/de1635961-qu4/luxury-hotels-fethiye-turkey"
+   },
+   {
+    "n": "Liberty Lykia (للبالغين، شامل)",
+    "tier": 3,
+    "su": "https://www.hotels.com/ho687308"
+   }
+  ],
+  "wv": [
+   "Fethiye",
+   "Ölüdeniz"
+  ]
+ },
+ {
+  "c": "جورجيا",
+  "k": "ge_sighnaghi",
+  "n": "سيغناغي — «مدينة الحب» فوق وادي ألازاني",
+  "city": null,
+  "clim": [
+   "Telavi"
+  ],
+  "ll": [
+   41.62,
+   45.92
+  ],
+  "img": "Signagi",
+  "f": [
+   "أزقة حجرية وسور من القرن الثامن عشر بطول نحو 4 كم",
+   "إطلالات على وادي ألازاني",
+   "مكتب زواج يعمل 24 ساعة جعلها «مدينة الحب»"
+  ],
+  "v": "بلدة صغيرة رومانسية على تلة، يرشحها موقع السياحة الجورجي الرسمي للعرسان.",
+  "pro": [
+   "هدوء وإطلالات بانورامية",
+   "فنادق بوتيك صغيرة",
+   "مناسبة لزيارة قصيرة من تبليسي"
+  ],
+  "con": [
+   "تقع في منطقة كاخيتي المشهورة بالنبيذ: اختر الفندق بعناية وتجنب جولات التذوق",
+   "الحلال محدود جدًا خارج تبليسي",
+   "لا تفاصيل نقل موثقة في مصادرنا"
+  ],
+  "src": [
+   "https://georgia.travel/honeymoon-in-georgia",
+   "https://georgia.travel/en/cities-towns/sighnaghi",
+   "https://www.sayidaty.net/node/1504496",
+   "https://ms.hotels.com/ho623268/kabadoni-boutique-hotel-sighnaghi-georgia"
+  ],
+  "bm": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "hl": "لا مطاعم حلال موثقة في سيغناغي، والنبيذ حاضر في أغلب المطاعم. الأفضل الاعتماد على الأطباق النباتية والسمك أو الأكل في تبليسي.",
+  "tr": "لا تفاصيل نقل موثقة في مصادرنا.",
+  "hotels": [
+   {
+    "n": "Hotel Brigitte",
+    "tier": 1,
+    "su": "https://www.advantour.com/georgia/hotels/sighnaghi.htm"
+   },
+   {
+    "n": "Kabadoni Boutique Hotel",
+    "tier": 3,
+    "su": "https://ms.hotels.com/ho623268/kabadoni-boutique-hotel-sighnaghi-georgia"
+   }
+  ],
+  "wv": [
+   "Sighnaghi"
+  ]
+ },
+ {
+  "c": "أذربيجان",
+  "k": "az_sheki",
+  "n": "شكي — قصر الخانات عند سفوح القوقاز",
+  "city": null,
+  "clim": [
+   "Shaki, Azerbaijan"
+  ],
+  "ll": [
+   41.2,
+   47.17
+  ],
+  "img": "Palace of Shaki Khans",
+  "f": [
+   "قصر خانات شكي من القرن الثامن عشر",
+   "مساجد تاريخية وخانات القوافل",
+   "طبيعة القوقاز الخضراء"
+  ],
+  "v": "مدينة عمرها نحو 2,500 عام، ملاذ صيفي في الجبال بعيدًا عن حر باكو.",
+  "pro": [
+   "بلد مسلم والحلال متوفر بسهولة",
+   "المبيت في خان قوافل تاريخي",
+   "طبيعة جبلية خضراء"
+  ],
+  "con": [
+   "بعيدة عن باكو (نحو 358 كم)",
+   "الخدمات أبسط من باكو",
+   "مهرجان طريق الحرير انتقل إلى كنجة في 2026"
+  ],
+  "src": [
+   "https://www.lonelyplanet.com/articles/best-places-to-visit-in-azerbaijan",
+   "https://theculturetrip.com/articles/the-11-most-beautiful-places-in-azerbaijan",
+   "https://www.azal.az/ru/airline/blog/places-to-visit-in-azerbaijan/",
+   "https://wander-lush.org/baku-to-sheki/"
+  ],
+  "bm": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "ev": [
+   [
+    6,
+    "مهرجان طريق الحرير الموسيقي",
+    "شيكي عادةً (انتقل إلى كنجة 2026): يونيو–يوليو",
+    "https://azertag.az/en/xeber/international_silk_road_music_festival_to_open_in_azerbaijan-592058"
+   ]
+  ],
+  "hl": "أذربيجان بلد مسلم والطعام حلال عمومًا، وفي شكي مساجد تاريخية.",
+  "tr": "نحو 358 كم من باكو. الحافلات أرخص خيار وتنطلق عدة مرات يوميًا من باكو، أو بنقل خاص (Wander-Lush).",
+  "hotels": [
+   {
+    "n": "Sheki Karavansaray Hotel",
+    "tier": 1,
+    "su": "https://www.advantour.com/azerbaijan/hotels/sheki.htm"
+   },
+   {
+    "n": "Sheki Saray Hotel",
+    "tier": 2,
+    "su": "https://ms.hotels.com/ho666437/sheki-saray-hotel-sheki-azerbaijan"
+   },
+   {
+    "n": "Marxal Resort & Spa",
+    "tier": 3,
+    "su": "https://www.advantour.com/azerbaijan/hotels/sheki.htm"
+   }
+  ],
+  "wv": [
+   "Sheki"
+  ]
+ }
+]
