@@ -10,6 +10,8 @@ wp=os.path.join(ROOT,"data","wikidata.json")
 W=json.load(open(wp,encoding="utf-8")) if os.path.exists(wp) else {}
 ap=os.path.join(ROOT,"data","airports.json")
 AIR=json.load(open(ap,encoding="utf-8")) if os.path.exists(ap) else {}
+fp=os.path.join(ROOT,"data","flights.json")
+FLP=json.load(open(fp,encoding="utf-8")) if os.path.exists(fp) else {}
 W={k:[{kk:x[kk] for kk in("id","ar","en","ll","img","arw") if x.get(kk)} for x in v] for k,v in W.items() if k!="_date"}
-open(os.path.join(ROOT,"country_data.html"),"w",encoding="utf-8").write("<script>const OSM="+json.dumps(O,ensure_ascii=False,separators=(",",":"))+";const WD="+json.dumps(W,ensure_ascii=False,separators=(",",":"))+";const PR="+json.dumps(P,ensure_ascii=False,separators=(",",":"))+";const AIR="+json.dumps(AIR,ensure_ascii=False,separators=(",",":"))+";</script>\n")
+open(os.path.join(ROOT,"country_data.html"),"w",encoding="utf-8").write("<script>const OSM="+json.dumps(O,ensure_ascii=False,separators=(",",":"))+";const WD="+json.dumps(W,ensure_ascii=False,separators=(",",":"))+";const PR="+json.dumps(P,ensure_ascii=False,separators=(",",":"))+";const AIR="+json.dumps(AIR,ensure_ascii=False,separators=(",",":"))+";const FLP="+json.dumps(FLP,ensure_ascii=False,separators=(",",":"))+";</script>\n")
 print("ok",len(O)-1)
