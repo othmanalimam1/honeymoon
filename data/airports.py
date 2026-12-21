@@ -1,0 +1,60 @@
+"""أقرب مطار (رمز IATA) لكل منطقة ومدينة، من قائمة OurAirports المفتوحة (ملكية عامة).
+الاستخدام: python -X utf8 data/airports.py path/to/airports.csv"""
+import csv,json,math,re,sys
+A=[r for r in csv.DictReader(open(sys.argv[1],encoding="utf-8")) if r["iata_code"] and r["scheduled_service"]=="yes" and r["type"] in("large_airport","medium_airport") and r["iso_country"]!="IL"]
+for r in A:r["la"],r["lo"]=float(r["latitude_deg"]),float(r["longitude_deg"])
+def km(a,b,c,d):
+  p=math.pi/180;h=math.sin((c-a)*p/2)**2+math.cos(a*p)*math.cos(c*p)*math.sin((d-b)*p/2)**2;return 6371*2*math.asin(math.sqrt(h))
+def near(ll,sa=False):
+  d=sorted(((km(ll[0],ll[1],r["la"],r["lo"]),r) for r in A if sa or r["iso_country"]!="SA"),key=lambda x:x[0])
+  big=[x for x in d if x[1]["type"]=="large_airport" and x[0]<=300]
+  intl=[x for x in d if "nternational" in x[1]["name"] and x[0]<=300]
+  pick=big[:2] or intl[:2] or d[:1]
+  pick=[x for i,x in enumerate(pick) if i==0 or x[0]<=150]
+  return [[r["iata_code"],r["name"],round(k)] for k,r in pick]
+S=open("core.html",encoding="utf-8").read()
+LL=json.loads(re.search(r"const LL=(\{.*?\});",S,re.S).group(1))
+i=S.find("const NEW=")+10;NEW=json.JSONDecoder().raw_decode(S[i:])[0]
+for d in NEW:LL.setdefault(d["n"],d.get("ll"))
+i=S.find("const REG=")+10;R=json.JSONDecoder().raw_decode(S[i:])[0]
+# إحداثيات تقريبية لمناطق بلا ll، وتصحيحات يدوية لمطارات أنسب للمسافر الدولي
+LLX={"cappadocia":[38.64,34.83],"kazbegi":[42.66,44.64],"cameron":[4.47,101.38],"nice":[43.70,7.27],"edinburgh":[55.95,-3.19],"lucerne":[47.05,8.31],
+ "florence":[43.77,11.25],"venice":[45.44,12.33],"malaga":[36.72,-4.42],"granada":[37.18,-3.60],"abudhabi":[24.45,54.38],"aqaba":[29.53,35.0],"fes":[34.03,-5.0],
+ "krabi":[8.03,98.83],"chiangmai":[18.79,98.98],"osaka":[34.69,135.5],"miami":[25.76,-80.19],"goldcoast":[-28.0,153.43],"salzburg":[47.8,13.04],"porto":[41.15,-8.61],
+ "mostar":[43.34,17.81],"hanoi":[21.03,105.85]}
+FIX={"tz_serengeti":[["JRO","Kilimanjaro International Airport",None],["ARK","Arusha Airport",None]],
+ "tz_ngorongoro":[["JRO","Kilimanjaro International Airport",None],["ARK","Arusha Airport",None]],
+ "eg_luxoraswan":[["LXR","Luxor International Airport",None],["ASW","Aswan International Airport",None]],
+ "cz_bohemian":[["PRG","Václav Havel Airport Prague",None]],"cz_krumlov":[["PRG","Václav Havel Airport Prague",None]],
+ "hu_heviz":[["BUD","Budapest Liszt Ferenc International Airport",None]],"trabzon":[["TZX","Trabzon Airport",None]],
+ "id_bandung":[["CGK","Soekarno–Hatta International Airport",None]],"cameron":[["KUL","Kuala Lumpur International Airport",None],["IPH","Sultan Azlan Shah Airport",None]],
+ "istanbul":[["IST","İstanbul Airport",None],["SAW","Istanbul Sabiha Gökçen International Airport",None]],
+ "tr_bursa":[["IST","İstanbul Airport",None],["SAW","Istanbul Sabiha Gökçen International Airport",None]],
+ "cappadocia":[["NAV","Nevşehir Kapadokya Airport",None],["ASR","Kayseri Erkilet Airport",None]]}
+out={}
+for n,ll in LL.items():
+  if ll:out[n]=near(ll)
+if "إسطنبول" in out:out["إسطنبول"]=[["IST","İstanbul Airport",None],["SAW","Istanbul Sabiha Gökçen International Airport",None]]
+for L in R.values():
+  for r in L:
+    ll=r.get("ll") or (r.get("city") and LL.get(r["city"])) or LLX.get(r["k"])
+    if r["k"] in FIX:out[r["k"]]=FIX[r["k"]]
+    elif ll:out[r["k"]]=near(ll,sa=r["k"].startswith("sa_") or r["k"] in("alula","abha"))
+# المطار الدولي الرئيسي بدل المطارات الداخلية الصغيرة، وحذف مطار ثانٍ في دولة أخرى
+HUB={"SZB":["KUL","Kuala Lumpur International Airport"],"GMP":["ICN","Incheon International Airport"],"SDU":["GIG","Rio de Janeiro–Galeão International Airport"],
+ "RML":["CMB","Bandaranaike International Airport"],"CIA":["FCO","Rome–Fiumicino Leonardo da Vinci International Airport"],"ITM":["KIX","Kansai International Airport"],
+ "UKB":["KIX","Kansai International Airport"],"ADJ":["AMM","Queen Alia International Airport"],"DMK":["BKK","Suvarnabhumi Airport"],"LGA":["JFK","John F. Kennedy International Airport"],
+ "ORY":["CDG","Charles de Gaulle International Airport"],"PED":None,"WSI":None,"AVV":None,"TSF":None,"GRO":None,"HMB":None}
+CC={r["iata_code"]:r["iso_country"] for r in A};CC.update(JRO="TZ",ARK="TZ",LXR="EG",ASW="EG",NAV="TR",ASR="TR")
+for k,v in out.items():
+  w=[];seen=set()
+  for a in v:
+    if a[0] in HUB:
+      if HUB[a[0]] is None:continue
+      a=[HUB[a[0]][0],HUB[a[0]][1],None]
+    if a[0] in seen or (w and CC.get(a[0])!=CC.get(w[0][0])):continue
+    seen.add(a[0]);w.append(a)
+  out[k]=w[:2]
+json.dump(out,open("data/airports.json","w",encoding="utf-8"),ensure_ascii=False,indent=0)
+print(len(out),"targets")
+for k in ["إسطنبول","cappadocia","jo_wadirum","mv_baa","sc_ladigue","jp_hokkaido","at_zellamsee","eg_luxoraswan","sa_redsea","om_jebelakhdar","tz_serengeti","it_como"]:print(k,out.get(k))

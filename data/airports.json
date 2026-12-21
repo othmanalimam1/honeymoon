@@ -1,0 +1,1595 @@
+{
+"إسطنبول": [
+[
+"IST",
+"İstanbul Airport",
+null
+],
+[
+"SAW",
+"Istanbul Sabiha Gökçen International Airport",
+null
+]
+],
+"باريس": [
+[
+"CDG",
+"Charles de Gaulle International Airport",
+null
+]
+],
+"لندن": [
+[
+"LHR",
+"London Heathrow Airport",
+23
+],
+[
+"LGW",
+"London Gatwick Airport",
+40
+]
+],
+"إنترلاكن": [
+[
+"ZRH",
+"Zürich Airport",
+100
+]
+],
+"روما": [
+[
+"FCO",
+"Rome–Fiumicino Leonardo da Vinci International Airport",
+null
+]
+],
+"برشلونة": [
+[
+"BCN",
+"Josep Tarradellas Barcelona-El Prat Airport",
+13
+]
+],
+"باكو": [
+[
+"GYD",
+"Heydar Aliyev International Airport",
+17
+]
+],
+"تبليسي": [
+[
+"TBS",
+"Tbilisi International Airport",
+15
+]
+],
+"دبي": [
+[
+"DXB",
+"Dubai International Airport",
+12
+],
+[
+"SHJ",
+"Sharjah International Airport",
+29
+]
+],
+"العلا": [
+[
+"RMF",
+"Marsa Alam International Airport",
+353
+]
+],
+"أبها": [
+[
+"SAH",
+"Sanaa International Airport",
+356
+]
+],
+"مسقط": [
+[
+"MCT",
+"Muscat International Airport",
+13
+]
+],
+"صلالة": [
+[
+"SLL",
+"Salalah International Airport",
+2
+]
+],
+"عمّان": [
+[
+"AMM",
+"Queen Alia International Airport",
+null
+]
+],
+"القاهرة": [
+[
+"CAI",
+"Cairo International Airport",
+17
+],
+[
+"SPX",
+"Sphinx International Airport",
+34
+]
+],
+"مراكش": [
+[
+"RAK",
+"Marrakesh Menara Airport",
+4
+],
+[
+"OZZ",
+"Ouarzazate International Airport",
+129
+]
+],
+"زنجبار": [
+[
+"ZNZ",
+"Abeid Amani Karume International Airport",
+8
+],
+[
+"DAR",
+"Julius Nyerere International Airport",
+79
+]
+],
+"كيب تاون": [
+[
+"CPT",
+"Cape Town International Airport",
+18
+]
+],
+"كوالالمبور": [
+[
+"KUL",
+"Kuala Lumpur International Airport",
+null
+]
+],
+"بالي": [
+[
+"DPS",
+"Denpasar I Gusti Ngurah Rai International Airport",
+12
+],
+[
+"LOP",
+"Lombok International Airport",
+117
+]
+],
+"بانكوك": [
+[
+"BKK",
+"Suvarnabhumi Airport",
+null
+]
+],
+"طوكيو": [
+[
+"HND",
+"Tokyo Haneda International Airport",
+17
+],
+[
+"NRT",
+"Narita International Airport",
+64
+]
+],
+"سيول": [
+[
+"ICN",
+"Incheon International Airport",
+null
+]
+],
+"المالديف": [
+[
+"MLE",
+"Velana International Airport",
+2
+]
+],
+"نيويورك": [
+[
+"EWR",
+"Newark Liberty International Airport",
+14
+],
+[
+"JFK",
+"John F. Kennedy International Airport",
+null
+]
+],
+"ريو دي جانيرو": [
+[
+"GIG",
+"Rio de Janeiro–Galeão International Airport",
+null
+]
+],
+"سيدني": [
+[
+"SYD",
+"Sydney Kingsford Smith International Airport",
+9
+]
+],
+"سانتوريني": [
+[
+"JTR",
+"Santorini International Airport",
+5
+],
+[
+"HER",
+"Heraklion International Nikos Kazantzakis Airport",
+122
+]
+],
+"أثينا": [
+[
+"ATH",
+"Athens Eleftherios Venizelos International Airport",
+19
+]
+],
+"فيينا": [
+[
+"VIE",
+"Vienna International Airport",
+19
+]
+],
+"براغ": [
+[
+"PRG",
+"Václav Havel Airport Prague",
+13
+]
+],
+"بودابست": [
+[
+"BUD",
+"Budapest Liszt Ferenc International Airport",
+18
+]
+],
+"لشبونة": [
+[
+"LIS",
+"Lisbon Humberto Delgado Airport",
+7
+]
+],
+"سراييفو": [
+[
+"SJJ",
+"Sarajevo International Airport",
+7
+],
+[
+"TZL",
+"Tuzla International Airport",
+71
+]
+],
+"طرابزون": [
+[
+"BUS",
+"Alexander Kartveli Batumi International Airport",
+171
+]
+],
+"أنطاليا": [
+[
+"AYT",
+"Antalya International Airport",
+9
+]
+],
+"بودروم": [
+[
+"BJV",
+"Milas Bodrum International Airport",
+32
+]
+],
+"باتومي": [
+[
+"BUS",
+"Alexander Kartveli Batumi International Airport",
+4
+],
+[
+"KUT",
+"David the Builder Kutaisi International Airport",
+93
+]
+],
+"قبالا": [
+[
+"GNJ",
+"Ganja International Airport",
+131
+]
+],
+"بوكيت": [
+[
+"HKT",
+"Phuket International Airport",
+27
+],
+[
+"KBV",
+"Krabi International Airport",
+70
+]
+],
+"لنكاوي": [
+[
+"LGK",
+"Langkawi International Airport",
+8
+]
+],
+"بينانغ": [
+[
+"PEN",
+"Penang International Airport",
+14
+],
+[
+"LGK",
+"Langkawi International Airport",
+122
+]
+],
+"موريشيوس": [
+[
+"MRU",
+"Sir Seewoosagur Ramgoolam International Airport",
+36
+]
+],
+"سيشل": [
+[
+"SEZ",
+"Seychelles International Airport",
+10
+]
+],
+"كولومبو": [
+[
+"CMB",
+"Bandaranaike International Airport",
+null
+]
+],
+"نوارا إليا": [
+[
+"CMB",
+"Bandaranaike International Airport",
+null
+]
+],
+"شرم الشيخ": [
+[
+"SSH",
+"Sharm El Sheikh International Airport",
+9
+],
+[
+"HRG",
+"Hurghada International Airport",
+98
+]
+],
+"الغردقة": [
+[
+"HRG",
+"Hurghada International Airport",
+9
+],
+[
+"SSH",
+"Sharm El Sheikh International Airport",
+98
+]
+],
+"الدوحة": [
+[
+"DOH",
+"Hamad International Airport",
+8
+]
+],
+"جيجو": [
+[
+"CJU",
+"Jeju International Airport",
+4
+]
+],
+"دانانغ": [
+[
+"DAD",
+"Da Nang International Airport",
+1
+],
+[
+"HUI",
+"Phu Bai International Airport",
+66
+]
+],
+"كيوتو": [
+[
+"KIX",
+"Kansai International Airport",
+null
+]
+],
+"istanbul": [
+[
+"IST",
+"İstanbul Airport",
+null
+],
+[
+"SAW",
+"Istanbul Sabiha Gökçen International Airport",
+null
+]
+],
+"cappadocia": [
+[
+"NAV",
+"Nevşehir Kapadokya Airport",
+null
+],
+[
+"ASR",
+"Kayseri Erkilet Airport",
+null
+]
+],
+"antalya": [
+[
+"AYT",
+"Antalya International Airport",
+9
+]
+],
+"bodrum": [
+[
+"BJV",
+"Milas Bodrum International Airport",
+32
+]
+],
+"trabzon": [
+[
+"TZX",
+"Trabzon Airport",
+null
+]
+],
+"tr_bursa": [
+[
+"IST",
+"İstanbul Airport",
+null
+],
+[
+"SAW",
+"Istanbul Sabiha Gökçen International Airport",
+null
+]
+],
+"tr_fethiye": [
+[
+"DLM",
+"Dalaman International Airport",
+34
+]
+],
+"tbilisi": [
+[
+"TBS",
+"Tbilisi International Airport",
+15
+]
+],
+"batumi": [
+[
+"BUS",
+"Alexander Kartveli Batumi International Airport",
+4
+],
+[
+"KUT",
+"David the Builder Kutaisi International Airport",
+93
+]
+],
+"kazbegi": [
+[
+"TBS",
+"Tbilisi International Airport",
+113
+]
+],
+"ge_sighnaghi": [
+[
+"TBS",
+"Tbilisi International Airport",
+80
+]
+],
+"kl": [
+[
+"KUL",
+"Kuala Lumpur International Airport",
+null
+]
+],
+"langkawi": [
+[
+"LGK",
+"Langkawi International Airport",
+8
+]
+],
+"penang": [
+[
+"PEN",
+"Penang International Airport",
+14
+],
+[
+"LGK",
+"Langkawi International Airport",
+122
+]
+],
+"cameron": [
+[
+"KUL",
+"Kuala Lumpur International Airport",
+null
+],
+[
+"IPH",
+"Sultan Azlan Shah Airport",
+null
+]
+],
+"my_kotakinabalu": [
+[
+"BKI",
+"Kota Kinabalu International Airport",
+6
+]
+],
+"paris": [
+[
+"CDG",
+"Charles de Gaulle International Airport",
+null
+]
+],
+"nice": [
+[
+"NCE",
+"Nice-Côte d'Azur Airport",
+6
+]
+],
+"london": [
+[
+"LHR",
+"London Heathrow Airport",
+23
+],
+[
+"LGW",
+"London Gatwick Airport",
+40
+]
+],
+"edinburgh": [
+[
+"EDI",
+"Edinburgh Airport",
+11
+],
+[
+"GLA",
+"Glasgow Airport",
+78
+]
+],
+"interlaken": [
+[
+"ZRH",
+"Zürich Airport",
+100
+]
+],
+"lucerne": [
+[
+"ZRH",
+"Zürich Airport",
+49
+]
+],
+"rome": [
+[
+"FCO",
+"Rome–Fiumicino Leonardo da Vinci International Airport",
+null
+]
+],
+"florence": [
+[
+"FLR",
+"Florence Airport, Peretola",
+6
+],
+[
+"PSA",
+"Pisa International Airport",
+70
+]
+],
+"venice": [
+[
+"VCE",
+"Venice Marco Polo Airport",
+7
+]
+],
+"it_como": [
+[
+"BGY",
+"Il Caravaggio International Airport",
+50
+],
+[
+"MXP",
+"Milan Malpensa International Airport",
+57
+]
+],
+"barcelona": [
+[
+"BCN",
+"Josep Tarradellas Barcelona-El Prat Airport",
+13
+]
+],
+"malaga": [
+[
+"AGP",
+"Málaga-Costa del Sol Airport",
+9
+]
+],
+"granada": [
+[
+"AGP",
+"Málaga-Costa del Sol Airport",
+98
+]
+],
+"es_sevillecordoba": [
+[
+"SVQ",
+"Seville Airport",
+9
+]
+],
+"baku": [
+[
+"GYD",
+"Heydar Aliyev International Airport",
+17
+]
+],
+"qabala": [
+[
+"GNJ",
+"Ganja International Airport",
+131
+]
+],
+"az_sheki": [
+[
+"GNJ",
+"Ganja International Airport",
+88
+]
+],
+"dubai": [
+[
+"DXB",
+"Dubai International Airport",
+12
+],
+[
+"SHJ",
+"Sharjah International Airport",
+29
+]
+],
+"abudhabi": [
+[
+"AUH",
+"Zayed International Airport",
+27
+],
+[
+"DWC",
+"Al Maktoum International Airport",
+93
+]
+],
+"ae_rak": [
+[
+"RKT",
+"Ras Al Khaimah International Airport",
+21
+],
+[
+"SHJ",
+"Sharjah International Airport",
+70
+]
+],
+"alula": [
+[
+"ULH",
+"Al-Ula International Airport",
+25
+],
+[
+"RSI",
+"Red Sea International Airport",
+138
+]
+],
+"abha": [
+[
+"AHB",
+"Abha International Airport",
+17
+]
+],
+"sa_redsea": [
+[
+"RSI",
+"Red Sea International Airport",
+16
+]
+],
+"sa_jeddah": [
+[
+"JED",
+"King Abdulaziz International Airport",
+19
+],
+[
+"TIF",
+"Taif International Airport",
+142
+]
+],
+"sa_taif": [
+[
+"TIF",
+"Taif International Airport",
+27
+],
+[
+"JED",
+"King Abdulaziz International Airport",
+133
+]
+],
+"sa_riyadh": [
+[
+"RUH",
+"King Khalid International Airport",
+27
+]
+],
+"muscat": [
+[
+"MCT",
+"Muscat International Airport",
+13
+]
+],
+"salalah": [
+[
+"SLL",
+"Salalah International Airport",
+2
+]
+],
+"om_jebelakhdar": [
+[
+"MCT",
+"Muscat International Airport",
+88
+]
+],
+"om_wahiba": [
+[
+"MCT",
+"Muscat International Airport",
+145
+]
+],
+"amman": [
+[
+"AMM",
+"Queen Alia International Airport",
+null
+]
+],
+"aqaba": [
+[
+"AQJ",
+"King Hussein International Airport",
+9
+]
+],
+"jo_deadsea": [
+[
+"AMM",
+"Queen Alia International Airport",
+38
+]
+],
+"jo_wadirum": [
+[
+"AQJ",
+"King Hussein International Airport",
+39
+]
+],
+"jo_petra": [
+[
+"AQJ",
+"King Hussein International Airport",
+90
+]
+],
+"cairo": [
+[
+"CAI",
+"Cairo International Airport",
+17
+],
+[
+"SPX",
+"Sphinx International Airport",
+34
+]
+],
+"sharm": [
+[
+"SSH",
+"Sharm El Sheikh International Airport",
+9
+],
+[
+"HRG",
+"Hurghada International Airport",
+98
+]
+],
+"hurghada": [
+[
+"HRG",
+"Hurghada International Airport",
+9
+],
+[
+"SSH",
+"Sharm El Sheikh International Airport",
+98
+]
+],
+"eg_luxoraswan": [
+[
+"LXR",
+"Luxor International Airport",
+null
+],
+[
+"ASW",
+"Aswan International Airport",
+null
+]
+],
+"eg_dahab": [
+[
+"SSH",
+"Sharm El Sheikh International Airport",
+59
+]
+],
+"marrakesh": [
+[
+"RAK",
+"Marrakesh Menara Airport",
+4
+],
+[
+"OZZ",
+"Ouarzazate International Airport",
+129
+]
+],
+"fes": [
+[
+"FEZ",
+"Fes Saïss International Airport",
+12
+]
+],
+"ma_chefchaouen": [
+[
+"TTU",
+"Sania Ramel Airport",
+47
+],
+[
+"TNG",
+"Tangier Ibn Battuta Airport",
+86
+]
+],
+"ma_essaouira": [
+[
+"AGA",
+"Al Massira Airport",
+136
+]
+],
+"zanzibar": [
+[
+"ZNZ",
+"Abeid Amani Karume International Airport",
+8
+],
+[
+"DAR",
+"Julius Nyerere International Airport",
+79
+]
+],
+"tz_serengeti": [
+[
+"JRO",
+"Kilimanjaro International Airport",
+null
+],
+[
+"ARK",
+"Arusha Airport",
+null
+]
+],
+"tz_ngorongoro": [
+[
+"JRO",
+"Kilimanjaro International Airport",
+null
+],
+[
+"ARK",
+"Arusha Airport",
+null
+]
+],
+"tz_paje": [
+[
+"ZNZ",
+"Abeid Amani Karume International Airport",
+34
+],
+[
+"DAR",
+"Julius Nyerere International Airport",
+76
+]
+],
+"capetown": [
+[
+"CPT",
+"Cape Town International Airport",
+18
+]
+],
+"za_durban": [
+[
+"DUR",
+"King Shaka International Airport",
+19
+]
+],
+"za_kruger": [
+[
+"MQP",
+"Kruger Mpumalanga International Airport",
+66
+]
+],
+"za_gardenroute": [
+[
+"GRJ",
+"George Airport",
+62
+]
+],
+"bali": [
+[
+"DPS",
+"Denpasar I Gusti Ngurah Rai International Airport",
+12
+],
+[
+"LOP",
+"Lombok International Airport",
+117
+]
+],
+"id_lombok": [
+[
+"LOP",
+"Lombok International Airport",
+40
+],
+[
+"DPS",
+"Denpasar I Gusti Ngurah Rai International Airport",
+100
+]
+],
+"id_bandung": [
+[
+"CGK",
+"Soekarno–Hatta International Airport",
+null
+]
+],
+"bangkok": [
+[
+"BKK",
+"Suvarnabhumi Airport",
+null
+]
+],
+"phuket": [
+[
+"HKT",
+"Phuket International Airport",
+27
+],
+[
+"KBV",
+"Krabi International Airport",
+70
+]
+],
+"krabi": [
+[
+"KBV",
+"Krabi International Airport",
+19
+],
+[
+"HKT",
+"Phuket International Airport",
+57
+]
+],
+"chiangmai": [
+[
+"CNX",
+"Chiang Mai International Airport",
+3
+]
+],
+"th_samui": [
+[
+"USM",
+"Samui International Airport",
+7
+]
+],
+"tokyo": [
+[
+"HND",
+"Tokyo Haneda International Airport",
+17
+],
+[
+"NRT",
+"Narita International Airport",
+64
+]
+],
+"kyoto": [
+[
+"KIX",
+"Kansai International Airport",
+null
+]
+],
+"osaka": [
+[
+"KIX",
+"Kansai International Airport",
+null
+]
+],
+"jp_hokkaido": [
+[
+"CTS",
+"New Chitose Airport",
+42
+],
+[
+"HKD",
+"Hakodate Airport",
+150
+]
+],
+"seoul": [
+[
+"ICN",
+"Incheon International Airport",
+null
+]
+],
+"jeju": [
+[
+"CJU",
+"Jeju International Airport",
+4
+]
+],
+"kr_busan": [
+[
+"PUS",
+"Gimhae International Airport",
+20
+],
+[
+"TAE",
+"Daegu International Airport",
+93
+]
+],
+"maldives": [
+[
+"MLE",
+"Velana International Airport",
+2
+]
+],
+"mv_northmale": [
+[
+"MLE",
+"Velana International Airport",
+29
+]
+],
+"mv_southari": [
+[
+"MLE",
+"Velana International Airport",
+100
+]
+],
+"mv_baa": [
+[
+"MLE",
+"Velana International Airport",
+116
+]
+],
+"mv_local": [
+[
+"MLE",
+"Velana International Airport",
+28
+]
+],
+"nyc": [
+[
+"EWR",
+"Newark Liberty International Airport",
+14
+],
+[
+"JFK",
+"John F. Kennedy International Airport",
+null
+]
+],
+"miami": [
+[
+"MIA",
+"Miami International Airport",
+11
+],
+[
+"FLL",
+"Fort Lauderdale Hollywood International Airport",
+35
+]
+],
+"rio": [
+[
+"GIG",
+"Rio de Janeiro–Galeão International Airport",
+null
+]
+],
+"br_foz": [
+[
+"IGU",
+"Cataratas International Airport",
+11
+]
+],
+"br_noronha": [
+[
+"FEN",
+"Fernando de Noronha Airport",
+1
+]
+],
+"sydney": [
+[
+"SYD",
+"Sydney Kingsford Smith International Airport",
+9
+]
+],
+"goldcoast": [
+[
+"OOL",
+"Gold Coast Airport",
+20
+],
+[
+"BNE",
+"Brisbane International Airport",
+75
+]
+],
+"au_melbourne": [
+[
+"MEL",
+"Melbourne Airport",
+19
+]
+],
+"santorini": [
+[
+"JTR",
+"Santorini International Airport",
+5
+],
+[
+"HER",
+"Heraklion International Nikos Kazantzakis Airport",
+122
+]
+],
+"athens": [
+[
+"ATH",
+"Athens Eleftherios Venizelos International Airport",
+19
+]
+],
+"vienna": [
+[
+"VIE",
+"Vienna International Airport",
+19
+]
+],
+"salzburg": [
+[
+"SZG",
+"Salzburg Airport",
+3
+],
+[
+"LNZ",
+"Linz-Hörsching Airport",
+98
+]
+],
+"at_zellamsee": [
+[
+"SZG",
+"Salzburg Airport",
+55
+],
+[
+"INN",
+"Innsbruck Airport",
+110
+]
+],
+"prague": [
+[
+"PRG",
+"Václav Havel Airport Prague",
+13
+]
+],
+"cz_karlovyvary": [
+[
+"PRG",
+"Václav Havel Airport Prague",
+100
+]
+],
+"cz_krumlov": [
+[
+"PRG",
+"Václav Havel Airport Prague",
+null
+]
+],
+"cz_bohemian": [
+[
+"PRG",
+"Václav Havel Airport Prague",
+null
+]
+],
+"budapest": [
+[
+"BUD",
+"Budapest Liszt Ferenc International Airport",
+18
+]
+],
+"hu_heviz": [
+[
+"BUD",
+"Budapest Liszt Ferenc International Airport",
+null
+]
+],
+"hu_eger": [
+[
+"BUD",
+"Budapest Liszt Ferenc International Airport",
+98
+],
+[
+"DEB",
+"Debrecen International Airport",
+104
+]
+],
+"hu_szentendre": [
+[
+"BUD",
+"Budapest Liszt Ferenc International Airport",
+30
+]
+],
+"lisbon": [
+[
+"LIS",
+"Lisbon Humberto Delgado Airport",
+7
+]
+],
+"porto": [
+[
+"OPO",
+"Francisco de Sá Carneiro Airport",
+12
+]
+],
+"sarajevo": [
+[
+"SJJ",
+"Sarajevo International Airport",
+7
+],
+[
+"TZL",
+"Tuzla International Airport",
+71
+]
+],
+"mostar": [
+[
+"OMO",
+"Mostar International Airport",
+7
+],
+[
+"SJJ",
+"Sarajevo International Airport",
+68
+]
+],
+"mauritius": [
+[
+"MRU",
+"Sir Seewoosagur Ramgoolam International Airport",
+36
+]
+],
+"mu_north": [
+[
+"MRU",
+"Sir Seewoosagur Ramgoolam International Airport",
+47
+]
+],
+"mu_east": [
+[
+"MRU",
+"Sir Seewoosagur Ramgoolam International Airport",
+28
+]
+],
+"mu_southwest": [
+[
+"MRU",
+"Sir Seewoosagur Ramgoolam International Airport",
+35
+]
+],
+"mu_southeast": [
+[
+"MRU",
+"Sir Seewoosagur Ramgoolam International Airport",
+3
+]
+],
+"seychelles": [
+[
+"SEZ",
+"Seychelles International Airport",
+10
+]
+],
+"sc_praslin": [
+[
+"SEZ",
+"Seychelles International Airport",
+45
+]
+],
+"sc_ladigue": [
+[
+"SEZ",
+"Seychelles International Airport",
+50
+]
+],
+"colombo": [
+[
+"CMB",
+"Bandaranaike International Airport",
+null
+]
+],
+"nuwara": [
+[
+"CMB",
+"Bandaranaike International Airport",
+null
+]
+],
+"lk_kandyella": [
+[
+"CMB",
+"Bandaranaike International Colombo Airport",
+83
+]
+],
+"lk_southcoast": [
+[
+"CMB",
+"Bandaranaike International Airport",
+null
+]
+],
+"doha": [
+[
+"DOH",
+"Hamad International Airport",
+8
+]
+],
+"qa_banana": [
+[
+"DOH",
+"Hamad International Airport",
+3
+]
+],
+"qa_pearl": [
+[
+"DOH",
+"Hamad International Airport",
+14
+]
+],
+"qa_sealine": [
+[
+"DOH",
+"Hamad International Airport",
+53
+]
+],
+"danang": [
+[
+"DAD",
+"Da Nang International Airport",
+1
+],
+[
+"HUI",
+"Phu Bai International Airport",
+66
+]
+],
+"hanoi": [
+[
+"HAN",
+"Noi Bai International Airport",
+22
+],
+[
+"HPH",
+"Cat Bi International Airport",
+94
+]
+],
+"vn_phuquoc": [
+[
+"PQC",
+"Phú Quốc International Airport",
+8
+]
+]
+}

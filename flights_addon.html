@@ -1,0 +1,78 @@
+<style>
+.fl{background:var(--soft);border-radius:14px;padding:12px;margin:6px 0 10px}
+.fl .frow{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin-bottom:10px}
+.fl label{font-size:12px;color:var(--mute);display:flex;flex-direction:column;gap:3px}
+.fl select,.fl input{font:inherit;font-size:14px;padding:7px 8px;border:1px solid #e2d6dc;border-radius:10px;background:#fff;color:inherit}
+.fl .wide{grid-column:1/-1}.fl select,.fl input{min-width:0;width:100%;box-sizing:border-box}
+.fl .chk{flex-direction:row;align-items:center;gap:6px;font-size:13px;color:inherit}
+.fl h4{margin:10px 0 6px;font-size:13px;color:var(--mute);font-weight:600}
+.fl .sites{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:8px}
+.fl .sites a{display:block;background:#fff;border:1px solid #eadde3;border-radius:12px;padding:9px 10px;text-decoration:none;color:inherit}
+.fl .sites a b{display:block;font-size:14px;color:var(--pri)}
+.fl .sites a small{color:var(--mute);font-size:11px}
+.fl .sites a:active{transform:scale(.98)}
+</style>
+<script>
+/* تذاكر الطيران: روابط مباشرة لمواقع الحجز على نفس الرحلة والتاريخ.
+   لا تُعرض الأسعار داخل التطبيق: مواقع الحجز لا تقدم واجهة مجانية بلا مفتاح، والسعر يتغير لحظيًا. */
+const AP=(typeof AIR!=="undefined")?AIR:{};
+const FL_ORG=[["JED","جدة"],["MED","المدينة المنورة"],["RUH","الرياض"],["DMM","الدمام"]];
+const FL_AIR={"تركيا":[["الخطوط التركية","https://www.turkishairlines.com/ar-sa/"],["بيغاسوس","https://www.flypgs.com/ar"]],
+ "الإمارات":[["طيران الإمارات","https://www.emirates.com/sa/arabic/"],["فلاي دبي","https://www.flydubai.com/ar/"],["الاتحاد","https://www.etihad.com/ar-sa/"]],
+ "قطر":[["القطرية","https://www.qatarairways.com/ar-sa/homepage.html"]],"عُمان":[["الطيران العُماني","https://www.omanair.com/sa/ar"],["سلام إير","https://www.salamair.com/ar"]],
+ "مصر":[["مصر للطيران","https://www.egyptair.com/ar/"]],"الأردن":[["الملكية الأردنية","https://www.rj.com/ar"]],"المغرب":[["الخطوط الملكية المغربية","https://www.royalairmaroc.com/sa-ar"]],
+ "إندونيسيا":[["الخطوط الإندونيسية","https://www.garuda-indonesia.com/"]],"ماليزيا":[["الخطوط الماليزية","https://www.malaysiaairlines.com/"]],"تايلاند":[["الخطوط التايلاندية","https://www.thaiairways.com/"]],
+ "سريلانكا":[["الخطوط السريلانكية","https://www.srilankan.com/"]],"المالديف":[["الخطوط المالديفية","https://www.maldivian.aero/"]],"أذربيجان":[["الخطوط الأذربيجانية AZAL","https://www.azal.az/en"]],
+ "جورجيا":[["جورجيان إيرويز","https://georgian-airways.com/"]],"البوسنة والهرسك":[["الخطوط التركية","https://www.turkishairlines.com/ar-sa/"]]};
+const FL_SA=[["السعودية","https://www.saudia.com/ar-SA"],["طيران ناس","https://www.flynas.com/ar"],["طيران أديل","https://www.flyadeal.com/ar"]];
+const FL_HUB=[["طيران الإمارات","https://www.emirates.com/sa/arabic/"],["القطرية","https://www.qatarairways.com/ar-sa/homepage.html"],["الخطوط التركية","https://www.turkishairlines.com/ar-sa/"],["الاتحاد","https://www.etihad.com/ar-sa/"]];
+let FLS=(()=>{try{return JSON.parse(localStorage.getItem("rahhal_fl"))||{}}catch(e){return{}}})();
+const p2=n=>String(n).padStart(2,"0"),iso=d=>d.getFullYear()+"-"+p2(d.getMonth()+1)+"-"+p2(d.getDate());
+function flDefaults(){
+ if(FLS.d1&&FLS.d1>=iso(new Date()))return{d1:FLS.d1,d2:FLS.d2};
+ let d;const w=typeof WHEN!=="undefined"&&WHEN;
+ if(w&&w.m){d=new Date(w.y||new Date().getFullYear(),w.m-1,10);if(d<new Date())d=new Date(Date.now()+30*864e5);}else d=new Date(Date.now()+30*864e5);
+ return{d1:iso(d),d2:iso(new Date(d.getTime()+7*864e5))};}
+function flLinks(o,a,d1,d2,n,flex){
+ const y=s=>s.slice(2).replace(/-/g,""),lo=s=>s.toLowerCase(),[Y1,M1,D1]=d1.split("-"),[Y2,M2,D2]=d2.split("-");
+ const kd=s=>s+(flex?"-flexible-3days":"");
+ return[
+  ["ويغو","مقارنة أكثر من 700 موقع","https://sa.wego.com/ar/flights/"+lo(o)+"/"+lo(a)],
+  ["المسافر","حجز سعودي بالريال","https://www.almosafer.com/ar/flights/"+o+"-"+a+"/"+d1+"_"+d2+"/Economy/"+n+"Adult"],
+  ["سكاي سكانر","مقارنة الأسعار","https://www.skyscanner.com.sa/transport/flights/"+lo(o)+"/"+lo(a)+"/"+y(d1)+"/"+y(d2)+"/?adultsv2="+n+"&cabinclass=economy&rtn=1&locale=ar-SA&currency=SAR"],
+  ["كاياك",flex?"± 3 أيام، مرتبة بالأرخص":"مرتبة بالأرخص","https://www.kayak.sa/flights/"+o+"-"+a+"/"+kd(d1)+"/"+kd(d2)+"/"+n+"adults?sort=price_a"],
+  ["مومندو",flex?"± 3 أيام، مرتبة بالأرخص":"مرتبة بالأرخص","https://www.momondo.com/flight-search/"+o+"-"+a+"/"+kd(d1)+"/"+kd(d2)+"/"+n+"adults?sort=price_a"],
+  ["Trip.com","تطبيق حجز عالمي","https://ar.trip.com/flights/showfarefirst?dcity="+lo(o)+"&acity="+lo(a)+"&ddate="+d1+"&rdate="+d2+"&triptype=rt&class=y&quantity="+n+"&curr=SAR"],
+  ["إكسبيديا","حجز عالمي","https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=from:"+o+",to:"+a+",departure:"+(+M1)+"/"+(+D1)+"/"+Y1+"TANYT&leg2=from:"+a+",to:"+o+",departure:"+(+M2)+"/"+(+D2)+"/"+Y2+"TANYT&passengers=adults:"+n+"&mode=search&options=sortby:price"],
+  ["رحلات Google","بحث Google عن الرحلة","https://www.google.com/search?hl=ar&gl=sa&q="+encodeURIComponent("flights from "+o+" to "+a+" "+d1+" return "+d2)]];}
+function flRender(box){
+ const k=box.dataset.k,c=box.dataset.c,aps=AP[k]||[],q=s=>box.querySelector(s);
+ const o=q(".fo").value,a=q(".fa").value,d1=q(".f1").value,d2=q(".f2").value,n=q(".fn").value,flex=q(".fx").checked;
+ FLS={o,n,flex,d1,d2};localStorage.setItem("rahhal_fl",JSON.stringify(FLS));
+ const out=q(".sites");
+ if(o===a){out.innerHTML=`<p class="legend">مطار الانطلاق هو نفسه مطار الوجهة.</p>`;return;}
+ if(d2<=d1){out.innerHTML=`<p class="legend">اختر تاريخ عودة بعد تاريخ الذهاب.</p>`;return;}
+ out.innerHTML=flLinks(o,a,d1,d2,n,flex).map(([t,s,u])=>`<a href="${u}" target="_blank" rel="noopener"><b>${t}</b><small>${s}</small></a>`).join("");
+ const al=[...FL_SA,...(FL_AIR[c]||FL_HUB)];
+ q(".air").innerHTML=al.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener"><b>${t}</b><small>ابحث بنفس التاريخ</small></a>`).join("");}
+function flBox(c,k){
+ const aps=AP[k];if(!aps||!aps.length)return"";const df=flDefaults();
+ const org=FLS.o||"JED",n=FLS.n||2;
+ return`<h3 class="sec">${ic("bag")}تذاكر الطيران</h3><div class="fl" data-k="${k}" data-c="${c}">
+ <div class="frow">
+  <label>من<select class="fo">${FL_ORG.map(([v,t])=>`<option value="${v}"${v===org?" selected":""}>${t} (${v})</option>`).join("")}</select></label>
+  <label class="wide">إلى<select class="fa">${aps.map(x=>`<option value="${x[0]}">${x[0]} — ${x[1]}${x[2]?` (${x[2]} كم)`:""}</option>`).join("")}</select></label>
+  <label>الذهاب<input type="date" class="f1" value="${df.d1}" min="${iso(new Date())}"></label>
+  <label>العودة<input type="date" class="f2" value="${df.d2}" min="${iso(new Date())}"></label>
+  <label>المسافرون<select class="fn">${[1,2,3,4].map(v=>`<option${v==n?" selected":""}>${v}</option>`).join("")}</select></label>
+  <label class="chk"><input type="checkbox" class="fx"${FLS.flex?" checked":""}> مرونة ± 3 أيام</label>
+ </div>
+ <h4>مواقع وتطبيقات المقارنة والحجز</h4><div class="sites"></div>
+ <h4>شركات الطيران</h4><div class="sites air"></div>
+ <p class="legend">كل رابط يفتح نفس الرحلة في الموقع، أو في تطبيقه إذا كان مثبتًا على جوالك. هناك تشوف كل الرحلات بأوقاتها المختلفة، وتقدر ترتبها بالسعر أو الوقت أو عدد التوقفات. الأسعار تتغير لحظيًا، فقارن بين أكثر من موقع قبل الحجز. أقرب مطار محسوب من قائمة <a href="https://ourairports.com/data/" target="_blank">OurAirports</a> المفتوحة.</p></div>`;}
+const _openRegionFL=openRegion;openRegion=function(c,i){_openRegionFL(c,i);
+ const r=REG[c][i],html=flBox(c,r.k);if(!html)return;
+ const h=[...document.querySelectorAll("#dbody h3.sec")].find(x=>/الفنادق|المناخ/.test(x.textContent));
+ if(h)h.insertAdjacentHTML("beforebegin",html);else document.querySelector("#dbody").insertAdjacentHTML("beforeend",html);
+ const box=document.querySelector("#dbody .fl");box.addEventListener("change",()=>flRender(box));flRender(box);};
+</script>
