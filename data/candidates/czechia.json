@@ -1,0 +1,782 @@
+[
+ {
+  "q": "Q14960",
+  "wv": "Brno",
+  "ar": "برنو",
+  "arw": "برنو",
+  "enw": "Brno",
+  "ll": [
+   49.2,
+   16.6167
+  ],
+  "see": 34,
+  "bed": 13,
+  "lang": 125,
+  "lvl": "usable",
+  "near": [
+   173,
+   "cz_krumlov"
+  ],
+  "score": 31.3
+ },
+ {
+  "q": "Q43453",
+  "wv": "Pilsen",
+  "ar": "بلزن",
+  "arw": "بلزن",
+  "enw": "Plzeň",
+  "ll": [
+   49.7481,
+   13.3774
+  ],
+  "see": 17,
+  "bed": 11,
+  "lang": 105,
+  "lvl": "usable",
+  "near": [
+   65,
+   "cz_karlovyvary"
+  ],
+  "score": 26.9
+ },
+ {
+  "q": "Q81137",
+  "wv": "Olomouc",
+  "ar": "أولوموتس",
+  "arw": "أولوموتس",
+  "enw": "Olomouc",
+  "ll": [
+   49.5942,
+   17.2507
+  ],
+  "see": 11,
+  "bed": 10,
+  "lang": 90,
+  "lvl": "guide",
+  "near": [
+   210,
+   "prague"
+  ],
+  "score": 26.2
+ },
+ {
+  "q": "Q8385",
+  "wv": "Ostrava",
+  "ar": "أوسترافا",
+  "arw": "أوسترافا",
+  "enw": "Ostrava",
+  "ll": [
+   49.8356,
+   18.2925
+  ],
+  "see": 18,
+  "bed": 4,
+  "lang": 103,
+  "lvl": "usable",
+  "near": [
+   278,
+   "prague"
+  ],
+  "score": 25.1
+ },
+ {
+  "q": "Q16506",
+  "wv": "České Budějovice",
+  "ar": "تشيسكي بوديوفيتسه",
+  "arw": "تشيسكي بوديوفيتسه",
+  "enw": "České Budějovice",
+  "ll": [
+   48.9746,
+   14.4744
+  ],
+  "see": 10,
+  "bed": 4,
+  "lang": 87,
+  "lvl": "guide",
+  "near": [
+   22,
+   "cz_krumlov"
+  ],
+  "score": 23.6
+ },
+ {
+  "q": "Q146351",
+  "wv": "Liberec",
+  "ar": "ليبيريتس",
+  "arw": "ليبيريتس",
+  "enw": "Liberec",
+  "ll": [
+   50.7167,
+   15.0667
+  ],
+  "see": 18,
+  "bed": 2,
+  "lang": 83,
+  "lvl": "usable",
+  "near": [
+   61,
+   "cz_bohemian"
+  ],
+  "score": 17.8
+ },
+ {
+  "q": "Q155975",
+  "wv": "Kutná Hora",
+  "ar": "كوتنا هورا",
+  "arw": "كوتنا هورا",
+  "enw": "Kutná Hora",
+  "ll": [
+   49.9487,
+   15.2681
+  ],
+  "see": 9,
+  "bed": 2,
+  "lang": 64,
+  "lvl": "usable",
+  "near": [
+   62,
+   "prague"
+  ],
+  "score": 17.6
+ },
+ {
+  "q": "Q214644",
+  "wv": "Giant Mountains National Park",
+  "ar": "كركونوشه",
+  "arw": "كركونوشه",
+  "enw": "Giant Mountains",
+  "ll": [
+   50.75,
+   15.5833
+  ],
+  "see": 7,
+  "bed": 5,
+  "lang": 54,
+  "lvl": "usable",
+  "near": [
+   95,
+   "cz_bohemian"
+  ],
+  "score": 17.0
+ },
+ {
+  "q": "Q523469",
+  "wv": "Mariánské Lázně",
+  "ar": "ماريانسكي لازني",
+  "arw": "ماريانسكي لازني",
+  "enw": "Mariánské Lázně",
+  "ll": [
+   49.9644,
+   12.7011
+  ],
+  "see": 4,
+  "bed": 4,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   32,
+   "cz_karlovyvary"
+  ],
+  "score": 14.9
+ },
+ {
+  "q": "Q36989",
+  "wv": "Pardubice",
+  "ar": "باردوبيتسه",
+  "arw": "باردوبيتسه",
+  "enw": "Pardubice",
+  "ll": [
+   50.0386,
+   15.7792
+  ],
+  "see": 12,
+  "bed": 2,
+  "lang": 75,
+  "lvl": "usable",
+  "near": [
+   97,
+   "prague"
+  ],
+  "score": 14.7
+ },
+ {
+  "q": "Q841296",
+  "wv": "Příbram",
+  "ar": "بشيبرام",
+  "arw": "بشيبرام",
+  "enw": "Příbram",
+  "ll": [
+   49.69,
+   14.0105
+  ],
+  "see": 31,
+  "bed": 0,
+  "lang": 49,
+  "lvl": "outline",
+  "near": [
+   53,
+   "prague"
+  ],
+  "score": 14.1
+ },
+ {
+  "q": "Q193719",
+  "wv": "Cheb",
+  "ar": "خب",
+  "arw": "خب (التشيك)",
+  "enw": "Cheb",
+  "ll": [
+   50.0794,
+   12.3706
+  ],
+  "see": 11,
+  "bed": 4,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   39,
+   "cz_karlovyvary"
+  ],
+  "score": 13.4
+ },
+ {
+  "q": "Q193721",
+  "wv": "Tábor",
+  "ar": "تابور",
+  "arw": "تابور",
+  "enw": "Tábor",
+  "ll": [
+   49.4127,
+   14.6759
+  ],
+  "see": 10,
+  "bed": 5,
+  "lang": 54,
+  "lvl": "usable",
+  "near": [
+   72,
+   "cz_krumlov"
+  ],
+  "score": 13.2
+ },
+ {
+  "q": "Q214956",
+  "wv": "Znojmo",
+  "ar": "زنويمو",
+  "arw": "زنويمو",
+  "enw": "Znojmo",
+  "ll": [
+   48.8554,
+   16.0489
+  ],
+  "see": 6,
+  "bed": 1,
+  "lang": 60,
+  "lvl": "outline",
+  "near": [
+   127,
+   "cz_krumlov"
+  ],
+  "score": 12.7
+ },
+ {
+  "q": "Q156974",
+  "wv": "Ústí nad Labem",
+  "ar": "أوستي ناد لابم",
+  "arw": "أوستي ناد لابم",
+  "enw": "Ústí nad Labem",
+  "ll": [
+   50.6611,
+   14.0532
+  ],
+  "see": 5,
+  "bed": 4,
+  "lang": 76,
+  "lvl": "usable",
+  "near": [
+   27,
+   "cz_bohemian"
+  ],
+  "score": 12.7
+ },
+ {
+  "q": "Q827041",
+  "wv": "Beroun",
+  "ar": "بيرون",
+  "arw": "بيرون",
+  "enw": "Beroun",
+  "ll": [
+   49.9667,
+   14.0667
+  ],
+  "see": 21,
+  "bed": 0,
+  "lang": 48,
+  "lvl": "outline",
+  "near": [
+   29,
+   "prague"
+  ],
+  "score": 12.4
+ },
+ {
+  "q": "Q954611",
+  "wv": "Jeseník",
+  "ar": "يسينيك",
+  "arw": "يسينيك",
+  "enw": "Jeseník",
+  "ll": [
+   50.2294,
+   17.2047
+  ],
+  "see": 21,
+  "bed": 0,
+  "lang": 44,
+  "lvl": "outline",
+  "near": [
+   199,
+   "prague"
+  ],
+  "score": 12.1
+ },
+ {
+  "q": "Q158245",
+  "wv": "Písek",
+  "ar": "بيسك",
+  "arw": "بيسك (التشيك)",
+  "enw": "Písek",
+  "ll": [
+   49.3,
+   14.1333
+  ],
+  "see": 8,
+  "bed": 5,
+  "lang": 51,
+  "lvl": "usable",
+  "near": [
+   56,
+   "cz_krumlov"
+  ],
+  "score": 12.1
+ },
+ {
+  "q": "Q384403",
+  "wv": "Litoměřice",
+  "ar": "ليتوميريتسه",
+  "arw": "ليتوميريتسه",
+  "enw": "Litoměřice",
+  "ll": [
+   50.5384,
+   14.1305
+  ],
+  "see": 8,
+  "bed": 3,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   38,
+   "cz_bohemian"
+  ],
+  "score": 11.2
+ },
+ {
+  "q": "Q171018",
+  "wv": "Zlín",
+  "ar": "زلين",
+  "arw": "زلين",
+  "enw": "Zlín",
+  "ll": [
+   49.2268,
+   17.6664
+  ],
+  "see": 6,
+  "bed": 2,
+  "lang": 73,
+  "lvl": "outline",
+  "near": [
+   248,
+   "cz_krumlov"
+  ],
+  "score": 9.1
+ },
+ {
+  "q": "Q156080",
+  "wv": "Opava",
+  "ar": "أوبافا",
+  "arw": "أوبافا",
+  "enw": "Opava",
+  "ll": [
+   49.9333,
+   17.9
+  ],
+  "see": 8,
+  "bed": 0,
+  "lang": 69,
+  "lvl": "outline",
+  "near": [
+   249,
+   "prague"
+  ],
+  "score": 8.9
+ },
+ {
+  "q": "Q191805",
+  "wv": "Mladá Boleslav",
+  "ar": "ملادا بوليسلاف",
+  "arw": "ملادا بوليسلاف",
+  "enw": "Mladá Boleslav",
+  "ll": [
+   50.4125,
+   14.9064
+  ],
+  "see": 8,
+  "bed": 0,
+  "lang": 63,
+  "lvl": "outline",
+  "near": [
+   50,
+   "prague"
+  ],
+  "score": 8.4
+ },
+ {
+  "q": "Q735278",
+  "wv": "Lednice–Valtice Cultural Landscape",
+  "ar": "مجمع ليدنيتسه-فالتيتسه الثقافي",
+  "arw": "مجمع ليدنيتسه-فالتيتسه الثقافي",
+  "enw": "Lednice–Valtice Cultural Landscape",
+  "ll": [
+   48.781,
+   16.786
+  ],
+  "see": 10,
+  "bed": 6,
+  "lang": 29,
+  "lvl": "outline",
+  "near": [
+   181,
+   "cz_krumlov"
+  ],
+  "score": 8.4
+ },
+ {
+  "q": "Q146342",
+  "wv": "Teplice",
+  "ar": "تبليتسه",
+  "arw": "تبليتسه",
+  "enw": "Teplice",
+  "ll": [
+   50.6333,
+   13.8167
+  ],
+  "see": 5,
+  "bed": 1,
+  "lang": 66,
+  "lvl": "outline",
+  "near": [
+   40,
+   "cz_bohemian"
+  ],
+  "score": 7.8
+ },
+ {
+  "q": "Q985465",
+  "wv": "Rakovník",
+  "ar": "راكوفنيك",
+  "arw": "راكوفنيك",
+  "enw": "Rakovník",
+  "ll": [
+   50.1038,
+   13.7335
+  ],
+  "see": 10,
+  "bed": 0,
+  "lang": 43,
+  "lvl": "outline",
+  "near": [
+   49,
+   "prague"
+  ],
+  "score": 7.6
+ },
+ {
+  "q": "Q180139",
+  "wv": "Hradec Králové",
+  "ar": "هرادتس كرالوفه",
+  "arw": "هرادتس كرالوفه",
+  "enw": "Hradec Králové",
+  "ll": [
+   50.2095,
+   15.8326
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 75,
+  "lvl": "outline",
+  "near": [
+   101,
+   "prague"
+  ],
+  "score": 7.5
+ },
+ {
+  "q": "Q157290",
+  "wv": "Sumava",
+  "ar": "شومافا",
+  "arw": "شومافا",
+  "enw": "Bohemian Forest",
+  "ll": [
+   48.93,
+   13.7
+  ],
+  "see": 8,
+  "bed": 0,
+  "lang": 49,
+  "lvl": "outline",
+  "near": [
+   47,
+   "cz_krumlov"
+  ],
+  "score": 7.3
+ },
+ {
+  "q": "Q270704",
+  "wv": "Třebíč",
+  "ar": "تربيتش",
+  "arw": "تربيتش",
+  "enw": "Třebíč",
+  "ll": [
+   49.2167,
+   15.8667
+  ],
+  "see": 1,
+  "bed": 6,
+  "lang": 56,
+  "lvl": "outline",
+  "near": [
+   122,
+   "cz_krumlov"
+  ],
+  "score": 7.1
+ },
+ {
+  "q": "Q183111",
+  "wv": "Jihlava",
+  "ar": "يهلافا",
+  "arw": "يهلافا",
+  "enw": "Jihlava",
+  "ll": [
+   49.4003,
+   15.5906
+  ],
+  "see": 4,
+  "bed": 0,
+  "lang": 66,
+  "lvl": "outline",
+  "near": [
+   113,
+   "cz_krumlov"
+  ],
+  "score": 7.1
+ },
+ {
+  "q": "Q1000073",
+  "wv": "Pelhřimov",
+  "ar": "بلهريموف",
+  "arw": "بلهريموف",
+  "enw": "Pelhřimov",
+  "ll": [
+   49.4311,
+   15.2186
+  ],
+  "see": 9,
+  "bed": 0,
+  "lang": 39,
+  "lvl": "outline",
+  "near": [
+   93,
+   "prague"
+  ],
+  "score": 6.8
+ },
+ {
+  "q": "Q470380",
+  "wv": "Přerov",
+  "ar": "برشيروف",
+  "arw": "برشيروف",
+  "enw": "Přerov",
+  "ll": [
+   49.4556,
+   17.4511
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 53,
+  "lvl": "outline",
+  "near": [
+   229,
+   "prague"
+  ],
+  "score": 6.4
+ },
+ {
+  "q": "Q368929",
+  "wv": "Jindřichův Hradec",
+  "ar": "يندريخوف هرادتس",
+  "arw": "يندريخوف هرادتس",
+  "enw": "Jindřichův Hradec",
+  "ll": [
+   49.1441,
+   15.003
+  ],
+  "see": 7,
+  "bed": 0,
+  "lang": 42,
+  "lvl": "outline",
+  "near": [
+   62,
+   "cz_krumlov"
+  ],
+  "score": 6.3
+ },
+ {
+  "q": "Q158239",
+  "wv": "Kroměříž",
+  "ar": "كروميشريش",
+  "arw": "كروميشريش",
+  "enw": "Kroměříž",
+  "ll": [
+   49.2989,
+   17.3931
+  ],
+  "see": 4,
+  "bed": 0,
+  "lang": 56,
+  "lvl": "outline",
+  "near": [
+   230,
+   "cz_krumlov"
+  ],
+  "score": 6.3
+ },
+ {
+  "q": "Q502993",
+  "wv": "Uherské Hradiště",
+  "ar": "أوهرسكه هراديشتيه",
+  "arw": "أوهرسكه هراديشتيه",
+  "enw": "Uherské Hradiště",
+  "ll": [
+   49.0662,
+   17.4596
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 45,
+  "lvl": "outline",
+  "near": [
+   231,
+   "cz_krumlov"
+  ],
+  "score": 6.2
+ },
+ {
+  "q": "Q994280",
+  "wv": "Bruntál",
+  "ar": "برونتال",
+  "arw": "برونتال",
+  "enw": "Bruntál",
+  "ll": [
+   49.9884,
+   17.4648
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 43,
+  "lvl": "outline",
+  "near": [
+   218,
+   "prague"
+  ],
+  "score": 6.0
+ },
+ {
+  "q": "Q656603",
+  "wv": "Jičín",
+  "ar": "يتشين",
+  "arw": "يتشين",
+  "enw": "Jičín",
+  "ll": [
+   50.4366,
+   15.3517
+  ],
+  "see": 3,
+  "bed": 3,
+  "lang": 44,
+  "lvl": "outline",
+  "near": [
+   77,
+   "prague"
+  ],
+  "score": 5.9
+ },
+ {
+  "q": "Q470445",
+  "wv": "Prostějov",
+  "ar": "بروستيوف",
+  "arw": "بروستيوف",
+  "enw": "Prostějov",
+  "ll": [
+   49.4667,
+   17.0833
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 52,
+  "lvl": "outline",
+  "near": [
+   203,
+   "prague"
+  ],
+  "score": 5.5
+ },
+ {
+  "q": "Q386988",
+  "wv": "Říčany",
+  "ar": "ريتشاني",
+  "arw": "ريتشاني",
+  "enw": "Říčany",
+  "ll": [
+   49.99,
+   14.65
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 34,
+  "lvl": "outline",
+  "near": [
+   20,
+   "prague"
+  ],
+  "score": 5.2
+ },
+ {
+  "q": "Q321778",
+  "wv": "Hodonín",
+  "ar": "هودونين",
+  "arw": "هودونين",
+  "enw": "Hodonín",
+  "ll": [
+   48.8564,
+   17.122
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 46,
+  "lvl": "outline",
+  "near": [
+   205,
+   "cz_krumlov"
+  ],
+  "score": 5.0
+ }
+]

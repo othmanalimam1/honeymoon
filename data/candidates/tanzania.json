@@ -1,0 +1,402 @@
+[
+ {
+  "q": "Q1960",
+  "wv": "Dar es Salaam",
+  "ar": "دار السلام",
+  "arw": "دار السلام (تنزانيا)",
+  "enw": "Dar es Salaam",
+  "ll": [
+   -6.8,
+   39.2833
+  ],
+  "see": 8,
+  "bed": 30,
+  "lang": 129,
+  "lvl": "guide",
+  "near": [
+   65,
+   "tz_paje"
+  ],
+  "score": 27.5
+ },
+ {
+  "q": "Q3866",
+  "wv": "Dodoma",
+  "ar": "دودوما",
+  "arw": "دودوما",
+  "enw": "Dodoma",
+  "ll": [
+   -6.1731,
+   35.7419
+  ],
+  "see": 5,
+  "bed": 5,
+  "lang": 148,
+  "lvl": "usable",
+  "near": [
+   331,
+   "tz_ngorongoro"
+  ],
+  "score": 21.7
+ },
+ {
+  "q": "Q4301",
+  "wv": "Arusha",
+  "ar": "أروشا",
+  "arw": "أروشا",
+  "enw": "Arusha",
+  "ll": [
+   -3.3669,
+   36.6911
+  ],
+  "see": 3,
+  "bed": 18,
+  "lang": 68,
+  "lvl": "guide",
+  "near": [
+   128,
+   "tz_ngorongoro"
+  ],
+  "score": 21.2
+ },
+ {
+  "q": "Q271733",
+  "wv": "Moshi",
+  "ar": "موشي",
+  "arw": "موشي",
+  "enw": "Moshi, Tanzania",
+  "ll": [
+   -3.3557,
+   37.3427
+  ],
+  "see": 4,
+  "bed": 24,
+  "lang": 42,
+  "lvl": "usable",
+  "near": [
+   200,
+   "tz_ngorongoro"
+  ],
+  "score": 16.4
+ },
+ {
+  "q": "Q110218",
+  "wv": "Mwanza",
+  "ar": "موانزا",
+  "arw": "موانزا",
+  "enw": "Mwanza",
+  "ll": [
+   -2.5167,
+   32.9
+  ],
+  "see": 1,
+  "bed": 7,
+  "lang": 61,
+  "lvl": "usable",
+  "near": [
+   213,
+   "tz_serengeti"
+  ],
+  "score": 15.8
+ },
+ {
+  "q": "Q7296",
+  "wv": "Mount Kilimanjaro",
+  "ar": "جبل كليمنجارو",
+  "arw": "جبل كليمنجارو",
+  "enw": "Mount Kilimanjaro",
+  "ll": [
+   -3.076,
+   37.353
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 179,
+  "lvl": "outline",
+  "near": [
+   201,
+   "tz_ngorongoro"
+  ],
+  "score": 15.0
+ },
+ {
+  "q": "Q335548",
+  "wv": "Mbeya",
+  "ar": "مبيا",
+  "arw": "مبيا",
+  "enw": "Mbeya",
+  "ll": [
+   -8.9,
+   33.45
+  ],
+  "see": 5,
+  "bed": 2,
+  "lang": 51,
+  "lvl": "usable",
+  "near": [
+   675,
+   "tz_ngorongoro"
+  ],
+  "score": 14.9
+ },
+ {
+  "q": "Q243319",
+  "wv": "Morogoro",
+  "ar": "موروغورو",
+  "arw": "موروغورو",
+  "enw": "Morogoro",
+  "ll": [
+   -6.8167,
+   37.6667
+  ],
+  "see": 0,
+  "bed": 2,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   183,
+   "zanzibar"
+  ],
+  "score": 13.3
+ },
+ {
+  "q": "Q11812902",
+  "wv": "Serengeti National Park",
+  "ar": "متنزه سرنكتي الوطني",
+  "arw": "متنزه سرنكتي الوطني",
+  "enw": "Serengeti National Park",
+  "ll": [
+   -2.3328,
+   34.5667
+  ],
+  "see": 0,
+  "bed": 4,
+  "lang": 69,
+  "lvl": "outline",
+  "near": [
+   31,
+   "tz_serengeti"
+  ],
+  "score": 12.1
+ },
+ {
+  "q": "Q646684",
+  "wv": "Mtwara",
+  "ar": "متوارا",
+  "arw": "متوارا",
+  "enw": "Mtwara",
+  "ll": [
+   -10.2736,
+   40.1828
+  ],
+  "see": 1,
+  "bed": 1,
+  "lang": 36,
+  "lvl": "usable",
+  "near": [
+   451,
+   "tz_paje"
+  ],
+  "score": 11.7
+ },
+ {
+  "q": "Q713391",
+  "wv": "Mafia Island",
+  "ar": "جزيرة مافيا",
+  "arw": "جزيرة مافيا",
+  "enw": "Mafia Island",
+  "ll": [
+   -7.85,
+   39.7833
+  ],
+  "see": 8,
+  "bed": 5,
+  "lang": 43,
+  "lvl": "usable",
+  "near": [
+   178,
+   "tz_paje"
+  ],
+  "score": 11.4
+ },
+ {
+  "q": "Q244509",
+  "wv": "Kigoma",
+  "ar": "كيغوما",
+  "arw": "كيغوما",
+  "enw": "Kigoma",
+  "ll": [
+   -4.8833,
+   29.6333
+  ],
+  "see": 2,
+  "bed": 3,
+  "lang": 50,
+  "lvl": "outline",
+  "near": [
+   636,
+   "tz_serengeti"
+  ],
+  "score": 11.0
+ },
+ {
+  "q": "Q799843",
+  "wv": "Bagamoyo",
+  "ar": "باجامويو",
+  "arw": "باجامويو",
+  "enw": "Bagamoyo",
+  "ll": [
+   -6.43,
+   38.9
+  ],
+  "see": 11,
+  "bed": 1,
+  "lang": 32,
+  "lvl": "usable",
+  "near": [
+   44,
+   "zanzibar"
+  ],
+  "score": 10.4
+ },
+ {
+  "q": "Q829886",
+  "wv": "Lindi",
+  "ar": "ليندي",
+  "arw": "ليندي",
+  "enw": "Lindi",
+  "ll": [
+   -9.9969,
+   39.7144
+  ],
+  "see": 0,
+  "bed": 7,
+  "lang": 37,
+  "lvl": "usable",
+  "near": [
+   415,
+   "tz_paje"
+  ],
+  "score": 8.4
+ },
+ {
+  "q": "Q654259",
+  "wv": "Bukoba",
+  "ar": "بوكوبا",
+  "arw": "بوكوبا",
+  "enw": "Bukoba",
+  "ll": [
+   -1.3333,
+   31.8167
+  ],
+  "see": 1,
+  "bed": 5,
+  "lang": 38,
+  "lvl": "usable",
+  "near": [
+   356,
+   "tz_serengeti"
+  ],
+  "score": 8.2
+ },
+ {
+  "q": "Q838080",
+  "wv": "Lake Natron",
+  "ar": "بحيرة النطرون",
+  "arw": "بحيرة النطرون",
+  "enw": "Lake Natron",
+  "ll": [
+   -2.45,
+   35.92
+  ],
+  "see": 6,
+  "bed": 3,
+  "lang": 58,
+  "lvl": "outline",
+  "near": [
+   93,
+   "tz_ngorongoro"
+  ],
+  "score": 8.2
+ },
+ {
+  "q": "Q716801",
+  "wv": "Arusha National Park",
+  "ar": "متنزه أروشا الوطني",
+  "arw": "متنزه أروشا الوطني",
+  "enw": "Arusha National Park",
+  "ll": [
+   -3.25,
+   36.8333
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 31,
+  "lvl": "outline",
+  "near": [
+   143,
+   "tz_ngorongoro"
+  ],
+  "score": 7.6
+ },
+ {
+  "q": "Q1124728",
+  "wv": "Mikumi National Park",
+  "ar": "حديقة ميكومي الوطنية",
+  "arw": "حديقة ميكومي الوطنية",
+  "enw": "Mikumi National Park",
+  "ll": [
+   -7.2,
+   37.1333
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 30,
+  "lvl": "outline",
+  "near": [
+   255,
+   "zanzibar"
+  ],
+  "score": 7.5
+ },
+ {
+  "q": "Q152902",
+  "wv": "Tanga",
+  "ar": "تنجا",
+  "arw": "تنجا",
+  "enw": "Tanga, Tanzania",
+  "ll": [
+   -5.0667,
+   39.1
+  ],
+  "see": 2,
+  "bed": 6,
+  "lang": 53,
+  "lvl": "outline",
+  "near": [
+   122,
+   "zanzibar"
+  ],
+  "score": 7.2
+ },
+ {
+  "q": "Q1741475",
+  "wv": "Kilwa",
+  "ar": "جزيرة كلوة",
+  "arw": "جزيرة كلوة",
+  "enw": "Kilwa Kisiwani",
+  "ll": [
+   -8.9578,
+   39.5228
+  ],
+  "see": 0,
+  "bed": 5,
+  "lang": 49,
+  "lvl": "outline",
+  "near": [
+   299,
+   "tz_paje"
+  ],
+  "score": 5.8
+ }
+]

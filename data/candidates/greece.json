@@ -1,0 +1,742 @@
+[
+ {
+  "q": "Q17151",
+  "wv": "Thessaloniki",
+  "ar": "سالونيك",
+  "arw": "سالونيك",
+  "enw": "Thessaloniki",
+  "ll": [
+   40.625,
+   22.9725
+  ],
+  "see": 37,
+  "bed": 33,
+  "lang": 137,
+  "lvl": "usable",
+  "near": [
+   301,
+   "athens"
+  ],
+  "score": 31.3
+ },
+ {
+  "q": "Q190210",
+  "wv": "Mykonos",
+  "ar": "ميكونوس",
+  "arw": "ميكونوس",
+  "enw": "Mykonos",
+  "ll": [
+   37.4449,
+   25.3291
+  ],
+  "see": 25,
+  "bed": 42,
+  "lang": 60,
+  "lvl": "guide",
+  "near": [
+   114,
+   "santorini"
+  ],
+  "score": 29.3
+ },
+ {
+  "q": "Q187352",
+  "wv": "Kavala",
+  "ar": "قوالة",
+  "arw": "قوالة",
+  "enw": "Kavala",
+  "ll": [
+   40.9333,
+   24.4
+  ],
+  "see": 38,
+  "bed": 10,
+  "lang": 58,
+  "lvl": "usable",
+  "near": [
+   333,
+   "athens"
+  ],
+  "score": 26.2
+ },
+ {
+  "q": "Q133123",
+  "wv": "Patras",
+  "ar": "بتراس",
+  "arw": "بتراس",
+  "enw": "Patras",
+  "ll": [
+   38.25,
+   21.7333
+  ],
+  "see": 9,
+  "bed": 19,
+  "lang": 90,
+  "lvl": "usable",
+  "near": [
+   178,
+   "athens"
+  ],
+  "score": 22.4
+ },
+ {
+  "q": "Q160544",
+  "wv": "Heraklion",
+  "ar": "كاندية",
+  "arw": "كاندية",
+  "enw": "Heraklion",
+  "ll": [
+   35.3333,
+   25.1333
+  ],
+  "see": 11,
+  "bed": 8,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   124,
+   "santorini"
+  ],
+  "score": 22.3
+ },
+ {
+  "q": "Q188731",
+  "wv": "Rhodes (city)",
+  "ar": "رودس",
+  "arw": "رودس (مدينة)",
+  "enw": "Rhodes (city)",
+  "ll": [
+   36.44,
+   28.22
+  ],
+  "see": 13,
+  "bed": 12,
+  "lang": 67,
+  "lvl": "usable",
+  "near": [
+   249,
+   "santorini"
+  ],
+  "score": 22.1
+ },
+ {
+  "q": "Q144880",
+  "wv": "Zakynthos",
+  "ar": "زاكينثوس",
+  "arw": "زاكينثوس",
+  "enw": "Zakynthos",
+  "ll": [
+   37.8,
+   20.75
+  ],
+  "see": 34,
+  "bed": 23,
+  "lang": 65,
+  "lvl": "usable",
+  "near": [
+   263,
+   "athens"
+  ],
+  "score": 21.8
+ },
+ {
+  "q": "Q204096",
+  "wv": "Thasos",
+  "ar": "ثاسوس",
+  "arw": "ثاسوس",
+  "enw": "Thasos",
+  "ll": [
+   40.6833,
+   24.65
+  ],
+  "see": 73,
+  "bed": 11,
+  "lang": 50,
+  "lvl": "usable",
+  "near": [
+   310,
+   "athens"
+  ],
+  "score": 20.5
+ },
+ {
+  "q": "Q200036",
+  "wv": "Volos",
+  "ar": "فولوس",
+  "arw": "فولوس",
+  "enw": "Volos",
+  "ll": [
+   39.3667,
+   22.9333
+  ],
+  "see": 8,
+  "bed": 9,
+  "lang": 67,
+  "lvl": "usable",
+  "near": [
+   168,
+   "athens"
+  ],
+  "score": 19.8
+ },
+ {
+  "q": "Q178405",
+  "wv": "Larissa",
+  "ar": "لاريسا",
+  "arw": "لاريسا",
+  "enw": "Larissa",
+  "ll": [
+   39.6417,
+   22.4167
+  ],
+  "see": 14,
+  "bed": 13,
+  "lang": 81,
+  "lvl": "usable",
+  "near": [
+   217,
+   "athens"
+  ],
+  "score": 18.7
+ },
+ {
+  "q": "Q182299",
+  "wv": "Chania",
+  "ar": "خانية",
+  "arw": "خانية (مدينة)",
+  "enw": "Chania",
+  "ll": [
+   35.5167,
+   24.0167
+  ],
+  "see": 1,
+  "bed": 9,
+  "lang": 66,
+  "lvl": "usable",
+  "near": [
+   162,
+   "santorini"
+  ],
+  "score": 16.9
+ },
+ {
+  "q": "Q75459",
+  "wv": "Delphi",
+  "ar": "دلفي",
+  "arw": "دلفي",
+  "enw": "Delphi",
+  "ll": [
+   38.4833,
+   22.5
+  ],
+  "see": 7,
+  "bed": 5,
+  "lang": 81,
+  "lvl": "outline",
+  "near": [
+   121,
+   "athens"
+  ],
+  "score": 16.2
+ },
+ {
+  "q": "Q187027",
+  "wv": "Kos",
+  "ar": "كوس",
+  "arw": "جزيرة كوس",
+  "enw": "Kos",
+  "ll": [
+   36.85,
+   27.2333
+  ],
+  "see": 11,
+  "bed": 9,
+  "lang": 65,
+  "lvl": "usable",
+  "near": [
+   168,
+   "santorini"
+  ],
+  "score": 15.8
+ },
+ {
+  "q": "Q6489",
+  "wv": "Rhodope Mountains",
+  "ar": "جبال رودوب",
+  "arw": "جبال رودوب",
+  "enw": "Rhodope Mountains",
+  "ll": [
+   41.759,
+   24.9582
+  ],
+  "see": 30,
+  "bed": 1,
+  "lang": 61,
+  "lvl": "outline",
+  "near": [
+   432,
+   "athens"
+  ],
+  "score": 15.4
+ },
+ {
+  "q": "Q183199",
+  "wv": "Ioannina",
+  "ar": "يوانينا",
+  "arw": "يوانينا",
+  "enw": "Ioannina",
+  "ll": [
+   39.6695,
+   20.855
+  ],
+  "see": 7,
+  "bed": 27,
+  "lang": 73,
+  "lvl": "usable",
+  "near": [
+   312,
+   "athens"
+  ],
+  "score": 15.2
+ },
+ {
+  "q": "Q208403",
+  "wv": "Komotini",
+  "ar": "كوموتيني",
+  "arw": "كوموتيني",
+  "enw": "Komotini",
+  "ll": [
+   41.1,
+   25.4167
+  ],
+  "see": 17,
+  "bed": 12,
+  "lang": 57,
+  "lvl": "outline",
+  "near": [
+   375,
+   "athens"
+  ],
+  "score": 14.9
+ },
+ {
+  "q": "Q203175",
+  "wv": "Samothrace",
+  "ar": "ساموثراكي",
+  "arw": "سمدرك",
+  "enw": "Samothrace",
+  "ll": [
+   40.4833,
+   25.5167
+  ],
+  "see": 13,
+  "bed": 3,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   317,
+   "athens"
+  ],
+  "score": 13.8
+ },
+ {
+  "q": "Q3125051",
+  "wv": "Meteora",
+  "ar": "ميتيورا",
+  "arw": "ميتيورا",
+  "enw": "Meteora",
+  "ll": [
+   39.7142,
+   21.6311
+  ],
+  "see": 1,
+  "bed": 0,
+  "lang": 62,
+  "lvl": "usable",
+  "near": [
+   265,
+   "athens"
+  ],
+  "score": 13.6
+ },
+ {
+  "q": "Q38888",
+  "wv": "Olympia (Greece)",
+  "ar": "أوليمبيا",
+  "arw": "أوليمبيا (مدينة)",
+  "enw": "Olympia, Greece",
+  "ll": [
+   37.638,
+   21.63
+  ],
+  "see": 1,
+  "bed": 4,
+  "lang": 82,
+  "lvl": "outline",
+  "near": [
+   189,
+   "athens"
+  ],
+  "score": 13.6
+ },
+ {
+  "q": "Q207467",
+  "wv": "Trikala",
+  "ar": "تريكالا",
+  "arw": "تريكالا",
+  "enw": "Trikala",
+  "ll": [
+   39.55,
+   21.7667
+  ],
+  "see": 7,
+  "bed": 10,
+  "lang": 52,
+  "lvl": "usable",
+  "near": [
+   244,
+   "athens"
+  ],
+  "score": 13.5
+ },
+ {
+  "q": "Q43048",
+  "wv": "Rhodes",
+  "ar": "رودس",
+  "arw": "رودس",
+  "enw": "Rhodes",
+  "ll": [
+   36.1667,
+   28
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 101,
+  "lvl": "outline",
+  "near": [
+   232,
+   "santorini"
+  ],
+  "score": 13.4
+ },
+ {
+  "q": "Q210296",
+  "wv": "Xanthi",
+  "ar": "كسانثي",
+  "arw": "كسانثي",
+  "enw": "Xanthi",
+  "ll": [
+   41.1333,
+   24.8833
+  ],
+  "see": 14,
+  "bed": 10,
+  "lang": 46,
+  "lvl": "outline",
+  "near": [
+   363,
+   "athens"
+  ],
+  "score": 12.8
+ },
+ {
+  "q": "Q190847",
+  "wv": "Alexandroupolis",
+  "ar": "ألكسندروبولي",
+  "arw": "ألكسندروبولي",
+  "enw": "",
+  "ll": [
+   40.85,
+   25.8667
+  ],
+  "see": 5,
+  "bed": 11,
+  "lang": 51,
+  "lvl": "usable",
+  "near": [
+   367,
+   "athens"
+  ],
+  "score": 12.6
+ },
+ {
+  "q": "Q121378",
+  "wv": "Corfu",
+  "ar": "قرفس",
+  "arw": "قرفس",
+  "enw": "Corfu",
+  "ll": [
+   39.6667,
+   19.75
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 86,
+  "lvl": "outline",
+  "near": [
+   392,
+   "athens"
+  ],
+  "score": 12.2
+ },
+ {
+  "q": "Q5760",
+  "wv": "Thebes (Greece)",
+  "ar": "ثيفا",
+  "arw": "طيبة (اليونان)",
+  "enw": "Thebes, Greece",
+  "ll": [
+   38.321,
+   23.3186
+  ],
+  "see": 4,
+  "bed": 4,
+  "lang": 72,
+  "lvl": "usable",
+  "near": [
+   52,
+   "athens"
+  ],
+  "score": 11.9
+ },
+ {
+  "q": "Q938412",
+  "wv": "Ierapetra",
+  "ar": "إيرابترا",
+  "arw": "إيرابترا",
+  "enw": "Ierapetra",
+  "ll": [
+   35.039,
+   25.74
+  ],
+  "see": 14,
+  "bed": 23,
+  "lang": 33,
+  "lvl": "outline",
+  "near": [
+   156,
+   "santorini"
+  ],
+  "score": 11.7
+ },
+ {
+  "q": "Q178488",
+  "wv": "Kefalonia",
+  "ar": "كيفالونيا",
+  "arw": "كيفالونيا",
+  "enw": "Cephalonia",
+  "ll": [
+   38.259,
+   20.59
+  ],
+  "see": 9,
+  "bed": 7,
+  "lang": 68,
+  "lvl": "outline",
+  "near": [
+   277,
+   "athens"
+  ],
+  "score": 11.6
+ },
+ {
+  "q": "Q211463",
+  "wv": "Agios Nikolaos",
+  "ar": "آغيوس نيكولاوس",
+  "arw": "آغيوس نيكولاوس",
+  "enw": "Agios Nikolaos, Crete",
+  "ll": [
+   35.1833,
+   25.7167
+  ],
+  "see": 5,
+  "bed": 6,
+  "lang": 45,
+  "lvl": "usable",
+  "near": [
+   140,
+   "santorini"
+  ],
+  "score": 10.8
+ },
+ {
+  "q": "Q200908",
+  "wv": "Rethymno",
+  "ar": "ريثيمنو",
+  "arw": "ريثيمنو",
+  "enw": "Rethymno",
+  "ll": [
+   35.3667,
+   24.4667
+  ],
+  "see": 7,
+  "bed": 10,
+  "lang": 53,
+  "lvl": "outline",
+  "near": [
+   146,
+   "santorini"
+  ],
+  "score": 10.6
+ },
+ {
+  "q": "Q201722",
+  "wv": "Veria",
+  "ar": "فيريا",
+  "arw": "فيريا",
+  "enw": "Veria",
+  "ll": [
+   40.5238,
+   22.203
+  ],
+  "see": 11,
+  "bed": 5,
+  "lang": 48,
+  "lvl": "outline",
+  "near": [
+   311,
+   "athens"
+  ],
+  "score": 10.1
+ },
+ {
+  "q": "Q213898",
+  "wv": "Preveza",
+  "ar": "بروزة",
+  "arw": "بروزة",
+  "enw": "Preveza",
+  "ll": [
+   38.959,
+   20.7514
+  ],
+  "see": 7,
+  "bed": 8,
+  "lang": 46,
+  "lvl": "outline",
+  "near": [
+   281,
+   "athens"
+  ],
+  "score": 9.3
+ },
+ {
+  "q": "Q206957",
+  "wv": "Serres",
+  "ar": "سيرس",
+  "arw": "سيرس",
+  "enw": "Serres",
+  "ll": [
+   41.0833,
+   23.55
+  ],
+  "see": 9,
+  "bed": 1,
+  "lang": 52,
+  "lvl": "outline",
+  "near": [
+   345,
+   "athens"
+  ],
+  "score": 8.3
+ },
+ {
+  "q": "Q192980",
+  "wv": "Lamia",
+  "ar": "لمياء",
+  "arw": "لمياء (مدينة)",
+  "enw": "Lamia (city)",
+  "ll": [
+   38.9,
+   22.4333
+  ],
+  "see": 2,
+  "bed": 8,
+  "lang": 55,
+  "lvl": "outline",
+  "near": [
+   152,
+   "athens"
+  ],
+  "score": 8.0
+ },
+ {
+  "q": "Q1018106",
+  "wv": "Chersonissos",
+  "ar": "خيرسونيسوس",
+  "arw": "خيرسونيسوس (إراكليون)",
+  "enw": "Hersonissos",
+  "ll": [
+   35.3167,
+   25.39
+  ],
+  "see": 0,
+  "bed": 2,
+  "lang": 23,
+  "lvl": "outline",
+  "near": [
+   123,
+   "santorini"
+  ],
+  "score": 7.6
+ },
+ {
+  "q": "Q200133",
+  "wv": "Chalcis",
+  "ar": "خلقيس",
+  "arw": "خلقيس",
+  "enw": "Chalcis",
+  "ll": [
+   38.4667,
+   23.6
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 60,
+  "lvl": "outline",
+  "near": [
+   55,
+   "athens"
+  ],
+  "score": 7.0
+ },
+ {
+  "q": "Q985549",
+  "wv": "Sitia",
+  "ar": "سيتيا",
+  "arw": "سيتيا",
+  "enw": "Sitia",
+  "ll": [
+   35.2,
+   26.1
+  ],
+  "see": 5,
+  "bed": 4,
+  "lang": 34,
+  "lvl": "outline",
+  "near": [
+   148,
+   "santorini"
+  ],
+  "score": 6.2
+ },
+ {
+  "q": "Q1334825",
+  "wv": "Mount Pelion",
+  "ar": "بيليون، دوديكانيسوس",
+  "arw": "بيليون (دوديكانيسوس)",
+  "enw": "Pelion",
+  "ll": [
+   39.2586,
+   23.0463
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 31,
+  "lvl": "outline",
+  "near": [
+   154,
+   "athens"
+  ],
+  "score": 4.6
+ }
+]

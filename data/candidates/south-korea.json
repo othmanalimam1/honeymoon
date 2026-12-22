@@ -1,0 +1,1962 @@
+[
+ {
+  "q": "Q20921",
+  "wv": "Daejeon",
+  "ar": "دايجون",
+  "arw": "دايجون",
+  "enw": "Daejeon",
+  "ll": [
+   36.351,
+   127.385
+  ],
+  "see": 35,
+  "bed": 10,
+  "lang": 91,
+  "lvl": "guide",
+  "near": [
+   140,
+   "seoul"
+  ],
+  "score": 31.9
+ },
+ {
+  "q": "Q20934",
+  "wv": "Incheon",
+  "ar": "إنتشون",
+  "arw": "إنتشون",
+  "enw": "Incheon",
+  "ll": [
+   37.4833,
+   126.6333
+  ],
+  "see": 61,
+  "bed": 19,
+  "lang": 109,
+  "lvl": "usable",
+  "near": [
+   32,
+   "seoul"
+  ],
+  "score": 30.4
+ },
+ {
+  "q": "Q42117",
+  "wv": "Ansan",
+  "ar": "أنسان",
+  "arw": "أنسان",
+  "enw": "Ansan",
+  "ll": [
+   37.3236,
+   126.8219
+  ],
+  "see": 51,
+  "bed": 10,
+  "lang": 57,
+  "lvl": "guide",
+  "near": [
+   31,
+   "seoul"
+  ],
+  "score": 29.1
+ },
+ {
+  "q": "Q42097",
+  "wv": "Gyeongju",
+  "ar": "غيونغجو",
+  "arw": "غيونغجو (مدينة)",
+  "enw": "Gyeongju",
+  "ll": [
+   35.85,
+   129.2167
+  ],
+  "see": 44,
+  "bed": 15,
+  "lang": 56,
+  "lvl": "guide",
+  "near": [
+   77,
+   "kr_busan"
+  ],
+  "score": 29.0
+ },
+ {
+  "q": "Q20927",
+  "wv": "Daegu",
+  "ar": "دايغو",
+  "arw": "دايغو",
+  "enw": "Daegu",
+  "ll": [
+   35.8667,
+   128.6
+  ],
+  "see": 31,
+  "bed": 8,
+  "lang": 97,
+  "lvl": "usable",
+  "near": [
+   94,
+   "kr_busan"
+  ],
+  "score": 28.8
+ },
+ {
+  "q": "Q41283",
+  "wv": "Gwangju",
+  "ar": "غوانغجو",
+  "arw": "غوانغجو (جولا الجنوبية)",
+  "enw": "Gwangju",
+  "ll": [
+   35.167,
+   126.917
+  ],
+  "see": 37,
+  "bed": 12,
+  "lang": 89,
+  "lvl": "usable",
+  "near": [
+   195,
+   "jeju"
+  ],
+  "score": 28.8
+ },
+ {
+  "q": "Q20714",
+  "wv": "Suwon",
+  "ar": "سوون",
+  "arw": "سوون",
+  "enw": "Suwon",
+  "ll": [
+   37.2667,
+   127.0167
+  ],
+  "see": 44,
+  "bed": 35,
+  "lang": 80,
+  "lvl": "guide",
+  "near": [
+   34,
+   "seoul"
+  ],
+  "score": 26.0
+ },
+ {
+  "q": "Q42148",
+  "wv": "Chuncheon",
+  "ar": "شونشيون",
+  "arw": "تشنتشون (مدينة)",
+  "enw": "Chuncheon",
+  "ll": [
+   37.8667,
+   127.7333
+  ],
+  "see": 27,
+  "bed": 15,
+  "lang": 47,
+  "lvl": "usable",
+  "near": [
+   74,
+   "seoul"
+  ],
+  "score": 25.2
+ },
+ {
+  "q": "Q188624",
+  "wv": "Pyeongchang",
+  "ar": "بيونغتشانغ",
+  "arw": "بيونغتشانغ (محافظة)",
+  "enw": "Pyeongchang County",
+  "ll": [
+   37.5617,
+   128.4875
+  ],
+  "see": 19,
+  "bed": 9,
+  "lang": 75,
+  "lvl": "usable",
+  "near": [
+   133,
+   "seoul"
+  ],
+  "score": 24.9
+ },
+ {
+  "q": "Q42088",
+  "wv": "Nonsan",
+  "ar": "نونسان",
+  "arw": "نونسان",
+  "enw": "Nonsan",
+  "ll": [
+   36.204,
+   127.091
+  ],
+  "see": 78,
+  "bed": 17,
+  "lang": 35,
+  "lvl": "guide",
+  "near": [
+   152,
+   "seoul"
+  ],
+  "score": 22.2
+ },
+ {
+  "q": "Q42154",
+  "wv": "Pyeongtaek",
+  "ar": "بيونجتايك",
+  "arw": "بيونجتايك",
+  "enw": "Pyeongtaek",
+  "ll": [
+   36.9922,
+   127.1128
+  ],
+  "see": 23,
+  "bed": 8,
+  "lang": 41,
+  "lvl": "guide",
+  "near": [
+   65,
+   "seoul"
+  ],
+  "score": 21.3
+ },
+ {
+  "q": "Q41278",
+  "wv": "Ulsan",
+  "ar": "أولسان",
+  "arw": "ألسان (مدينة)",
+  "enw": "Ulsan",
+  "ll": [
+   35.55,
+   129.317
+  ],
+  "see": 23,
+  "bed": 4,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   46,
+   "kr_busan"
+  ],
+  "score": 20.8
+ },
+ {
+  "q": "Q50346",
+  "wv": "Hwacheon",
+  "ar": "محافظة هواتشون",
+  "arw": "محافظة هواتشون",
+  "enw": "Hwacheon County",
+  "ll": [
+   38.1386,
+   127.7375
+  ],
+  "see": 23,
+  "bed": 11,
+  "lang": 26,
+  "lvl": "guide",
+  "near": [
+   92,
+   "seoul"
+  ],
+  "score": 20.7
+ },
+ {
+  "q": "Q42056",
+  "wv": "Gangneung",
+  "ar": "غانغننغ",
+  "arw": "غانغننغ (مدينة)",
+  "enw": "Gangneung",
+  "ll": [
+   37.75,
+   128.9
+  ],
+  "see": 33,
+  "bed": 12,
+  "lang": 50,
+  "lvl": "usable",
+  "near": [
+   170,
+   "seoul"
+  ],
+  "score": 20.5
+ },
+ {
+  "q": "Q42140",
+  "wv": "Jeonju",
+  "ar": "جونجو",
+  "arw": "جونجو",
+  "enw": "Jeonju",
+  "ll": [
+   35.8259,
+   127.1454
+  ],
+  "see": 11,
+  "bed": 11,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   194,
+   "seoul"
+  ],
+  "score": 20.3
+ },
+ {
+  "q": "Q42103",
+  "wv": "Seogwipo",
+  "ar": "سوغوبو",
+  "arw": "سوغوبو",
+  "enw": "Seogwipo",
+  "ll": [
+   33.25,
+   126.56
+  ],
+  "see": 32,
+  "bed": 11,
+  "lang": 40,
+  "lvl": "usable",
+  "near": [
+   21,
+   "jeju"
+  ],
+  "score": 19.7
+ },
+ {
+  "q": "Q42146",
+  "wv": "Cheonan",
+  "ar": "تشونان",
+  "arw": "تشونان (مدينة)",
+  "enw": "Cheonan",
+  "ll": [
+   36.816,
+   127.166
+  ],
+  "see": 44,
+  "bed": 10,
+  "lang": 37,
+  "lvl": "usable",
+  "near": [
+   85,
+   "seoul"
+  ],
+  "score": 19.4
+ },
+ {
+  "q": "Q42143",
+  "wv": "Jecheon",
+  "ar": "جيتشون",
+  "arw": "جيتشون (مدينة)",
+  "enw": "Jecheon",
+  "ll": [
+   37.133,
+   128.216
+  ],
+  "see": 35,
+  "bed": 11,
+  "lang": 35,
+  "lvl": "usable",
+  "near": [
+   120,
+   "seoul"
+  ],
+  "score": 19.2
+ },
+ {
+  "q": "Q243327",
+  "wv": "Changwon",
+  "ar": "تشانغوون",
+  "arw": "تشانغوون",
+  "enw": "Changwon",
+  "ll": [
+   35.27,
+   128.663
+  ],
+  "see": 21,
+  "bed": 8,
+  "lang": 62,
+  "lvl": "usable",
+  "near": [
+   47,
+   "kr_busan"
+  ],
+  "score": 19.2
+ },
+ {
+  "q": "Q42160",
+  "wv": "Hwaseong",
+  "ar": "هواسونغ",
+  "arw": "هواسونغ",
+  "enw": "Hwaseong, Gyeonggi",
+  "ll": [
+   37.19,
+   126.83
+  ],
+  "see": 27,
+  "bed": 6,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   44,
+   "seoul"
+  ],
+  "score": 19.0
+ },
+ {
+  "q": "Q42125",
+  "wv": "Yeosu",
+  "ar": "يوسو",
+  "arw": "يوسو",
+  "enw": "Yeosu",
+  "ll": [
+   34.7562,
+   127.6604
+  ],
+  "see": 13,
+  "bed": 6,
+  "lang": 43,
+  "lvl": "usable",
+  "near": [
+   144,
+   "kr_busan"
+  ],
+  "score": 18.8
+ },
+ {
+  "q": "Q42116",
+  "wv": "Andong",
+  "ar": "آندونغ",
+  "arw": "آندونغ",
+  "enw": "Andong",
+  "ll": [
+   36.5667,
+   128.7167
+  ],
+  "see": 11,
+  "bed": 5,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   161,
+   "kr_busan"
+  ],
+  "score": 18.7
+ },
+ {
+  "q": "Q42131",
+  "wv": "Wonju",
+  "ar": "وونجو",
+  "arw": "وونجو (مدينة)",
+  "enw": "Wonju",
+  "ll": [
+   37.3417,
+   127.9208
+  ],
+  "see": 32,
+  "bed": 6,
+  "lang": 42,
+  "lvl": "usable",
+  "near": [
+   87,
+   "seoul"
+  ],
+  "score": 18.5
+ },
+ {
+  "q": "Q42157",
+  "wv": "Pohang",
+  "ar": "بوهانغ",
+  "arw": "بوهانغ",
+  "enw": "Pohang",
+  "ll": [
+   36.0322,
+   129.365
+  ],
+  "see": 31,
+  "bed": 4,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   99,
+   "kr_busan"
+  ],
+  "score": 18.3
+ },
+ {
+  "q": "Q495167",
+  "wv": "Panmunjeom",
+  "ar": "بانمنجوم",
+  "arw": "بانمنجوم",
+  "enw": "Panmunjom",
+  "ll": [
+   37.956,
+   126.677
+  ],
+  "see": 10,
+  "bed": 0,
+  "lang": 38,
+  "lvl": "guide",
+  "near": [
+   51,
+   "seoul"
+  ],
+  "score": 18.2
+ },
+ {
+  "q": "Q42147",
+  "wv": "Cheongju",
+  "ar": "تشونغجو",
+  "arw": "تشونغجو (مدينة كوريا الجنوبية)",
+  "enw": "Cheongju",
+  "ll": [
+   36.6372,
+   127.4897
+  ],
+  "see": 20,
+  "bed": 14,
+  "lang": 47,
+  "lvl": "usable",
+  "near": [
+   113,
+   "seoul"
+  ],
+  "score": 18.2
+ },
+ {
+  "q": "Q41172",
+  "wv": "Ulleungdo",
+  "ar": "أولونغدو",
+  "arw": "أولونغدو",
+  "enw": "Ulleungdo",
+  "ll": [
+   37.5,
+   130.8667
+  ],
+  "see": 14,
+  "bed": 3,
+  "lang": 37,
+  "lvl": "usable",
+  "near": [
+   302,
+   "kr_busan"
+  ],
+  "score": 17.7
+ },
+ {
+  "q": "Q42120",
+  "wv": "Anyang (Gyeonggi)",
+  "ar": "أنيانغ",
+  "arw": "أنيانغ (كوريا الجنوبية)",
+  "enw": "Anyang, Gyeonggi",
+  "ll": [
+   37.3925,
+   126.9269
+  ],
+  "see": 30,
+  "bed": 10,
+  "lang": 45,
+  "lvl": "outline",
+  "near": [
+   20,
+   "seoul"
+  ],
+  "score": 17.1
+ },
+ {
+  "q": "Q42095",
+  "wv": "Mungyeong",
+  "ar": "مونغيونغ",
+  "arw": "مونغيونغ",
+  "enw": "Mungyeong",
+  "ll": [
+   36.5939,
+   128.2014
+  ],
+  "see": 16,
+  "bed": 6,
+  "lang": 31,
+  "lvl": "guide",
+  "near": [
+   153,
+   "seoul"
+  ],
+  "score": 17.0
+ },
+ {
+  "q": "Q50208",
+  "wv": "Goseong (South Gyeongsang)",
+  "ar": "محافظة غوسونغ، غيونغسانغ الجنوبية",
+  "arw": "محافظة غوسونغ (غيونغسانغ الجنوبية)",
+  "enw": "Goseong County, South Gyeongsang",
+  "ll": [
+   34.973,
+   128.3223
+  ],
+  "see": 25,
+  "bed": 6,
+  "lang": 22,
+  "lvl": "usable",
+  "near": [
+   79,
+   "kr_busan"
+  ],
+  "score": 16.8
+ },
+ {
+  "q": "Q42152",
+  "wv": "Tongyeong",
+  "ar": "تونغيونغ",
+  "arw": "تونغيونغ",
+  "enw": "Tongyeong",
+  "ll": [
+   34.853,
+   128.434
+  ],
+  "see": 24,
+  "bed": 4,
+  "lang": 33,
+  "lvl": "usable",
+  "near": [
+   74,
+   "kr_busan"
+  ],
+  "score": 16.7
+ },
+ {
+  "q": "Q42084",
+  "wv": "Namyangju",
+  "ar": "ناميانغجو",
+  "arw": "ناميانغجو",
+  "enw": "Namyangju",
+  "ll": [
+   37.6367,
+   127.2142
+  ],
+  "see": 18,
+  "bed": 9,
+  "lang": 39,
+  "lvl": "usable",
+  "near": [
+   22,
+   "seoul"
+  ],
+  "score": 16.4
+ },
+ {
+  "q": "Q20929",
+  "wv": "Sejong City",
+  "ar": "سيجونغ",
+  "arw": "سيجونغ سيتي",
+  "enw": "Sejong City",
+  "ll": [
+   36.487,
+   127.2822
+  ],
+  "see": 15,
+  "bed": 7,
+  "lang": 60,
+  "lvl": "usable",
+  "near": [
+   123,
+   "seoul"
+  ],
+  "score": 16.3
+ },
+ {
+  "q": "Q331990",
+  "wv": "DMZ (Korea)",
+  "ar": "منطقة كورية منزوعة السلاح",
+  "arw": "المنطقة المنزوعة السلاح (كوريا)",
+  "enw": "Korean Demilitarized Zone",
+  "ll": [
+   38.3,
+   127.27
+  ],
+  "see": 19,
+  "bed": 2,
+  "lang": 58,
+  "lvl": "usable",
+  "near": [
+   85,
+   "seoul"
+  ],
+  "score": 16.1
+ },
+ {
+  "q": "Q50261",
+  "wv": "Yeongdong County",
+  "ar": "يونغدونغ (محافظة)",
+  "arw": "يونغدونغ (محافظة)",
+  "enw": "Yeongdong County",
+  "ll": [
+   36.1705,
+   127.7835
+  ],
+  "see": 16,
+  "bed": 4,
+  "lang": 26,
+  "lvl": "guide",
+  "near": [
+   168,
+   "kr_busan"
+  ],
+  "score": 15.9
+ },
+ {
+  "q": "Q42062",
+  "wv": "Gongju",
+  "ar": "جونجو",
+  "arw": "جونجو (كوريا الجنوبية)",
+  "enw": "Gongju",
+  "ll": [
+   36.4556,
+   127.1247
+  ],
+  "see": 23,
+  "bed": 1,
+  "lang": 40,
+  "lvl": "usable",
+  "near": [
+   125,
+   "seoul"
+  ],
+  "score": 15.9
+ },
+ {
+  "q": "Q42078",
+  "wv": "Gimcheon",
+  "ar": "غيمتشون",
+  "arw": "غيمتشون",
+  "enw": "Gimcheon",
+  "ll": [
+   36.1192,
+   128.1153
+  ],
+  "see": 13,
+  "bed": 4,
+  "lang": 39,
+  "lvl": "guide",
+  "near": [
+   142,
+   "kr_busan"
+  ],
+  "score": 15.8
+ },
+ {
+  "q": "Q50343",
+  "wv": "Hongseong",
+  "ar": "هونغسونغ",
+  "arw": "هونغسونغ (محافظة)",
+  "enw": "Hongseong County",
+  "ll": [
+   36.511,
+   126.6414
+  ],
+  "see": 18,
+  "bed": 16,
+  "lang": 27,
+  "lvl": "usable",
+  "near": [
+   122,
+   "seoul"
+  ],
+  "score": 15.8
+ },
+ {
+  "q": "Q42105",
+  "wv": "Seosan",
+  "ar": "سيوسان",
+  "arw": "سيوسان",
+  "enw": "Seosan",
+  "ll": [
+   36.7817,
+   126.4522
+  ],
+  "see": 20,
+  "bed": 5,
+  "lang": 35,
+  "lvl": "usable",
+  "near": [
+   99,
+   "seoul"
+  ],
+  "score": 15.6
+ },
+ {
+  "q": "Q50331",
+  "wv": "Cheongsong County",
+  "ar": "محافظة تشونغسونغ",
+  "arw": "محافظة تشونغسونغ",
+  "enw": "Cheongsong County",
+  "ll": [
+   36.368,
+   129.072
+  ],
+  "see": 12,
+  "bed": 8,
+  "lang": 24,
+  "lvl": "guide",
+  "near": [
+   135,
+   "kr_busan"
+  ],
+  "score": 15.5
+ },
+ {
+  "q": "Q42069",
+  "wv": "Gwangju (Gyeonggi)",
+  "ar": "غوانغجو",
+  "arw": "غوانغجو (كوريا الجنوبية)",
+  "enw": "Gwangju, Gyeonggi",
+  "ll": [
+   37.409,
+   127.259
+  ],
+  "see": 16,
+  "bed": 8,
+  "lang": 40,
+  "lvl": "usable",
+  "near": [
+   30,
+   "seoul"
+  ],
+  "score": 15.4
+ },
+ {
+  "q": "Q50341",
+  "wv": "Hapcheon",
+  "ar": "محافظة هابتشون",
+  "arw": "محافظة هابتشون",
+  "enw": "Hapcheon County",
+  "ll": [
+   35.5656,
+   128.1594
+  ],
+  "see": 20,
+  "bed": 7,
+  "lang": 22,
+  "lvl": "usable",
+  "near": [
+   101,
+   "kr_busan"
+  ],
+  "score": 15.2
+ },
+ {
+  "q": "Q42102",
+  "wv": "Samcheok",
+  "ar": "سامتشوك",
+  "arw": "سامتشوك",
+  "enw": "Samcheok",
+  "ll": [
+   37.4406,
+   129.1708
+  ],
+  "see": 34,
+  "bed": 7,
+  "lang": 33,
+  "lvl": "outline",
+  "near": [
+   194,
+   "seoul"
+  ],
+  "score": 15.1
+ },
+ {
+  "q": "Q18459",
+  "wv": "Yongin",
+  "ar": "يونغين",
+  "arw": "يونغين",
+  "enw": "Yongin",
+  "ll": [
+   37.233,
+   127.2
+  ],
+  "see": 19,
+  "bed": 42,
+  "lang": 48,
+  "lvl": "outline",
+  "near": [
+   42,
+   "seoul"
+  ],
+  "score": 14.9
+ },
+ {
+  "q": "Q50323",
+  "wv": "Jeongseon",
+  "ar": "محافظة جونغسون",
+  "arw": "محافظة جونغسون",
+  "enw": "Jeongseon County",
+  "ll": [
+   37.38,
+   128.66
+  ],
+  "see": 19,
+  "bed": 6,
+  "lang": 26,
+  "lvl": "usable",
+  "near": [
+   150,
+   "seoul"
+  ],
+  "score": 14.8
+ },
+ {
+  "q": "Q42093",
+  "wv": "Donghae",
+  "ar": "دونغهاي",
+  "arw": "دونغهاي",
+  "enw": "Donghae, Gangwon",
+  "ll": [
+   37.5439,
+   129.1069
+  ],
+  "see": 19,
+  "bed": 4,
+  "lang": 33,
+  "lvl": "usable",
+  "near": [
+   188,
+   "seoul"
+  ],
+  "score": 14.7
+ },
+ {
+  "q": "Q42089",
+  "wv": "Dangjin",
+  "ar": "دانغجين",
+  "arw": "دانغجين",
+  "enw": "Dangjin",
+  "ll": [
+   36.8944,
+   126.6297
+  ],
+  "see": 18,
+  "bed": 5,
+  "lang": 32,
+  "lvl": "usable",
+  "near": [
+   81,
+   "seoul"
+  ],
+  "score": 14.5
+ },
+ {
+  "q": "Q42073",
+  "wv": "Gumi",
+  "ar": "غومي",
+  "arw": "غومي (كوريا الجنوبية)",
+  "enw": "Gumi, South Korea",
+  "ll": [
+   36.1194,
+   128.3444
+  ],
+  "see": 16,
+  "bed": 3,
+  "lang": 44,
+  "lvl": "usable",
+  "near": [
+   130,
+   "kr_busan"
+  ],
+  "score": 14.1
+ },
+ {
+  "q": "Q42074",
+  "wv": "Gunsan",
+  "ar": "جونسان",
+  "arw": "جونسان",
+  "enw": "Gunsan",
+  "ll": [
+   35.983,
+   126.716
+  ],
+  "see": 12,
+  "bed": 8,
+  "lang": 40,
+  "lvl": "usable",
+  "near": [
+   178,
+   "seoul"
+  ],
+  "score": 13.8
+ },
+ {
+  "q": "Q42128",
+  "wv": "Yeongcheon",
+  "ar": "يونغتشون",
+  "arw": "يونغتشون",
+  "enw": "Yeongcheon",
+  "ll": [
+   35.9732,
+   128.9386
+  ],
+  "see": 17,
+  "bed": 3,
+  "lang": 34,
+  "lvl": "usable",
+  "near": [
+   93,
+   "kr_busan"
+  ],
+  "score": 13.6
+ },
+ {
+  "q": "Q42094",
+  "wv": "Mokpo",
+  "ar": "موكبو",
+  "arw": "موكبو",
+  "enw": "Mokpo",
+  "ll": [
+   34.7589,
+   126.38
+  ],
+  "see": 15,
+  "bed": 3,
+  "lang": 43,
+  "lvl": "usable",
+  "near": [
+   147,
+   "jeju"
+  ],
+  "score": 13.6
+ },
+ {
+  "q": "Q42153",
+  "wv": "Paju",
+  "ar": "باجو",
+  "arw": "باجو (كوريا الجنوبية)",
+  "enw": "Paju",
+  "ll": [
+   37.8667,
+   126.8
+  ],
+  "see": 10,
+  "bed": 8,
+  "lang": 45,
+  "lvl": "usable",
+  "near": [
+   37,
+   "seoul"
+  ],
+  "score": 13.4
+ },
+ {
+  "q": "Q50318",
+  "wv": "Inje",
+  "ar": "محافظة إنجي",
+  "arw": "محافظة إنجي",
+  "enw": "Inje County",
+  "ll": [
+   38.067,
+   128.233
+  ],
+  "see": 16,
+  "bed": 5,
+  "lang": 22,
+  "lvl": "usable",
+  "near": [
+   123,
+   "seoul"
+  ],
+  "score": 12.9
+ },
+ {
+  "q": "Q50247",
+  "wv": "Buyeo",
+  "ar": "بيو",
+  "arw": "بيو (محافظة)",
+  "enw": "Buyeo County",
+  "ll": [
+   36.2819,
+   126.9125
+  ],
+  "see": 15,
+  "bed": 5,
+  "lang": 27,
+  "lvl": "usable",
+  "near": [
+   143,
+   "seoul"
+  ],
+  "score": 12.9
+ },
+ {
+  "q": "Q42109",
+  "wv": "Sokcho",
+  "ar": "سوكوتشو",
+  "arw": "سوكتشو",
+  "enw": "Sokcho",
+  "ll": [
+   38.206,
+   128.59
+  ],
+  "see": 9,
+  "bed": 14,
+  "lang": 33,
+  "lvl": "usable",
+  "near": [
+   158,
+   "seoul"
+  ],
+  "score": 12.7
+ },
+ {
+  "q": "Q42114",
+  "wv": "Asan",
+  "ar": "آسان",
+  "arw": "آسان (مدينة)",
+  "enw": "Asan",
+  "ll": [
+   36.7833,
+   126.9833
+  ],
+  "see": 12,
+  "bed": 3,
+  "lang": 41,
+  "lvl": "usable",
+  "near": [
+   87,
+   "seoul"
+  ],
+  "score": 12.2
+ },
+ {
+  "q": "Q50308",
+  "wv": "Yecheon",
+  "ar": "محافظة يتشون",
+  "arw": "محافظة يتشون",
+  "enw": "Yecheon County",
+  "ll": [
+   36.6791,
+   128.5149
+  ],
+  "see": 15,
+  "bed": 4,
+  "lang": 22,
+  "lvl": "usable",
+  "near": [
+   168,
+   "seoul"
+  ],
+  "score": 12.2
+ },
+ {
+  "q": "Q42155",
+  "wv": "Pocheon",
+  "ar": "بوتشون",
+  "arw": "بوتشون",
+  "enw": "Pocheon",
+  "ll": [
+   37.8944,
+   127.1992
+  ],
+  "see": 13,
+  "bed": 3,
+  "lang": 35,
+  "lvl": "usable",
+  "near": [
+   41,
+   "seoul"
+  ],
+  "score": 12.1
+ },
+ {
+  "q": "Q31094",
+  "wv": "Chungju",
+  "ar": "تشنغجو",
+  "arw": "تشنغجو (مدينة)",
+  "enw": "Chungju",
+  "ll": [
+   36.9667,
+   127.95
+  ],
+  "see": 17,
+  "bed": 5,
+  "lang": 43,
+  "lvl": "outline",
+  "near": [
+   109,
+   "seoul"
+  ],
+  "score": 12.0
+ },
+ {
+  "q": "Q50207",
+  "wv": "Goryeong",
+  "ar": "محافظة غوريونغ",
+  "arw": "محافظة غوريونغ",
+  "enw": "Goryeong County",
+  "ll": [
+   35.727,
+   128.269
+  ],
+  "see": 14,
+  "bed": 4,
+  "lang": 24,
+  "lvl": "usable",
+  "near": [
+   102,
+   "kr_busan"
+  ],
+  "score": 11.9
+ },
+ {
+  "q": "Q42150",
+  "wv": "Taebaek",
+  "ar": "تيبيك",
+  "arw": "تيبيك",
+  "enw": "Taebaek",
+  "ll": [
+   37.1667,
+   128.9833
+  ],
+  "see": 15,
+  "bed": 8,
+  "lang": 36,
+  "lvl": "outline",
+  "near": [
+   183,
+   "seoul"
+  ],
+  "score": 11.7
+ },
+ {
+  "q": "Q50344",
+  "wv": "Hongcheon",
+  "ar": "هونغتشون",
+  "arw": "هونغتشون (محافظة)",
+  "enw": "Hongcheon County",
+  "ll": [
+   37.69,
+   127.88
+  ],
+  "see": 14,
+  "bed": 3,
+  "lang": 23,
+  "lvl": "usable",
+  "near": [
+   80,
+   "seoul"
+  ],
+  "score": 11.5
+ },
+ {
+  "q": "Q494786",
+  "wv": "Ganghwa Island",
+  "ar": "جزيرة غانغهوا",
+  "arw": "جزيرة غانغهوا",
+  "enw": "Ganghwa Island",
+  "ll": [
+   37.7,
+   126.4333
+  ],
+  "see": 17,
+  "bed": 4,
+  "lang": 38,
+  "lvl": "outline",
+  "near": [
+   50,
+   "seoul"
+  ],
+  "score": 11.3
+ },
+ {
+  "q": "Q42057",
+  "wv": "Geoje",
+  "ar": "جيوجي",
+  "arw": "جيوجي",
+  "enw": "Geoje",
+  "ll": [
+   34.85,
+   128.58
+  ],
+  "see": 10,
+  "bed": 2,
+  "lang": 44,
+  "lvl": "usable",
+  "near": [
+   63,
+   "kr_busan"
+  ],
+  "score": 11.3
+ },
+ {
+  "q": "Q42141",
+  "wv": "Jeongeup",
+  "ar": "جيونغيوب",
+  "arw": "جيونغيوب",
+  "enw": "Jeongeup",
+  "ll": [
+   35.5667,
+   126.85
+  ],
+  "see": 18,
+  "bed": 3,
+  "lang": 33,
+  "lvl": "outline",
+  "near": [
+   214,
+   "kr_busan"
+  ],
+  "score": 10.9
+ },
+ {
+  "q": "Q42087",
+  "wv": "Namwon",
+  "ar": "نامون",
+  "arw": "نامون",
+  "enw": "Namwon",
+  "ll": [
+   35.41,
+   127.3858
+  ],
+  "see": 15,
+  "bed": 7,
+  "lang": 30,
+  "lvl": "outline",
+  "near": [
+   163,
+   "kr_busan"
+  ],
+  "score": 10.8
+ },
+ {
+  "q": "Q42059",
+  "wv": "Gyeongsan",
+  "ar": "جيونغسان",
+  "arw": "جيونغسان",
+  "enw": "Gyeongsan",
+  "ll": [
+   35.8167,
+   128.7333
+  ],
+  "see": 9,
+  "bed": 3,
+  "lang": 37,
+  "lvl": "usable",
+  "near": [
+   83,
+   "kr_busan"
+  ],
+  "score": 10.7
+ },
+ {
+  "q": "Q42060",
+  "wv": "Gyeryong",
+  "ar": "جيريونغ",
+  "arw": "جيريونغ",
+  "enw": "Gyeryong",
+  "ll": [
+   36.2744,
+   127.2487
+  ],
+  "see": 17,
+  "bed": 4,
+  "lang": 31,
+  "lvl": "outline",
+  "near": [
+   146,
+   "seoul"
+  ],
+  "score": 10.7
+ },
+ {
+  "q": "Q42144",
+  "wv": "Jinju",
+  "ar": "جينجو",
+  "arw": "جينجو",
+  "enw": "Jinju",
+  "ll": [
+   35.2,
+   128
+  ],
+  "see": 9,
+  "bed": 2,
+  "lang": 41,
+  "lvl": "usable",
+  "near": [
+   106,
+   "kr_busan"
+  ],
+  "score": 10.7
+ },
+ {
+  "q": "Q42067",
+  "wv": "Gwangyang",
+  "ar": "جوانج يانج",
+  "arw": "جوانج يانج",
+  "enw": "Gwangyang",
+  "ll": [
+   34.933,
+   127.683
+  ],
+  "see": 16,
+  "bed": 3,
+  "lang": 38,
+  "lvl": "outline",
+  "near": [
+   137,
+   "kr_busan"
+  ],
+  "score": 10.6
+ },
+ {
+  "q": "Q42136",
+  "wv": "Icheon",
+  "ar": "إيشيون",
+  "arw": "إيشيون",
+  "enw": "Icheon",
+  "ll": [
+   37.27,
+   127.43
+  ],
+  "see": 13,
+  "bed": 6,
+  "lang": 39,
+  "lvl": "outline",
+  "near": [
+   52,
+   "seoul"
+  ],
+  "score": 10.4
+ },
+ {
+  "q": "Q42137",
+  "wv": "Iksan",
+  "ar": "إكسان",
+  "arw": "إكسان",
+  "enw": "Iksan",
+  "ll": [
+   35.943,
+   126.954
+  ],
+  "see": 8,
+  "bed": 3,
+  "lang": 39,
+  "lvl": "usable",
+  "near": [
+   181,
+   "seoul"
+  ],
+  "score": 10.4
+ },
+ {
+  "q": "Q50250",
+  "wv": "Seongju County",
+  "ar": "محافظة سونغجو",
+  "arw": "محافظة سونغجو",
+  "enw": "Seongju County",
+  "ll": [
+   35.919,
+   128.283
+  ],
+  "see": 18,
+  "bed": 4,
+  "lang": 22,
+  "lvl": "outline",
+  "near": [
+   116,
+   "kr_busan"
+  ],
+  "score": 10.4
+ },
+ {
+  "q": "Q50254",
+  "wv": "Yangyang",
+  "ar": "محافظة يانغيانغ",
+  "arw": "محافظة يانغيانغ",
+  "enw": "Yangyang County",
+  "ll": [
+   38.07,
+   128.62
+  ],
+  "see": 17,
+  "bed": 4,
+  "lang": 23,
+  "lvl": "outline",
+  "near": [
+   154,
+   "seoul"
+  ],
+  "score": 10.1
+ },
+ {
+  "q": "Q42092",
+  "wv": "Dongducheon",
+  "ar": "دونغداتشيون",
+  "arw": "دونغداتشيون",
+  "enw": "Dongducheon",
+  "ll": [
+   37.9133,
+   127.0633
+  ],
+  "see": 6,
+  "bed": 4,
+  "lang": 39,
+  "lvl": "usable",
+  "near": [
+   39,
+   "seoul"
+  ],
+  "score": 10.0
+ },
+ {
+  "q": "Q42098",
+  "wv": "Boryeong",
+  "ar": "بوريونغ",
+  "arw": "بوريونغ (مدينة)",
+  "enw": "Boryeong",
+  "ll": [
+   36.415,
+   126.5847
+  ],
+  "see": 10,
+  "bed": 0,
+  "lang": 35,
+  "lvl": "usable",
+  "near": [
+   133,
+   "seoul"
+  ],
+  "score": 9.9
+ },
+ {
+  "q": "Q42077",
+  "wv": "Gimje",
+  "ar": "غيمجي",
+  "arw": "غيمجي",
+  "enw": "Gimje",
+  "ll": [
+   35.78,
+   126.9
+  ],
+  "see": 13,
+  "bed": 6,
+  "lang": 32,
+  "lvl": "outline",
+  "near": [
+   199,
+   "seoul"
+  ],
+  "score": 9.9
+ },
+ {
+  "q": "Q50332",
+  "wv": "Cheongyang",
+  "ar": "تشونغيانغ",
+  "arw": "تشونغيانغ (محافظة)",
+  "enw": "Cheongyang County",
+  "ll": [
+   36.4511,
+   126.8044
+  ],
+  "see": 14,
+  "bed": 7,
+  "lang": 24,
+  "lvl": "outline",
+  "near": [
+   125,
+   "seoul"
+  ],
+  "score": 9.9
+ },
+ {
+  "q": "Q50314",
+  "wv": "Uljin County",
+  "ar": "محافظة ألجن",
+  "arw": "محافظة ألجن",
+  "enw": "Uljin County",
+  "ll": [
+   36.993,
+   129.4005
+  ],
+  "see": 17,
+  "bed": 3,
+  "lang": 23,
+  "lvl": "outline",
+  "near": [
+   205,
+   "kr_busan"
+  ],
+  "score": 9.7
+ },
+ {
+  "q": "Q50317",
+  "wv": "Uiseong",
+  "ar": "محافظة ويسونغ",
+  "arw": "محافظة ويسونغ",
+  "enw": "Uiseong County",
+  "ll": [
+   36.35,
+   128.6833
+  ],
+  "see": 11,
+  "bed": 10,
+  "lang": 23,
+  "lvl": "outline",
+  "near": [
+   139,
+   "kr_busan"
+  ],
+  "score": 9.7
+ },
+ {
+  "q": "Q50338",
+  "wv": "Haman County",
+  "ar": "محافظة هامان",
+  "arw": "محافظة هامان",
+  "enw": "Haman County",
+  "ll": [
+   35.236,
+   128.4213
+  ],
+  "see": 8,
+  "bed": 5,
+  "lang": 22,
+  "lvl": "usable",
+  "near": [
+   68,
+   "kr_busan"
+  ],
+  "score": 9.7
+ },
+ {
+  "q": "Q50260",
+  "wv": "Yeongdeok County",
+  "ar": "محافظة يونغدوك",
+  "arw": "محافظة يونغدوك",
+  "enw": "Yeongdeok County",
+  "ll": [
+   36.462,
+   129.333
+  ],
+  "see": 6,
+  "bed": 7,
+  "lang": 22,
+  "lvl": "usable",
+  "near": [
+   146,
+   "kr_busan"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q42123",
+  "wv": "Yangsan",
+  "ar": "يانجسان",
+  "arw": "يانجسان",
+  "enw": "Yangsan",
+  "ll": [
+   35.344,
+   129.032
+  ],
+  "see": 14,
+  "bed": 3,
+  "lang": 35,
+  "lvl": "outline",
+  "near": [
+   24,
+   "kr_busan"
+  ],
+  "score": 9.5
+ },
+ {
+  "q": "Q26212",
+  "wv": "Hadong",
+  "ar": "محافظة هادونغ",
+  "arw": "محافظة هادونغ",
+  "enw": "Hadong County",
+  "ll": [
+   35.067,
+   127.751
+  ],
+  "see": 8,
+  "bed": 4,
+  "lang": 22,
+  "lvl": "usable",
+  "near": [
+   129,
+   "kr_busan"
+  ],
+  "score": 9.4
+ },
+ {
+  "q": "Q50257",
+  "wv": "Yeoju",
+  "ar": "يوجو",
+  "arw": "يوجو",
+  "enw": "Yeoju",
+  "ll": [
+   37.2939,
+   127.6383
+  ],
+  "see": 14,
+  "bed": 2,
+  "lang": 36,
+  "lvl": "outline",
+  "near": [
+   66,
+   "seoul"
+  ],
+  "score": 9.3
+ },
+ {
+  "q": "Q50330",
+  "wv": "Cheongdo County",
+  "ar": "محافظة تشونغدو",
+  "arw": "محافظة تشونغدو",
+  "enw": "Cheongdo County",
+  "ll": [
+   35.6436,
+   128.7431
+  ],
+  "see": 15,
+  "bed": 4,
+  "lang": 23,
+  "lvl": "outline",
+  "near": [
+   66,
+   "kr_busan"
+  ],
+  "score": 9.2
+ },
+ {
+  "q": "Q50397",
+  "wv": "Bundang",
+  "ar": "بوندانغ غو",
+  "arw": "بوندانغ غو",
+  "enw": "Bundang District",
+  "ll": [
+   37.3828,
+   127.1189
+  ],
+  "see": 7,
+  "bed": 5,
+  "lang": 16,
+  "lvl": "usable",
+  "near": [
+   24,
+   "seoul"
+  ],
+  "score": 8.8
+ },
+ {
+  "q": "Q20317",
+  "wv": "Dokdo",
+  "ar": "صخور ليانكورت",
+  "arw": "صخور ليانكورت",
+  "enw": "Liancourt Rocks",
+  "ll": [
+   37.242,
+   131.866
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   335,
+   "kr_busan"
+  ],
+  "score": 8.3
+ },
+ {
+  "q": "Q42112",
+  "wv": "Suncheon",
+  "ar": "سون تشون",
+  "arw": "سون تشون",
+  "enw": "Suncheon",
+  "ll": [
+   34.95,
+   127.4833
+  ],
+  "see": 12,
+  "bed": 0,
+  "lang": 35,
+  "lvl": "outline",
+  "near": [
+   154,
+   "kr_busan"
+  ],
+  "score": 7.7
+ },
+ {
+  "q": "Q42082",
+  "wv": "Gimhae",
+  "ar": "جيمهاي",
+  "arw": "جيمهاي",
+  "enw": "Gimhae",
+  "ll": [
+   35.2341,
+   128.8811
+  ],
+  "see": 9,
+  "bed": 1,
+  "lang": 43,
+  "lvl": "outline",
+  "near": [
+   27,
+   "kr_busan"
+  ],
+  "score": 7.5
+ },
+ {
+  "q": "Q42129",
+  "wv": "Osan",
+  "ar": "اوسان",
+  "arw": "اوسان (كوريا الجنوبية)",
+  "enw": "Osan",
+  "ll": [
+   37.145,
+   127.0694
+  ],
+  "see": 9,
+  "bed": 1,
+  "lang": 41,
+  "lvl": "outline",
+  "near": [
+   48,
+   "seoul"
+  ],
+  "score": 7.3
+ },
+ {
+  "q": "Q42083",
+  "wv": "Naju",
+  "ar": "ناجو",
+  "arw": "ناجو",
+  "enw": "Naju",
+  "ll": [
+   35.0283,
+   126.7175
+  ],
+  "see": 11,
+  "bed": 0,
+  "lang": 31,
+  "lvl": "outline",
+  "near": [
+   177,
+   "jeju"
+  ],
+  "score": 7.0
+ },
+ {
+  "q": "Q50309",
+  "wv": "Okcheon County",
+  "ar": "أكتشون",
+  "arw": "أكتشون (محافظة)",
+  "enw": "Okcheon County",
+  "ll": [
+   36.3008,
+   127.5686
+  ],
+  "see": 9,
+  "bed": 1,
+  "lang": 24,
+  "lvl": "outline",
+  "near": [
+   151,
+   "seoul"
+  ],
+  "score": 5.9
+ },
+ {
+  "q": "Q50306",
+  "wv": "Yeongwol",
+  "ar": "محافظة يونغوول",
+  "arw": "محافظة يونغوول",
+  "enw": "Yeongwol County",
+  "ll": [
+   37.187,
+   128.473
+  ],
+  "see": 8,
+  "bed": 0,
+  "lang": 26,
+  "lvl": "outline",
+  "near": [
+   139,
+   "seoul"
+  ],
+  "score": 5.4
+ },
+ {
+  "q": "Q50334",
+  "wv": "Chilgok County",
+  "ar": "محافظة تشلغوك",
+  "arw": "محافظة تشلغوك",
+  "enw": "Chilgok County",
+  "ll": [
+   35.99,
+   128.3998
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 23,
+  "lvl": "outline",
+  "near": [
+   115,
+   "kr_busan"
+  ],
+  "score": 4.2
+ },
+ {
+  "q": "Q42100",
+  "wv": "Sacheon",
+  "ar": "ساتشيون",
+  "arw": "ساتشيون",
+  "enw": "Sacheon",
+  "ll": [
+   35.0667,
+   128.0833
+  ],
+  "see": 4,
+  "bed": 0,
+  "lang": 31,
+  "lvl": "outline",
+  "near": [
+   98,
+   "kr_busan"
+  ],
+  "score": 4.2
+ },
+ {
+  "q": "Q50209",
+  "wv": "Goseong (Gangwon)",
+  "ar": "محافظة غوسونغ، غانغوون",
+  "arw": "محافظة غوسونغ (غانغوون)",
+  "enw": "Goseong County, Gangwon",
+  "ll": [
+   38.38,
+   128.47
+  ],
+  "see": 4,
+  "bed": 1,
+  "lang": 26,
+  "lvl": "outline",
+  "near": [
+   159,
+   "seoul"
+  ],
+  "score": 4.1
+ },
+ {
+  "q": "Q50215",
+  "wv": "Gunwi County",
+  "ar": "محافظة غنوي",
+  "arw": "محافظة غنوي",
+  "enw": "Gunwi County",
+  "ll": [
+   36.172,
+   128.626
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 24,
+  "lvl": "outline",
+  "near": [
+   122,
+   "kr_busan"
+  ],
+  "score": 3.2
+ }
+]

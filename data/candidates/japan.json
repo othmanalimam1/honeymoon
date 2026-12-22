@@ -1,0 +1,1702 @@
+[
+ {
+  "q": "Q34664",
+  "wv": "Hiroshima",
+  "ar": "هيروشيما",
+  "arw": "هيروشيما",
+  "enw": "Hiroshima",
+  "ll": [
+   34.3853,
+   132.4553
+  ],
+  "see": 30,
+  "bed": 19,
+  "lang": 140,
+  "lvl": "star",
+  "near": [
+   281,
+   "osaka"
+  ],
+  "score": 36.3
+ },
+ {
+  "q": "Q169134",
+  "wv": "Nara",
+  "ar": "نارا",
+  "arw": "نارا (مدينة)",
+  "enw": "Nara (city)",
+  "ll": [
+   34.6833,
+   135.8
+  ],
+  "see": 26,
+  "bed": 6,
+  "lang": 83,
+  "lvl": "guide",
+  "near": [
+   27,
+   "osaka"
+  ],
+  "score": 29.9
+ },
+ {
+  "q": "Q46747",
+  "wv": "Sendai",
+  "ar": "سنداي",
+  "arw": "سنداي",
+  "enw": "Sendai",
+  "ll": [
+   38.2683,
+   140.8694
+  ],
+  "see": 18,
+  "bed": 11,
+  "lang": 101,
+  "lvl": "guide",
+  "near": [
+   306,
+   "tokyo"
+  ],
+  "score": 29.9
+ },
+ {
+  "q": "Q26600",
+  "wv": "Fukuoka",
+  "ar": "فوكوكا",
+  "arw": "فوكوكا",
+  "enw": "Fukuoka",
+  "ll": [
+   33.5833,
+   130.4
+  ],
+  "see": 31,
+  "bed": 9,
+  "lang": 114,
+  "lvl": "guide",
+  "near": [
+   485,
+   "osaka"
+  ],
+  "score": 28.5
+ },
+ {
+  "q": "Q11751",
+  "wv": "Nagoya",
+  "ar": "ناغويا",
+  "arw": "ناغويا",
+  "enw": "Nagoya",
+  "ll": [
+   35.1814,
+   136.9061
+  ],
+  "see": 21,
+  "bed": 15,
+  "lang": 145,
+  "lvl": "guide",
+  "near": [
+   106,
+   "kyoto"
+  ],
+  "score": 27.7
+ },
+ {
+  "q": "Q200078",
+  "wv": "Okayama",
+  "ar": "أوكاياما، أوكاياما",
+  "arw": "أوكاياما (أوكاياما)",
+  "enw": "Okayama",
+  "ll": [
+   34.6553,
+   133.9202
+  ],
+  "see": 38,
+  "bed": 18,
+  "lang": 74,
+  "lvl": "star",
+  "near": [
+   145,
+   "osaka"
+  ],
+  "score": 27.5
+ },
+ {
+  "q": "Q191130",
+  "wv": "Kanazawa",
+  "ar": "كانازاوا، إيشيكاوا",
+  "arw": "كانازاوا (إيشيكاوا)",
+  "enw": "Kanazawa",
+  "ll": [
+   36.566,
+   136.65
+  ],
+  "see": 16,
+  "bed": 15,
+  "lang": 78,
+  "lvl": "guide",
+  "near": [
+   191,
+   "kyoto"
+  ],
+  "score": 27.2
+ },
+ {
+  "q": "Q38234",
+  "wv": "Nagasaki",
+  "ar": "ناغاساكي، ناغاساكي",
+  "arw": "ناغاساكي (مدينة)",
+  "enw": "Nagasaki",
+  "ll": [
+   32.7833,
+   129.8667
+  ],
+  "see": 16,
+  "bed": 8,
+  "lang": 130,
+  "lvl": "usable",
+  "near": [
+   563,
+   "osaka"
+  ],
+  "score": 27.1
+ },
+ {
+  "q": "Q38283",
+  "wv": "Yokohama",
+  "ar": "يوكوهاما",
+  "arw": "يوكوهاما",
+  "enw": "Yokohama",
+  "ll": [
+   35.4442,
+   139.6381
+  ],
+  "see": 39,
+  "bed": 14,
+  "lang": 150,
+  "lvl": "usable",
+  "near": [
+   27,
+   "tokyo"
+  ],
+  "score": 26.3
+ },
+ {
+  "q": "Q48320",
+  "wv": "Kobe",
+  "ar": "كوبه",
+  "arw": "كوبه",
+  "enw": "Kobe",
+  "ll": [
+   34.69,
+   135.1956
+  ],
+  "see": 17,
+  "bed": 19,
+  "lang": 117,
+  "lvl": "guide",
+  "near": [
+   28,
+   "osaka"
+  ],
+  "score": 25.9
+ },
+ {
+  "q": "Q200731",
+  "wv": "Tottori",
+  "ar": "توتوري",
+  "arw": "توتوري (توتوري)",
+  "enw": "Tottori (city)",
+  "ll": [
+   35.5,
+   134.2333
+  ],
+  "see": 27,
+  "bed": 11,
+  "lang": 61,
+  "lvl": "guide",
+  "near": [
+   146,
+   "osaka"
+  ],
+  "score": 24.4
+ },
+ {
+  "q": "Q467487",
+  "wv": "Kurashiki",
+  "ar": "كوراشيكي",
+  "arw": "كوراشيكي (أوكاياما)",
+  "enw": "Kurashiki",
+  "ll": [
+   34.5833,
+   133.7667
+  ],
+  "see": 26,
+  "bed": 10,
+  "lang": 54,
+  "lvl": "guide",
+  "near": [
+   159,
+   "osaka"
+  ],
+  "score": 23.8
+ },
+ {
+  "q": "Q200022",
+  "wv": "Matsuyama",
+  "ar": "ماتسوياما",
+  "arw": "ماتسوياما (إهيمه)",
+  "enw": "Matsuyama",
+  "ll": [
+   33.8333,
+   132.7667
+  ],
+  "see": 23,
+  "bed": 6,
+  "lang": 75,
+  "lvl": "guide",
+  "near": [
+   269,
+   "osaka"
+  ],
+  "score": 23.4
+ },
+ {
+  "q": "Q378225",
+  "wv": "Hagi",
+  "ar": "هاغي",
+  "arw": "هاغي (ياماغوتشي)",
+  "enw": "Hagi, Yamaguchi",
+  "ll": [
+   34.3989,
+   131.4078
+  ],
+  "see": 42,
+  "bed": 12,
+  "lang": 43,
+  "lvl": "guide",
+  "near": [
+   376,
+   "osaka"
+  ],
+  "score": 22.9
+ },
+ {
+  "q": "Q200747",
+  "wv": "Wakayama",
+  "ar": "واكاياما",
+  "arw": "واكاياما (واكاياما)",
+  "enw": "Wakayama (city)",
+  "ll": [
+   34.2333,
+   135.1667
+  ],
+  "see": 52,
+  "bed": 31,
+  "lang": 65,
+  "lvl": "usable",
+  "near": [
+   59,
+   "osaka"
+  ],
+  "score": 21.8
+ },
+ {
+  "q": "Q207321",
+  "wv": "Matsue",
+  "ar": "ماتسوا، شيمانه",
+  "arw": "ماتسوا (شيمانه)",
+  "enw": "Matsue",
+  "ll": [
+   35.4667,
+   133.05
+  ],
+  "see": 17,
+  "bed": 11,
+  "lang": 60,
+  "lvl": "guide",
+  "near": [
+   239,
+   "osaka"
+  ],
+  "score": 21.1
+ },
+ {
+  "q": "Q205526",
+  "wv": "Yamagata",
+  "ar": "ياماغاتا، ياماغاتا",
+  "arw": "ياماغاتا (ياماغاتا)",
+  "enw": "Yamagata, Yamagata",
+  "ll": [
+   38.25,
+   140.3333
+  ],
+  "see": 18,
+  "bed": 6,
+  "lang": 64,
+  "lvl": "guide",
+  "near": [
+   291,
+   "tokyo"
+  ],
+  "score": 20.5
+ },
+ {
+  "q": "Q273880",
+  "wv": "Beppu",
+  "ar": "بيبو، أويتا",
+  "arw": "بيبو (أويتا)",
+  "enw": "Beppu",
+  "ll": [
+   33.2847,
+   131.4911
+  ],
+  "see": 25,
+  "bed": 8,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   401,
+   "osaka"
+  ],
+  "score": 20.3
+ },
+ {
+  "q": "Q203308",
+  "wv": "Shimonoseki",
+  "ar": "شيمونوسكي",
+  "arw": "شيمونوسيكي (ياماغوتشي)",
+  "enw": "Shimonoseki",
+  "ll": [
+   33.95,
+   130.9333
+  ],
+  "see": 17,
+  "bed": 6,
+  "lang": 62,
+  "lvl": "guide",
+  "near": [
+   428,
+   "osaka"
+  ],
+  "score": 20.0
+ },
+ {
+  "q": "Q3408660",
+  "wv": "Iya Valley",
+  "ar": "وادي إيا",
+  "arw": "وادي إيا",
+  "enw": "Iya Valley",
+  "ll": [
+   33.906,
+   133.813
+  ],
+  "see": 25,
+  "bed": 23,
+  "lang": 8,
+  "lvl": "guide",
+  "near": [
+   178,
+   "osaka"
+  ],
+  "score": 20.0
+ },
+ {
+  "q": "Q841125",
+  "wv": "Tsuyama",
+  "ar": "تسوياما",
+  "arw": "تسوياما (أوكاياما)",
+  "enw": "Tsuyama",
+  "ll": [
+   35.0694,
+   134.0044
+  ],
+  "see": 19,
+  "bed": 6,
+  "lang": 44,
+  "lvl": "guide",
+  "near": [
+   143,
+   "osaka"
+  ],
+  "score": 19.3
+ },
+ {
+  "q": "Q1350060",
+  "wv": "Naoshima",
+  "ar": "ناوشيما",
+  "arw": "ناوشيما",
+  "enw": "Naoshima",
+  "ll": [
+   34.4667,
+   134
+  ],
+  "see": 15,
+  "bed": 15,
+  "lang": 23,
+  "lvl": "usable",
+  "near": [
+   140,
+   "osaka"
+  ],
+  "score": 19.2
+ },
+ {
+  "q": "Q242176",
+  "wv": "Yakushima",
+  "ar": "ياكوشيما",
+  "arw": "ياكوشيما",
+  "enw": "Yakushima",
+  "ll": [
+   30.3586,
+   130.5286
+  ],
+  "see": 11,
+  "bed": 6,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   670,
+   "osaka"
+  ],
+  "score": 19.0
+ },
+ {
+  "q": "Q134635",
+  "wv": "Saitama",
+  "ar": "سايتاما",
+  "arw": "سايتاما (مدينة)",
+  "enw": "Saitama (city)",
+  "ll": [
+   35.8667,
+   139.65
+  ],
+  "see": 18,
+  "bed": 3,
+  "lang": 92,
+  "lvl": "usable",
+  "near": [
+   21,
+   "tokyo"
+  ],
+  "score": 18.9
+ },
+ {
+  "q": "Q39231",
+  "wv": "Mount Fuji",
+  "ar": "جبل فوجي",
+  "arw": "جبل فوجي",
+  "enw": "Mount Fuji",
+  "ll": [
+   35.3606,
+   138.7274
+  ],
+  "see": 0,
+  "bed": 2,
+  "lang": 134,
+  "lvl": "usable",
+  "near": [
+   94,
+   "tokyo"
+  ],
+  "score": 18.7
+ },
+ {
+  "q": "Q200077",
+  "wv": "Morioka",
+  "ar": "موريوكا، إيواته",
+  "arw": "موريوكا (إيواته)",
+  "enw": "Morioka",
+  "ll": [
+   39.6833,
+   141.15
+  ],
+  "see": 22,
+  "bed": 2,
+  "lang": 73,
+  "lvl": "usable",
+  "near": [
+   376,
+   "jp_hokkaido"
+  ],
+  "score": 18.5
+ },
+ {
+  "q": "Q200251",
+  "wv": "Kochi (Shikoku)",
+  "ar": "كوتشي، كوتشي",
+  "arw": "كوتشي (كوتشي)",
+  "enw": "Kōchi, Kōchi",
+  "ll": [
+   33.5667,
+   133.5333
+  ],
+  "see": 17,
+  "bed": 10,
+  "lang": 62,
+  "lvl": "usable",
+  "near": [
+   220,
+   "osaka"
+  ],
+  "score": 18.3
+ },
+ {
+  "q": "Q199889",
+  "wv": "Kumamoto",
+  "ar": "كوماموتو",
+  "arw": "كوماموتو (كوماموتو)",
+  "enw": "Kumamoto",
+  "ll": [
+   32.8,
+   130.7
+  ],
+  "see": 11,
+  "bed": 3,
+  "lang": 81,
+  "lvl": "guide",
+  "near": [
+   491,
+   "osaka"
+  ],
+  "score": 18.1
+ },
+ {
+  "q": "Q267894",
+  "wv": "Wakkanai",
+  "ar": "واكاناي",
+  "arw": "واكاناي (هوكايدو)",
+  "enw": "Wakkanai",
+  "ll": [
+   45.44,
+   141.82
+  ],
+  "see": 14,
+  "bed": 5,
+  "lang": 55,
+  "lvl": "guide",
+  "near": [
+   267,
+   "jp_hokkaido"
+  ],
+  "score": 17.9
+ },
+ {
+  "q": "Q26418",
+  "wv": "Hakodate",
+  "ar": "هاكوداته",
+  "arw": "هاكوداته (هوكايدو)",
+  "enw": "Hakodate",
+  "ll": [
+   41.7667,
+   140.7333
+  ],
+  "see": 15,
+  "bed": 8,
+  "lang": 74,
+  "lvl": "usable",
+  "near": [
+   152,
+   "jp_hokkaido"
+  ],
+  "score": 17.8
+ },
+ {
+  "q": "Q237699",
+  "wv": "Aizuwakamatsu",
+  "ar": "أيزواكاماتسو",
+  "arw": "أيزواكاماتسو (فوكوشيما)",
+  "enw": "Aizuwakamatsu",
+  "ll": [
+   37.49,
+   139.934
+  ],
+  "see": 23,
+  "bed": 3,
+  "lang": 52,
+  "lvl": "usable",
+  "near": [
+   202,
+   "tokyo"
+  ],
+  "score": 17.5
+ },
+ {
+  "q": "Q200267",
+  "wv": "Kamakura",
+  "ar": "كاماكورا، كاناغاوا",
+  "arw": "كاماكورا (كاناغاوا)",
+  "enw": "Kamakura",
+  "ll": [
+   35.3158,
+   139.5503
+  ],
+  "see": 20,
+  "bed": 2,
+  "lang": 67,
+  "lvl": "usable",
+  "near": [
+   42,
+   "tokyo"
+  ],
+  "score": 17.2
+ },
+ {
+  "q": "Q739391",
+  "wv": "Shiretoko National Park",
+  "ar": "حديقة شيريتوكو الوطنية",
+  "arw": "حديقة شيريتوكو الوطنية",
+  "enw": "Shiretoko National Park",
+  "ll": [
+   44.1,
+   145.1833
+  ],
+  "see": 11,
+  "bed": 2,
+  "lang": 47,
+  "lvl": "usable",
+  "near": [
+   330,
+   "jp_hokkaido"
+  ],
+  "score": 17.0
+ },
+ {
+  "q": "Q179691",
+  "wv": "Niigata",
+  "ar": "نيغاتا",
+  "arw": "نيغاتا",
+  "enw": "Niigata (city)",
+  "ll": [
+   37.916,
+   139.036
+  ],
+  "see": 9,
+  "bed": 16,
+  "lang": 83,
+  "lvl": "usable",
+  "near": [
+   255,
+   "tokyo"
+  ],
+  "score": 16.9
+ },
+ {
+  "q": "Q146790",
+  "wv": "Aomori",
+  "ar": "آوموري، آوموري",
+  "arw": "أوموري",
+  "enw": "Aomori",
+  "ll": [
+   40.8167,
+   140.75
+  ],
+  "see": 13,
+  "bed": 6,
+  "lang": 77,
+  "lvl": "usable",
+  "near": [
+   254,
+   "jp_hokkaido"
+  ],
+  "score": 16.6
+ },
+ {
+  "q": "Q235753",
+  "wv": "Nikko",
+  "ar": "نيكو",
+  "arw": "نيكو (اليابان)",
+  "enw": "Nikkō",
+  "ll": [
+   36.75,
+   139.6
+  ],
+  "see": 14,
+  "bed": 13,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   119,
+   "tokyo"
+  ],
+  "score": 16.5
+ },
+ {
+  "q": "Q170616",
+  "wv": "Chiba",
+  "ar": "تشيبا",
+  "arw": "تشيبا",
+  "enw": "Chiba (city)",
+  "ll": [
+   35.6,
+   140.1
+  ],
+  "see": 13,
+  "bed": 3,
+  "lang": 86,
+  "lvl": "usable",
+  "near": [
+   38,
+   "tokyo"
+  ],
+  "score": 16.4
+ },
+ {
+  "q": "Q128849",
+  "wv": "Nagano",
+  "ar": "ناغانو",
+  "arw": "ناغانو (ناغانو)",
+  "enw": "Nagano (city)",
+  "ll": [
+   36.6333,
+   138.1833
+  ],
+  "see": 11,
+  "bed": 5,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   172,
+   "tokyo"
+  ],
+  "score": 16.3
+ },
+ {
+  "q": "Q174691",
+  "wv": "Shizuoka",
+  "ar": "شيزوكا",
+  "arw": "شيزوكا (مدينة)",
+  "enw": "Shizuoka (city)",
+  "ll": [
+   34.9833,
+   138.3833
+  ],
+  "see": 10,
+  "bed": 7,
+  "lang": 84,
+  "lvl": "usable",
+  "near": [
+   142,
+   "tokyo"
+  ],
+  "score": 16.3
+ },
+ {
+  "q": "Q329797",
+  "wv": "Iwakuni",
+  "ar": "إواكوني",
+  "arw": "إواكوني (ياماغوتشي)",
+  "enw": "Iwakuni",
+  "ll": [
+   34.15,
+   132.1833
+  ],
+  "see": 11,
+  "bed": 4,
+  "lang": 53,
+  "lvl": "guide",
+  "near": [
+   310,
+   "osaka"
+  ],
+  "score": 16.1
+ },
+ {
+  "q": "Q15674",
+  "wv": "Kagoshima",
+  "ar": "كاغوشيما، كاغوشيما",
+  "arw": "كاغوشيما",
+  "enw": "Kagoshima",
+  "ll": [
+   31.5967,
+   130.5572
+  ],
+  "see": 11,
+  "bed": 4,
+  "lang": 82,
+  "lvl": "usable",
+  "near": [
+   575,
+   "osaka"
+  ],
+  "score": 15.6
+ },
+ {
+  "q": "Q851675",
+  "wv": "Takahashi",
+  "ar": "تاكاهاشي",
+  "arw": "تاكاهاشي (أوكاياما)",
+  "enw": "Takahashi, Okayama",
+  "ll": [
+   34.7914,
+   133.6164
+  ],
+  "see": 20,
+  "bed": 4,
+  "lang": 37,
+  "lvl": "usable",
+  "near": [
+   173,
+   "osaka"
+  ],
+  "score": 15.4
+ },
+ {
+  "q": "Q200707",
+  "wv": "Takamatsu",
+  "ar": "تاكاماتسو، كاغاوا",
+  "arw": "تاكاماتسو (كاغاوا)",
+  "enw": "Takamatsu",
+  "ll": [
+   34.35,
+   134.05
+  ],
+  "see": 9,
+  "bed": 14,
+  "lang": 66,
+  "lvl": "usable",
+  "near": [
+   138,
+   "osaka"
+  ],
+  "score": 15.4
+ },
+ {
+  "q": "Q622594",
+  "wv": "Takayama",
+  "ar": "تاكاياما",
+  "arw": "تاكاياما (غيفو)",
+  "enw": "Takayama, Gifu",
+  "ll": [
+   36.1458,
+   137.2522
+  ],
+  "see": 16,
+  "bed": 6,
+  "lang": 46,
+  "lvl": "usable",
+  "near": [
+   185,
+   "kyoto"
+  ],
+  "score": 15.2
+ },
+ {
+  "q": "Q17139",
+  "wv": "Akita",
+  "ar": "أكيتا",
+  "arw": "أكيتا (أكيتا)",
+  "enw": "Akita (city)",
+  "ll": [
+   39.7171,
+   140.1058
+  ],
+  "see": 11,
+  "bed": 5,
+  "lang": 74,
+  "lvl": "usable",
+  "near": [
+   386,
+   "jp_hokkaido"
+  ],
+  "score": 15.2
+ },
+ {
+  "q": "Q204308",
+  "wv": "Miyazaki",
+  "ar": "ميازاكي، ميازاكي",
+  "arw": "ميازاكي (ميازاكي)",
+  "enw": "Miyazaki (city)",
+  "ll": [
+   31.9167,
+   131.4167
+  ],
+  "see": 12,
+  "bed": 6,
+  "lang": 62,
+  "lvl": "usable",
+  "near": [
+   489,
+   "osaka"
+  ],
+  "score": 15.0
+ },
+ {
+  "q": "Q201618",
+  "wv": "Fukui",
+  "ar": "فوكوي، فوكوي",
+  "arw": "فوكوي (فوكوي)",
+  "enw": "Fukui (city)",
+  "ll": [
+   36.0667,
+   136.2167
+  ],
+  "see": 11,
+  "bed": 7,
+  "lang": 62,
+  "lvl": "usable",
+  "near": [
+   125,
+   "kyoto"
+  ],
+  "score": 14.9
+ },
+ {
+  "q": "Q177149",
+  "wv": "Obihiro",
+  "ar": "أوبيهيرو",
+  "arw": "أوبيهيرو (هوكايدو)",
+  "enw": "Obihiro",
+  "ll": [
+   42.87,
+   143.2
+  ],
+  "see": 9,
+  "bed": 12,
+  "lang": 52,
+  "lvl": "usable",
+  "near": [
+   152,
+   "jp_hokkaido"
+  ],
+  "score": 14.3
+ },
+ {
+  "q": "Q204266",
+  "wv": "Toyama",
+  "ar": "توياما، توياما",
+  "arw": "توياما (مدينة)",
+  "enw": "Toyama (city)",
+  "ll": [
+   36.7,
+   137.22
+  ],
+  "see": 11,
+  "bed": 3,
+  "lang": 68,
+  "lvl": "usable",
+  "near": [
+   230,
+   "kyoto"
+  ],
+  "score": 14.1
+ },
+ {
+  "q": "Q194087",
+  "wv": "Hirosaki",
+  "ar": "هيروساكي",
+  "arw": "هيروساكي (آوموري)",
+  "enw": "Hirosaki",
+  "ll": [
+   40.6,
+   140.4667
+  ],
+  "see": 11,
+  "bed": 6,
+  "lang": 53,
+  "lvl": "usable",
+  "near": [
+   283,
+   "jp_hokkaido"
+  ],
+  "score": 13.8
+ },
+ {
+  "q": "Q213324",
+  "wv": "Matsumoto",
+  "ar": "ماتسوموتو",
+  "arw": "ماتسوموتو (ناغانو)",
+  "enw": "Matsumoto, Nagano",
+  "ll": [
+   36.2333,
+   137.9667
+  ],
+  "see": 9,
+  "bed": 6,
+  "lang": 60,
+  "lvl": "usable",
+  "near": [
+   167,
+   "tokyo"
+  ],
+  "score": 13.6
+ },
+ {
+  "q": "Q209801",
+  "wv": "Himeji",
+  "ar": "هيميجي، هيوغو",
+  "arw": "هيميجي (هيوغو)",
+  "enw": "Himeji",
+  "ll": [
+   34.8167,
+   134.6833
+  ],
+  "see": 10,
+  "bed": 4,
+  "lang": 60,
+  "lvl": "usable",
+  "near": [
+   76,
+   "osaka"
+  ],
+  "score": 13.3
+ },
+ {
+  "q": "Q207309",
+  "wv": "Tokushima",
+  "ar": "توكوشيما",
+  "arw": "توكوشيما (مدينة)",
+  "enw": "Tokushima (city)",
+  "ll": [
+   34.0667,
+   134.55
+  ],
+  "see": 8,
+  "bed": 4,
+  "lang": 65,
+  "lvl": "usable",
+  "near": [
+   112,
+   "osaka"
+  ],
+  "score": 13.0
+ },
+ {
+  "q": "Q200740",
+  "wv": "Asahikawa",
+  "ar": "أساهيكاوا",
+  "arw": "أساهيكاوا (هوكايدو)",
+  "enw": "Asahikawa",
+  "ll": [
+   43.769,
+   142.365
+  ],
+  "see": 9,
+  "bed": 2,
+  "lang": 63,
+  "lvl": "usable",
+  "near": [
+   114,
+   "jp_hokkaido"
+  ],
+  "score": 12.5
+ },
+ {
+  "q": "Q654738",
+  "wv": "Furano",
+  "ar": "فورانو",
+  "arw": "فورانو (هوكايدو)",
+  "enw": "Furano, Hokkaido",
+  "ll": [
+   43.35,
+   142.3833
+  ],
+  "see": 9,
+  "bed": 7,
+  "lang": 39,
+  "lvl": "usable",
+  "near": [
+   90,
+   "jp_hokkaido"
+  ],
+  "score": 12.2
+ },
+ {
+  "q": "Q242108",
+  "wv": "Otaru",
+  "ar": "أوتارو",
+  "arw": "أوتارو (هوكايدو)",
+  "enw": "Otaru",
+  "ll": [
+   43.1833,
+   141
+  ],
+  "see": 7,
+  "bed": 4,
+  "lang": 54,
+  "lvl": "usable",
+  "near": [
+   32,
+   "jp_hokkaido"
+  ],
+  "score": 11.6
+ },
+ {
+  "q": "Q819639",
+  "wv": "Gero",
+  "ar": "غيرو",
+  "arw": "غيرو (غيفو)",
+  "enw": "Gero, Gifu",
+  "ll": [
+   35.8065,
+   137.244
+  ],
+  "see": 10,
+  "bed": 4,
+  "lang": 38,
+  "lvl": "usable",
+  "near": [
+   161,
+   "kyoto"
+  ],
+  "score": 11.5
+ },
+ {
+  "q": "Q825166",
+  "wv": "Izumo",
+  "ar": "إزومو، شيمانه",
+  "arw": "إزومو (شيمانه)",
+  "enw": "Izumo, Shimane",
+  "ll": [
+   35.3667,
+   132.7667
+  ],
+  "see": 8,
+  "bed": 3,
+  "lang": 51,
+  "lvl": "usable",
+  "near": [
+   260,
+   "osaka"
+  ],
+  "score": 11.4
+ },
+ {
+  "q": "Q207876",
+  "wv": "Yamaguchi",
+  "ar": "ياماغوتشي",
+  "arw": "ياماغوتشي",
+  "enw": "Yamaguchi (city)",
+  "ll": [
+   34.1783,
+   131.4739
+  ],
+  "see": 5,
+  "bed": 3,
+  "lang": 61,
+  "lvl": "usable",
+  "near": [
+   374,
+   "osaka"
+  ],
+  "score": 11.1
+ },
+ {
+  "q": "Q386635",
+  "wv": "Hikone",
+  "ar": "هيكونا",
+  "arw": "هيكونا (شيغا)",
+  "enw": "Hikone",
+  "ll": [
+   35.2667,
+   136.2667
+  ],
+  "see": 6,
+  "bed": 4,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   55,
+   "kyoto"
+  ],
+  "score": 10.8
+ },
+ {
+  "q": "Q738275",
+  "wv": "Karatsu",
+  "ar": "كاراتسو",
+  "arw": "كاراتسو (ساغا)",
+  "enw": "Karatsu",
+  "ll": [
+   33.45,
+   129.9667
+  ],
+  "see": 9,
+  "bed": 1,
+  "lang": 46,
+  "lvl": "usable",
+  "near": [
+   528,
+   "osaka"
+  ],
+  "score": 10.8
+ },
+ {
+  "q": "Q428989",
+  "wv": "Noboribetsu",
+  "ar": "نوبوريبيتسو",
+  "arw": "نوبوريبيتسو (هوكايدو)",
+  "enw": "Noboribetsu",
+  "ll": [
+   42.4128,
+   141.1067
+  ],
+  "see": 9,
+  "bed": 2,
+  "lang": 40,
+  "lvl": "usable",
+  "near": [
+   75,
+   "jp_hokkaido"
+  ],
+  "score": 10.6
+ },
+ {
+  "q": "Q328067",
+  "wv": "Ise",
+  "ar": "إيسه",
+  "arw": "إيسه",
+  "enw": "Ise, Mie",
+  "ll": [
+   34.4833,
+   136.7167
+  ],
+  "see": 5,
+  "bed": 3,
+  "lang": 53,
+  "lvl": "usable",
+  "near": [
+   105,
+   "kyoto"
+  ],
+  "score": 10.4
+ },
+ {
+  "q": "Q733710",
+  "wv": "Mount Aso",
+  "ar": "جبل أسو",
+  "arw": "جبل أسو",
+  "enw": "Mount Aso",
+  "ll": [
+   32.8844,
+   131.1039
+  ],
+  "see": 4,
+  "bed": 5,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   453,
+   "osaka"
+  ],
+  "score": 10.3
+ },
+ {
+  "q": "Q863741",
+  "wv": "Bizen",
+  "ar": "بيزين",
+  "arw": "بيزين (أوكاياما)",
+  "enw": "Bizen, Okayama",
+  "ll": [
+   34.75,
+   134.1833
+  ],
+  "see": 7,
+  "bed": 4,
+  "lang": 37,
+  "lvl": "usable",
+  "near": [
+   121,
+   "osaka"
+  ],
+  "score": 10.2
+ },
+ {
+  "q": "Q845857",
+  "wv": "Uwajima",
+  "ar": "يواجيما",
+  "arw": "يواجيما (إهيمه)",
+  "enw": "Uwajima",
+  "ll": [
+   33.2167,
+   132.5667
+  ],
+  "see": 4,
+  "bed": 4,
+  "lang": 44,
+  "lvl": "usable",
+  "near": [
+   316,
+   "osaka"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q845800",
+  "wv": "Kushima",
+  "ar": "كوشيما، ميازاكي",
+  "arw": "كوشيما (ميازاكي)",
+  "enw": "Kushima",
+  "ll": [
+   31.4645,
+   131.2284
+  ],
+  "see": 7,
+  "bed": 2,
+  "lang": 35,
+  "lvl": "usable",
+  "near": [
+   536,
+   "osaka"
+  ],
+  "score": 9.4
+ },
+ {
+  "q": "Q2166413",
+  "wv": "Shodoshima",
+  "ar": "جزيرة شودو",
+  "arw": "جزيرة شودو",
+  "enw": "Shōdoshima",
+  "ll": [
+   34.5136,
+   134.2856
+  ],
+  "see": 10,
+  "bed": 1,
+  "lang": 25,
+  "lvl": "usable",
+  "near": [
+   113,
+   "osaka"
+  ],
+  "score": 9.4
+ },
+ {
+  "q": "Q267258",
+  "wv": "Odawara",
+  "ar": "أوداوارا، كاناغاوا",
+  "arw": "أوداوارا (كاناغاوا)",
+  "enw": "Odawara",
+  "ll": [
+   35.2647,
+   139.1522
+  ],
+  "see": 3,
+  "bed": 1,
+  "lang": 54,
+  "lvl": "usable",
+  "near": [
+   67,
+   "tokyo"
+  ],
+  "score": 9.0
+ },
+ {
+  "q": "Q265555",
+  "wv": "Kitami",
+  "ar": "كيتامي",
+  "arw": "كيتامي (هوكايدو)",
+  "enw": "Kitami",
+  "ll": [
+   43.9,
+   143.72
+  ],
+  "see": 9,
+  "bed": 3,
+  "lang": 51,
+  "lvl": "outline",
+  "near": [
+   213,
+   "jp_hokkaido"
+  ],
+  "score": 8.8
+ },
+ {
+  "q": "Q384796",
+  "wv": "Oda",
+  "ar": "أودا، شيمانه",
+  "arw": "أودا (شيمانه)",
+  "enw": "Ōda",
+  "ll": [
+   35.1922,
+   132.4997
+  ],
+  "see": 5,
+  "bed": 2,
+  "lang": 38,
+  "lvl": "usable",
+  "near": [
+   279,
+   "osaka"
+  ],
+  "score": 8.8
+ },
+ {
+  "q": "Q1346925",
+  "wv": "Mashiko",
+  "ar": "ماشيكو",
+  "arw": "ماشيكو",
+  "enw": "Mashiko",
+  "ll": [
+   36.4667,
+   140.1
+  ],
+  "see": 4,
+  "bed": 5,
+  "lang": 26,
+  "lvl": "usable",
+  "near": [
+   95,
+   "tokyo"
+  ],
+  "score": 8.4
+ },
+ {
+  "q": "Q1349082",
+  "wv": "Matsushima",
+  "ar": "ماتسوشيما",
+  "arw": "ماتسوشيما",
+  "enw": "Matsushima, Miyagi",
+  "ll": [
+   38.3667,
+   141.0833
+  ],
+  "see": 7,
+  "bed": 1,
+  "lang": 25,
+  "lvl": "usable",
+  "near": [
+   323,
+   "tokyo"
+  ],
+  "score": 8.2
+ },
+ {
+  "q": "Q461020",
+  "wv": "Imabari",
+  "ar": "إيمباري",
+  "arw": "إيمباري (إهيمه)",
+  "enw": "Imabari",
+  "ll": [
+   34.0667,
+   133
+  ],
+  "see": 9,
+  "bed": 0,
+  "lang": 49,
+  "lvl": "outline",
+  "near": [
+   240,
+   "osaka"
+  ],
+  "score": 7.7
+ },
+ {
+  "q": "Q847584",
+  "wv": "Koka",
+  "ar": "كوكا",
+  "arw": "كوكا (شيغا)",
+  "enw": "Kōka, Shiga",
+  "ll": [
+   34.9667,
+   136.1667
+  ],
+  "see": 6,
+  "bed": 6,
+  "lang": 36,
+  "lvl": "outline",
+  "near": [
+   37,
+   "kyoto"
+  ],
+  "score": 7.4
+ },
+ {
+  "q": "Q504373",
+  "wv": "Awaji Island",
+  "ar": "أواجي",
+  "arw": "أواجي (جزيرة)",
+  "enw": "Awaji Island",
+  "ll": [
+   34.3833,
+   134.8333
+  ],
+  "see": 6,
+  "bed": 3,
+  "lang": 46,
+  "lvl": "outline",
+  "near": [
+   70,
+   "osaka"
+  ],
+  "score": 7.2
+ },
+ {
+  "q": "Q460820",
+  "wv": "Iga",
+  "ar": "إغا",
+  "arw": "إغا (ميه)",
+  "enw": "Iga, Mie",
+  "ll": [
+   34.7667,
+   136.1333
+  ],
+  "see": 8,
+  "bed": 0,
+  "lang": 46,
+  "lvl": "outline",
+  "near": [
+   43,
+   "kyoto"
+  ],
+  "score": 7.0
+ },
+ {
+  "q": "Q877689",
+  "wv": "Kami",
+  "ar": "كامي، كوتشي",
+  "arw": "كامي (كوتشي)",
+  "enw": "Kami, Kōchi",
+  "ll": [
+   33.6,
+   133.6833
+  ],
+  "see": 10,
+  "bed": 0,
+  "lang": 36,
+  "lvl": "outline",
+  "near": [
+   207,
+   "osaka"
+  ],
+  "score": 7.0
+ },
+ {
+  "q": "Q305640",
+  "wv": "Abashiri",
+  "ar": "أباشيري",
+  "arw": "أباشيري (هوكايدو)",
+  "enw": "Abashiri",
+  "ll": [
+   44.0204,
+   144.2733
+  ],
+  "see": 4,
+  "bed": 1,
+  "lang": 54,
+  "lvl": "outline",
+  "near": [
+   259,
+   "jp_hokkaido"
+  ],
+  "score": 6.4
+ },
+ {
+  "q": "Q52051",
+  "wv": "Tsushima",
+  "ar": "جزيرة تسوشيما",
+  "arw": "جزيرة تسوشيما",
+  "enw": "Tsushima Island",
+  "ll": [
+   34.42,
+   129.33
+  ],
+  "see": 3,
+  "bed": 1,
+  "lang": 54,
+  "lvl": "outline",
+  "near": [
+   566,
+   "osaka"
+  ],
+  "score": 6.0
+ },
+ {
+  "q": "Q328619",
+  "wv": "Noda",
+  "ar": "نودا",
+  "arw": "نودا (تشيبا)",
+  "enw": "Noda, Chiba",
+  "ll": [
+   35.95,
+   139.8667
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 44,
+  "lvl": "outline",
+  "near": [
+   34,
+   "tokyo"
+  ],
+  "score": 5.7
+ },
+ {
+  "q": "Q460812",
+  "wv": "Naruto (Tokushima)",
+  "ar": "ناروتو",
+  "arw": "ناروتو (توكوشيما)",
+  "enw": "Naruto, Tokushima",
+  "ll": [
+   34.1667,
+   134.6167
+  ],
+  "see": 4,
+  "bed": 0,
+  "lang": 46,
+  "lvl": "outline",
+  "near": [
+   100,
+   "osaka"
+  ],
+  "score": 5.4
+ },
+ {
+  "q": "Q460835",
+  "wv": "Marugame",
+  "ar": "ماروغامه، كاغاوا",
+  "arw": "ماروغامه (كاغاوا)",
+  "enw": "Marugame",
+  "ll": [
+   34.2833,
+   133.8
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 49,
+  "lvl": "outline",
+  "near": [
+   162,
+   "osaka"
+  ],
+  "score": 5.3
+ },
+ {
+  "q": "Q1204729",
+  "wv": "Oze National Park",
+  "ar": "حديقة أوزه الوطنية",
+  "arw": "حديقة أوزه الوطنية",
+  "enw": "Oze National Park",
+  "ll": [
+   36.5538,
+   139.1858
+  ],
+  "see": 7,
+  "bed": 1,
+  "lang": 20,
+  "lvl": "outline",
+  "near": [
+   107,
+   "tokyo"
+  ],
+  "score": 4.8
+ },
+ {
+  "q": "Q166946",
+  "wv": "Shimanto City",
+  "ar": "شيمانتو، كوتشي",
+  "arw": "شيمانتو (كوتشي)",
+  "enw": "Shimanto (city)",
+  "ll": [
+   32.9913,
+   132.9337
+  ],
+  "see": 3,
+  "bed": 1,
+  "lang": 39,
+  "lvl": "outline",
+  "near": [
+   303,
+   "osaka"
+  ],
+  "score": 4.8
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "q": "Q131290",
+  "wv": "Ganja",
+  "ar": "كنجه",
+  "arw": "كنجه",
+  "enw": "Ganja, Azerbaijan",
+  "ll": [
+   40.6828,
+   46.3606
+  ],
+  "see": 27,
+  "bed": 5,
+  "lang": 92,
+  "lvl": "usable",
+  "near": [
+   89,
+   "az_sheki"
+  ],
+  "score": 27.3
+ },
+ {
+  "q": "Q228811",
+  "wv": "Lankaran",
+  "ar": "لنكران",
+  "arw": "لنكران",
+  "enw": "Lankaran",
+  "ll": [
+   38.7536,
+   48.8511
+  ],
+  "see": 13,
+  "bed": 6,
+  "lang": 75,
+  "lvl": "usable",
+  "near": [
+   204,
+   "baku"
+  ],
+  "score": 21.4
+ },
+ {
+  "q": "Q129352",
+  "wv": "Khankendi",
+  "ar": "خانكندي",
+  "arw": "خانكندي",
+  "enw": "Stepanakert",
+  "ll": [
+   39.8153,
+   46.7519
+  ],
+  "see": 11,
+  "bed": 10,
+  "lang": 109,
+  "lvl": "usable",
+  "near": [
+   158,
+   "az_sheki"
+  ],
+  "score": 19.8
+ },
+ {
+  "q": "Q230104",
+  "wv": "Nakhchivan (city)",
+  "ar": "نخجوان",
+  "arw": "نخجوان",
+  "enw": "Nakhchivan (city)",
+  "ll": [
+   39.22,
+   45.41
+  ],
+  "see": 9,
+  "bed": 7,
+  "lang": 81,
+  "lvl": "outline",
+  "near": [
+   266,
+   "az_sheki"
+  ],
+  "score": 17.7
+ },
+ {
+  "q": "Q647982",
+  "wv": "Quba",
+  "ar": "مدينة قوبا",
+  "arw": "مدينة قوبا",
+  "enw": "Quba",
+  "ll": [
+   41.3597,
+   48.5125
+  ],
+  "see": 3,
+  "bed": 3,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   67,
+   "qabala"
+  ],
+  "score": 14.3
+ },
+ {
+  "q": "Q179833",
+  "wv": "Sumqayit",
+  "ar": "سومقاييت",
+  "arw": "سومقاييت",
+  "enw": "Sumgait",
+  "ll": [
+   40.5897,
+   49.6125
+  ],
+  "see": 0,
+  "bed": 1,
+  "lang": 87,
+  "lvl": "outline",
+  "near": [
+   30,
+   "baku"
+  ],
+  "score": 12.6
+ },
+ {
+  "q": "Q152825",
+  "wv": "Naftalan",
+  "ar": "مدينة نفتالان",
+  "arw": "مدينة نفتالان",
+  "enw": "Naftalan, Azerbaijan",
+  "ll": [
+   40.5058,
+   46.8192
+  ],
+  "see": 5,
+  "bed": 3,
+  "lang": 55,
+  "lvl": "outline",
+  "near": [
+   83,
+   "az_sheki"
+  ],
+  "score": 12.6
+ },
+ {
+  "q": "Q388224",
+  "wv": "Shamakhi",
+  "ar": "شماخى",
+  "arw": "شماخى",
+  "enw": "Shamakhi",
+  "ll": [
+   40.6339,
+   48.6392
+  ],
+  "see": 6,
+  "bed": 2,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   77,
+   "qabala"
+  ],
+  "score": 10.6
+ },
+ {
+  "q": "Q1017662",
+  "wv": "Qax",
+  "ar": "قاخ",
+  "arw": "قاخ",
+  "enw": "Qakh (city)",
+  "ll": [
+   41.4225,
+   46.9242
+  ],
+  "see": 5,
+  "bed": 1,
+  "lang": 37,
+  "lvl": "outline",
+  "near": [
+   32,
+   "az_sheki"
+  ],
+  "score": 10.4
+ },
+ {
+  "q": "Q2044209",
+  "wv": "Nabran",
+  "ar": "نابران",
+  "arw": "نابران",
+  "enw": "Nabran",
+  "ll": [
+   41.7622,
+   48.6978
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 18,
+  "lvl": "outline",
+  "near": [
+   109,
+   "qabala"
+  ],
+  "score": 6.5
+ }
+]

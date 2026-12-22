@@ -1,0 +1,1182 @@
+[
+ {
+  "q": "Q2634",
+  "wv": "Naples",
+  "ar": "نابولي",
+  "arw": "نابولي",
+  "enw": "Naples",
+  "ll": [
+   40.8333,
+   14.25
+  ],
+  "see": 40,
+  "bed": 37,
+  "lang": 174,
+  "lvl": "guide",
+  "near": [
+   188,
+   "rome"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q495",
+  "wv": "Turin",
+  "ar": "تورينو",
+  "arw": "تورينو",
+  "enw": "Turin",
+  "ll": [
+   45.0667,
+   7.7
+  ],
+  "see": 37,
+  "bed": 15,
+  "lang": 156,
+  "lvl": "guide",
+  "near": [
+   159,
+   "it_como"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q1891",
+  "wv": "Bologna",
+  "ar": "بولونيا",
+  "arw": "بولونيا (إيطاليا)",
+  "enw": "Bologna",
+  "ll": [
+   44.5075,
+   11.3514
+  ],
+  "see": 70,
+  "bed": 20,
+  "lang": 141,
+  "lvl": "usable",
+  "near": [
+   82,
+   "florence"
+  ],
+  "score": 31.3
+ },
+ {
+  "q": "Q1449",
+  "wv": "Genoa",
+  "ar": "جنوة",
+  "arw": "جنوة",
+  "enw": "Genoa",
+  "ll": [
+   44.4111,
+   8.9328
+  ],
+  "see": 33,
+  "bed": 14,
+  "lang": 152,
+  "lvl": "usable",
+  "near": [
+   177,
+   "it_como"
+  ],
+  "score": 31.3
+ },
+ {
+  "q": "Q13375",
+  "wv": "Pisa",
+  "ar": "بيزا",
+  "arw": "بيزا",
+  "enw": "Pisa",
+  "ll": [
+   43.7167,
+   10.4
+  ],
+  "see": 20,
+  "bed": 13,
+  "lang": 136,
+  "lvl": "usable",
+  "near": [
+   69,
+   "florence"
+  ],
+  "score": 29.3
+ },
+ {
+  "q": "Q628",
+  "wv": "Bergamo",
+  "ar": "برغامو",
+  "arw": "بيرغامو",
+  "enw": "Bergamo",
+  "ll": [
+   45.7,
+   9.6667
+  ],
+  "see": 24,
+  "bed": 18,
+  "lang": 116,
+  "lvl": "usable",
+  "near": [
+   45,
+   "it_como"
+  ],
+  "score": 25.6
+ },
+ {
+  "q": "Q546",
+  "wv": "Trieste",
+  "ar": "ترييستي",
+  "arw": "ترييستي",
+  "enw": "Trieste",
+  "ll": [
+   45.6333,
+   13.8
+  ],
+  "see": 26,
+  "bed": 8,
+  "lang": 119,
+  "lvl": "usable",
+  "near": [
+   116,
+   "venice"
+  ],
+  "score": 25.6
+ },
+ {
+  "q": "Q1903",
+  "wv": "Catania",
+  "ar": "قطانية",
+  "arw": "قطانية",
+  "enw": "Catania",
+  "ll": [
+   37.5,
+   15.0903
+  ],
+  "see": 23,
+  "bed": 24,
+  "lang": 120,
+  "lvl": "usable",
+  "near": [
+   537,
+   "rome"
+  ],
+  "score": 25.5
+ },
+ {
+  "q": "Q3437",
+  "wv": "Perugia",
+  "ar": "بِروجَة",
+  "arw": "بروجة",
+  "enw": "Perugia",
+  "ll": [
+   43.1167,
+   12.3833
+  ],
+  "see": 20,
+  "bed": 10,
+  "lang": 118,
+  "lvl": "usable",
+  "near": [
+   117,
+   "florence"
+  ],
+  "score": 24.2
+ },
+ {
+  "q": "Q6526",
+  "wv": "Bolzano",
+  "ar": "بولزانو",
+  "arw": "بولزانو",
+  "enw": "Bolzano",
+  "ll": [
+   46.5,
+   11.35
+  ],
+  "see": 22,
+  "bed": 9,
+  "lang": 110,
+  "lvl": "usable",
+  "near": [
+   140,
+   "venice"
+  ],
+  "score": 24.0
+ },
+ {
+  "q": "Q13664",
+  "wv": "Trapani",
+  "ar": "طرابنش",
+  "arw": "طرابنش",
+  "enw": "Trapani",
+  "ll": [
+   38.0167,
+   12.5167
+  ],
+  "see": 33,
+  "bed": 12,
+  "lang": 89,
+  "lvl": "usable",
+  "near": [
+   432,
+   "rome"
+  ],
+  "score": 23.8
+ },
+ {
+  "q": "Q43332",
+  "wv": "Pompeii",
+  "ar": "بومبي",
+  "arw": "بومبي",
+  "enw": "Pompeii",
+  "ll": [
+   40.75,
+   14.5
+  ],
+  "see": 13,
+  "bed": 2,
+  "lang": 106,
+  "lvl": "usable",
+  "near": [
+   210,
+   "rome"
+  ],
+  "score": 22.7
+ },
+ {
+  "q": "Q199952",
+  "wv": "Taormina",
+  "ar": "تاورمينا",
+  "arw": "طبرمين",
+  "enw": "Taormina",
+  "ll": [
+   37.852,
+   15.287
+  ],
+  "see": 14,
+  "bed": 25,
+  "lang": 69,
+  "lvl": "usable",
+  "near": [
+   509,
+   "rome"
+  ],
+  "score": 22.7
+ },
+ {
+  "q": "Q2028",
+  "wv": "Verona",
+  "ar": "فيرونا",
+  "arw": "فيرونا",
+  "enw": "Verona",
+  "ll": [
+   45.4333,
+   10.9833
+  ],
+  "see": 16,
+  "bed": 12,
+  "lang": 124,
+  "lvl": "usable",
+  "near": [
+   105,
+   "venice"
+  ],
+  "score": 22.7
+ },
+ {
+  "q": "Q6221",
+  "wv": "Brescia",
+  "ar": "بريشا",
+  "arw": "بريشا",
+  "enw": "Brescia",
+  "ll": [
+   45.5333,
+   10.2333
+  ],
+  "see": 18,
+  "bed": 10,
+  "lang": 106,
+  "lvl": "usable",
+  "near": [
+   91,
+   "it_como"
+  ],
+  "score": 22.4
+ },
+ {
+  "q": "Q6247",
+  "wv": "Mantua",
+  "ar": "منتوة",
+  "arw": "منتوة",
+  "enw": "Mantua",
+  "ll": [
+   45.1667,
+   10.8
+  ],
+  "see": 22,
+  "bed": 6,
+  "lang": 102,
+  "lvl": "usable",
+  "near": [
+   124,
+   "venice"
+  ],
+  "score": 22.3
+ },
+ {
+  "q": "Q1897",
+  "wv": "Cagliari",
+  "ar": "كلياري",
+  "arw": "كلياري",
+  "enw": "Cagliari",
+  "ll": [
+   39.2464,
+   9.0575
+  ],
+  "see": 22,
+  "bed": 2,
+  "lang": 115,
+  "lvl": "usable",
+  "near": [
+   414,
+   "rome"
+  ],
+  "score": 22.1
+ },
+ {
+  "q": "Q6537",
+  "wv": "Vicenza",
+  "ar": "فِشِنزة",
+  "arw": "فشنزة",
+  "enw": "Vicenza",
+  "ll": [
+   45.55,
+   11.55
+  ],
+  "see": 21,
+  "bed": 7,
+  "lang": 99,
+  "lvl": "usable",
+  "near": [
+   62,
+   "venice"
+  ],
+  "score": 22.0
+ },
+ {
+  "q": "Q490",
+  "wv": "Milan",
+  "ar": "ميلانو",
+  "arw": "ميلانو",
+  "enw": "Milan",
+  "ll": [
+   45.4642,
+   9.1903
+  ],
+  "see": 1,
+  "bed": 0,
+  "lang": 191,
+  "lvl": "guide",
+  "near": [
+   59,
+   "it_como"
+  ],
+  "score": 21.4
+ },
+ {
+  "q": "Q1308",
+  "wv": "Como",
+  "ar": "كومو",
+  "arw": "كومو",
+  "enw": "Como",
+  "ll": [
+   45.812,
+   9.084
+  ],
+  "see": 18,
+  "bed": 7,
+  "lang": 106,
+  "lvl": "usable",
+  "near": [
+   24,
+   "it_como"
+  ],
+  "score": 21.4
+ },
+ {
+  "q": "Q13674",
+  "wv": "Ragusa",
+  "ar": "رغوس",
+  "arw": "رغوس",
+  "enw": "Ragusa, Sicily",
+  "ll": [
+   36.9167,
+   14.7167
+  ],
+  "see": 27,
+  "bed": 4,
+  "lang": 84,
+  "lvl": "usable",
+  "near": [
+   586,
+   "rome"
+  ],
+  "score": 21.3
+ },
+ {
+  "q": "Q13670",
+  "wv": "Syracuse (Italy)",
+  "ar": "سرقوسة",
+  "arw": "سرقوسة",
+  "enw": "Syracuse, Sicily",
+  "ll": [
+   37.08,
+   15.28
+  ],
+  "see": 15,
+  "bed": 28,
+  "lang": 106,
+  "lvl": "usable",
+  "near": [
+   587,
+   "rome"
+  ],
+  "score": 21.2
+ },
+ {
+  "q": "Q13666",
+  "wv": "Messina",
+  "ar": "مسينة",
+  "arw": "مسينة",
+  "enw": "Messina",
+  "ll": [
+   38.1833,
+   15.55
+  ],
+  "see": 16,
+  "bed": 4,
+  "lang": 119,
+  "lvl": "usable",
+  "near": [
+   488,
+   "rome"
+  ],
+  "score": 20.6
+ },
+ {
+  "q": "Q13386",
+  "wv": "Lecce",
+  "ar": "ليتشي",
+  "arw": "ليتشي",
+  "enw": "Lecce",
+  "ll": [
+   40.35,
+   18.1667
+  ],
+  "see": 16,
+  "bed": 8,
+  "lang": 96,
+  "lvl": "usable",
+  "near": [
+   505,
+   "rome"
+  ],
+  "score": 20.1
+ },
+ {
+  "q": "Q2656",
+  "wv": "Palermo",
+  "ar": "باليرمو",
+  "arw": "باليرمو",
+  "enw": "Palermo",
+  "ll": [
+   38.1167,
+   13.3667
+  ],
+  "see": 9,
+  "bed": 26,
+  "lang": 152,
+  "lvl": "usable",
+  "near": [
+   427,
+   "rome"
+  ],
+  "score": 19.9
+ },
+ {
+  "q": "Q166282",
+  "wv": "Alghero",
+  "ar": "ألغيرو",
+  "arw": "ألغيرو",
+  "enw": "Alghero",
+  "ll": [
+   40.5667,
+   8.3167
+  ],
+  "see": 17,
+  "bed": 8,
+  "lang": 85,
+  "lvl": "usable",
+  "near": [
+   380,
+   "rome"
+  ],
+  "score": 19.6
+ },
+ {
+  "q": "Q617",
+  "wv": "Padua",
+  "ar": "باذوة",
+  "arw": "باذوة",
+  "enw": "Padua",
+  "ll": [
+   45.4167,
+   11.8667
+  ],
+  "see": 9,
+  "bed": 9,
+  "lang": 118,
+  "lvl": "usable",
+  "near": [
+   36,
+   "venice"
+  ],
+  "score": 19.4
+ },
+ {
+  "q": "Q13364",
+  "wv": "Ravenna",
+  "ar": "ربنة",
+  "arw": "ربنة",
+  "enw": "Ravenna",
+  "ll": [
+   44.4167,
+   12.2
+  ],
+  "see": 10,
+  "bed": 8,
+  "lang": 110,
+  "lvl": "usable",
+  "near": [
+   104,
+   "florence"
+  ],
+  "score": 18.8
+ },
+ {
+  "q": "Q173292",
+  "wv": "Capri",
+  "ar": "قبرة",
+  "arw": "قبرة (جزيرة)",
+  "enw": "Capri",
+  "ll": [
+   40.55,
+   14.2333
+  ],
+  "see": 3,
+  "bed": 15,
+  "lang": 74,
+  "lvl": "usable",
+  "near": [
+   209,
+   "rome"
+  ],
+  "score": 18.7
+ },
+ {
+  "q": "Q3519",
+  "wv": "Bari",
+  "ar": "باري",
+  "arw": "باري",
+  "enw": "Bari",
+  "ll": [
+   41.1253,
+   16.8667
+  ],
+  "see": 4,
+  "bed": 16,
+  "lang": 131,
+  "lvl": "usable",
+  "near": [
+   374,
+   "rome"
+  ],
+  "score": 17.9
+ },
+ {
+  "q": "Q13678",
+  "wv": "Agrigento",
+  "ar": "جِرْجَنْت",
+  "arw": "جرجنت",
+  "enw": "Agrigento",
+  "ll": [
+   37.3167,
+   13.5833
+  ],
+  "see": 8,
+  "bed": 10,
+  "lang": 98,
+  "lvl": "usable",
+  "near": [
+   518,
+   "rome"
+  ],
+  "score": 17.7
+ },
+ {
+  "q": "Q13369",
+  "wv": "Rimini",
+  "ar": "ريميني",
+  "arw": "ريميني",
+  "enw": "Rimini",
+  "ll": [
+   44.05,
+   12.5667
+  ],
+  "see": 6,
+  "bed": 13,
+  "lang": 103,
+  "lvl": "usable",
+  "near": [
+   109,
+   "florence"
+  ],
+  "score": 17.3
+ },
+ {
+  "q": "Q13362",
+  "wv": "Ferrara",
+  "ar": "فرارة",
+  "arw": "فرارة",
+  "enw": "Ferrara",
+  "ll": [
+   44.8333,
+   11.6167
+  ],
+  "see": 10,
+  "bed": 3,
+  "lang": 103,
+  "lvl": "usable",
+  "near": [
+   88,
+   "venice"
+  ],
+  "score": 16.6
+ },
+ {
+  "q": "Q3415",
+  "wv": "Ancona",
+  "ar": "أنقونة",
+  "arw": "أنكونة",
+  "enw": "Ancona",
+  "ll": [
+   43.6169,
+   13.5167
+  ],
+  "see": 8,
+  "bed": 2,
+  "lang": 110,
+  "lvl": "usable",
+  "near": [
+   183,
+   "florence"
+  ],
+  "score": 16.0
+ },
+ {
+  "q": "Q13496",
+  "wv": "Brindisi",
+  "ar": "إبرندس",
+  "arw": "إبرندس",
+  "enw": "Brindisi",
+  "ll": [
+   40.6333,
+   17.9333
+  ],
+  "see": 6,
+  "bed": 3,
+  "lang": 99,
+  "lvl": "usable",
+  "near": [
+   475,
+   "rome"
+  ],
+  "score": 14.7
+ },
+ {
+  "q": "Q13629",
+  "wv": "Sassari",
+  "ar": "سَسارة",
+  "arw": "سسارة",
+  "enw": "Sassari",
+  "ll": [
+   40.7167,
+   8.5667
+  ],
+  "see": 14,
+  "bed": 2,
+  "lang": 99,
+  "lvl": "outline",
+  "near": [
+   354,
+   "rome"
+  ],
+  "score": 14.5
+ },
+ {
+  "q": "Q275639",
+  "wv": "Cinque Terre",
+  "ar": "سنك تير",
+  "arw": "سنك تير",
+  "enw": "Cinque Terre",
+  "ll": [
+   44.1269,
+   9.7094
+  ],
+  "see": 0,
+  "bed": 5,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   130,
+   "florence"
+  ],
+  "score": 14.2
+ },
+ {
+  "q": "Q8471",
+  "wv": "Reggio Calabria",
+  "ar": "رية قلورية",
+  "arw": "رية قلورية",
+  "enw": "Reggio Calabria",
+  "ll": [
+   38.1,
+   15.65
+  ],
+  "see": 4,
+  "bed": 1,
+  "lang": 109,
+  "lvl": "usable",
+  "near": [
+   500,
+   "rome"
+  ],
+  "score": 14.0
+ },
+ {
+  "q": "Q52174",
+  "wv": "Otranto",
+  "ar": "أذرنت",
+  "arw": "أذرنت",
+  "enw": "Otranto",
+  "ll": [
+   40.15,
+   18.4833
+  ],
+  "see": 10,
+  "bed": 4,
+  "lang": 66,
+  "lvl": "usable",
+  "near": [
+   538,
+   "rome"
+  ],
+  "score": 13.8
+ },
+ {
+  "q": "Q3376",
+  "wv": "Trento",
+  "ar": "ترينتو",
+  "arw": "ترينتو",
+  "enw": "Trento",
+  "ll": [
+   46.0667,
+   11.1167
+  ],
+  "see": 8,
+  "bed": 3,
+  "lang": 106,
+  "lvl": "outline",
+  "near": [
+   117,
+   "venice"
+  ],
+  "score": 13.0
+ },
+ {
+  "q": "Q6414",
+  "wv": "Lake Garda",
+  "ar": "بحيرة غاردا",
+  "arw": "بحيرة غاردا",
+  "enw": "Lake Garda",
+  "ll": [
+   45.63,
+   10.67
+  ],
+  "see": 1,
+  "bed": 0,
+  "lang": 81,
+  "lvl": "outline",
+  "near": [
+   116,
+   "it_como"
+  ],
+  "score": 12.2
+ },
+ {
+  "q": "Q13498",
+  "wv": "Taranto",
+  "ar": "طارنت",
+  "arw": "طارنت",
+  "enw": "Taranto",
+  "ll": [
+   40.4667,
+   17.2333
+  ],
+  "see": 6,
+  "bed": 1,
+  "lang": 113,
+  "lvl": "outline",
+  "near": [
+   427,
+   "rome"
+  ],
+  "score": 12.2
+ },
+ {
+  "q": "Q16990",
+  "wv": "Mount Etna",
+  "ar": "جبل إتنا",
+  "arw": "جبل إتنا",
+  "enw": "Mount Etna",
+  "ll": [
+   37.755,
+   14.9953
+  ],
+  "see": 2,
+  "bed": 5,
+  "lang": 116,
+  "lvl": "outline",
+  "near": [
+   508,
+   "rome"
+  ],
+  "score": 12.1
+ },
+ {
+  "q": "Q2704",
+  "wv": "Pescara",
+  "ar": "بسكارا",
+  "arw": "بسكارا",
+  "enw": "Pescara",
+  "ll": [
+   42.4667,
+   14.2167
+  ],
+  "see": 1,
+  "bed": 14,
+  "lang": 98,
+  "lvl": "outline",
+  "near": [
+   155,
+   "rome"
+  ],
+  "score": 11.9
+ },
+ {
+  "q": "Q481758",
+  "wv": "Pantelleria",
+  "ar": "بانتليريا",
+  "arw": "بانتليريا",
+  "enw": "Pantelleria",
+  "ll": [
+   36.8333,
+   11.95
+  ],
+  "see": 5,
+  "bed": 1,
+  "lang": 75,
+  "lvl": "usable",
+  "near": [
+   565,
+   "rome"
+  ],
+  "score": 11.6
+ },
+ {
+  "q": "Q6761",
+  "wv": "Livorno",
+  "ar": "لِفُرنة",
+  "arw": "لفرنة",
+  "enw": "Livorno",
+  "ll": [
+   43.55,
+   10.3167
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 111,
+  "lvl": "outline",
+  "near": [
+   79,
+   "florence"
+  ],
+  "score": 11.5
+ },
+ {
+  "q": "Q13630",
+  "wv": "Olbia",
+  "ar": "أولبيا",
+  "arw": "أولبيا",
+  "enw": "Olbia",
+  "ll": [
+   40.9167,
+   9.5
+  ],
+  "see": 10,
+  "bed": 2,
+  "lang": 82,
+  "lvl": "outline",
+  "near": [
+   273,
+   "rome"
+  ],
+  "score": 11.5
+ },
+ {
+  "q": "Q1083",
+  "wv": "Salerno",
+  "ar": "سلرنو",
+  "arw": "سلرنو",
+  "enw": "Salerno",
+  "ll": [
+   40.679,
+   14.7566
+  ],
+  "see": 6,
+  "bed": 2,
+  "lang": 100,
+  "lvl": "outline",
+  "near": [
+   232,
+   "rome"
+  ],
+  "score": 11.4
+ },
+ {
+  "q": "Q55000",
+  "wv": "Ariano Irpino",
+  "ar": "أريانو إيربينو",
+  "arw": "أريانو إيربينو",
+  "enw": "Ariano Irpino",
+  "ll": [
+   41.1554,
+   15.0989
+  ],
+  "see": 13,
+  "bed": 1,
+  "lang": 56,
+  "lvl": "outline",
+  "near": [
+   232,
+   "rome"
+  ],
+  "score": 10.2
+ },
+ {
+  "q": "Q3476",
+  "wv": "L'Aquila",
+  "ar": "لَكوِيلة",
+  "arw": "لكويلة",
+  "enw": "L'Aquila",
+  "ll": [
+   42.35,
+   13.4
+  ],
+  "see": 3,
+  "bed": 1,
+  "lang": 103,
+  "lvl": "outline",
+  "near": [
+   90,
+   "rome"
+  ],
+  "score": 10.1
+ },
+ {
+  "q": "Q3883",
+  "wv": "Catanzaro",
+  "ar": "قطنصار",
+  "arw": "قطنصار",
+  "enw": "Catanzaro",
+  "ll": [
+   38.9,
+   16.6
+  ],
+  "see": 3,
+  "bed": 1,
+  "lang": 100,
+  "lvl": "outline",
+  "near": [
+   481,
+   "rome"
+  ],
+  "score": 9.9
+ },
+ {
+  "q": "Q212214",
+  "wv": "Amalfi Coast",
+  "ar": "ساحل أمالفي",
+  "arw": "ساحل أمالفي",
+  "enw": "Amalfi Coast",
+  "ll": [
+   40.6333,
+   14.6
+  ],
+  "see": 1,
+  "bed": 0,
+  "lang": 50,
+  "lvl": "outline",
+  "near": [
+   225,
+   "rome"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q118642",
+  "wv": "Termoli",
+  "ar": "ترملة",
+  "arw": "ترملة",
+  "enw": "Termoli",
+  "ll": [
+   42.0028,
+   14.9947
+  ],
+  "see": 7,
+  "bed": 3,
+  "lang": 68,
+  "lvl": "outline",
+  "near": [
+   207,
+   "rome"
+  ],
+  "score": 9.5
+ },
+ {
+  "q": "Q385538",
+  "wv": "Bosa",
+  "ar": "بوسا",
+  "arw": "بوسا",
+  "enw": "Bosa",
+  "ll": [
+   40.3,
+   8.5
+  ],
+  "see": 7,
+  "bed": 0,
+  "lang": 67,
+  "lvl": "outline",
+  "near": [
+   379,
+   "rome"
+  ],
+  "score": 8.4
+ },
+ {
+  "q": "Q692847",
+  "wv": "Segesta",
+  "ar": "سيجيستا",
+  "arw": "سيجيستا",
+  "enw": "Segesta",
+  "ll": [
+   37.9402,
+   12.8376
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 33,
+  "lvl": "usable",
+  "near": [
+   441,
+   "rome"
+  ],
+  "score": 8.2
+ },
+ {
+  "q": "Q54747",
+  "wv": "Tropea",
+  "ar": "تروبيا",
+  "arw": "تروبيا",
+  "enw": "Tropea",
+  "ll": [
+   38.6769,
+   15.8972
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 61,
+  "lvl": "outline",
+  "near": [
+   460,
+   "rome"
+  ],
+  "score": 7.0
+ },
+ {
+  "q": "Q287374",
+  "wv": "Arbus",
+  "ar": "أربوس",
+  "arw": "أربوس",
+  "enw": "Arbus, Sardinia",
+  "ll": [
+   39.5333,
+   8.6
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 63,
+  "lvl": "outline",
+  "near": [
+   421,
+   "rome"
+  ],
+  "score": 6.5
+ },
+ {
+  "q": "Q962184",
+  "wv": "Mozia",
+  "ar": "موتيا",
+  "arw": "معطية",
+  "enw": "Motya",
+  "ll": [
+   37.8683,
+   12.4686
+  ],
+  "see": 7,
+  "bed": 0,
+  "lang": 32,
+  "lvl": "outline",
+  "near": [
+   448,
+   "rome"
+  ],
+  "score": 5.5
+ },
+ {
+  "q": "Q1233184",
+  "wv": "Maremma",
+  "ar": "ماريمآ",
+  "arw": "ماريما (إيطاليا)",
+  "enw": "Maremma",
+  "ll": [
+   42.4164,
+   11.4781
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 29,
+  "lvl": "outline",
+  "near": [
+   102,
+   "rome"
+  ],
+  "score": 3.6
+ }
+]

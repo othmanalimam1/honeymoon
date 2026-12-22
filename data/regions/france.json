@@ -293,5 +293,2323 @@
     "q": "Goldstar Resort & Suites Nice"
    }
   ]
+ },
+ {
+  "k": "france_lyon",
+  "n": "ليون",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   45.7597,
+   4.8422
+  ],
+  "f": [
+   "ليون القديمة وممراتها المخفية",
+   "حديقة تيت دور",
+   "ممشى نهري الرون والسون"
+  ],
+  "v": "مدينة كبيرة بين نهرين، بلدتها القديمة على قائمة اليونسكو، ومحطة مناسبة بين باريس والألب والجنوب.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hôtel Vaubecour",
+    "tier": 1,
+    "p": "Double €89",
+    "u": "http://www.hotelvaubecour-lyon.com/",
+    "su": "",
+    "ll": [
+     45.75381,
+     4.82589
+    ]
+   },
+   {
+    "n": "Citadines Part-Dieu Lyon",
+    "tier": 2,
+    "p": "Daily rates starts from €170",
+    "u": "http://www.citadines.com/france/lyon/part_dieu.html",
+    "su": "",
+    "ll": [
+     45.7614,
+     4.8498
+    ]
+   },
+   {
+    "n": "Hotel Victoria",
+    "tier": 2,
+    "p": "",
+    "u": "http://hotelvictorialyon.com/",
+    "su": "",
+    "ll": [
+     45.7481,
+     4.8287
+    ]
+   },
+   {
+    "n": "Hotel Saint Paul",
+    "tier": 2,
+    "p": "Double rooms €66/74/80",
+    "u": "https://www.hotelsaintpaul.eu/",
+    "su": "",
+    "ll": [
+     45.76525,
+     4.8278
+    ]
+   },
+   {
+    "n": "Hotel Sofitel Lyon Bellecour",
+    "tier": 3,
+    "p": "",
+    "u": "https://all.accor.com/hotel/0553/index.en.shtml",
+    "su": "",
+    "ll": [
+     45.7545,
+     4.8339
+    ]
+   },
+   {
+    "n": "Collège Hôtel",
+    "tier": 3,
+    "p": "Rooms €116 to €146 (tax inclusive), breakfast €12, parking €",
+    "u": "http://www.college-hotel.com",
+    "su": "",
+    "ll": [
+     45.7657,
+     4.8279
+    ]
+   },
+   {
+    "n": "Cour des Loges",
+    "tier": 3,
+    "p": "Rooms €249 to €620, breakfast €25",
+    "u": "http://www.courdesloges.com",
+    "su": "",
+    "ll": [
+     45.76335,
+     4.8273
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "St Jean archaeological garden",
+    "ll": [
+     45.7611,
+     4.8278
+    ]
+   },
+   {
+    "n": "Rue St Jean",
+    "ll": [
+     45.76346,
+     4.82805
+    ]
+   },
+   {
+    "n": "Rue du Boeuf",
+    "ll": [
+     45.7625,
+     4.82694
+    ]
+   },
+   {
+    "n": "Place du Change",
+    "ll": [
+     45.7645,
+     4.8283
+    ]
+   },
+   {
+    "n": "St Georges neighbourhood",
+    "ll": [
+     45.75837,
+     4.82572
+    ]
+   },
+   {
+    "n": "Montée du Gourguillon",
+    "ll": [
+     45.75861,
+     4.82472
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lyon"
+  ],
+  "auto": 1,
+  "q": "Q456",
+  "arw": "ليون",
+  "t": [
+   7,
+   9,
+   14,
+   17,
+   22,
+   26,
+   28,
+   28,
+   23,
+   18,
+   11,
+   8
+  ],
+  "r": [
+   8,
+   8,
+   8,
+   9,
+   10,
+   9,
+   8,
+   7,
+   7,
+   10,
+   9,
+   9
+  ],
+  "st": "Lyon - Bron (LYN), elevation:  (1991–2020 normals, extremes 1920–present) — Meteociel",
+  "u": "https://en.wikipedia.org/wiki/Lyon#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Vieuxlyon_saintjean_toits.jpg/960px-Vieuxlyon_saintjean_toits.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Vieuxlyon_saintjean_toits.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "Vieux Lyon"
+ },
+ {
+  "k": "france_marseille",
+  "n": "مرسيليا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.2964,
+   5.37
+  ],
+  "f": [
+   "الميناء القديم",
+   "خلجان كالانك",
+   "متحف حضارات المتوسط"
+  ],
+  "v": "أكبر مدن الساحل الجنوبي، ميناء قديم وخلجان صخرية، والأكل الحلال فيها سهل لكثرة الجالية العربية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Lutetia",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.lutetia-marseille.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Adagio Marseille Prado Plage",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.adagio-city.com/fr/hotel-6795-aparthotel-adagio-marseille-prado-plage/index.shtml",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Kyriad Rabatau",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.kyriad-marseille-centre-rabatau.fr/en/index.aspx",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel La résidence du Vieux Port Marseille",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotel-residence-marseille.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Best Western La Joliette",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Novotel Marseille Vieux Port",
+    "tier": 3,
+    "p": "",
+    "u": "https://all.accor.com/hotel/0911/index.en.shtml",
+    "su": "",
+    "ll": [
+     43.29268,
+     5.36028
+    ]
+   },
+   {
+    "n": "Le Petit Nice Passedat",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.passedat.fr",
+    "su": "",
+    "ll": [
+     43.2802,
+     5.35206
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Vieux Port",
+    "ll": [
+     43.29472,
+     5.37083
+    ]
+   },
+   {
+    "n": "L'Hotel de Ville",
+    "ll": [
+     43.29611,
+     5.37
+    ]
+   },
+   {
+    "n": "Le Panier",
+    "ll": [
+     43.29806,
+     5.36778
+    ]
+   },
+   {
+    "n": "La Vieille Charité",
+    "ll": [
+     43.3002,
+     5.36777
+    ]
+   },
+   {
+    "n": "Cours Belsunce",
+    "ll": [
+     43.29873,
+     5.37636
+    ]
+   },
+   {
+    "n": "Place Castellane",
+    "ll": [
+     43.2859,
+     5.38372
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Marseille"
+  ],
+  "auto": 1,
+  "q": "Q23482",
+  "arw": "مرسيليا",
+  "t": [
+   12,
+   13,
+   16,
+   19,
+   24,
+   28,
+   31,
+   31,
+   26,
+   21,
+   16,
+   12
+  ],
+  "r": [
+   5,
+   5,
+   4,
+   6,
+   4,
+   3,
+   1,
+   3,
+   5,
+   6,
+   7,
+   5
+  ],
+  "st": "Marseille - Marignane (MRS), elevation:  (1991-2020 normals, extremes 1921-prese — Meteociel",
+  "u": "https://en.wikipedia.org/wiki/Marseille#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Marseille_Old_Port.jpg/960px-Marseille_Old_Port.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Marseille_Old_Port.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "Old Port of Marseille"
+ },
+ {
+  "k": "france_strasbourg",
+  "n": "ستراسبورغ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   48.5833,
+   7.75
+  ],
+  "f": [
+   "حي فرنسا الصغيرة",
+   "جولة بالقارب في القنوات",
+   "حديقة أورانجيري"
+  ],
+  "v": "مدينة قنوات وبيوت خشبية ملونة قرب حدود ألمانيا، يسهل جمعها مع كولمار والغابة السوداء.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Auberge de Jeunesse HI Strasbourg",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.hifrance.org/auberge-de-jeunesse/strasbourg--2-rives.html",
+    "su": "",
+    "ll": [
+     48.56583,
+     7.80028
+    ]
+   },
+   {
+    "n": "Hôtel F1",
+    "tier": 1,
+    "p": "",
+    "u": "https://all.accor.com/hotel/2248/index.en.shtml",
+    "su": "",
+    "ll": [
+     48.57298,
+     7.7929
+    ]
+   },
+   {
+    "n": "PV-Holidays Adagio Strasbourg Place Kleber",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.pv-holidays.com/scripts/fiche_produit.php?id_ofr=463&id_sai_passe=1",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Cardinal de Rohan",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotel-rohan.com/F/index.html",
+    "su": "",
+    "ll": [
+     48.58095,
+     7.75042
+    ]
+   },
+   {
+    "n": "Hôtel Cathédrale",
+    "tier": 2,
+    "p": "€55-150",
+    "u": "http://www.hotel-cathedrale.fr/",
+    "su": "",
+    "ll": [
+     48.58184,
+     7.74962
+    ]
+   },
+   {
+    "n": "Hotel Hannong",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotel-hannong.com/",
+    "su": "",
+    "ll": [
+     48.58283,
+     7.74308
+    ]
+   },
+   {
+    "n": "Régent Contades",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.regent-hotel.com/",
+    "su": "",
+    "ll": [
+     48.58577,
+     7.75833
+    ]
+   },
+   {
+    "n": "Régent Petite France",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.regent-hotel.com/",
+    "su": "",
+    "ll": [
+     48.58081,
+     7.74172
+    ]
+   },
+   {
+    "n": "Sofitel Strasbourg Grande Ile",
+    "tier": 3,
+    "p": "",
+    "u": "https://all.accor.com/hotel/0568/index.en.shtml",
+    "su": "",
+    "ll": [
+     48.58517,
+     7.74621
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Maison Kammerzell",
+    "ll": [
+     48.58194,
+     7.74972
+    ]
+   },
+   {
+    "n": "Palais des Rohan",
+    "ll": [
+     48.581,
+     7.752
+    ]
+   },
+   {
+    "n": "Musée Alsacien",
+    "ll": [
+     48.57917,
+     7.75056
+    ]
+   },
+   {
+    "n": "Ponts Couverts",
+    "ll": [
+     48.58015,
+     7.73935
+    ]
+   },
+   {
+    "n": "Barrage Vauban",
+    "ll": [
+     48.57962,
+     7.73802
+    ]
+   },
+   {
+    "n": "Council of Europe's seat",
+    "ll": [
+     48.59516,
+     7.77189
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Strasbourg"
+  ],
+  "auto": 1,
+  "q": "Q6602",
+  "arw": "ستراسبورغ",
+  "t": [
+   5,
+   7,
+   12,
+   17,
+   21,
+   24,
+   26,
+   26,
+   22,
+   16,
+   9,
+   6
+  ],
+  "r": [
+   9,
+   8,
+   9,
+   9,
+   11,
+   10,
+   10,
+   10,
+   8,
+   10,
+   9,
+   10
+  ],
+  "st": "Strasbourg – Entzheim (SXB), elevation:  (1991–2020 normals, extremes 1923–prese — Meteociel (snowy days 1981–2010)",
+  "u": "https://en.wikipedia.org/wiki/Strasbourg#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Strasbourg_Petite-France_place_Benjamin-Zix_septembre_2015.jpg/960px-Strasbourg_Petite-France_place_Benjamin-Zix_septembre_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Strasbourg_Petite-France_place_Benjamin-Zix_septembre_2015.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "Petite France, Strasbourg"
+ },
+ {
+  "k": "france_toulouse",
+  "n": "تولوز",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.6045,
+   1.444
+  ],
+  "f": [
+   "ساحة الكابيتول",
+   "مدينة الفضاء",
+   "قناة ميدي"
+  ],
+  "v": "المدينة الوردية في الجنوب الغربي، هادئة وحيوية بمبانٍ من الطوب ومتاحف طيران وفضاء.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Citadines Wilson Toulouse",
+    "tier": 2,
+    "p": "Double (room only) €80",
+    "u": "https://www.discoverasr.com/",
+    "su": "",
+    "ll": [
+     43.6066,
+     1.4481
+    ]
+   },
+   {
+    "n": "Hotel Le Grand Balcon",
+    "tier": 2,
+    "p": "B&B double €150",
+    "u": "https://grandbalconhotel.com/",
+    "su": "",
+    "ll": [
+     43.6049,
+     1.4424
+    ]
+   },
+   {
+    "n": "Novotel Toulouse Centre Wilson",
+    "tier": 2,
+    "p": "B&B double €150",
+    "u": "https://all.accor.com/hotel/8505/index.en.shtml",
+    "su": "",
+    "ll": [
+     43.6052,
+     1.4469
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Hôtel d'Assézat",
+    "ll": [
+     43.6003,
+     1.442
+    ]
+   },
+   {
+    "n": "Capitole",
+    "ll": [
+     43.6045,
+     1.444
+    ]
+   },
+   {
+    "n": "Musée du Vieux Toulouse",
+    "ll": [
+     43.6024,
+     1.4432
+    ]
+   },
+   {
+    "n": "Musée des Augustins",
+    "ll": [
+     43.601,
+     1.446
+    ]
+   },
+   {
+    "n": "Jardin Japonais Pierre-Baudis",
+    "ll": [
+     43.6117,
+     1.4326
+    ]
+   },
+   {
+    "n": "Les Abattoirs",
+    "ll": [
+     43.6009,
+     1.4295
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Toulouse"
+  ],
+  "auto": 1,
+  "q": "Q7880",
+  "arw": "تولوز",
+  "t": [
+   10,
+   11,
+   15,
+   18,
+   21,
+   26,
+   28,
+   29,
+   25,
+   20,
+   14,
+   10
+  ],
+  "r": [
+   9,
+   8,
+   8,
+   9,
+   10,
+   7,
+   6,
+   6,
+   7,
+   8,
+   10,
+   9
+  ],
+  "st": "Toulouse (TLS), elevation: , 1991–2020 normals, extremes 1947–present — Meteo France",
+  "u": "https://en.wikipedia.org/wiki/Toulouse#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Toulouse_-_vue_du_Vieux_Toulouse_depuis_St_Sernin_06.jpg/960px-Toulouse_-_vue_du_Vieux_Toulouse_depuis_St_Sernin_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Toulouse_-_vue_du_Vieux_Toulouse_depuis_St_Sernin_06.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "france_bordeaux",
+  "n": "بوردو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   44.8386,
+   -0.5783
+  ],
+  "f": [
+   "ساحة البورصة ومرآة الماء",
+   "كثيب بيلا الرملي",
+   "ممشى نهر غارون"
+  ],
+  "v": "مدينة أنيقة على النهر بمبانٍ حجرية موحدة، وقريبة من كثيب بيلا الرملي والمحيط.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Best Western Premier Hotel",
+    "tier": 2,
+    "p": "B&B double €180",
+    "u": "https://www.bordeaux-hotel.com/",
+    "su": "",
+    "ll": [
+     44.8423,
+     -0.5759
+    ]
+   },
+   {
+    "n": "Hotel de Normandie",
+    "tier": 2,
+    "p": "B&B double €220",
+    "u": "https://hotel-de-normandie-bordeaux.com/",
+    "su": "",
+    "ll": [
+     44.8441,
+     -0.5749
+    ]
+   },
+   {
+    "n": "Hilton Garden Inn",
+    "tier": 2,
+    "p": "B&B double €220",
+    "u": "https://www.hilton.com/en/hotels/bodgigi-hilton-garden-inn-bordeaux-centre/",
+    "su": "",
+    "ll": [
+     44.8268,
+     -0.5489
+    ]
+   },
+   {
+    "n": "InterContinental",
+    "tier": 3,
+    "p": "B&B double €400",
+    "u": "https://www.ihg.com/intercontinental/hotels/gb/en/bordeaux/bodha/hoteldetail",
+    "su": "",
+    "ll": [
+     44.8424,
+     -0.5748
+    ]
+   },
+   {
+    "n": "Novotel Bordeaux Lac",
+    "tier": 3,
+    "p": "B&B double €120",
+    "u": "https://all.accor.com/hotel/0403/index.fr.shtml",
+    "su": "",
+    "ll": [
+     44.8906,
+     -0.5666
+    ]
+   },
+   {
+    "n": "Hotel Indigo Bordeaux Centre Chartrons",
+    "tier": 3,
+    "p": "B&B double €120",
+    "u": "https://www.ihg.com/hotelindigo/hotels/gb/en/bordeaux/bodcc/hoteldetail",
+    "su": "",
+    "ll": [
+     44.8499,
+     -0.5713
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "MADD-Musée des Arts décoratifs et du Design de Bordeaux",
+    "ll": [
+     44.83913,
+     -0.57972
+    ]
+   },
+   {
+    "n": "Musée des Beaux-Arts",
+    "ll": [
+     44.8373,
+     -0.5809
+    ]
+   },
+   {
+    "n": "Musée D'Aquitaine",
+    "ll": [
+     44.8357,
+     -0.5747
+    ]
+   },
+   {
+    "n": "Musée d'Art Contemporain",
+    "ll": [
+     44.8485,
+     -0.572
+    ]
+   },
+   {
+    "n": "Musée Mer Marine",
+    "ll": [
+     44.8672,
+     -0.5541
+    ]
+   },
+   {
+    "n": "Base sous-marine",
+    "ll": [
+     44.8705,
+     -0.5597
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bordeaux"
+  ],
+  "auto": 1,
+  "q": "Q1479",
+  "arw": "بوردو",
+  "t": [
+   11,
+   12,
+   16,
+   18,
+   22,
+   25,
+   27,
+   28,
+   24,
+   20,
+   14,
+   11
+  ],
+  "r": [
+   12,
+   10,
+   11,
+   11,
+   10,
+   8,
+   7,
+   7,
+   9,
+   11,
+   13,
+   13
+  ],
+  "st": "Bordeaux - Mérignac (BOD), elevation:  (1991-2020 normals, extremes 1920-present — Meteociel",
+  "u": "https://en.wikipedia.org/wiki/Bordeaux#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bordeaux_place_de_la_bourse_with_tram.JPG/960px-Bordeaux_place_de_la_bourse_with_tram.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Bordeaux_place_de_la_bourse_with_tram.JPG"
+  ],
+  "tg": []
+ },
+ {
+  "k": "france_cannes",
+  "n": "كان",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.55,
+   7.0167
+  ],
+  "f": [
+   "كورنيش لا كروازيت",
+   "جزر ليرانس بالقارب",
+   "حي لو سوكيه القديم"
+  ],
+  "v": "مدينة شاطئية راقية على الريفييرا، بكورنيش مشهور ومحلات فاخرة وجزر قريبة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Boîte d'Amour",
+    "tier": 2,
+    "p": "",
+    "u": "http://uk.boitedamour.com",
+    "su": "",
+    "ll": [
+     43.55619,
+     7.02345
+    ]
+   },
+   {
+    "n": "Villa La Contemporaine de Cannes",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.casolvillasfrance.com/villa-rentals/cannes-villa-rentals/la-contemporaine-cannes-cote-d-azur-views.html",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Citadines Croisette Cannes",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.citadines.com/en/france/cannes/citadines-croisette-cannes/index.html",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Cannes"
+  ],
+  "auto": 1,
+  "q": "Q39984",
+  "arw": "كان (بروفانس)",
+  "t": [
+   14,
+   14,
+   16,
+   18,
+   22,
+   26,
+   28,
+   29,
+   25,
+   21,
+   17,
+   14
+  ],
+  "r": [
+   6,
+   5,
+   6,
+   6,
+   5,
+   4,
+   2,
+   3,
+   5,
+   8,
+   9,
+   6
+  ],
+  "st": "Cannes (1991–2020 normals, extremes 1949–present) — Meteociel",
+  "u": "https://en.wikipedia.org/wiki/Cannes#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Cannes_from_Suquet_Tower_03.jpg/960px-Cannes_from_Suquet_Tower_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Cannes_from_Suquet_Tower_03.jpg"
+  ],
+  "tg": [
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "france_chamonix",
+  "n": "شاموني",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   45.916,
+   6.866
+  ],
+  "f": [
+   "تلفريك إيغوي دو ميدي",
+   "قطار مونتنفير إلى بحر الجليد",
+   "مسارات بإطلالة على مون بلان"
+  ],
+  "v": "بلدة جبلية تحت مون بلان، مناسبة للثلج شتاءً وللمشي والتلفريك صيفًا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Du Clocher",
+    "tier": 2,
+    "p": "Doubles €1000 per week",
+    "u": "http://www.hotelclocher.com",
+    "su": "",
+    "ll": [
+     45.92479,
+     6.86836
+    ]
+   },
+   {
+    "n": "Ski Breezy",
+    "tier": 2,
+    "p": "Doubles €1500-2000 per week",
+    "u": "http://www.skibreezy.com",
+    "su": "",
+    "ll": [
+     45.9153,
+     6.86045
+    ]
+   },
+   {
+    "n": "Chalets Marmotte",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.marmottemountain.com/",
+    "su": "",
+    "ll": [
+     45.98383,
+     6.93428
+    ]
+   },
+   {
+    "n": "Drop in Chalets",
+    "tier": 3,
+    "p": "Entire chalet for €4000-5500 per week",
+    "u": "http://www.dropinchalets.com",
+    "su": "",
+    "ll": [
+     45.92828,
+     6.86892
+    ]
+   },
+   {
+    "n": "Alps Magic",
+    "tier": 3,
+    "p": "",
+    "u": "http://alpsmagic.com",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Jacques Balmat memorial",
+    "ll": [
+     45.92306,
+     6.87015
+    ]
+   },
+   {
+    "n": "Musée Alpin",
+    "ll": [
+     45.92399,
+     6.87142
+    ]
+   },
+   {
+    "n": "Musée des Cristaux - Espace Tairraz",
+    "ll": [
+     45.92448,
+     6.8676
+    ]
+   },
+   {
+    "n": "Mer de Glace",
+    "ll": [
+     45.9304,
+     6.9225
+    ]
+   },
+   {
+    "n": "Brevent cable car",
+    "ll": [
+     45.92404,
+     6.86317
+    ]
+   },
+   {
+    "n": "La Flégère cable car",
+    "ll": [
+     45.94209,
+     6.88577
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Chamonix"
+  ],
+  "auto": 1,
+  "q": "Q83236",
+  "arw": "شاموني",
+  "t": [
+   3,
+   5,
+   9,
+   13,
+   18,
+   21,
+   24,
+   23,
+   19,
+   15,
+   7,
+   3
+  ],
+  "r": [
+   10,
+   8,
+   10,
+   10,
+   14,
+   13,
+   12,
+   12,
+   10,
+   10,
+   10,
+   11
+  ],
+  "st": "Chamonix, elevation: , 1981–2010 normals, extremes 1880–present — Meteo France",
+  "u": "https://en.wikipedia.org/wiki/Chamonix#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chamonix_valley_from_la_Fl%C3%A9g%C3%A8re%2C2010_07.JPG/960px-Chamonix_valley_from_la_Fl%C3%A9g%C3%A8re%2C2010_07.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Chamonix_valley_from_la_Fl%C3%A9g%C3%A8re%2C2010_07.JPG"
+  ],
+  "tg": [
+   "طبيعة",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "france_aixenprovence",
+  "n": "إكس أون بروفانس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.5263,
+   5.4454
+  ],
+  "f": [
+   "شارع كور ميرابو",
+   "أسواق بروفانس",
+   "جبل سانت فيكتوار"
+  ],
+  "v": "مدينة نوافير ومقاهٍ وأسواق في قلب بروفانس، هادئة وقاعدة مناسبة لحقول اللافندر في موسمها.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hôtel des Arts",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.artshotelaix.fr/en/",
+    "su": "",
+    "ll": [
+     43.52931,
+     5.45349
+    ]
+   },
+   {
+    "n": "Hotel Paul",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.hotelpaul.fr/",
+    "su": "",
+    "ll": [
+     43.53332,
+     5.44629
+    ]
+   },
+   {
+    "n": "Hotel F1",
+    "tier": 1,
+    "p": "",
+    "u": "https://all.accor.com/hotel/2551/index.en.shtml",
+    "su": "",
+    "ll": [
+     43.49062,
+     5.52603
+    ]
+   },
+   {
+    "n": "Grand Hotel Mercure du Roi René",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.grandhotelroirene-aixenprovence.com/",
+    "su": "",
+    "ll": [
+     43.52358,
+     5.44947
+    ]
+   },
+   {
+    "n": "Novotel Beau Manoir les Trois Sautets",
+    "tier": 2,
+    "p": "",
+    "u": "https://all.accor.com/hotel/0393/index.en.shtml",
+    "su": "",
+    "ll": [
+     43.51347,
+     5.46644
+    ]
+   },
+   {
+    "n": "Novotel Pont de l'Arc Fenouillères",
+    "tier": 2,
+    "p": "",
+    "u": "https://all.accor.com/hotel/0394/index.en.shtml",
+    "su": "",
+    "ll": [
+     43.51145,
+     5.45699
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Cours Mirabeau",
+    "ll": [
+     43.5268,
+     5.44916
+    ]
+   },
+   {
+    "n": "Fontaine de la Rotonde",
+    "ll": [
+     43.52632,
+     5.44538
+    ]
+   },
+   {
+    "n": "Passage Agard",
+    "ll": [
+     43.52753,
+     5.45074
+    ]
+   },
+   {
+    "n": "Hôtel de Ville",
+    "ll": [
+     43.52986,
+     5.44762
+    ]
+   },
+   {
+    "n": "Halle de Grains",
+    "ll": [
+     43.52962,
+     5.44795
+    ]
+   },
+   {
+    "n": "Palais de Justice",
+    "ll": [
+     43.52861,
+     5.45035
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Aix-en-Provence"
+  ],
+  "auto": 1,
+  "q": "Q47465",
+  "arw": "آكس أون بروفانس",
+  "t": [
+   12,
+   13,
+   16,
+   19,
+   23,
+   28,
+   31,
+   31,
+   26,
+   21,
+   15,
+   12
+  ],
+  "r": [
+   6,
+   5,
+   5,
+   7,
+   5,
+   3,
+   2,
+   3,
+   5,
+   6,
+   8,
+   5
+  ],
+  "st": "Aix-en-Provence, elevation:  (1991–2020 normals, extremes 1955–present) — Météo France",
+  "u": "https://en.wikipedia.org/wiki/Aix-en-Provence#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Aix_en_Provence_-_panoramio_%281%29.jpg/960px-Aix_en_Provence_-_panoramio_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Aix_en_Provence_-_panoramio_%281%29.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "france_avignon",
+  "n": "أفينيون",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.9493,
+   4.8059
+  ],
+  "f": [
+   "جسر أفينيون",
+   "أسوار وأزقة تاريخية",
+   "رحلات إلى قرى لوبيرون"
+  ],
+  "v": "مدينة مسوّرة على نهر الرون، بوابة قرى لوبيرون وجسر بون دو غار.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel d'Angleterre",
+    "tier": 1,
+    "p": "€40",
+    "u": "",
+    "su": "",
+    "ll": [
+     43.9446,
+     4.8007
+    ]
+   },
+   {
+    "n": "Altera Roma Hotel",
+    "tier": 1,
+    "p": "Double room with en suite shower and bathroom €30-60, studio",
+    "u": "https://www.alteraromahotel.com/",
+    "su": "",
+    "ll": [
+     43.9398,
+     4.8059
+    ]
+   },
+   {
+    "n": "Hotel Boquier Avignon",
+    "tier": 1,
+    "p": "€55-69",
+    "u": "http://www.hotel-boquier.com/",
+    "su": "",
+    "ll": [
+     43.94472,
+     4.80507
+    ]
+   },
+   {
+    "n": "Hotel Danieli",
+    "tier": 2,
+    "p": "€80 per night for a double during the summer, more expensive",
+    "u": "http://www.hoteldanieli-avignon.com/",
+    "su": "",
+    "ll": [
+     43.94757,
+     4.80595
+    ]
+   },
+   {
+    "n": "Hotel Le Colbert",
+    "tier": 2,
+    "p": "Individual air conditioning room from €78",
+    "u": "http://www.lecolbert-hotel.com/",
+    "su": "",
+    "ll": [
+     43.94415,
+     4.80699
+    ]
+   },
+   {
+    "n": "Au Saint Roch",
+    "tier": 2,
+    "p": "From €48 to €65, €7.50 for breakfast",
+    "u": "http://www.hotelstroch-avignon.com/",
+    "su": "",
+    "ll": [
+     43.94291,
+     4.798
+    ]
+   },
+   {
+    "n": "Hotel d 'Europe",
+    "tier": 3,
+    "p": "€350",
+    "u": "",
+    "su": "",
+    "ll": [
+     43.95035,
+     4.80344
+    ]
+   },
+   {
+    "n": "'La Mirande Hotel",
+    "tier": 3,
+    "p": "€400 and up",
+    "u": "",
+    "su": "",
+    "ll": [
+     43.95008,
+     4.80766
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Papal Palace",
+    "ll": [
+     43.9508,
+     4.8075
+    ]
+   },
+   {
+    "n": "Pont Saint-Bénezet",
+    "ll": [
+     43.95359,
+     4.80517
+    ]
+   },
+   {
+    "n": "Collection Lambert",
+    "ll": [
+     43.94492,
+     4.80436
+    ]
+   },
+   {
+    "n": "Calvet Museum",
+    "ll": [
+     43.94724,
+     4.80344
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Avignon"
+  ],
+  "auto": 1,
+  "q": "Q6397",
+  "arw": "أفنيون",
+  "t": [
+   11,
+   12,
+   17,
+   20,
+   24,
+   29,
+   32,
+   31,
+   26,
+   21,
+   15,
+   11
+  ],
+  "r": [
+   6,
+   5,
+   4,
+   7,
+   6,
+   4,
+   3,
+   3,
+   5,
+   6,
+   8,
+   5
+  ],
+  "st": "Avignon (1993–2020 averages, extremes 1993–present) — Météo France",
+  "u": "https://en.wikipedia.org/wiki/Avignon#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Vue_a%C3%A9rienne_2_JP_Campomar.jpg/960px-Vue_a%C3%A9rienne_2_JP_Campomar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_2_JP_Campomar.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "france_colmar",
+  "n": "كولمار",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   48.0817,
+   7.3556
+  ],
+  "f": [
+   "حي فينيسيا الصغيرة",
+   "بيوت خشبية ملونة",
+   "قرى الألزاس القريبة"
+  ],
+  "v": "بلدة صغيرة ملونة في الألزاس كأنها من قصص الأطفال، قنواتها وبيوتها الخشبية تناسب المشي والتصوير.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Maison Martin Jund",
+    "tier": 2,
+    "p": "€85-130",
+    "u": "http://www.martinjund.com/",
+    "su": "",
+    "ll": [
+     48.07865,
+     7.36012
+    ]
+   },
+   {
+    "n": "Hôtel Les Têtes",
+    "tier": 2,
+    "p": "From €280",
+    "u": "https://www.maisondestetes.com/",
+    "su": "",
+    "ll": [
+     48.07847,
+     7.35558
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Maison des Tetes",
+    "ll": [
+     48.0786,
+     7.3556
+    ]
+   },
+   {
+    "n": "Maison Pfister",
+    "ll": [
+     48.07675,
+     7.35815
+    ]
+   },
+   {
+    "n": "Unterlinden Museum",
+    "ll": [
+     48.07984,
+     7.35553
+    ]
+   },
+   {
+    "n": "Bartholdi Museum",
+    "ll": [
+     48.07657,
+     7.35758
+    ]
+   },
+   {
+    "n": "Little Venice",
+    "ll": [
+     48.074,
+     7.35732
+    ]
+   },
+   {
+    "n": "Bartholdi High School",
+    "ll": [
+     48.07314,
+     7.35565
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Colmar"
+  ],
+  "auto": 1,
+  "q": "Q130994",
+  "arw": "كولمار",
+  "t": [
+   6,
+   8,
+   13,
+   17,
+   21,
+   25,
+   27,
+   27,
+   22,
+   16,
+   10,
+   6
+  ],
+  "r": [
+   7,
+   7,
+   8,
+   9,
+   11,
+   9,
+   9,
+   9,
+   8,
+   9,
+   8,
+   8
+  ],
+  "st": "Colmar-Meyenheim, France — ",
+  "u": "https://en.wikipedia.org/wiki/Colmar#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Colmar_%2832350846618%29.jpg/960px-Colmar_%2832350846618%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Colmar_%2832350846618%29.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ],
+  "imgt": "Alsace"
+ },
+ {
+  "k": "france_saintmalo",
+  "n": "سان مالو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   48.6481,
+   -2.0075
+  ],
+  "f": [
+   "المشي على أسوار المدينة",
+   "شواطئ واسعة وقت الجزر",
+   "قريبة من مون سان ميشيل"
+  ],
+  "v": "مدينة بحرية مسوّرة في بريتاني، بشواطئ واسعة ومدّ وجزر كبير، وقريبة من مون سان ميشيل.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Manoir de Cunningham",
+    "tier": 2,
+    "p": "B&B double €100",
+    "u": "https://www.st-malo-hotel-cunningham.com/",
+    "su": "",
+    "ll": [
+     48.6362,
+     -2.0206
+    ]
+   },
+   {
+    "n": "San Pedro",
+    "tier": 2,
+    "p": "B&B double €100",
+    "u": "https://www.sanpedro-hotel.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hôtel de l'Univers",
+    "tier": 2,
+    "p": "B&B double €100",
+    "u": "https://www.hotel-univers-saintmalo.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Fort National",
+    "ll": [
+     48.6549,
+     -2.0232
+    ]
+   },
+   {
+    "n": "Grand Aquarium",
+    "ll": [
+     48.6196,
+     -1.9946
+    ]
+   },
+   {
+    "n": "Rance Tidal Power Station",
+    "ll": [
+     48.6181,
+     -2.0233
+    ]
+   },
+   {
+    "n": "Musée Jacques Cartier",
+    "ll": [
+     48.6736,
+     -1.9665
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Saint-Malo"
+  ],
+  "auto": 1,
+  "q": "Q163108",
+  "arw": "سان مالو",
+  "t": [
+   9,
+   10,
+   12,
+   15,
+   17,
+   20,
+   22,
+   22,
+   20,
+   17,
+   12,
+   10
+  ],
+  "r": [
+   12,
+   11,
+   10,
+   10,
+   9,
+   8,
+   8,
+   9,
+   9,
+   13,
+   14,
+   14
+  ],
+  "st": "Saint-Malo (Dinard) (1991–2020 normals, extremes 1950–present) — Meteociel",
+  "u": "https://en.wikipedia.org/wiki/Saint-Malo#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Saintmalo.jpg/960px-Saintmalo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Saintmalo.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "france_bonifacio",
+  "n": "بونيفاسيو (كورسيكا)",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.3887,
+   9.1581
+  ],
+  "f": [
+   "منحدرات كلسية فوق البحر",
+   "رحلات قوارب إلى جزر لافيتزي",
+   "شواطئ جنوب كورسيكا"
+  ],
+  "v": "بلدة على حافة منحدرات بيضاء جنوب جزيرة كورسيكا، ببحر صافٍ وشواطئ قريبة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Le Centre Nautique",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.centre-nautique.com",
+    "su": "",
+    "ll": [
+     41.3897,
+     9.1644
+    ]
+   },
+   {
+    "n": "Le Solemare",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.hotel-solemare.com",
+    "su": "",
+    "ll": [
+     41.38941,
+     9.16315
+    ]
+   },
+   {
+    "n": "Hotel Padolo",
+    "tier": 2,
+    "p": "€70",
+    "u": "http://www.padolo.com",
+    "su": "",
+    "ll": [
+     41.40651,
+     9.1517
+    ]
+   },
+   {
+    "n": "Santateresa",
+    "tier": 3,
+    "p": "€130",
+    "u": "http://www.hotel-santateresa.com/",
+    "su": "",
+    "ll": [
+     41.38677,
+     9.152
+    ]
+   },
+   {
+    "n": "A Cheda",
+    "tier": 3,
+    "p": "€180",
+    "u": "http://www.acheda-hotel.com/",
+    "su": "",
+    "ll": [
+     41.40611,
+     9.16889
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Grain de Sable",
+    "ll": [
+     41.38552,
+     9.16296
+    ]
+   },
+   {
+    "n": "Porte de Gênes or Genoa Gate",
+    "ll": [
+     41.38737,
+     9.16019
+    ]
+   },
+   {
+    "n": "Bastion de l’Etendard",
+    "ll": [
+     41.38786,
+     9.16055
+    ]
+   },
+   {
+    "n": "Maison du Podestat",
+    "ll": [
+     41.38719,
+     9.15895
+    ]
+   },
+   {
+    "n": "Escalier du Roi d'Aragon",
+    "ll": [
+     41.3862,
+     9.15559
+    ]
+   },
+   {
+    "n": "Il Torrione",
+    "ll": [
+     41.3865,
+     9.15636
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bonifacio"
+  ],
+  "auto": 1,
+  "q": "Q204051",
+  "arw": "بونيفاسيو",
+  "t": [
+   13,
+   13,
+   15,
+   17,
+   20,
+   24,
+   27,
+   28,
+   25,
+   21,
+   17,
+   14
+  ],
+  "r": [
+   8,
+   7,
+   7,
+   7,
+   5,
+   2,
+   1,
+   2,
+   5,
+   7,
+   10,
+   9
+  ],
+  "st": "Bonifacio, Corse-du-Sud (Cape Pertusato) 1991–2020 averages, extremes 1917–prese — Météo France",
+  "u": "https://en.wikipedia.org/wiki/Bonifacio,_Corse-du-Sud#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Aerial_image_of_Bonifacio_%28view_from_the_southwest%29.jpg/960px-Aerial_image_of_Bonifacio_%28view_from_the_southwest%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Bonifacio_%28view_from_the_southwest%29.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "france_honfleur",
+  "n": "أونفلور",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   49.4194,
+   0.2325
+  ],
+  "f": [
+   "الحوض القديم وبيوته",
+   "جسر نورماندي",
+   "شواطئ دوفيل القريبة"
+  ],
+  "v": "ميناء صغير في نورماندي ببيوت طويلة ملونة، رحلة قصيرة وهادئة من باريس.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "La Maison de Lucie",
+    "tier": 2,
+    "p": "",
+    "u": "https://en.lamaisondelucie.com/",
+    "su": "",
+    "ll": [
+     49.42179,
+     0.22969
+    ]
+   },
+   {
+    "n": "Le Cheval Blanc",
+    "tier": 2,
+    "p": "€145-170",
+    "u": "https://www.hotel-honfleur.com/",
+    "su": "",
+    "ll": [
+     49.42169,
+     0.23375
+    ]
+   },
+   {
+    "n": "Villa Ariane",
+    "tier": 2,
+    "p": "€110 - 125, continental breakfast included",
+    "u": "",
+    "su": "",
+    "ll": [
+     49.41336,
+     0.24531
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Le Vieux Bassin et la Lieutenance",
+    "ll": [
+     49.42019,
+     0.23319
+    ]
+   },
+   {
+    "n": "Musée Eugène Boudin",
+    "ll": [
+     49.42222,
+     0.23056
+    ]
+   },
+   {
+    "n": "Maisons Satie",
+    "ll": [
+     49.42351,
+     0.23057
+    ]
+   },
+   {
+    "n": "Le Jardin des Personnalités",
+    "ll": [
+     49.42779,
+     0.22768
+    ]
+   },
+   {
+    "n": "Le Jardin Retrouvé",
+    "ll": [
+     49.42304,
+     0.23262
+    ]
+   },
+   {
+    "n": "Naturospace",
+    "ll": [
+     49.42569,
+     0.22935
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Honfleur"
+  ],
+  "auto": 1,
+  "q": "Q231720",
+  "arw": "هنفلات",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/PShonfleur4326tonemapped.jpg/960px-PShonfleur4326tonemapped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:PShonfleur4326tonemapped.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "france_annecy",
+  "n": "آنسي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   45.916,
+   6.133
+  ],
+  "f": [
+   "بحيرة آنسي",
+   "قنوات البلدة القديمة وقصر الجزيرة",
+   "ممشى جسر العشاق"
+  ],
+  "v": "بلدة قنوات على بحيرة صافية تحت جبال الألب، من أكثر مدن فرنسا رومانسية، وقريبة من جنيف.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "PV-Holidays Adagio Annecy Centre",
+    "tier": 2,
+    "p": "~€80",
+    "u": "https://www.adagio-city.com/fr/hotel-6187-aparthotel-adagio-annecy-centre/index.shtml",
+    "su": "",
+    "ll": [
+     45.90327,
+     6.1227
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Palais de l'Isle",
+    "ll": [
+     45.89855,
+     6.12735
+    ]
+   },
+   {
+    "n": "Annecy Castle",
+    "ll": [
+     45.89746,
+     6.12551
+    ]
+   },
+   {
+    "n": "Museum of Animated Film",
+    "ll": [
+     45.89509,
+     6.12886
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Annecy"
+  ],
+  "auto": 1,
+  "q": "Q50189",
+  "arw": "أنسي",
+  "t": [
+   6,
+   8,
+   12,
+   16,
+   20,
+   24,
+   27,
+   26,
+   21,
+   16,
+   10,
+   6
+  ],
+  "r": [
+   11,
+   9,
+   10,
+   10,
+   12,
+   10,
+   10,
+   9,
+   9,
+   11,
+   11,
+   11
+  ],
+  "st": "Annecy (Meythet), elevation , (1992–2020 normals, extremes 1970–present) — Meteociel",
+  "u": "https://en.wikipedia.org/wiki/Annecy#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Aerial_image_of_Lake_Annecy_%28view_from_the_south%29.jpg/960px-Aerial_image_of_Lake_Annecy_%28view_from_the_south%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Lake_Annecy_%28view_from_the_south%29.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "Lake Annecy"
+ },
+ {
+  "k": "france_disneylandparis",
+  "n": "ديزني لاند باريس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   48.8687,
+   2.7818
+  ],
+  "f": [
+   "متنزها ألعاب متجاوران",
+   "فنادق ديزني قرب البوابة",
+   "تسوق في لا فاليه فيلاج"
+  ],
+  "v": "مدينة ألعاب كبيرة شرق باريس بفنادق داخلها، يوم أو يومان ممتعان ضمن رحلة باريس.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Disneyland_Paris"
+  ],
+  "auto": 1,
+  "q": "Q206521",
+  "arw": "باريس ديزني لاند",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/en/thumb/8/88/Sleeping_Beauty_Castle%2C_Disneyland%2C_Paris.jpg/960px-Sleeping_Beauty_Castle%2C_Disneyland%2C_Paris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Sleeping_Beauty_Castle%2C_Disneyland%2C_Paris.jpg"
+  ],
+  "tg": [
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "france_carcassonne",
+  "n": "كاركاسون",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.213,
+   2.352
+  ],
+  "f": [
+   "المدينة المسوّرة على قائمة اليونسكو",
+   "المشي على الأسوار",
+   "قناة ميدي"
+  ],
+  "v": "قلعة ومدينة مسوّرة من العصور الوسطى على تلة، تكفيها ليلة ضمن رحلة الجنوب.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Notre Dame de l'Abbaye",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.abbaye-carcassonne.com",
+    "su": "",
+    "ll": [
+     43.20922,
+     2.36598
+    ]
+   },
+   {
+    "n": "Carcassonne Porte de la Cite",
+    "tier": 2,
+    "p": "From €97 per night",
+    "u": "https://all.accor.com/hotel/1622/index.en.shtml",
+    "su": "",
+    "ll": [
+     43.20675,
+     2.36957
+    ]
+   },
+   {
+    "n": "Hotel de la Cité",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hoteldelacite.com",
+    "su": "",
+    "ll": [
+     43.20574,
+     2.36261
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Château Comtal",
+    "ll": [
+     43.20722,
+     2.36308
+    ]
+   },
+   {
+    "n": "Châteaux de Lastours",
+    "ll": [
+     43.33701,
+     2.37798
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Carcassonne"
+  ],
+  "auto": 1,
+  "q": "Q6582",
+  "arw": "قرقشونة",
+  "t": [
+   10,
+   11,
+   15,
+   18,
+   21,
+   26,
+   29,
+   29,
+   25,
+   20,
+   14,
+   11
+  ],
+  "r": [
+   10,
+   8,
+   8,
+   9,
+   8,
+   6,
+   5,
+   5,
+   6,
+   7,
+   9,
+   9
+  ],
+  "st": "Carcassonne (1991–2020 normals, extremes 1948–present) — Meteociel",
+  "u": "https://en.wikipedia.org/wiki/Carcassonne#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/1_carcassonne_aerial_2016.jpg/960px-1_carcassonne_aerial_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:1_carcassonne_aerial_2016.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "france_amboise",
+  "n": "أمبواز وقصور اللوار",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   47.4042,
+   0.98
+  ],
+  "f": [
+   "قصر أمبواز الملكي",
+   "بيت ليوناردو دافنشي",
+   "قصر شونونسو بالقرب منها"
+  ],
+  "v": "بلدة صغيرة على نهر اللوار، قاعدة لزيارة أشهر القصور الفرنسية بين الحدائق والغابات.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Manoir de la Maison Blanche",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.lamaisonblanche-fr.com/bed-and-breakfast-amboise/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Le Pavillon des Lys",
+    "tier": 2,
+    "p": "98-240",
+    "u": "http://www.pavillondeslys.com",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Amboise"
+  ],
+  "auto": 1,
+  "q": "Q205116",
+  "arw": "أمبواز",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/AmboiseRue.JPG/960px-AmboiseRue.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:AmboiseRue.JPG"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
  }
 ]

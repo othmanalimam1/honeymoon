@@ -8,7 +8,7 @@ import json,math,os,re,sys,time,urllib.parse
 from wv import get,listings,fl,url_ok,wtier,climate,image,clean
 import regions
 CD=os.path.join(regions.ROOT,"data","candidates")
-BAD=re.compile(r"church|cathedral|chapel|basilica|monaster|convent|abbey|synagogue|mosque|\bbar\b|\bpub\b|\bclub\b|wine|brewer|beer|vineyard|casino|nightclub|distiller|temple|shrine|cemiter|cemetery|camii|cath[eé]dral|kathedrale|kirche|m[uü]nster|minster|[eé]glise|chiesa|santuario|madonna|duomo|cattedral|friedhof|\bbier\b|langstrasse|festival|red light|nightlife|beyaz[ıi]t ii|collegiat|cloister|kloster|stiftskirche|kilise|bah[aá]|\bsema\b|dervish|mevl[aâ]n|sufi|\bsaint[- ]\w+ church|baptist",re.I)
+BAD=re.compile(r"church|igles[ií]a|igreja|bas[ií]li|battistero|baptist|certosa|catacomb|pieve|catedral|monesti|mosteiro|clocher|notre.dame|^saint-(?!.*mus)|^s(?:an|ant|anta|anto|[ãa]o) (?!.*mus)|^st\.? [\w']+$|stift\b|necropolis|cap+ella|diocesan|hebrew|couvent|domaine|sackville|\bgay\b|capela|ossuary|trinity column|anna column|irm[ãa] l|holy spirit|bishop|^saint |christ the|genocide|massacre|prison|graveyard|pagoda|\bwat |vihara|stupa|buddh|hindu|\bpura\b|kuil|klenteng|shinto|jinja|marae|crematori|\bdom\b|oratori|camposanto|monreale|jueus|jewish|juden|jud[ií]|sacr[oa]\b|\btempio|burial|\bvin\b|vinho|\bporto? (wine|cellar)|bodega|heuriger|whisk|\bgin\b|\btoros|taurino|bullfight|priory|minster|friary|agios|agia|panagia|parish|cathedral|chapel|basilica|monaster|convent|abbey|synagogue|mosque|\bbar\b|\bpub\b|\bclub\b|wine|brewer|beer|vineyard|casino|nightclub|distiller|temple|shrine|cemiter|cemetery|camii|cath[eé]dral|kathedrale|kirche|m[uü]nster|minster|[eé]glise|chiesa|santuario|madonna|duomo|cattedral|friedhof|\bbier\b|langstrasse|festival|red light|nightlife|beyaz[ıi]t ii|collegiat|cloister|kloster|stiftskirche|kilise|bah[aá]|\bsema\b|dervish|mevl[aâ]n|sufi|\bsaint[- ]\w+ church|baptist",re.I)
 NOBED=re.compile(r"hostel|camping|campsite|universit|student|formule 1|jugendherberge|backpack",re.I)
 # جمل لا تفيد المسافر: سكان وإدارة ولغة واقتصاد وسياسة وتسمية ودين
 DULL=re.compile(r"سكان|نسمة|إحصاء|شخص|وزير|وزراء|رئيس|اللغة|لغة|الناطق|مصرف|صناع|اقتصاد|حرب|معاهد|غزو|بلدية|مساحت|رمز|كاثوليك|بروتستانت|مسيحي|كنيس|أسقف|قديس|يعود اسم|تسمية|سمي|كان اسمها|ولد في|مسقط رأس|حزب|جيش|قتل|زلزال|خمر|نبيذ|كازينو|كيلومتر مربع|كم²|كم مربع")
@@ -45,16 +45,18 @@ def intro(title):
   d=re.sub(r"[\u064B-\u0652\u0670]","",d);d=re.sub(r"\s+"," ",d).replace(" ،","،").replace(" .",".").strip()
   s=re.split(r"(?<=[.؟!])\s+(?=[^\d\s])",d)[0]  # الجملة الأولى كاملة أو لا شيء: قص الأجزاء يكسر المعنى
   return s if 25<len(s)<=300 and not DULL.search(s) else ""
-def find(slug,title):
+def find(slug,titles,cq=None):
+  """عناوين يفصلها |، وcq رقم الدولة إذا كانت العناوين أقاليم (إنجلترا|اسكتلندا)"""
   C=dict(regions.index())[slug];have=regions.load()[C]
   osm=json.load(open(os.path.join(regions.ROOT,"data","osm.json"),encoding="utf-8"))
   HL=[(r["k"],osm[r["k"]]["c"]) for r in have if r["k"] in osm]
-  root=pages([title])[title]["txt"];S="Cities|Other destinations|Towns|Cities and towns"
-  top=links(section(root,"Cities"))+links(section(root,"Other destinations"))
-  L1=pages(links(section(root,"Regions")))
+  RP=pages(titles.split("|"));S="Cities|Other destinations|Towns|Cities and towns"
+  sec=lambda n:[x for p in RP.values() for x in links(section(p["txt"],n))]
+  top=sec("Cities")+sec("Other destinations")
+  L1=pages(sec("Regions"))
   more=[x for p in L1.values() for s in S.split("|") for x in links(section(p["txt"],s))]
   P=pages(top+more);P={k:v for k,v in P.items() if v["q"] and k not in L1}
-  E=entities([v["q"] for v in P.values()]);cq=pages([title])[title]["q"];rows=[];why={}
+  E=entities([v["q"] for v in P.values()]);cq=cq or next(iter(RP.values()))["q"];rows=[];why={}
   topset=set(top)
   for t,p in P.items():
     e=E.get(p["q"]) or {};cl=e.get("claims") or {}
@@ -108,7 +110,11 @@ def add(slug,only=None):
     if k in have and not(have[k].get("auto") and only is None):print("موجودة",k);continue
     if only is None and k not in have:continue  # بلا اختيار: تحديث المضاف آليًا فقط
     if c["wv"] not in P:print("تخطّي (بلا صفحة)",k);continue
-    x=content(c,P[c["wv"]]["txt"],k)
+    txt=P[c["wv"]]["txt"]
+    if sum(l["sec"].lower()=="sleep" for l in listings(txt))<3:  # المدن الكبيرة والجزر: الفنادق والمعالم في صفحات الأحياء والبلدات
+      sub=[c["wv"]+"/"+m for m in dict.fromkeys(re.findall(r"\[\["+re.escape(c["wv"])+r"/([^\]|#]+)",txt))] or links(section(txt,"Cities|Towns|Cities and towns|Towns and villages"))
+      txt+="\n".join([""]+[p["txt"] for p in pages(sub[:12]).values()])
+    x=content(c,txt,k)
     if not x["v"]:print("تخطّي (بلا وصف مناسب)",k);continue
     if k in have:have[k].update(x);print("حُدّثت",k,"|",x["v"]);continue
     r={"k":k,"n":x["n"],"tx":x["tx"],"city":None,"ll":c["ll"],"f":[],"v":x["v"],"pro":[],"con":[],"src":[],"h":x["h"],"s":x["s"],"wv":["https://en.wikivoyage.org/wiki/"+c["wv"].replace(" ","_")],"auto":1,"q":c["q"],"arw":c["arw"]}
@@ -118,9 +124,9 @@ def add(slug,only=None):
     if im:r["img"]=im
     L.append(r);regions.save({C:L});print(k,c["ar"],"فنادق",len(x["h"]),"معالم",len(x["s"]),"مناخ","ويكي" if cl else "ناقص","صورة",bool(im),flush=True)
   for r in L:  # صورة بديلة من عنوان مقالة محدد
-    if r.get("auto") and not r.get("img") and TX.get(r["k"],{}).get("img"):
+    if r.get("auto") and TX.get(r["k"],{}).get("img") not in(None,r.get("imgt")):
       im=image(TX[r["k"]]["img"]);print("صورة",r["k"],bool(im))
-      if im:r["img"]=im
+      if im:r["img"]=im;r["imgt"]=TX[r["k"]]["img"]
   regions.save({C:L})
 def finish(slug):
   C=dict(regions.index())[slug];L=regions.load()[C];W=json.load(open(os.path.join(regions.ROOT,"data","wikidata.json"),encoding="utf-8"))
@@ -138,6 +144,6 @@ def finish(slug):
   regions.save({C:L})
 if __name__=="__main__":
   cmd=sys.argv[1]
-  if cmd=="find":find(sys.argv[2],sys.argv[3])
+  if cmd=="find":find(*sys.argv[2:5])
   elif cmd=="add":add(sys.argv[2],sys.argv[3].split(",") if len(sys.argv)>3 else None)
   elif cmd=="finish":finish(sys.argv[2])

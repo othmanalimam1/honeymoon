@@ -1,0 +1,402 @@
+[
+ {
+  "q": "Q1854",
+  "wv": "Ho Chi Minh City",
+  "ar": "مدينة هو تشي منه",
+  "arw": "مدينة هو تشي منه",
+  "enw": "Ho Chi Minh City",
+  "ll": [
+   10.7694,
+   106.6819
+  ],
+  "see": 25,
+  "bed": 67,
+  "lang": 236,
+  "lvl": "guide",
+  "near": [
+   304,
+   "vn_phuquoc"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q19491",
+  "wv": "Nha Trang",
+  "ar": "نها ترانج",
+  "arw": "نها ترانج",
+  "enw": "Nha Trang (city)",
+  "ll": [
+   12.25,
+   109.1833
+  ],
+  "see": 29,
+  "bed": 32,
+  "lang": 150,
+  "lvl": "guide",
+  "near": [
+   435,
+   "danang"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q36399",
+  "wv": "Hue",
+  "ar": "هويه",
+  "arw": "هوي (مدينة)",
+  "enw": "Huế",
+  "ll": [
+   16.4728,
+   107.5786
+  ],
+  "see": 19,
+  "bed": 24,
+  "lang": 84,
+  "lvl": "guide",
+  "near": [
+   82,
+   "danang"
+  ],
+  "score": 28.9
+ },
+ {
+  "q": "Q36160",
+  "wv": "Hoi An",
+  "ar": "هوي أن",
+  "arw": "هوي أن",
+  "enw": "Hội An (city)",
+  "ll": [
+   15.8833,
+   108.3333
+  ],
+  "see": 27,
+  "bed": 12,
+  "lang": 52,
+  "lvl": "guide",
+  "near": [
+   23,
+   "danang"
+  ],
+  "score": 28.7
+ },
+ {
+  "q": "Q25281",
+  "wv": "Da Lat",
+  "ar": "دا لات",
+  "arw": "دا لات",
+  "enw": "Da Lat",
+  "ll": [
+   11.9417,
+   108.4383
+  ],
+  "see": 17,
+  "bed": 26,
+  "lang": 94,
+  "lvl": "usable",
+  "near": [
+   457,
+   "danang"
+  ],
+  "score": 26.0
+ },
+ {
+  "q": "Q23513",
+  "wv": "Phong Nha-Ke Bang",
+  "ar": "متنزه فونك نها - كه بانغ القومي",
+  "arw": "متنزه فونك نها كه بانغ القومي",
+  "enw": "Phong Nha–Kẻ Bàng National Park",
+  "ll": [
+   17.5333,
+   106.15
+  ],
+  "see": 9,
+  "bed": 8,
+  "lang": 113,
+  "lvl": "usable",
+  "near": [
+   274,
+   "danang"
+  ],
+  "score": 23.7
+ },
+ {
+  "q": "Q21194",
+  "wv": "Vung Tau",
+  "ar": "فنغ تاو",
+  "arw": "فنغ تاو",
+  "enw": "Vũng Tàu (city)",
+  "ll": [
+   10.35,
+   107.0667
+  ],
+  "see": 15,
+  "bed": 4,
+  "lang": 138,
+  "lvl": "usable",
+  "near": [
+   340,
+   "vn_phuquoc"
+  ],
+  "score": 20.3
+ },
+ {
+  "q": "Q72818",
+  "wv": "Haiphong",
+  "ar": "هايفونغ",
+  "arw": "ها فونغ (مدينة)",
+  "enw": "Haiphong",
+  "ll": [
+   20.85,
+   106.6833
+  ],
+  "see": 14,
+  "bed": 3,
+  "lang": 85,
+  "lvl": "outline",
+  "near": [
+   89,
+   "hanoi"
+  ],
+  "score": 18.7
+ },
+ {
+  "q": "Q7395483",
+  "wv": "Sa Pa",
+  "ar": "سا با",
+  "arw": "سا با",
+  "enw": "Sa Pa (town)",
+  "ll": [
+   22.35,
+   103.8667
+  ],
+  "see": 10,
+  "bed": 11,
+  "lang": 30,
+  "lvl": "usable",
+  "near": [
+   252,
+   "hanoi"
+  ],
+  "score": 17.8
+ },
+ {
+  "q": "Q1877",
+  "wv": "Dong Hoi",
+  "ar": "دونج هوي",
+  "arw": "دونج هوي (مدينة)",
+  "enw": "Đồng Hới (city)",
+  "ll": [
+   17.4831,
+   106.5997
+  ],
+  "see": 6,
+  "bed": 6,
+  "lang": 216,
+  "lvl": "usable",
+  "near": [
+   234,
+   "danang"
+  ],
+  "score": 17.4
+ },
+ {
+  "q": "Q216075",
+  "wv": "Can Tho",
+  "ar": "كن تاه",
+  "arw": "كن تاه",
+  "enw": "Cần Thơ",
+  "ll": [
+   10.0333,
+   105.7833
+  ],
+  "see": 6,
+  "bed": 15,
+  "lang": 77,
+  "lvl": "usable",
+  "near": [
+   201,
+   "vn_phuquoc"
+  ],
+  "score": 15.2
+ },
+ {
+  "q": "Q33379",
+  "wv": "Son La",
+  "ar": "محافظة سون لا",
+  "arw": "محافظة سون لا",
+  "enw": "Sơn La province",
+  "ll": [
+   21.325,
+   103.9167
+  ],
+  "see": 15,
+  "bed": 5,
+  "lang": 45,
+  "lvl": "usable",
+  "near": [
+   203,
+   "hanoi"
+  ],
+  "score": 14.4
+ },
+ {
+  "q": "Q190128",
+  "wv": "Ha Long Bay",
+  "ar": "خليج ها لونج",
+  "arw": "خليج ها لونج",
+  "enw": "Hạ Long Bay",
+  "ll": [
+   20.85,
+   107.15
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 76,
+  "lvl": "outline",
+  "near": [
+   137,
+   "hanoi"
+  ],
+  "score": 11.3
+ },
+ {
+  "q": "Q370746",
+  "wv": "Con Dao",
+  "ar": "جزر كون داو",
+  "arw": "جزر كون داو",
+  "enw": "Côn Đảo",
+  "ll": [
+   8.6931,
+   106.6094
+  ],
+  "see": 4,
+  "bed": 5,
+  "lang": 32,
+  "lvl": "outline",
+  "near": [
+   337,
+   "vn_phuquoc"
+  ],
+  "score": 10.9
+ },
+ {
+  "q": "Q36635",
+  "wv": "Ben Tre",
+  "ar": "بن تري",
+  "arw": "بن تري",
+  "enw": "Bến Tre (city)",
+  "ll": [
+   10.2333,
+   106.3833
+  ],
+  "see": 2,
+  "bed": 11,
+  "lang": 77,
+  "lvl": "outline",
+  "near": [
+   265,
+   "vn_phuquoc"
+  ],
+  "score": 10.6
+ },
+ {
+  "q": "Q33428",
+  "wv": "Vinh",
+  "ar": "فينه",
+  "arw": "فينه",
+  "enw": "Vinh",
+  "ll": [
+   18.6667,
+   105.6667
+  ],
+  "see": 4,
+  "bed": 0,
+  "lang": 46,
+  "lvl": "outline",
+  "near": [
+   263,
+   "hanoi"
+  ],
+  "score": 10.4
+ },
+ {
+  "q": "Q36865",
+  "wv": "Cao Bang",
+  "ar": "محافظة كاو بانغ",
+  "arw": "محافظة كاو بانغ",
+  "enw": "Cao Bằng province",
+  "ll": [
+   22.6731,
+   106.25
+  ],
+  "see": 7,
+  "bed": 3,
+  "lang": 48,
+  "lvl": "outline",
+  "near": [
+   187,
+   "hanoi"
+  ],
+  "score": 7.8
+ },
+ {
+  "q": "Q130391",
+  "wv": "Tây Ninh",
+  "ar": "تاي ننه",
+  "arw": "تاي ننه",
+  "enw": "Tây Ninh (city)",
+  "ll": [
+   11.3,
+   106.1
+  ],
+  "see": 6,
+  "bed": 5,
+  "lang": 28,
+  "lvl": "outline",
+  "near": [
+   262,
+   "vn_phuquoc"
+  ],
+  "score": 6.4
+ },
+ {
+  "q": "Q19013",
+  "wv": "Phan Rang–Tháp Chàm",
+  "ar": "فان رانغ – ثاب تشام",
+  "arw": "فان رانغ – ثاب تشام",
+  "enw": "Phan Rang–Tháp Chàm",
+  "ll": [
+   11.5667,
+   108.9833
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 53,
+  "lvl": "outline",
+  "near": [
+   505,
+   "danang"
+  ],
+  "score": 6.3
+ },
+ {
+  "q": "Q373214",
+  "wv": "Chau Doc",
+  "ar": "تشاو دوك",
+  "arw": "تشاو دوك",
+  "enw": "Châu Đốc (city)",
+  "ll": [
+   10.7,
+   105.1167
+  ],
+  "see": 2,
+  "bed": 5,
+  "lang": 23,
+  "lvl": "outline",
+  "near": [
+   137,
+   "vn_phuquoc"
+  ],
+  "score": 4.4
+ }
+]

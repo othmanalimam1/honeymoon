@@ -580,5 +580,2443 @@
     "q": "Hotel Villa Cipressi Lake Como"
    }
   ]
+ },
+ {
+  "k": "italy_naples",
+  "n": "نابولي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.8333,
+   14.25
+  ],
+  "f": [
+   "كورنيش الخليج وقلعة البيضة",
+   "آثار بومبي وجبل فيزوف بالقرب منها",
+   "عبّارات إلى كابري وإسكيا"
+  ],
+  "v": "مدينة ساحلية حيوية على خليجها المشهور تحت جبل فيزوف، مناسبة قاعدة لزيارة بومبي وكابري وساحل أمالفي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "B&B Naples I Visconti",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.napolibandb.it/english/",
+    "su": "",
+    "ll": [
+     40.84632,
+     14.24892
+    ]
+   },
+   {
+    "n": "Dei Decumani bed & breakfast",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.deidecumani.it/eng/",
+    "su": "",
+    "ll": [
+     40.85144,
+     14.25967
+    ]
+   },
+   {
+    "n": "Hotel San Giorgio Napoli",
+    "tier": 1,
+    "p": "",
+    "u": "http://sangiorgio.hotelinnapoli.com/location.html",
+    "su": "",
+    "ll": [
+     40.85298,
+     14.26675
+    ]
+   },
+   {
+    "n": "Art Resort Galleria Umberto Napoli",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.artresortgalleriaumberto.it/",
+    "su": "",
+    "ll": [
+     40.83831,
+     14.2493
+    ]
+   },
+   {
+    "n": "B&B Hotel Napoli",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotel-bb.com/en/hotels/napoli.htm",
+    "su": "",
+    "ll": [
+     40.85299,
+     14.26832
+    ]
+   },
+   {
+    "n": "Capodichino International Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotelcapodichino.it/",
+    "su": "",
+    "ll": [
+     40.87281,
+     14.2817
+    ]
+   },
+   {
+    "n": "B&B Amedeo",
+    "tier": 3,
+    "p": "Single €50-60, double €70-80, triple room €90-100 (including",
+    "u": "http://www.bbamedeo.it/en/",
+    "su": "",
+    "ll": [
+     40.83702,
+     14.2327
+    ]
+   },
+   {
+    "n": "Eurostars Hotel Excelsior",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.eurostarshotels.it/eurostars-hotel-excelsior.html",
+    "su": "",
+    "ll": [
+     40.82998,
+     14.24987
+    ]
+   },
+   {
+    "n": "Grand Hotel Santa Lucia",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.santalucia.it/en/",
+    "su": "",
+    "ll": [
+     40.82995,
+     14.24909
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Castel dell'Ovo",
+    "ll": [
+     40.82803,
+     14.2478
+    ]
+   },
+   {
+    "n": "Castel Nuovo",
+    "ll": [
+     40.8383,
+     14.2532
+    ]
+   },
+   {
+    "n": "Castel Capuano",
+    "ll": [
+     40.85327,
+     14.26416
+    ]
+   },
+   {
+    "n": "Castel Sant'Elmo",
+    "ll": [
+     40.8438,
+     14.239
+    ]
+   },
+   {
+    "n": "Villa Floridiana and Museo Nazionale della ceramica Duca di Martina",
+    "ll": [
+     40.8394,
+     14.23005
+    ]
+   },
+   {
+    "n": "Villa Pignatelli",
+    "ll": [
+     40.8349,
+     14.2335
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Naples"
+  ],
+  "auto": 1,
+  "q": "Q2634",
+  "arw": "نابولي",
+  "t": [
+   13,
+   14,
+   16,
+   19,
+   24,
+   28,
+   30,
+   31,
+   27,
+   23,
+   18,
+   14
+  ],
+  "r": [
+   9,
+   9,
+   9,
+   9,
+   6,
+   3,
+   2,
+   4,
+   6,
+   9,
+   10,
+   10
+  ],
+  "st": "Naples (Naples International Airport) (1991–2020 normals, extremes 1971–present) — Istituto Superiore per la Protezione e la Ricerca Ambientale",
+  "u": "https://en.wikipedia.org/wiki/Naples#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Napoli_-_Maschio_Angioino_-_202209302342_3.jpg/960px-Napoli_-_Maschio_Angioino_-_202209302342_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Napoli_-_Maschio_Angioino_-_202209302342_3.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "italy_turin",
+  "n": "تورينو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   45.0667,
+   7.7
+  ],
+  "f": [
+   "المتحف المصري",
+   "القصر الملكي وساحاته",
+   "برج مولي أنتونيليانا وإطلالته على الألب"
+  ],
+  "v": "مدينة قصور ملكية وشوارع واسعة قرب جبال الألب، وزحامها السياحي أقل من ميلانو وروما.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Casa Romar",
+    "tier": 1,
+    "p": "B&B double €70",
+    "u": "https://www.casaromar.it/",
+    "su": "",
+    "ll": [
+     45.07254,
+     7.71583
+    ]
+   },
+   {
+    "n": "Hotel Bologna",
+    "tier": 1,
+    "p": "Double (room only) €90",
+    "u": "https://www.hotelbolognasrl.it/",
+    "su": "",
+    "ll": [
+     45.0633,
+     7.6778
+    ]
+   },
+   {
+    "n": "Hotel Nizza",
+    "tier": 1,
+    "p": "B&B double €110",
+    "u": "https://www.hotelnizza.to.it/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Holiday Inn Turin - Corso Francia",
+    "tier": 2,
+    "p": "B&B double €100",
+    "u": "https://www.ihg.com/holidayinn/hotels/gb/en/turin/torcf/hoteldetail",
+    "su": "",
+    "ll": [
+     45.0741,
+     7.6189
+    ]
+   },
+   {
+    "n": "Hotel Artua'&Solferino",
+    "tier": 2,
+    "p": "B&B double €95",
+    "u": "https://www.hotelartuasolferino.it/",
+    "su": "",
+    "ll": [
+     45.0675,
+     7.6752
+    ]
+   },
+   {
+    "n": "Le Petit Hotel",
+    "tier": 2,
+    "p": "B&B double €110",
+    "u": "https://www.lepetithotel.com/",
+    "su": "",
+    "ll": [
+     45.07,
+     7.679
+    ]
+   },
+   {
+    "n": "NH Lingotto Congress",
+    "tier": 3,
+    "p": "B&B double €110",
+    "u": "https://www.nh-hotels.com/en/hotel/nh-torino-lingotto-congress",
+    "su": "",
+    "ll": [
+     45.0318,
+     7.6651
+    ]
+   },
+   {
+    "n": "Hotel Victoria",
+    "tier": 3,
+    "p": "B&B double €170",
+    "u": "https://www.hotelvictoria-torino.com/",
+    "su": "",
+    "ll": [
+     45.0649,
+     7.6856
+    ]
+   },
+   {
+    "n": "NH Santo Stefano",
+    "tier": 3,
+    "p": "B&B double €130",
+    "u": "https://www.nh-hotels.com/nh/en/hotels/italy/turin/nh-santo-stefano.html",
+    "su": "",
+    "ll": [
+     45.0741,
+     7.6838
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Royal Palace",
+    "ll": [
+     45.0709,
+     7.6868
+    ]
+   },
+   {
+    "n": "CAMERA – Italian Centre for Photography",
+    "ll": [
+     45.0642,
+     7.6908
+    ]
+   },
+   {
+    "n": "Museo Egizio",
+    "ll": [
+     45.0683,
+     7.6844
+    ]
+   },
+   {
+    "n": "Risorgimento Museum",
+    "ll": [
+     45.0687,
+     7.6853
+    ]
+   },
+   {
+    "n": "Galleria d'Italia",
+    "ll": [
+     45.0684,
+     7.6824
+    ]
+   },
+   {
+    "n": "Foundation Accorsi-Ometto",
+    "ll": [
+     45.0663,
+     7.6932
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Turin"
+  ],
+  "auto": 1,
+  "q": "Q495",
+  "arw": "تورينو",
+  "t": [
+   8,
+   10,
+   15,
+   18,
+   22,
+   26,
+   29,
+   29,
+   24,
+   18,
+   12,
+   8
+  ],
+  "r": [
+   5,
+   4,
+   6,
+   9,
+   11,
+   9,
+   6,
+   8,
+   6,
+   7,
+   6,
+   4
+  ],
+  "st": "Torino Caselle Airport, (1991–2020 normals, extremes 1753–present) — Istituto Superiore per la Protezione e la Ricerca Ambientale",
+  "u": "https://en.wikipedia.org/wiki/Turin#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Torino_Piazza_Castello_11.jpg/960px-Torino_Piazza_Castello_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Torino_Piazza_Castello_11.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "italy_bologna",
+  "n": "بولونيا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   44.5075,
+   11.3514
+  ],
+  "f": [
+   "أروقة مدرجة على قائمة اليونسكو",
+   "البرجان المائلان",
+   "أسواق طعام في الوسط القديم"
+  ],
+  "v": "مدينة أروقة مسقوفة طويلة وساحات واسعة، هادئة مقارنة بفلورنسا وموقعها يسهّل التنقل بالقطار.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Il Nosadillo",
+    "tier": 1,
+    "p": "€24-30 per night",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Amadeus Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.amadeushotel.it/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "B&B Bologna nel Cuore",
+    "tier": 2,
+    "p": "Doubles from €90, singles from €60",
+    "u": "http://www.bolognanelcuore.it/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Beatrice B&B Bologna",
+    "tier": 2,
+    "p": "Doubles from €70, singles from €50",
+    "u": "http://www.bb-beatrice.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "I Portici Hotel Bologna",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.iporticihotel.com/",
+    "su": "",
+    "ll": [
+     44.50198,
+     11.34465
+    ]
+   },
+   {
+    "n": "Grand Hotel Baglioni",
+    "tier": 3,
+    "p": "doubles from €565",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Il Convento dei Fiori di Seta",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Palazzo del Podestà",
+    "ll": [
+     44.49412,
+     11.34297
+    ]
+   },
+   {
+    "n": "Palazzo Re Enzo",
+    "ll": [
+     44.49442,
+     11.34311
+    ]
+   },
+   {
+    "n": "Fontana di Nettuno",
+    "ll": [
+     44.49433,
+     11.34237
+    ]
+   },
+   {
+    "n": "Scavi Romani di biblioteca salaborsa",
+    "ll": [
+     44.4946,
+     11.34239
+    ]
+   },
+   {
+    "n": "Palazzo dei Banchi",
+    "ll": [
+     44.49353,
+     11.34384
+    ]
+   },
+   {
+    "n": "Palazzo d'Accursio",
+    "ll": [
+     44.49431,
+     11.34225
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bologna"
+  ],
+  "auto": 1,
+  "q": "Q1891",
+  "arw": "بولونيا (إيطاليا)",
+  "t": [
+   7,
+   10,
+   15,
+   19,
+   24,
+   29,
+   31,
+   31,
+   26,
+   19,
+   13,
+   8
+  ],
+  "r": [
+   5,
+   6,
+   6,
+   8,
+   7,
+   6,
+   3,
+   4,
+   6,
+   7,
+   8,
+   7
+  ],
+  "st": "Bologna, Guglielmo Marconi Airport (1991–2020 normals, extremes 1991–2020) — https://inumeridibolognametropolitana.it/dati-statistici/temperature-e-precipitazioni-staz",
+  "u": "https://en.wikipedia.org/wiki/Bologna#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Torri_di_Bologna%2C_Bologna.jpg/960px-Torri_di_Bologna%2C_Bologna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Torri_di_Bologna%2C_Bologna.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "italy_pisa",
+  "n": "بيزا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.7167,
+   10.4
+  ],
+  "f": [
+   "برج بيزا المائل",
+   "ممشى نهر أرنو",
+   "قريبة من لوكا وفلورنسا بالقطار"
+  ],
+  "v": "مدينة صغيرة مشهورة ببرجها المائل، تكفيها نصف يوم أو ليلة ضمن رحلة توسكانا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Bed and Breakfast ARISTON",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.aristonpisatower.it/",
+    "su": "",
+    "ll": [
+     43.72279,
+     10.39897
+    ]
+   },
+   {
+    "n": "Airone Pisa Park Hotel",
+    "tier": 2,
+    "p": "From €50",
+    "u": "http://www.hotelpisa.it/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Athena",
+    "tier": 2,
+    "p": "From €60",
+    "u": "http://www.hotelathenapisa.it",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Relais dell' Orologio",
+    "tier": 3,
+    "p": "Doubles from €125",
+    "u": "http://www.hotelrelaisorologio.com",
+    "su": "",
+    "ll": [
+     43.72072,
+     10.39918
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Torre Pendente",
+    "ll": [
+     43.72301,
+     10.39663
+    ]
+   },
+   {
+    "n": "Museo delle Sinopie",
+    "ll": [
+     43.7223,
+     10.3947
+    ]
+   },
+   {
+    "n": "Piazza dei Cavalieri",
+    "ll": [
+     43.71944,
+     10.4
+    ]
+   },
+   {
+    "n": "Palazzo della Carovana",
+    "ll": [
+     43.71961,
+     10.40023
+    ]
+   },
+   {
+    "n": "Palazzo dell'Orologio",
+    "ll": [
+     43.7197,
+     10.3996
+    ]
+   },
+   {
+    "n": "Museo Nazionale di San Matteo",
+    "ll": [
+     43.71453,
+     10.40761
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Pisa"
+  ],
+  "auto": 1,
+  "q": "Q13375",
+  "arw": "بيزا",
+  "t": [
+   12,
+   13,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   26,
+   21,
+   16,
+   12
+  ],
+  "r": [
+   7,
+   7,
+   6,
+   8,
+   7,
+   4,
+   2,
+   3,
+   7,
+   9,
+   10,
+   9
+  ],
+  "st": "Pisa (1991–2020 normals) — NOAA, (Sun for 1981-2010)",
+  "u": "https://en.wikipedia.org/wiki/Pisa#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Italy_-_Pisa.jpg/960px-Italy_-_Pisa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "italy_bolzano",
+  "n": "بولزانو والدولوميت",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   46.5,
+   11.35
+  ],
+  "f": [
+   "جبال الدولوميت",
+   "تلفريك رينون",
+   "بحيرات جبلية مثل كاريتسا"
+  ],
+  "v": "بوابة جبال الدولوميت، بلدة ألبية بين مروج وقمم. الصيف للمشي والبحيرات والشتاء للتزلج.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Kolpinghaus Bozen",
+    "tier": 1,
+    "p": "€50-60 single room, €80-90 double room",
+    "u": "http://www.kolping.it/bz/en/index.php",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Best Western Hotel Alpi",
+    "tier": 2,
+    "p": "€92-114 single room, €130-170 double room",
+    "u": "http://www.hotelalpi.info",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Post Gries",
+    "tier": 2,
+    "p": "€55-70 single room, €90-120 double room",
+    "u": "http://www.hotelpost.bz",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Stadthotel Città",
+    "tier": 2,
+    "p": "€90-104 single room, €125-190 double room",
+    "u": "http://www.hotelcitta.info",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Four Points by Sheraton",
+    "tier": 3,
+    "p": "€120-150 single room, €150-190 double room",
+    "u": "http://www.fourpointsbolzano.it",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Greif",
+    "tier": 3,
+    "p": "€132-350 single room, €170-350 double room",
+    "u": "http://www.greif.it",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Laurins",
+    "tier": 3,
+    "p": "€112-280 single room, €170-280 double room",
+    "u": "http://www.laurin.it",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "South Tyrol Museum of Archaeology",
+    "ll": [
+     46.49986,
+     11.34953
+    ]
+   },
+   {
+    "n": "Museion - Museum for Modern and Contemporary Art",
+    "ll": [
+     46.49736,
+     11.34843
+    ]
+   },
+   {
+    "n": "Messner Mountain Museum Firmian",
+    "ll": [
+     46.48028,
+     11.30528
+    ]
+   },
+   {
+    "n": "South Tyrol Museum of Natural Science",
+    "ll": [
+     46.50114,
+     11.35706
+    ]
+   },
+   {
+    "n": "Municipal Museum",
+    "ll": [
+     46.4998,
+     11.34905
+    ]
+   },
+   {
+    "n": "Runkelstein Castle",
+    "ll": [
+     46.51754,
+     11.359
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bolzano"
+  ],
+  "auto": 1,
+  "q": "Q6526",
+  "arw": "بولزانو",
+  "t": [
+   7,
+   10,
+   16,
+   19,
+   24,
+   28,
+   30,
+   29,
+   24,
+   18,
+   11,
+   7
+  ],
+  "r": [
+   3,
+   3,
+   5,
+   7,
+   9,
+   9,
+   9,
+   9,
+   7,
+   7,
+   7,
+   4
+  ],
+  "st": "Bolzano (1991–2020 normals, extremes 1946–present) — Istituto Superiore per la Protezione e la Ricerca Ambientale",
+  "u": "https://en.wikipedia.org/wiki/Bolzano#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Bozen-Bolzano_from_the_Oswaldpromenade.jpg/960px-Bozen-Bolzano_from_the_Oswaldpromenade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Bozen-Bolzano_from_the_Oswaldpromenade.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "italy_taormina",
+  "n": "تاورمينا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   37.852,
+   15.287
+  ],
+  "f": [
+   "المسرح القديم بإطلالة على إتنا",
+   "شاطئ إيزولا بيلا",
+   "رحلات إلى جبل إتنا"
+  ],
+  "v": "بلدة على مرتفع فوق البحر في صقلية، بإطلالة على جبل إتنا وشواطئ صغيرة تحتها. من أنسب أماكن صقلية للأزواج.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Cohen Smart House",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.cohenhouse.it",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Albergo Victoria",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.albergovictoria.it",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Dolphins Guest House",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.thedolphinsguesthouse.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Del Corso",
+    "tier": 2,
+    "p": "€80",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Jonic Mazzaro",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hoteljonic.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel La Pensione Svizzera",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.pensionesvizzera.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Villa Angela",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hotelvillaangela.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Belmond Grand Hotel Timeo",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.belmond.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Villa Carlotta Taormina",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hotelvillacarlottataormina.com",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Teatro Antico",
+    "ll": [
+     37.8522,
+     15.2926
+    ]
+   },
+   {
+    "n": "Piazza IX Aprile",
+    "ll": [
+     37.8515,
+     15.28576
+    ]
+   },
+   {
+    "n": "Torre dell'Orologio/ Porta di Mezzo,",
+    "ll": [
+     37.85154,
+     15.28545
+    ]
+   },
+   {
+    "n": "Palazzo Corvaja",
+    "ll": [
+     37.85394,
+     15.28848
+    ]
+   },
+   {
+    "n": "Odeon",
+    "ll": [
+     37.85389,
+     15.288
+    ]
+   },
+   {
+    "n": "Parco Duca di Cesarò",
+    "ll": [
+     37.85088,
+     15.28977
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Taormina"
+  ],
+  "auto": 1,
+  "q": "Q199952",
+  "arw": "طبرمين",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Aerial_image_of_the_coast_of_Taormina_%28view_from_the_southeast%29.jpg/960px-Aerial_image_of_the_coast_of_Taormina_%28view_from_the_southeast%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_coast_of_Taormina_%28view_from_the_southeast%29.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "italy_verona",
+  "n": "فيرونا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   45.4333,
+   10.9833
+  ],
+  "f": [
+   "مدرج فيرونا الروماني",
+   "بيت جولييت وشرفته",
+   "إطلالة قلعة سان بييترو على النهر"
+  ],
+  "v": "مدينة رومانسية صغيرة مرتبطة بقصة روميو وجولييت، وسطها التاريخي يُزار مشيًا وقريبة من بحيرة غاردا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Campeggio Castel San Pietro",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.campingcastelsanpietro.com",
+    "su": "",
+    "ll": [
+     45.45041,
+     11.00418
+    ]
+   },
+   {
+    "n": "Agriturismo Sommavalle",
+    "tier": 1,
+    "p": "rooms around €70",
+    "u": "http://www.sommavalle.it",
+    "su": "",
+    "ll": [
+     45.47102,
+     11.00321
+    ]
+   },
+   {
+    "n": "Apple Suite B&B",
+    "tier": 2,
+    "p": "Rates from €80 depending on length of the stay",
+    "u": "http://www.airbnb.com/rooms/401980",
+    "su": "",
+    "ll": [
+     45.44638,
+     10.99913
+    ]
+   },
+   {
+    "n": "Ca Vendramin apartment",
+    "tier": 2,
+    "p": "Rates from €40 per person",
+    "u": "",
+    "su": "",
+    "ll": [
+     45.43731,
+     10.99863
+    ]
+   },
+   {
+    "n": "B&B Mambrotta",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.bbmambrotta.com",
+    "su": "",
+    "ll": [
+     45.38666,
+     11.10715
+    ]
+   },
+   {
+    "n": "Due Torri Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://hotelduetorri.duetorrihotels.com/",
+    "su": "",
+    "ll": [
+     45.44487,
+     10.99955
+    ]
+   },
+   {
+    "n": "Hotel Gabbia d’Oro",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hotelgabbiadoro.it/",
+    "su": "",
+    "ll": [
+     45.44354,
+     10.99638
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Arena",
+    "ll": [
+     45.43889,
+     10.99444
+    ]
+   },
+   {
+    "n": "Castelvecchio",
+    "ll": [
+     45.4394,
+     10.98752
+    ]
+   },
+   {
+    "n": "Piazza delle Erbe",
+    "ll": [
+     45.44306,
+     10.99722
+    ]
+   },
+   {
+    "n": "Lamberti Tower",
+    "ll": [
+     45.44295,
+     10.99775
+    ]
+   },
+   {
+    "n": "Porta Borsari",
+    "ll": [
+     45.44194,
+     10.99339
+    ]
+   },
+   {
+    "n": "Casa di Giulietta",
+    "ll": [
+     45.44202,
+     10.99856
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Verona"
+  ],
+  "auto": 1,
+  "q": "Q2028",
+  "arw": "فيرونا",
+  "t": [
+   7,
+   10,
+   15,
+   19,
+   24,
+   28,
+   30,
+   30,
+   25,
+   19,
+   13,
+   8
+  ],
+  "r": [
+   6,
+   6,
+   6,
+   9,
+   8,
+   8,
+   5,
+   6,
+   7,
+   8,
+   9,
+   7
+  ],
+  "st": "Verona (Villafranca Airport) (1991–2020 normals, extremes 1946–present) — Istituto Superiore per la Protezione e la Ricerca Ambientale (monthly max-precipitation an",
+  "u": "https://en.wikipedia.org/wiki/Verona#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Verona_cityscape_sunny.jpg/960px-Verona_cityscape_sunny.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Verona_cityscape_sunny.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "italy_milan",
+  "n": "ميلانو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   45.4642,
+   9.1903
+  ],
+  "f": [
+   "غاليريا فيتوريو إيمانويلي وشوارع التسوق",
+   "قلعة سفورزا وحديقة سمبيوني",
+   "قطار مباشر إلى بحيرة كومو"
+  ],
+  "v": "عاصمة الموضة والتسوق في إيطاليا، ومنها تصلون بالقطار إلى بحيرة كومو. تكفيها ليلتان أو ثلاث.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Centrale",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.hotelcentralemilano.com/",
+    "su": "",
+    "ll": [
+     45.49427,
+     9.20884
+    ]
+   },
+   {
+    "n": "Boston Hotel Milan",
+    "tier": 1,
+    "p": "€75 for a double room.",
+    "u": "http://hotelbostonmilan.com/",
+    "su": "",
+    "ll": [
+     45.48271,
+     9.20393
+    ]
+   },
+   {
+    "n": "Dover Hotel Milan",
+    "tier": 1,
+    "p": "Single €51, double €61. Rates include breakfast.",
+    "u": "http://www.hoteldovermilan.com/",
+    "su": "",
+    "ll": [
+     45.46549,
+     9.2088
+    ]
+   },
+   {
+    "n": "Hotel Galileo Milan",
+    "tier": 2,
+    "p": "€130 for single and €140 for a double. Rates include breakfa",
+    "u": "http://www.galileohotelmilan.com/",
+    "su": "",
+    "ll": [
+     45.46404,
+     9.1959
+    ]
+   },
+   {
+    "n": "Brunelleschi Hotel Milan",
+    "tier": 2,
+    "p": "From €100",
+    "u": "http://www.hotelbrunelleschi.net",
+    "su": "",
+    "ll": [
+     45.4611,
+     9.19114
+    ]
+   },
+   {
+    "n": "Hotel Ascot",
+    "tier": 2,
+    "p": "Single from €83, Double from €124",
+    "u": "",
+    "su": "",
+    "ll": [
+     45.45808,
+     9.19142
+    ]
+   },
+   {
+    "n": "Palazzo Segreti",
+    "tier": 3,
+    "p": "From €300",
+    "u": "http://www.palazzosegreti.com/",
+    "su": "",
+    "ll": [
+     45.46735,
+     9.18488
+    ]
+   },
+   {
+    "n": "Park Hyatt Milan",
+    "tier": 3,
+    "p": "",
+    "u": "https://milan.park.hyatt.com",
+    "su": "",
+    "ll": [
+     45.46552,
+     9.18727
+    ]
+   },
+   {
+    "n": "Hotel De La Ville",
+    "tier": 3,
+    "p": "€100-200",
+    "u": "http://www.delavillemilano.com/",
+    "su": "",
+    "ll": [
+     45.46593,
+     9.19225
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Ambrosian Gallery and Library",
+    "ll": [
+     45.4631,
+     9.1854
+    ]
+   },
+   {
+    "n": "Civic Archeological Museum",
+    "ll": [
+     45.46562,
+     9.17872
+    ]
+   },
+   {
+    "n": "Brera Art Gallery",
+    "ll": [
+     45.47194,
+     9.18806
+    ]
+   },
+   {
+    "n": "Scala Theater Museum",
+    "ll": [
+     45.46724,
+     9.18935
+    ]
+   },
+   {
+    "n": "Royal Palace",
+    "ll": [
+     45.46306,
+     9.19111
+    ]
+   },
+   {
+    "n": "Bagatti Valsecchi Museum",
+    "ll": [
+     45.46945,
+     9.19495
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Milan"
+  ],
+  "auto": 1,
+  "q": "Q490",
+  "arw": "ميلانو",
+  "t": [
+   7,
+   10,
+   16,
+   19,
+   24,
+   28,
+   31,
+   30,
+   26,
+   19,
+   12,
+   7
+  ],
+  "r": [
+   5,
+   5,
+   5,
+   7,
+   8,
+   7,
+   5,
+   6,
+   5,
+   7,
+   8,
+   6
+  ],
+  "st": "Linate Airport, Milan (1991–2020 normals, extremes 1946–present) — NOAA NCEI",
+  "u": "https://en.wikipedia.org/wiki/Milan#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Galleria_Milano_%28179532365%29.jpeg/960px-Galleria_Milano_%28179532365%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Galleria_Milano_%28179532365%29.jpeg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ],
+  "imgt": "Galleria Vittorio Emanuele II"
+ },
+ {
+  "k": "italy_syracuseitaly",
+  "n": "سيراكوزا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   37.08,
+   15.28
+  ],
+  "f": [
+   "جزيرة أورتيجا",
+   "المسرح اليوناني والحديقة الأثرية",
+   "ممشى بحري وقت الغروب"
+  ],
+  "v": "مدينة ساحلية في صقلية، قلبها جزيرة أورتيجا القديمة بأزقتها وواجهتها البحرية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Otium Home Rentals",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "B&B Sleep in Sicily",
+    "tier": 1,
+    "p": "€30-40 per day per person",
+    "u": "http://www.sleepinsicily.business.site",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Sorella Luna SRL",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.sorellalunasrl.it",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Alla Giudecca",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.allagiudecca.it",
+    "su": "",
+    "ll": [
+     37.05965,
+     15.29761
+    ]
+   },
+   {
+    "n": "Grand Hotel Villa Politi",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.villapoliti.com",
+    "su": "",
+    "ll": [
+     37.0786,
+     15.29332
+    ]
+   },
+   {
+    "n": "Hotel Palazzo Cavalieri",
+    "tier": 2,
+    "p": "€160-500",
+    "u": "",
+    "su": "",
+    "ll": [
+     37.0653,
+     15.2867
+    ]
+   },
+   {
+    "n": "Des Etrangers Hotel & Spa",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.desetrangers.com",
+    "su": "",
+    "ll": [
+     37.058,
+     15.293
+    ]
+   },
+   {
+    "n": "Grand Hotel Minareto",
+    "tier": 3,
+    "p": "€80-480",
+    "u": "http://www.grandhotelminareto.it/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Antica Fonte Aretusa",
+    "ll": [
+     37.0573,
+     15.2929
+    ]
+   },
+   {
+    "n": "Castello Maniace",
+    "ll": [
+     37.05361,
+     15.29528
+    ]
+   },
+   {
+    "n": "Parco Archeologico della Neapolis",
+    "ll": [
+     37.0753,
+     15.279
+    ]
+   },
+   {
+    "n": "Latomia del Paradiso",
+    "ll": [
+     37.07624,
+     15.27625
+    ]
+   },
+   {
+    "n": "Teatro Greco",
+    "ll": [
+     37.07611,
+     15.275
+    ]
+   },
+   {
+    "n": "Ara di Ierone II",
+    "ll": [
+     37.0744,
+     15.27723
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Syracuse_(Italy)"
+  ],
+  "auto": 1,
+  "q": "Q13670",
+  "arw": "سرقوسة",
+  "t": [
+   16,
+   16,
+   18,
+   20,
+   24,
+   28,
+   32,
+   32,
+   29,
+   25,
+   20,
+   17
+  ],
+  "r": null,
+  "st": "Syracuse — ",
+  "u": "https://en.wikipedia.org/wiki/Syracuse,_Sicily#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Ortigia_%28SR%29.jpg/960px-Ortigia_%28SR%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ortigia_%28SR%29.jpg"
+  ],
+  "tg": [
+   "بحر"
+  ]
+ },
+ {
+  "k": "italy_palermo",
+  "n": "باليرمو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   38.1167,
+   13.3667
+  ],
+  "f": [
+   "قصر النورمان",
+   "أسواق شعبية مثل بالارو",
+   "شاطئ مونديلو"
+  ],
+  "v": "عاصمة صقلية، فيها أثر عربي ونورماني واضح في القصور والأسواق، وقريبة من شاطئ مونديلو.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "B&B Novecento",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.bed-breakfast-palermo.com/index-eng.html",
+    "su": "",
+    "ll": [
+     38.11848,
+     13.36267
+    ]
+   },
+   {
+    "n": "B&B Teatro Massimo",
+    "tier": 1,
+    "p": "",
+    "u": "https://beb.it/teatro-massimo-appartemento/it/",
+    "su": "",
+    "ll": [
+     38.12003,
+     13.3586
+    ]
+   },
+   {
+    "n": "Villa Addaura",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.villa-addaura.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "B&B Il Giardino di Ballarò",
+    "tier": 2,
+    "p": "€70 a day for a couple",
+    "u": "http://www.ilgiardinodiballaro.it/",
+    "su": "",
+    "ll": [
+     38.11181,
+     13.35857
+    ]
+   },
+   {
+    "n": "In Itinera B&B",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.bedandbreakfastpalermoinitinera.com",
+    "su": "",
+    "ll": [
+     38.1356,
+     13.3485
+    ]
+   },
+   {
+    "n": "B&B Palermo A Casa di Amici",
+    "tier": 2,
+    "p": "€35-45 per person",
+    "u": "http://www.acasadiamici.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Quintocanto Hotel e Spa",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.quintocantohotel.com/",
+    "su": "",
+    "ll": [
+     38.11537,
+     13.36094
+    ]
+   },
+   {
+    "n": "Hotel Villa Igiea Palermo",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hoteligieapalermo.com",
+    "su": "",
+    "ll": [
+     38.14478,
+     13.36983
+    ]
+   },
+   {
+    "n": "Mondello Palace Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.mondellopalacehotel.it",
+    "su": "",
+    "ll": [
+     38.20173,
+     13.32511
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Palazzo dei Normanni",
+    "ll": [
+     38.11139,
+     13.35306
+    ]
+   },
+   {
+    "n": "Museo Archeologico",
+    "ll": [
+     38.12089,
+     13.36037
+    ]
+   },
+   {
+    "n": "Palermo Botanical Garden",
+    "ll": [
+     38.11374,
+     13.37315
+    ]
+   },
+   {
+    "n": "Museo delle Maioliche (Museum of Maiolica Tile)",
+    "ll": [
+     38.11296,
+     13.36738
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Palermo"
+  ],
+  "auto": 1,
+  "q": "Q2656",
+  "arw": "باليرمو",
+  "t": [
+   15,
+   15,
+   17,
+   20,
+   24,
+   28,
+   31,
+   31,
+   28,
+   24,
+   20,
+   16
+  ],
+  "r": [
+   9,
+   9,
+   8,
+   6,
+   4,
+   2,
+   1,
+   2,
+   5,
+   8,
+   9,
+   10
+  ],
+  "st": "Palermo-Boccadifalco Airport on the outskirts of the city <small>(altitude: 117& — Servizio Meteorologico",
+  "u": "https://en.wikipedia.org/wiki/Palermo#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/c/c7/Sicilia_Palermo5_tango7174.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Sicilia_Palermo5_tango7174.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "italy_capri",
+  "n": "كابري",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.55,
+   14.2333
+  ],
+  "f": [
+   "المغارة الزرقاء",
+   "صخور فاراليوني",
+   "مصعد كراسي جبل سولارو"
+  ],
+  "v": "جزيرة صغيرة مقابل نابولي، بمنحدرات وبحر أزرق وفنادق راقية. يمكن زيارتها ليوم أو المبيت فيها للهدوء بعد رجوع الزوار.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Resort Villa Bismarck",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.facebook.com/relaisbismarckcapri/",
+    "su": "",
+    "ll": [
+     40.55712,
+     14.23377
+    ]
+   },
+   {
+    "n": "Albergo La Prora",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.albergolaprora.it/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Casa Caprile Capri",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.casacaprilecapri.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Capri"
+  ],
+  "auto": 1,
+  "q": "Q173292",
+  "arw": "قبرة (جزيرة)",
+  "t": [
+   14,
+   14,
+   17,
+   20,
+   24,
+   29,
+   32,
+   32,
+   28,
+   24,
+   18,
+   15
+  ],
+  "r": [
+   8,
+   7,
+   7,
+   6,
+   4,
+   2,
+   1,
+   2,
+   6,
+   7,
+   9,
+   9
+  ],
+  "st": "Capri, elevation , (1991–2020 normals) — NOAA/NCEI",
+  "u": "https://en.wikipedia.org/wiki/Capri#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Italie_2020_%2849608950896%29.jpg/960px-Italie_2020_%2849608950896%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Italie_2020_%2849608950896%29.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "italy_cinqueterre",
+  "n": "تشينكوي تيري",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   44.1269,
+   9.7094
+  ],
+  "f": [
+   "قرى ملونة مثل مانارولا وفيرناتسا",
+   "مسارات مشي بإطلالة على البحر",
+   "تنقل بالقطار بين القرى"
+  ],
+  "v": "خمس قرى ملونة على منحدرات فوق البحر، يربط بينها قطار ومسارات مشي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Da Baranin B&B",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.baranin.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Alla Porta Rossa",
+    "tier": 2,
+    "p": "€80-120",
+    "u": "http://www.mareterra.it/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Bed&Breakfast Marisa",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.bed-and-breakfast-marisa.it/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Cinque_Terre"
+  ],
+  "auto": 1,
+  "q": "Q275639",
+  "arw": "سنك تير",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Cinque_Terre_%28Italy%2C_October_2020%29_-_24_%2850543603956%29.jpg/960px-Cinque_Terre_%28Italy%2C_October_2020%29_-_24_%2850543603956%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Cinque_Terre_%28Italy%2C_October_2020%29_-_24_%2850543603956%29.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "italy_lakegarda",
+  "n": "بحيرة غاردا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   45.63,
+   10.67
+  ],
+  "f": [
+   "قلعة سيرميوني على الماء",
+   "تلفريك مالتشيسيني إلى جبل بالدو",
+   "مدينة ألعاب غاردالاند"
+  ],
+  "v": "أكبر بحيرات إيطاليا، حولها بلدات هادئة وقلاع، وفيها مدن ألعاب ومنتجعات. قريبة من فيرونا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Albergo Cattoi",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     45.90889,
+     10.90153
+    ]
+   },
+   {
+    "n": "Residence Trieste",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.triesterivadelgarda.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Gabry",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.hotelgabry.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Albergo Olivo",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     45.91763,
+     10.8834
+    ]
+   },
+   {
+    "n": "Albergo Pace",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotelpace.net",
+    "su": "",
+    "ll": [
+     45.91974,
+     10.88411
+    ]
+   },
+   {
+    "n": "Albergo San Giorgio",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     45.89921,
+     10.86806
+    ]
+   },
+   {
+    "n": "Lido Palace Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.lido-palace.it",
+    "su": "",
+    "ll": [
+     45.88321,
+     10.84657
+    ]
+   },
+   {
+    "n": "Du Lac et Du Parc Grand Resort",
+    "tier": 3,
+    "p": "",
+    "u": "http://dulacetduparc.com",
+    "su": "",
+    "ll": [
+     45.88257,
+     10.8529
+    ]
+   },
+   {
+    "n": "Boffenigo",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.boffenigo.it",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Isola del Garda",
+    "ll": [
+     45.5928,
+     10.58958
+    ]
+   },
+   {
+    "n": "Arco Castle",
+    "ll": [
+     45.92217,
+     10.88827
+    ]
+   },
+   {
+    "n": "Arco Arboretum",
+    "ll": [
+     45.91667,
+     10.88333
+    ]
+   },
+   {
+    "n": "Castello Scaligero",
+    "ll": [
+     45.76625,
+     10.80859
+    ]
+   },
+   {
+    "n": "Palazzo dei Capitani",
+    "ll": [
+     45.76407,
+     10.80716
+    ]
+   },
+   {
+    "n": "Funivia Malcesine Monte Baldo",
+    "ll": [
+     45.7662,
+     10.81327
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lake_Garda"
+  ],
+  "auto": 1,
+  "q": "Q6414",
+  "arw": "بحيرة غاردا",
+  "t": [
+   7,
+   9,
+   13,
+   17,
+   23,
+   27,
+   29,
+   29,
+   24,
+   18,
+   12,
+   8
+  ],
+  "r": [
+   7,
+   6,
+   8,
+   9,
+   11,
+   10,
+   7,
+   8,
+   6,
+   8,
+   9,
+   6
+  ],
+  "st": "Lake Garda (Salò) (1981–2010) — Istituto Superiore per la Protezione e la Ricerca Ambientale",
+  "u": "https://en.wikipedia.org/wiki/Lake_Garda#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/La_Rocca_di_Manerba_del_Garda_con_l%27isola_dei_Conigli.jpg/960px-La_Rocca_di_Manerba_del_Garda_con_l%27isola_dei_Conigli.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:La_Rocca_di_Manerba_del_Garda_con_l%27isola_dei_Conigli.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "italy_olbia",
+  "n": "أولبيا وكوستا زميرالدا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.9167,
+   9.5
+  ],
+  "f": [
+   "شواطئ كوستا زميرالدا",
+   "قوارب إلى أرخبيل لا مادالينا",
+   "منتجعات شاطئية راقية"
+  ],
+  "v": "بوابة شمال شرق سردينيا، قريبة من شواطئ كوستا زميرالدا الصافية ومنتجعاتها الراقية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Pellicano D'Oro",
+    "tier": 2,
+    "p": "Room rates from €120",
+    "u": "https://www.thepelicanbeachresort.it/en",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Residence Sardegna Baia dei Delfini",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.baiadeidelfini.it/index.php?lang=en",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Palazzo Colonna",
+    "ll": [
+     40.92319,
+     9.50488
+    ]
+   },
+   {
+    "n": "Villa Clorinda",
+    "ll": [
+     40.92166,
+     9.50132
+    ]
+   },
+   {
+    "n": "Teatro Michelucci",
+    "ll": [
+     40.91443,
+     9.52018
+    ]
+   },
+   {
+    "n": "Acquedotto romano",
+    "ll": [
+     40.93666,
+     9.50551
+    ]
+   },
+   {
+    "n": "Cabu Abbas",
+    "ll": [
+     40.95558,
+     9.5209
+    ]
+   },
+   {
+    "n": "Castello di Pedres",
+    "ll": [
+     40.87652,
+     9.48732
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Olbia"
+  ],
+  "auto": 1,
+  "q": "Q13630",
+  "arw": "أولبيا",
+  "t": [
+   14,
+   14,
+   16,
+   19,
+   23,
+   28,
+   31,
+   31,
+   27,
+   23,
+   18,
+   15
+  ],
+  "r": [
+   7,
+   8,
+   8,
+   8,
+   4,
+   3,
+   1,
+   3,
+   5,
+   5,
+   6,
+   9
+  ],
+  "st": "Olbia, Sardinia (1981–2010) — Istituto Superiore per la Protezione e la Ricerca Ambientale",
+  "u": "https://en.wikipedia.org/wiki/Olbia#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Aerial_view_of_Olbia.jpg/960px-Aerial_view_of_Olbia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Olbia.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "italy_amalficoast",
+  "n": "ساحل أمالفي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.6333,
+   14.6
+  ],
+  "f": [
+   "بوسيتانو وبيوتها الملونة",
+   "حدائق رافيلو المطلة على البحر",
+   "رحلات قوارب على طول الساحل"
+  ],
+  "v": "بلدات ملونة على منحدرات فوق البحر مثل بوسيتانو ورافيلو. من أشهر وجهات شهر العسل في إيطاليا، ومزدحم وغالٍ صيفًا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "B&B Torre dello Ziro",
+    "tier": 1,
+    "p": "€110",
+    "u": "https://www.torredelloziro.com",
+    "su": "",
+    "ll": [
+     40.6488,
+     14.608
+    ]
+   },
+   {
+    "n": "Auditorium Rooms Ravello",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.auditoriumrooms.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Parsifal",
+    "tier": 1,
+    "p": "Budget",
+    "u": "http://www.hotelparsifal.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Fontana Hotel Amalfi",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotelfontanaamalfi.com/",
+    "su": "",
+    "ll": [
+     40.63401,
+     14.60248
+    ]
+   },
+   {
+    "n": "Grand Hotel Excelsior Amalfi",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotelexcelsioramalfi.com/",
+    "su": "",
+    "ll": [
+     40.63312,
+     14.59275
+    ]
+   },
+   {
+    "n": "Grand Hotel Convento di Amalfi",
+    "tier": 2,
+    "p": "Rooms from €260",
+    "u": "http://www.nh-hotels.com/nh/en/hotels/italy/amalfi-coast---amalfi/grand-hotel-convento-di-amalfi.html",
+    "su": "",
+    "ll": [
+     40.63293,
+     14.59719
+    ]
+   },
+   {
+    "n": "Hotel Caruso",
+    "tier": 3,
+    "p": "Splurge",
+    "u": "http://www.hotelcaruso.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Palazzo Sasso",
+    "tier": 3,
+    "p": "Splurge",
+    "u": "http://www.palazzosasso.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Palumbo",
+    "tier": 3,
+    "p": "Splurge",
+    "u": "http://www.hotelpalumbo.it",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Sentiero Degli Dei",
+    "ll": [
+     40.62926,
+     14.53977
+    ]
+   },
+   {
+    "n": "Paper Mill Museum",
+    "ll": [
+     40.63971,
+     14.60014
+    ]
+   },
+   {
+    "n": "Arsenal of Amalfi",
+    "ll": [
+     40.6339,
+     14.60212
+    ]
+   },
+   {
+    "n": "Roman archaeological museum and villa (MAR)",
+    "ll": [
+     40.62855,
+     14.48657
+    ]
+   },
+   {
+    "n": "Villa Cimbrone",
+    "ll": [
+     40.64444,
+     14.61111
+    ]
+   },
+   {
+    "n": "Villa Rufolo",
+    "ll": [
+     40.64417,
+     14.61083
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Amalfi_Coast"
+  ],
+  "auto": 1,
+  "q": "Q212214",
+  "arw": "ساحل أمالفي",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Amalfi_Coast_%28Italy%2C_October_2020%29_-_75_%2850558355441%29.jpg/960px-Amalfi_Coast_%28Italy%2C_October_2020%29_-_75_%2850558355441%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Amalfi_Coast_%28Italy%2C_October_2020%29_-_75_%2850558355441%29.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ]
  }
 ]

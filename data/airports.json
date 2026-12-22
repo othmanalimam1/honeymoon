@@ -1777,5 +1777,665 @@ null
 "Geneva International Airport",
 129
 ]
+],
+"france_lyon": [
+[
+"LYS",
+"Lyon Saint-Exupéry Airport",
+20
+]
+],
+"france_marseille": [
+[
+"MRS",
+"Marseille Provence Airport",
+20
+]
+],
+"france_strasbourg": [
+[
+"SXB",
+"Strasbourg Airport",
+10
+]
+],
+"france_toulouse": [
+[
+"TLS",
+"Toulouse-Blagnac Airport",
+7
+]
+],
+"france_bordeaux": [
+[
+"BOD",
+"Bordeaux–Mérignac Airport",
+11
+]
+],
+"france_cannes": [
+[
+"NCE",
+"Nice-Côte d'Azur Airport",
+20
+]
+],
+"france_chamonix": [
+[
+"GVA",
+"Geneva International Airport",
+null
+]
+],
+"france_aixenprovence": [
+[
+"MRS",
+"Marseille Provence Airport",
+21
+]
+],
+"france_avignon": [
+[
+"AVN",
+"Avignon Caumont airport",
+9
+],
+[
+"MRS",
+"Marseille Provence Airport",
+66
+]
+],
+"france_colmar": [
+[
+"SXB",
+"Strasbourg Airport",
+55
+]
+],
+"france_saintmalo": [
+[
+"RNS",
+"Rennes–Saint-Jacques Airport",
+null
+],
+[
+"CDG",
+"Charles de Gaulle International Airport",
+null
+]
+],
+"france_bonifacio": [
+[
+"FSC",
+"Figari Sud-Corse Airport",
+14
+]
+],
+"france_honfleur": [
+[
+"CDG",
+"Charles de Gaulle International Airport",
+null
+]
+],
+"france_annecy": [
+[
+"GVA",
+"Geneva International Airport",
+null
+]
+],
+"france_disneylandparis": [
+[
+"CDG",
+"Charles de Gaulle International Airport",
+23
+]
+],
+"france_carcassonne": [
+[
+"CCF",
+"Carcassonne Salvaza Airport",
+4
+],
+[
+"TLS",
+"Toulouse-Blagnac Airport",
+92
+]
+],
+"france_amboise": [
+[
+"TUF",
+"Tours Val de Loire Airport",
+19
+],
+[
+"CDG",
+"Charles de Gaulle International Airport",
+null
+]
+],
+"uk_york": [
+[
+"LBA",
+"Leeds Bradford Airport",
+40
+]
+],
+"uk_glasgow": [
+[
+"GLA",
+"Glasgow Airport",
+10
+]
+],
+"uk_liverpool": [
+[
+"LPL",
+"Liverpool John Lennon Airport",
+12
+]
+],
+"uk_cardiff": [
+[
+"CWL",
+"Cardiff International Airport",
+15
+]
+],
+"uk_bath": [
+[
+"BRS",
+"Bristol Airport",
+25
+]
+],
+"uk_brighton": [
+[
+"LGW",
+"London Gatwick Airport",
+36
+]
+],
+"uk_inverness": [
+[
+"INV",
+"Inverness Airport",
+13
+],
+[
+"ABZ",
+"Aberdeen International Airport",
+125
+]
+],
+"uk_manchester": [
+[
+"MAN",
+"Manchester Airport",
+15
+]
+],
+"uk_bournemouth": [
+[
+"BOH",
+"Bournemouth Airport",
+7
+],
+[
+"BRS",
+"Bristol Airport",
+94
+]
+],
+"uk_llandudno": [
+[
+"LPL",
+"Liverpool John Lennon Airport",
+64
+]
+],
+"uk_truroengland": [
+[
+"NQY",
+"Cornwall Airport Newquay",
+20
+],
+[
+"CWL",
+"Cardiff International Airport",
+174
+]
+],
+"italy_naples": [
+[
+"NAP",
+"Naples International Airport",
+7
+]
+],
+"italy_turin": [
+[
+"TRN",
+"Turin Airport",
+15
+]
+],
+"italy_bologna": [
+[
+"BLQ",
+"Bologna Guglielmo Marconi Airport",
+6
+]
+],
+"italy_pisa": [
+[
+"PSA",
+"Pisa International Airport",
+4
+]
+],
+"italy_bolzano": [
+[
+"BZO",
+"Bolzano Airport",
+5
+]
+],
+"italy_taormina": [
+[
+"CTA",
+"Catania-Fontanarossa Airport",
+47
+]
+],
+"italy_verona": [
+[
+"VRN",
+"Verona Villafranca Valerio Catullo Airport",
+9
+]
+],
+"italy_milan": [
+[
+"MXP",
+"Milan Malpensa International Airport",
+null
+],
+[
+"LIN",
+"Milano Linate Airport",
+7
+]
+],
+"italy_syracuseitaly": [
+[
+"CTA",
+"Catania-Fontanarossa Airport",
+47
+]
+],
+"italy_palermo": [
+[
+"PMO",
+"Falcone–Borsellino Airport",
+25
+]
+],
+"italy_capri": [
+[
+"NAP",
+"Naples International Airport",
+38
+]
+],
+"italy_cinqueterre": [
+[
+"PSA",
+"Pisa International Airport",
+74
+]
+],
+"italy_lakegarda": [
+[
+"VRN",
+"Verona Villafranca Valerio Catullo Airport",
+31
+]
+],
+"italy_olbia": [
+[
+"OLB",
+"Olbia Costa Smeralda Airport",
+3
+]
+],
+"italy_amalficoast": [
+[
+"NAP",
+"Naples International Airport",
+38
+]
+],
+"spain_bilbao": [
+[
+"BIO",
+"Bilbao Airport",
+5
+]
+],
+"spain_valencia": [
+[
+"VLC",
+"Valencia Airport",
+9
+]
+],
+"spain_madrid": [
+[
+"MAD",
+"Adolfo Suárez Madrid–Barajas Airport",
+14
+]
+],
+"spain_tarragona": [
+[
+"REU",
+"Reus Airport",
+8
+]
+],
+"spain_palmademallorca": [
+[
+"PMI",
+"Palma de Mallorca Airport",
+8
+]
+],
+"spain_alicante": [
+[
+"ALC",
+"Alicante-Elche Miguel Hernández Airport",
+10
+]
+],
+"spain_ronda": [
+[
+"AGP",
+"Málaga-Costa del Sol Airport",
+60
+]
+],
+"spain_sansebastian": [
+[
+"EAS",
+"San Sebastián Airport",
+16
+],
+[
+"BIO",
+"Bilbao Airport",
+75
+]
+],
+"spain_santander": [
+[
+"SDR",
+"Seve Ballesteros-Santander Airport",
+5
+],
+[
+"BIO",
+"Bilbao Airport",
+74
+]
+],
+"spain_tenerife": [
+[
+"TFS",
+"Tenerife Sur Airport",
+25
+]
+],
+"spain_girona": [
+[
+"BCN",
+"Barcelona–El Prat Airport",
+null
+]
+],
+"spain_toledo": [
+[
+"MAD",
+"Adolfo Suárez Madrid–Barajas Airport",
+81
+]
+],
+"spain_cadiz": [
+[
+"XRY",
+"Jerez Airport",
+31
+],
+[
+"SVQ",
+"Seville Airport",
+104
+]
+],
+"spain_grancanaria": [
+[
+"LPA",
+"Gran Canaria Airport",
+21
+]
+],
+"greece_thessaloniki": [
+[
+"SKG",
+"Thessaloniki Macedonia International Airport",
+12
+]
+],
+"greece_mykonos": [
+[
+"JMK",
+"Mykonos Island National Airport",
+2
+],
+[
+"JTR",
+"Santorini International Airport",
+117
+]
+],
+"greece_heraklion": [
+[
+"HER",
+"Heraklion International Nikos Kazantzakis Airport",
+4
+]
+],
+"greece_rhodescity": [
+[
+"RHO",
+"Rhodes International Airport \"Diagoras\"",
+13
+]
+],
+"greece_zakynthos": [
+[
+"ZTH",
+"Zakynthos International Airport \"Dionysios Solomos\"",
+13
+]
+],
+"greece_chania": [
+[
+"CHQ",
+"Chania International Airport",
+12
+]
+],
+"greece_kos": [
+[
+"KGS",
+"Kos International Airport \"Ippokratis\"",
+14
+]
+],
+"greece_corfu": [
+[
+"CFU",
+"Corfu Ioannis Kapodistrias International Airport",
+16
+]
+],
+"greece_kefalonia": [
+[
+"EFL",
+"Kefalonia International Airport \"Anna Pollatou\"",
+17
+]
+],
+"austria_innsbruck": [
+[
+"INN",
+"Innsbruck Airport",
+3
+]
+],
+"austria_linz": [
+[
+"LNZ",
+"Linz-Hörsching Airport",
+11
+]
+],
+"austria_graz": [
+[
+"GRZ",
+"Graz Airport",
+8
+]
+],
+"austria_klagenfurt": [
+[
+"KLU",
+"Klagenfurt Airport",
+4
+]
+],
+"austria_hallstatt": [
+[
+"SZG",
+"Salzburg Airport",
+55
+]
+],
+"austria_badgastein": [
+[
+"SZG",
+"Salzburg Airport",
+76
+]
+],
+"portugal_coimbra": [
+[
+"OPO",
+"Francisco de Sá Carneiro Airport",
+117
+]
+],
+"portugal_funchal": [
+[
+"FNC",
+"Cristiano Ronaldo International Airport",
+14
+]
+],
+"portugal_evora": [
+[
+"LIS",
+"Lisbon Humberto Delgado Airport",
+109
+]
+],
+"portugal_aveiro": [
+[
+"OPO",
+"Francisco de Sá Carneiro Airport",
+68
+]
+],
+"portugal_guimaraes": [
+[
+"OPO",
+"Francisco de Sá Carneiro Airport",
+39
+]
+],
+"portugal_albufeira": [
+[
+"FAO",
+"Faro - Gago Coutinho International Airport",
+26
+]
+],
+"uk_cambridge": [
+[
+"STN",
+"London Stansted Airport",
+36
+],
+[
+"LHR",
+"London Heathrow Airport",
+null
+]
+],
+"uk_oxford": [
+[
+"LHR",
+"London Heathrow Airport",
+null
+]
+],
+"uk_lakedistrictnationalpark": [
+[
+"MAN",
+"Manchester Airport",
+null
+]
+],
+"greece_agiosnikolaos": [
+[
+"HER",
+"Heraklion International Nikos Kazantzakis Airport",
+52
+]
+],
+"austria_bregenz": [
+[
+"ZRH",
+"Zürich Airport",
+null
+]
+],
+"portugal_sintra": [
+[
+"LIS",
+"Lisbon Humberto Delgado Airport",
+22
+]
+],
+"uk_skye": [
+[
+"INV",
+"Inverness Airport",
+null
+]
 ]
 }

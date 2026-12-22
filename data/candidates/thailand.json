@@ -1,0 +1,422 @@
+[
+ {
+  "q": "Q170919",
+  "wv": "Pattaya",
+  "ar": "باتايا",
+  "arw": "باتايا",
+  "enw": "Pattaya",
+  "ll": [
+   12.95,
+   100.8833
+  ],
+  "see": 32,
+  "bed": 35,
+  "lang": 84,
+  "lvl": "usable",
+  "near": [
+   99,
+   "bangkok"
+  ],
+  "score": 28.3
+ },
+ {
+  "q": "Q651286",
+  "wv": "Hat Yai",
+  "ar": "هات ياي",
+  "arw": "هات ياي",
+  "enw": "Hat Yai",
+  "ll": [
+   7.0167,
+   100.4667
+  ],
+  "see": 15,
+  "bed": 19,
+  "lang": 47,
+  "lvl": "guide",
+  "near": [
+   209,
+   "krabi"
+  ],
+  "score": 24.2
+ },
+ {
+  "q": "Q203370",
+  "wv": "Ayutthaya",
+  "ar": "أيوتثايا",
+  "arw": "برا ناكون سي أيوتايا",
+  "enw": "Phra Nakhon Si Ayutthaya (city)",
+  "ll": [
+   14.355,
+   100.565
+  ],
+  "see": 47,
+  "bed": 16,
+  "lang": 54,
+  "lvl": "outline",
+  "near": [
+   67,
+   "bangkok"
+  ],
+  "score": 22.8
+ },
+ {
+  "q": "Q633036",
+  "wv": "Nakhon Ratchasima",
+  "ar": "ناخون راتشاسيما",
+  "arw": "ناخون راتشاسيما",
+  "enw": "Nakhon Ratchasima",
+  "ll": [
+   14.971,
+   102.0871
+  ],
+  "see": 17,
+  "bed": 15,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   218,
+   "bangkok"
+  ],
+  "score": 22.8
+ },
+ {
+  "q": "Q941265",
+  "wv": "Ko Chang",
+  "ar": "جزيرة تشانغ",
+  "arw": "جزيرة كوه تشانغ",
+  "enw": "Ko Chang",
+  "ll": [
+   12.037,
+   102.3709
+  ],
+  "see": 18,
+  "bed": 40,
+  "lang": 30,
+  "lvl": "usable",
+  "near": [
+   279,
+   "bangkok"
+  ],
+  "score": 21.0
+ },
+ {
+  "q": "Q1073840",
+  "wv": "Ko Samet",
+  "ar": "جزيرة كوه سميت",
+  "arw": "جزيرة كوه سميت",
+  "enw": "Ko Samet",
+  "ll": [
+   12.5678,
+   101.4547
+  ],
+  "see": 17,
+  "bed": 19,
+  "lang": 22,
+  "lvl": "usable",
+  "near": [
+   168,
+   "bangkok"
+  ],
+  "score": 20.0
+ },
+ {
+  "q": "Q498252",
+  "wv": "Ko Lipe",
+  "ar": "كوه ليبي",
+  "arw": "جزيرة كوه ليبي",
+  "enw": "Ko Lipe",
+  "ll": [
+   6.49,
+   99.3
+  ],
+  "see": 9,
+  "bed": 50,
+  "lang": 16,
+  "lvl": "guide",
+  "near": [
+   180,
+   "krabi"
+  ],
+  "score": 19.3
+ },
+ {
+  "q": "Q511957",
+  "wv": "Ko Phi Phi",
+  "ar": "جزر في في",
+  "arw": "جزر في في",
+  "enw": "Phi Phi Islands",
+  "ll": [
+   7.739,
+   98.7703
+  ],
+  "see": 45,
+  "bed": 23,
+  "lang": 33,
+  "lvl": "usable",
+  "near": [
+   38,
+   "krabi"
+  ],
+  "score": 19.1
+ },
+ {
+  "q": "Q132179",
+  "wv": "Ubon Ratchathani",
+  "ar": "أوبون راتشاثاني",
+  "arw": "أوبون راتشاثاني",
+  "enw": "Ubon Ratchathani",
+  "ll": [
+   15.2281,
+   104.8594
+  ],
+  "see": 16,
+  "bed": 14,
+  "lang": 36,
+  "lvl": "usable",
+  "near": [
+   497,
+   "bangkok"
+  ],
+  "score": 15.7
+ },
+ {
+  "q": "Q816331",
+  "wv": "Udon Thani",
+  "ar": "ودون تاني",
+  "arw": "ودون تاني",
+  "enw": "Udon Thani",
+  "ll": [
+   17.4167,
+   102.75
+  ],
+  "see": 12,
+  "bed": 26,
+  "lang": 47,
+  "lvl": "usable",
+  "near": [
+   427,
+   "chiangmai"
+  ],
+  "score": 15.1
+ },
+ {
+  "q": "Q795595",
+  "wv": "Songkhla",
+  "ar": "سونغكلا",
+  "arw": "سونغكلا",
+  "enw": "Songkhla",
+  "ll": [
+   7.2061,
+   100.5967
+  ],
+  "see": 20,
+  "bed": 7,
+  "lang": 38,
+  "lvl": "outline",
+  "near": [
+   210,
+   "krabi"
+  ],
+  "score": 13.5
+ },
+ {
+  "q": "Q867579",
+  "wv": "Phitsanulok",
+  "ar": "فيتسانولوك",
+  "arw": "فيتسانولوك",
+  "enw": "Phitsanulok",
+  "ll": [
+   16.8158,
+   100.2636
+  ],
+  "see": 6,
+  "bed": 11,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   259,
+   "chiangmai"
+  ],
+  "score": 12.8
+ },
+ {
+  "q": "Q1015123",
+  "wv": "Rayong",
+  "ar": "رايونج",
+  "arw": "رايونغ (مدينة)",
+  "enw": "Rayong",
+  "ll": [
+   12.6742,
+   101.2789
+  ],
+  "see": 21,
+  "bed": 1,
+  "lang": 31,
+  "lvl": "outline",
+  "near": [
+   147,
+   "bangkok"
+  ],
+  "score": 11.3
+ },
+ {
+  "q": "Q743005",
+  "wv": "Mae Hong Son",
+  "ar": "ماي هونغ سون",
+  "arw": "ماي هونغ سون",
+  "enw": "Mae Hong Son",
+  "ll": [
+   19.3011,
+   97.97
+  ],
+  "see": 7,
+  "bed": 10,
+  "lang": 22,
+  "lvl": "usable",
+  "near": [
+   120,
+   "chiangmai"
+  ],
+  "score": 11.0
+ },
+ {
+  "q": "Q1665731",
+  "wv": "Ko Kut",
+  "ar": "كو كوت",
+  "arw": "كو كوت",
+  "enw": "Ko Kut",
+  "ll": [
+   11.6667,
+   102.55
+  ],
+  "see": 12,
+  "bed": 12,
+  "lang": 16,
+  "lvl": "outline",
+  "near": [
+   322,
+   "bangkok"
+  ],
+  "score": 9.5
+ },
+ {
+  "q": "Q1207067",
+  "wv": "Surin",
+  "ar": "سورين",
+  "arw": "سورين (تايلاند)",
+  "enw": "Surin, Thailand",
+  "ll": [
+   14.883,
+   103.493
+  ],
+  "see": 6,
+  "bed": 7,
+  "lang": 20,
+  "lvl": "usable",
+  "near": [
+   346,
+   "bangkok"
+  ],
+  "score": 9.4
+ },
+ {
+  "q": "Q1777774",
+  "wv": "Ko Lan",
+  "ar": "كو لان",
+  "arw": "كو لان",
+  "enw": "Ko Lan",
+  "ll": [
+   12.9158,
+   100.7775
+  ],
+  "see": 9,
+  "bed": 3,
+  "lang": 20,
+  "lvl": "usable",
+  "near": [
+   99,
+   "bangkok"
+  ],
+  "score": 9.3
+ },
+ {
+  "q": "Q815470",
+  "wv": "Golden Triangle (Thailand)",
+  "ar": "المثلث الذهبي التايلندي",
+  "arw": "المثلث الذهبي (جنوب شرق آسيا)",
+  "enw": "Golden Triangle (Southeast Asia)",
+  "ll": [
+   20.3556,
+   100.0814
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 45,
+  "lvl": "usable",
+  "near": [
+   209,
+   "chiangmai"
+  ],
+  "score": 8.0
+ },
+ {
+  "q": "Q520338",
+  "wv": "Nakhon Pathom",
+  "ar": "ناخون باتوم",
+  "arw": "ناخون باتوم",
+  "enw": "Nakhon Pathom",
+  "ll": [
+   13.8206,
+   100.0625
+  ],
+  "see": 11,
+  "bed": 2,
+  "lang": 27,
+  "lvl": "outline",
+  "near": [
+   48,
+   "bangkok"
+  ],
+  "score": 7.3
+ },
+ {
+  "q": "Q1069922",
+  "wv": "Ko Pha-ngan",
+  "ar": "كو فا نجان",
+  "arw": "كو فا نجان",
+  "enw": "Ko Pha-ngan",
+  "ll": [
+   9.73,
+   100.04
+  ],
+  "see": 8,
+  "bed": 0,
+  "lang": 36,
+  "lvl": "outline",
+  "near": [
+   25,
+   "th_samui"
+  ],
+  "score": 6.2
+ },
+ {
+  "q": "Q138589",
+  "wv": "Chonburi",
+  "ar": "تشونبوري",
+  "arw": "تشونبوري",
+  "enw": "Chonburi",
+  "ll": [
+   13.3611,
+   100.985
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 30,
+  "lvl": "outline",
+  "near": [
+   69,
+   "bangkok"
+  ],
+  "score": 4.9
+ }
+]

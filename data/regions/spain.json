@@ -629,5 +629,2117 @@
     "q": "Hotel Villa de la Palmera Seville"
    }
   ]
+ },
+ {
+  "k": "spain_bilbao",
+  "n": "بلباو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.257,
+   -2.9234
+  ],
+  "f": [
+   "متحف غوغنهايم",
+   "البلدة القديمة",
+   "قطار أرتشاندا المائل وإطلالته"
+  ],
+  "v": "مدينة شمالية خضراء مشهورة بمتحف غوغنهايم، وقريبة من ساحل الباسك.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "NH Palacio de Oriol",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.nh-hotels.com/nh/en/hotels/spain/bilbao/nh-palacio-de-oriol.html",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Holiday Inn Express Bilbao",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hiebilbao.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Carlton",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hotelcarlton.es/",
+    "su": "",
+    "ll": [
+     43.26255,
+     -2.9349
+    ]
+   },
+   {
+    "n": "Melia Bilbao",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.melia.com/en/hotels/spain/bilbao/melia-bilbao/index.html",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Miró Bilbao",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.mirohotelbilbao.com",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Guggenheim Museum",
+    "ll": [
+     43.257,
+     -2.924
+    ]
+   },
+   {
+    "n": "Museo de Bellas Artes",
+    "ll": [
+     43.26599,
+     -2.93782
+    ]
+   },
+   {
+    "n": "Basque Museum",
+    "ll": [
+     43.25778,
+     -2.92194
+    ]
+   },
+   {
+    "n": "Itsasmuseum",
+    "ll": [
+     43.2663,
+     -2.94656
+    ]
+   },
+   {
+    "n": "Museo de Reproducciones Artísticas (Museum of Artistic Reproductions)",
+    "ll": [
+     43.25547,
+     -2.92644
+    ]
+   },
+   {
+    "n": "Vizcaya Bridge",
+    "ll": [
+     43.32306,
+     -3.01694
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bilbao"
+  ],
+  "auto": 1,
+  "q": "Q8692",
+  "arw": "بلباو",
+  "t": [
+   14,
+   14,
+   17,
+   18,
+   21,
+   24,
+   25,
+   26,
+   25,
+   22,
+   17,
+   14
+  ],
+  "r": [
+   13,
+   11,
+   11,
+   12,
+   10,
+   7,
+   7,
+   7,
+   9,
+   11,
+   14,
+   12
+  ],
+  "st": "Bilbao airport (1991–2020 normals, extremes 1947-present) — Agencia Estatal de Meteorología",
+  "u": "https://en.wikipedia.org/wiki/Bilbao#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg/960px-Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "Guggenheim Museum Bilbao"
+ },
+ {
+  "k": "spain_valencia",
+  "n": "فالنسيا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   39.4667,
+   -0.3833
+  ],
+  "f": [
+   "مدينة الفنون والعلوم",
+   "حديقة توريا الطويلة",
+   "شاطئ مالفاروسا"
+  ],
+  "v": "مدينة ساحلية تجمع الشاطئ والعمارة الحديثة والبلدة القديمة، وأهدأ من برشلونة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hospedería del Pilar",
+    "tier": 2,
+    "p": "Doubles €36-40",
+    "u": "",
+    "su": "",
+    "ll": [
+     39.4751,
+     -0.37969
+    ]
+   },
+   {
+    "n": "Hotel Beleret",
+    "tier": 2,
+    "p": "Doubles €44+, breakfast €6",
+    "u": "http://www.beleret.com/EN/hotel.html",
+    "su": "",
+    "ll": [
+     39.50059,
+     -0.42525
+    ]
+   },
+   {
+    "n": "Ayre Hotel Astoria Palace",
+    "tier": 2,
+    "p": "€77+, breakfast €12",
+    "u": "http://www.ayrehoteles.com/en/hotel-astoria-palace/",
+    "su": "",
+    "ll": [
+     39.47131,
+     -0.37504
+    ]
+   },
+   {
+    "n": "Barceló Valencia",
+    "tier": 3,
+    "p": "From €95 including breakfast",
+    "u": "http://www.barcelovalencia.com",
+    "su": "",
+    "ll": [
+     39.46085,
+     -0.35273
+    ]
+   },
+   {
+    "n": "Hotel Balneario Las Arenas Resort",
+    "tier": 3,
+    "p": "€216+",
+    "u": "http://www.hotelvalencialasarenas.com/en/",
+    "su": "",
+    "ll": [
+     39.46647,
+     -0.32405
+    ]
+   },
+   {
+    "n": "Hotel Hospes Palau de la Mar",
+    "tier": 3,
+    "p": "€135+, breakfast €24",
+    "u": "http://www.hospes.com/en/valencia-palau_mar/",
+    "su": "",
+    "ll": [
+     39.47085,
+     -0.36662
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "El Museu de les Ciències Príncipe Felipe",
+    "ll": [
+     39.4558,
+     -0.3516
+    ]
+   },
+   {
+    "n": "L’Oceanogràfic",
+    "ll": [
+     39.4531,
+     -0.3472
+    ]
+   },
+   {
+    "n": "L’Umbracle",
+    "ll": [
+     39.4552,
+     -0.3538
+    ]
+   },
+   {
+    "n": "L'Àgora",
+    "ll": [
+     39.4539,
+     -0.3497
+    ]
+   },
+   {
+    "n": "Pont de l'Assut de l'Or",
+    "ll": [
+     39.4547,
+     -0.3497
+    ]
+   },
+   {
+    "n": "Micalet",
+    "ll": [
+     39.47529,
+     -0.3756
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Valencia"
+  ],
+  "auto": 1,
+  "q": "Q8818",
+  "arw": "بلنسية",
+  "t": [
+   17,
+   17,
+   19,
+   21,
+   24,
+   28,
+   30,
+   31,
+   28,
+   25,
+   20,
+   17
+  ],
+  "r": [
+   4,
+   4,
+   4,
+   5,
+   4,
+   2,
+   1,
+   2,
+   5,
+   5,
+   4,
+   4
+  ],
+  "st": "Valencia (1991–2020 normals), altitude:  a.s.l. — Agencia Estatal de Meteorologia (AEMET OpenData)}}",
+  "u": "https://en.wikipedia.org/wiki/Valencia#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Malvarrosa_Beach%2C_Valencia%2C_Spain_%2829812271043%29.jpg/960px-Malvarrosa_Beach%2C_Valencia%2C_Spain_%2829812271043%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Malvarrosa_Beach%2C_Valencia%2C_Spain_%2829812271043%29.jpg"
+  ],
+  "tg": [
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "spain_madrid",
+  "n": "مدريد",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.4203,
+   -3.7034
+  ],
+  "f": [
+   "متحف برادو",
+   "حديقة ريتيرو وبحيرتها",
+   "تسوق في غران فيا"
+  ],
+  "v": "عاصمة إسبانيا، مدينة متاحف عالمية وتسوق وحدائق واسعة، ومنها رحلات قصيرة إلى طليطلة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hostal San Martin",
+    "tier": 1,
+    "p": "Singles: €30-36; Doubles: €42-48",
+    "u": "http://www.hostal-sanmartin.com",
+    "su": "",
+    "ll": [
+     40.42084,
+     -3.70468
+    ]
+   },
+   {
+    "n": "Hotel ibis Styles Madrid Prado",
+    "tier": 1,
+    "p": "",
+    "u": "https://all.accor.com/hotel/8052/index.en.shtml",
+    "su": "",
+    "ll": [
+     40.41488,
+     -3.69902
+    ]
+   },
+   {
+    "n": "Hostal Plaza d'Ort",
+    "tier": 1,
+    "p": "Singles €55-68, doubles €60+",
+    "u": "https://www.facebook.com/pages/Hostal-Plaza-Dort-en-el-centro-de-Madrid/159717944048087",
+    "su": "",
+    "ll": [
+     40.41427,
+     -3.70244
+    ]
+   },
+   {
+    "n": "Hotel NH Nacional",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.nh-hotels.com/nh/en/hotels/spain/madrid/nh-nacional.html",
+    "su": "",
+    "ll": [
+     40.41011,
+     -3.69279
+    ]
+   },
+   {
+    "n": "Artistic Bed & Breakfast",
+    "tier": 2,
+    "p": "€60/night",
+    "u": "http://www.artisticbandb.com",
+    "su": "",
+    "ll": [
+     40.41386,
+     -3.69824
+    ]
+   },
+   {
+    "n": "Asturias",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotel-asturias.com/",
+    "su": "",
+    "ll": [
+     40.4168,
+     -3.70012
+    ]
+   },
+   {
+    "n": "Petit Palace Lealtad Plaza",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.petitpalace-lealtadmadrid.com/",
+    "su": "",
+    "ll": [
+     40.41674,
+     -3.69099
+    ]
+   },
+   {
+    "n": "Hotel De Las Letras",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hoteldelasletras.com/",
+    "su": "",
+    "ll": [
+     40.4195,
+     -3.69949
+    ]
+   },
+   {
+    "n": "Maria Elena Palace",
+    "tier": 3,
+    "p": "",
+    "u": "http://hotelmariaelenapalace.selectionofhotels.com/",
+    "su": "",
+    "ll": [
+     40.41838,
+     -3.70135
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Plaza de Cibeles",
+    "ll": [
+     40.41932,
+     -3.69307
+    ]
+   },
+   {
+    "n": "Museo del Prado",
+    "ll": [
+     40.41381,
+     -3.69224
+    ]
+   },
+   {
+    "n": "Museo Nacional Centro de Arte Reina Sofía",
+    "ll": [
+     40.40819,
+     -3.69428
+    ]
+   },
+   {
+    "n": "Museo Thyssen-Bornemisza",
+    "ll": [
+     40.41631,
+     -3.69504
+    ]
+   },
+   {
+    "n": "CaixaForum Madrid",
+    "ll": [
+     40.41116,
+     -3.69357
+    ]
+   },
+   {
+    "n": "Museo Naval de Madrid",
+    "ll": [
+     40.41755,
+     -3.69273
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Madrid"
+  ],
+  "auto": 1,
+  "q": "Q2807",
+  "arw": "مدريد",
+  "t": [
+   10,
+   12,
+   16,
+   19,
+   23,
+   29,
+   33,
+   32,
+   27,
+   20,
+   14,
+   10
+  ],
+  "r": [
+   6,
+   5,
+   5,
+   7,
+   7,
+   3,
+   2,
+   2,
+   4,
+   7,
+   7,
+   6
+  ],
+  "st": "Madrid (667&nbsp;m), Buen Retiro Park in the city centre (1991–2020 normals, sun — Agencia Estatal de Meteorología",
+  "u": "https://en.wikipedia.org/wiki/Madrid#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Gran_V%C3%ADa_%28Madrid%29_1.jpg/960px-Gran_V%C3%ADa_%28Madrid%29_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_%28Madrid%29_1.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ],
+  "imgt": "Gran Vía, Madrid"
+ },
+ {
+  "k": "spain_tarragona",
+  "n": "تاراغونا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.116,
+   1.25
+  ],
+  "f": [
+   "المدرج الروماني المطل على البحر",
+   "مدينة ألعاب بورت أفينتورا",
+   "شواطئ كوستا دورادا"
+  ],
+  "v": "مدينة ساحلية بآثار رومانية مطلة على البحر، قريبة من مدينة ألعاب بورت أفينتورا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Catalunya Express",
+    "tier": 2,
+    "p": "B&B double €90",
+    "u": "https://www.hcatalunyaexpress.com",
+    "su": "",
+    "ll": [
+     41.1117,
+     1.2518
+    ]
+   },
+   {
+    "n": "Hotel Tarragona Centro Urbis",
+    "tier": 2,
+    "p": "Double (room only) €90",
+    "u": "https://www.hotel-bb.com/es/hotel/tarragona-centro-urbis",
+    "su": "",
+    "ll": [
+     41.1152,
+     1.2497
+    ]
+   },
+   {
+    "n": "Hotel SB Express Tarragona",
+    "tier": 2,
+    "p": "B& B double €120",
+    "u": "https://www.sb-hotels.com/hoteles/tarragona/express-tarragona/",
+    "su": "",
+    "ll": [
+     41.1236,
+     1.2367
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Casa Castellarnau",
+    "ll": [
+     41.1178,
+     1.2554
+    ]
+   },
+   {
+    "n": "Casa Canals",
+    "ll": [
+     41.1181,
+     1.26018
+    ]
+   },
+   {
+    "n": "Museo de Arte Moderno",
+    "ll": [
+     41.1173,
+     1.2585
+    ]
+   },
+   {
+    "n": "Museu del Port",
+    "ll": [
+     41.11,
+     1.2451
+    ]
+   },
+   {
+    "n": "Circ romà",
+    "ll": [
+     41.1159,
+     1.2571
+    ]
+   },
+   {
+    "n": "Teatre romà",
+    "ll": [
+     41.1129,
+     1.2494
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Tarragona"
+  ],
+  "auto": 1,
+  "q": "Q15088",
+  "arw": "طركونة",
+  "t": [
+   12,
+   15,
+   18,
+   20,
+   22,
+   26,
+   29,
+   30,
+   28,
+   22,
+   16,
+   13
+  ],
+  "r": [
+   5,
+   4,
+   5,
+   6,
+   6,
+   4,
+   3,
+   4,
+   5,
+   6,
+   5,
+   5
+  ],
+  "st": "Vila-seca (1971–2000) <small> town in Tarragona province, ( south-west of Tarrag — Servei Meteorològic de Catalunya",
+  "u": "https://en.wikipedia.org/wiki/Tarragona#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Roman_circus_of_Tarraco_01.jpg/960px-Roman_circus_of_Tarraco_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Roman_circus_of_Tarraco_01.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "spain_palmademallorca",
+  "n": "بالما دي مايوركا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   39.567,
+   2.65
+  ],
+  "f": [
+   "قلعة بيلفير",
+   "جبال ترامونتانا وقراها",
+   "شواطئ وخلجان صافية"
+  ],
+  "v": "عاصمة جزيرة مايوركا، تجمع البلدة القديمة والشواطئ، ومنها تصلون إلى جبال ترامونتانا وقراها.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Isla Mallorca",
+    "tier": 2,
+    "p": "B&B double €250",
+    "u": "https://www.islamallorca.com",
+    "su": "",
+    "ll": [
+     39.569,
+     2.6279
+    ]
+   },
+   {
+    "n": "Hotel Palladium",
+    "tier": 2,
+    "p": "B&B double €150",
+    "u": "https://www.hotelpalladium.com/",
+    "su": "",
+    "ll": [
+     39.5753,
+     2.6447
+    ]
+   },
+   {
+    "n": "Sant Jaume Design Hotel",
+    "tier": 2,
+    "p": "B&B double €400",
+    "u": "https://www.santjaumedesignhotel.com/",
+    "su": "",
+    "ll": [
+     39.5737,
+     2.6481
+    ]
+   },
+   {
+    "n": "Portixol Hotel",
+    "tier": 3,
+    "p": "B&B double €600",
+    "u": "https://www.portixol.com/",
+    "su": "",
+    "ll": [
+     39.5601,
+     2.6697
+    ]
+   },
+   {
+    "n": "Gran Melia Victoria",
+    "tier": 3,
+    "p": "B&B double €180",
+    "u": "https://www.melia.com/en/hotels/spain/majorca/victoria-gran-melia",
+    "su": "",
+    "ll": [
+     39.5635,
+     2.6266
+    ]
+   },
+   {
+    "n": "Palacio Ca Sa Galesa",
+    "tier": 3,
+    "p": "B&B double €350",
+    "u": "https://www.palaciocasagalesa.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Fundación Juan March Palma",
+    "ll": [
+     39.5722,
+     2.652
+    ]
+   },
+   {
+    "n": "Llotja de Palma",
+    "ll": [
+     39.56833,
+     2.64431
+    ]
+   },
+   {
+    "n": "Es Baluard Museu d'Art Contemporani",
+    "ll": [
+     39.5703,
+     2.6411
+    ]
+   },
+   {
+    "n": "Pueblo Español",
+    "ll": [
+     39.5724,
+     2.627
+    ]
+   },
+   {
+    "n": "Castell de Bellver",
+    "ll": [
+     39.5638,
+     2.6193
+    ]
+   },
+   {
+    "n": "Pilar and Joan Miro Foundation",
+    "ll": [
+     39.5549,
+     2.6096
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Palma_de_Mallorca"
+  ],
+  "auto": 1,
+  "q": "Q8826",
+  "arw": "ميورقة (مدينة)",
+  "t": [
+   16,
+   16,
+   18,
+   20,
+   23,
+   27,
+   30,
+   30,
+   27,
+   24,
+   20,
+   17
+  ],
+  "r": [
+   6,
+   6,
+   5,
+   5,
+   3,
+   2,
+   1,
+   2,
+   5,
+   6,
+   7,
+   6
+  ],
+  "st": "Palma de Mallorca (Puerto de Palma)<br>WMO ID: 08301; Climate ID: B228; coordina — State Meteorological Agency/AEMET OpenData",
+  "u": "https://en.wikipedia.org/wiki/Palma_de_Mallorca#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/8/83/Castillo_de_Bellver.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Castillo_de_Bellver.jpg"
+  ],
+  "tg": [
+   "ترفيه وحدائق"
+  ],
+  "imgt": "Bellver Castle"
+ },
+ {
+  "k": "spain_alicante",
+  "n": "أليكانتي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   38.3453,
+   -0.4831
+  ],
+  "f": [
+   "قلعة سانتا باربرا",
+   "ممشى إكسبلانادا",
+   "جزيرة تاباركا"
+  ],
+  "v": "مدينة شاطئية مشمسة بممشى بحري وقلعة على جبل، أسعارها أهدأ من مدن الساحل المشهورة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel San Remo",
+    "tier": 1,
+    "p": "Doubles €40, breakfast €3",
+    "u": "http://www.hotelsanremo.net/",
+    "su": "",
+    "ll": [
+     38.34565,
+     -0.48705
+    ]
+   },
+   {
+    "n": "La Milagrosa Bed & Breakfast",
+    "tier": 2,
+    "p": "€42+ (singles), €75+ (doubles)",
+    "u": "http://lamilagrosa.eu/en/",
+    "su": "",
+    "ll": [
+     38.34612,
+     -0.47978
+    ]
+   },
+   {
+    "n": "Hotel Les Monges Palace",
+    "tier": 2,
+    "p": "Doubles €70, including breakfast",
+    "u": "http://www.lesmonges.es/wpmonges/",
+    "su": "",
+    "ll": [
+     38.34588,
+     -0.48153
+    ]
+   },
+   {
+    "n": "Hotel NH Rambla de Alicante",
+    "tier": 2,
+    "p": "Doubles €63+, including breakfast",
+    "u": "https://www.nh-hotels.com/hotel/nh-rambla-de-alicante",
+    "su": "",
+    "ll": [
+     38.34721,
+     -0.48513
+    ]
+   },
+   {
+    "n": "Hotel Hospes Amérigo",
+    "tier": 3,
+    "p": "Doubles €150+, including breakfast",
+    "u": "http://www.hospes.com/en/alicante-amerigo/",
+    "su": "",
+    "ll": [
+     38.34461,
+     -0.48266
+    ]
+   },
+   {
+    "n": "Hotel NH Alicante",
+    "tier": 3,
+    "p": "Doubles €155, including breakfast",
+    "u": "https://www.nh-hotels.com/hotel/nh-alicante",
+    "su": "",
+    "ll": [
+     38.33645,
+     -0.50714
+    ]
+   },
+   {
+    "n": "Sercotel Spa Porta Maris",
+    "tier": 3,
+    "p": "Doubles €100+, including breakfast",
+    "u": "https://www.melia.com/en/hotels/spain/alicante/hotel-spa-porta-maris-by-melia/index.htm",
+    "su": "",
+    "ll": [
+     38.34231,
+     -0.47866
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Castell de la Santa Bàrbara",
+    "ll": [
+     38.34887,
+     -0.47815
+    ]
+   },
+   {
+    "n": "Museu de la Ciutat d'Alacant",
+    "ll": [
+     38.34923,
+     -0.4777
+    ]
+   },
+   {
+    "n": "Lucentum Archaeological Site",
+    "ll": [
+     38.36489,
+     -0.43872
+    ]
+   },
+   {
+    "n": "Castell de Sant Ferran",
+    "ll": [
+     38.35145,
+     -0.49089
+    ]
+   },
+   {
+    "n": "Museu Arqueològic Provincial d'Alacant",
+    "ll": [
+     38.35392,
+     -0.47616
+    ]
+   },
+   {
+    "n": "Museu de Belles Arts Gravina",
+    "ll": [
+     38.34559,
+     -0.47956
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Alicante"
+  ],
+  "auto": 1,
+  "q": "Q11959",
+  "arw": "لقنت",
+  "t": [
+   17,
+   18,
+   20,
+   22,
+   25,
+   28,
+   31,
+   31,
+   29,
+   25,
+   21,
+   18
+  ],
+  "r": [
+   3,
+   3,
+   4,
+   4,
+   3,
+   1,
+   0,
+   2,
+   3,
+   4,
+   4,
+   4
+  ],
+  "st": "Alicante,  (1991–2020 normals, extremes 1960-present) — Agencia Estatal de Meteorología (AEMET OpenData)",
+  "u": "https://en.wikipedia.org/wiki/Alicante#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/8/85/Alicante%2C_Spain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Alicante%2C_Spain.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "spain_ronda",
+  "n": "رندة",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   36.7372,
+   -5.1647
+  ],
+  "f": [
+   "الجسر الجديد فوق الوادي",
+   "الحمامات العربية",
+   "إطلالات على جبال الأندلس"
+  ],
+  "v": "بلدة أندلسية على حافة وادٍ عميق يعبره جسر حجري عالٍ، من أجمل محطات الريف الأندلسي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hostal Doña Carmen",
+    "tier": 1,
+    "p": "€20+/singles",
+    "u": "",
+    "su": "",
+    "ll": [
+     36.74461,
+     -5.16437
+    ]
+   },
+   {
+    "n": "Hostal Ronda Sol",
+    "tier": 1,
+    "p": "€17/singles, €29/doubles; all rooms have shared bathroom",
+    "u": "http://hostalrondasol.com/",
+    "su": "",
+    "ll": [
+     36.744,
+     -5.16458
+    ]
+   },
+   {
+    "n": "Hotel Andalucía",
+    "tier": 1,
+    "p": "€22+/singles, €30+/doubles, €4 for breakfast",
+    "u": "http://www.hotel-andalucia.net/",
+    "su": "",
+    "ll": [
+     36.74784,
+     -5.16183
+    ]
+   },
+   {
+    "n": "Hotel Acinipo",
+    "tier": 2,
+    "p": "€50+/doubles",
+    "u": "",
+    "su": "",
+    "ll": [
+     36.74166,
+     -5.16692
+    ]
+   },
+   {
+    "n": "Hotel Catalonia Reina Victoria",
+    "tier": 2,
+    "p": "€65+",
+    "u": "http://www.hoteles-catalonia.com/en/our_hotels/europa/spain/andalucia/ronda/hotel_catalonia_reina_victoria/index.jsp",
+    "su": "",
+    "ll": [
+     36.74687,
+     -5.16957
+    ]
+   },
+   {
+    "n": "Hotel Enfrente Arte Ronda",
+    "tier": 2,
+    "p": "€80-105 including breakfast",
+    "u": "http://www.enfrentearte.com",
+    "su": "",
+    "ll": [
+     36.7406,
+     -5.1618
+    ]
+   },
+   {
+    "n": "Hotel Molino del Arco",
+    "tier": 3,
+    "p": "€80+/doubles",
+    "u": "http://www.hotelmolinodelarco.com/en/",
+    "su": "",
+    "ll": [
+     36.78048,
+     -5.17569
+    ]
+   },
+   {
+    "n": "Hotel Montelirio",
+    "tier": 3,
+    "p": "€87-130",
+    "u": "http://www.hotelmontelirio.com/en/",
+    "su": "",
+    "ll": [
+     36.73966,
+     -5.16608
+    ]
+   },
+   {
+    "n": "Parador de Ronda",
+    "tier": 3,
+    "p": "€120+",
+    "u": "http://www.parador.es/en/paradores/parador-de-ronda",
+    "su": "",
+    "ll": [
+     36.74097,
+     -5.16666
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Puente Nuevo",
+    "ll": [
+     36.74063,
+     -5.16585
+    ]
+   },
+   {
+    "n": "Parque Alameda",
+    "ll": [
+     36.74339,
+     -5.16801
+    ]
+   },
+   {
+    "n": "Palacio de Mondragón",
+    "ll": [
+     36.73768,
+     -5.16654
+    ]
+   },
+   {
+    "n": "Puente Viejo",
+    "ll": [
+     36.73972,
+     -5.1633
+    ]
+   },
+   {
+    "n": "Arco de Felipe V",
+    "ll": [
+     36.73941,
+     -5.16345
+    ]
+   },
+   {
+    "n": "Baños Árabes",
+    "ll": [
+     36.73842,
+     -5.16319
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ronda"
+  ],
+  "auto": 1,
+  "q": "Q13153",
+  "arw": "رندة",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ronda_aerial.jpg/960px-Ronda_aerial.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ronda_aerial.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "spain_sansebastian",
+  "n": "سان سيباستيان",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.3207,
+   -1.9845
+  ],
+  "f": [
+   "شاطئ لا كونتشا",
+   "جبل إيغيلدو وإطلالته",
+   "ممشى الخليج"
+  ],
+  "v": "مدينة ساحلية أنيقة على خليج هلالي، صيفها معتدل ومشيها ممتع.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Anoeta",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Avenida",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Pension Edorta",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.pensionedorta.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Maria Cristina,",
+    "tier": 3,
+    "p": "€400 -900",
+    "u": "http://www.hotel-mariacristina.com/",
+    "su": "",
+    "ll": [
+     43.3218,
+     -1.9801
+    ]
+   },
+   {
+    "n": "Hotel Mercure Monte Igueldo",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Arima Hotel and Spa",
+    "tier": 3,
+    "p": "",
+    "u": "https://arimahotel.com/en/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "San Telmo Museum",
+    "ll": [
+     43.32507,
+     -1.98487
+    ]
+   },
+   {
+    "n": "Faro de la plata",
+    "ll": [
+     43.33485,
+     -1.93383
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/San_Sebastián"
+  ],
+  "auto": 1,
+  "q": "Q10313",
+  "arw": "سان سبستيان",
+  "t": [
+   13,
+   14,
+   16,
+   18,
+   21,
+   23,
+   25,
+   26,
+   24,
+   21,
+   16,
+   14
+  ],
+  "r": [
+   14,
+   12,
+   12,
+   13,
+   12,
+   10,
+   10,
+   10,
+   11,
+   12,
+   14,
+   13
+  ],
+  "st": "San Sebastián Airport Hondarribia, ( east of San Sebastián) (1991–2020, extremes — Météo Climat",
+  "u": "https://en.wikipedia.org/wiki/San_Sebastián#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/San_Sebasti%C3%A1n_-_Ayuntamiento_10.jpg/960px-San_Sebasti%C3%A1n_-_Ayuntamiento_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:San_Sebasti%C3%A1n_-_Ayuntamiento_10.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "spain_santander",
+  "n": "سانتاندير",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.467,
+   -3.8
+  ],
+  "f": [
+   "شاطئ إل ساردينيرو",
+   "قصر ماغدالينا وحديقته",
+   "متنزه كاباركينو للحيوانات"
+  ],
+  "v": "مدينة هادئة على الساحل الشمالي، بشواطئ واسعة وطبيعة خضراء وصيف معتدل.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Dorma Coliseum",
+    "tier": 2,
+    "p": "B&B double €170",
+    "u": "https://www.eurostarshotels.com/dorma-coliseum.html",
+    "su": "",
+    "ll": [
+     43.4629,
+     -3.8086
+    ]
+   },
+   {
+    "n": "Hotel Las Brisas",
+    "tier": 2,
+    "p": "B&B double €140",
+    "u": "https://www.hotellasbrisas.net/",
+    "su": "",
+    "ll": [
+     43.4746,
+     -3.7868
+    ]
+   },
+   {
+    "n": "Gran Hotel Sardinero",
+    "tier": 2,
+    "p": "B&B double €240",
+    "u": "https://www.hotelsardinero.es/",
+    "su": "",
+    "ll": [
+     43.4725,
+     -3.7831
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Museum of Modern & Contemporary Art",
+    "ll": [
+     43.4624,
+     -3.8124
+    ]
+   },
+   {
+    "n": "Museum of Prehistory and Archaeology of Cantabria",
+    "ll": [
+     43.4622,
+     -3.804
+    ]
+   },
+   {
+    "n": "Centro Botín",
+    "ll": [
+     43.4605,
+     -3.8041
+    ]
+   },
+   {
+    "n": "Maritime Museum of Cantabria",
+    "ll": [
+     43.4633,
+     -3.7835
+    ]
+   },
+   {
+    "n": "Ethnography Museum",
+    "ll": [
+     43.4208,
+     -3.8541
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Santander"
+  ],
+  "auto": 1,
+  "q": "Q12233",
+  "arw": "شنت أندر",
+  "t": [
+   13,
+   13,
+   15,
+   16,
+   18,
+   20,
+   22,
+   23,
+   22,
+   20,
+   16,
+   14
+  ],
+  "r": [
+   13,
+   10,
+   10,
+   12,
+   10,
+   9,
+   8,
+   9,
+   9,
+   11,
+   15,
+   13
+  ],
+  "st": "Santander, downtown, 64 m (1991–2020), extremes since 1877 — Météo Climat",
+  "u": "https://en.wikipedia.org/wiki/Santander,_Spain#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/El_Palacio_de_la_Magdalena_%282%29.jpg/960px-El_Palacio_de_la_Magdalena_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:El_Palacio_de_la_Magdalena_%282%29.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "spain_tenerife",
+  "n": "تينيريفي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   28.2686,
+   -16.6056
+  ],
+  "f": [
+   "متنزه تيدي البركاني وتلفريكه",
+   "رحلات مشاهدة الحيتان",
+   "جو معتدل حتى في الشتاء"
+  ],
+  "v": "أكبر جزر الكناري، جوها معتدل طول السنة، وفيها شواطئ وبركان تيدي ومنتجعات كثيرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hostal Berlín",
+    "tier": 1,
+    "p": "Singles/doubles with shared toilet €20/40, singles/doubles w",
+    "u": "http://www.hostalberlin.es/",
+    "su": "",
+    "ll": [
+     28.48387,
+     -16.32413
+    ]
+   },
+   {
+    "n": "Hotel Aguere",
+    "tier": 2,
+    "p": "Singles €62, doubles €80, includes breakfast",
+    "u": "http://www.hotelaguere.es/?lang=en",
+    "su": "",
+    "ll": [
+     28.48947,
+     -16.31833
+    ]
+   },
+   {
+    "n": "Hotel Laguna Nivaria",
+    "tier": 2,
+    "p": "Singles from €90, doubles from €110, includes breakfast",
+    "u": "http://www.lagunanivaria.com/en/",
+    "su": "",
+    "ll": [
+     28.48703,
+     -16.31326
+    ]
+   },
+   {
+    "n": "Casa Rural Finca El Picacho",
+    "tier": 2,
+    "p": "",
+    "u": "https://fincaelpicacho.negocio.site/",
+    "su": "",
+    "ll": [
+     28.52335,
+     -16.36612
+    ]
+   },
+   {
+    "n": "MC San Agustin",
+    "tier": 3,
+    "p": "€74",
+    "u": "http://www.hotels-mc.com/",
+    "su": "",
+    "ll": [
+     28.48924,
+     -16.31423
+    ]
+   },
+   {
+    "n": "Hotel Tigaiga",
+    "tier": 3,
+    "p": "From €184 (doubles, half-board)",
+    "u": "http://tigaiga.com/en/",
+    "su": "",
+    "ll": [
+     28.41056,
+     -16.54935
+    ]
+   },
+   {
+    "n": "Hotel Best Semiramis",
+    "tier": 3,
+    "p": "",
+    "u": "https://hotelbestsemiramis.vivehotels.com/",
+    "su": "",
+    "ll": [
+     28.4164,
+     -16.53534
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Casa Salazar",
+    "ll": [
+     28.48972,
+     -16.31556
+    ]
+   },
+   {
+    "n": "Plaza del Adelantado",
+    "ll": [
+     28.4875,
+     -16.31333
+    ]
+   },
+   {
+    "n": "Adrián Alemán de Armas Library",
+    "ll": [
+     28.49022,
+     -16.31643
+    ]
+   },
+   {
+    "n": "House of the General Captains",
+    "ll": [
+     28.48757,
+     -16.31478
+    ]
+   },
+   {
+    "n": "Cabrera Pinto Institute Museum",
+    "ll": [
+     28.49083,
+     -16.3175
+    ]
+   },
+   {
+    "n": "Royal Economic Society of Friends of the Country of Tenerife",
+    "ll": [
+     28.48948,
+     -16.31528
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Tenerife"
+  ],
+  "auto": 1,
+  "q": "Q40846",
+  "arw": "تينيريف",
+  "t": [
+   22,
+   22,
+   22,
+   23,
+   25,
+   27,
+   29,
+   30,
+   29,
+   27,
+   25,
+   23
+  ],
+  "r": [
+   4,
+   4,
+   4,
+   2,
+   1,
+   0,
+   0,
+   0,
+   1,
+   3,
+   5,
+   5
+  ],
+  "st": "Santa Cruz de Tenerife (1991–2020), Extremes (1920–present) — Agencia Estatal de Meteorología",
+  "u": "https://en.wikipedia.org/wiki/Tenerife#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Roque_Cinchado_und_Teide.jpg/960px-Roque_Cinchado_und_Teide.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Roque_Cinchado_und_Teide.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "متاحف"
+  ],
+  "imgt": "Teide"
+ },
+ {
+  "k": "spain_girona",
+  "n": "جيرونا وكوستا برافا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.9844,
+   2.8211
+  ],
+  "f": [
+   "بيوت ملونة على نهر أونيار",
+   "المشي على الأسوار القديمة",
+   "خلجان كوستا برافا"
+  ],
+  "v": "بلدة قديمة ملونة على النهر، وقاعدة مناسبة لخلجان كوستا برافا وقراها.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Bells Oficis",
+    "tier": 2,
+    "p": "Double (room only) €60",
+    "u": "https://www.bellsoficis.com/",
+    "su": "",
+    "ll": [
+     41.9832,
+     2.8241
+    ]
+   },
+   {
+    "n": "Pension Borràs",
+    "tier": 2,
+    "p": "Double (room only) €55",
+    "u": "https://www.hotelesyo.com/pension-borras/",
+    "su": "",
+    "ll": [
+     41.9824,
+     2.8252
+    ]
+   },
+   {
+    "n": "Ibis Girona Costa Brava",
+    "tier": 2,
+    "p": "Double (room only) €60",
+    "u": "https://all.accor.com/hotel/6819/index.en.shtml",
+    "su": "",
+    "ll": [
+     41.998,
+     2.8175
+    ]
+   },
+   {
+    "n": "Hotel Bellavista",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.urhbellavistagironahotel.com/",
+    "su": "",
+    "ll": [
+     41.9787,
+     2.8297
+    ]
+   },
+   {
+    "n": "Hotel Carlemany",
+    "tier": 3,
+    "p": "B&B double €120",
+    "u": "https://www.carlemany.com",
+    "su": "",
+    "ll": [
+     41.9787,
+     2.8212
+    ]
+   },
+   {
+    "n": "Hotel Ciutat de Girona",
+    "tier": 3,
+    "p": "B&B double $120",
+    "u": "https://www.hotelciutatdegirona.com/",
+    "su": "",
+    "ll": [
+     41.9847,
+     2.8229
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Banys Arabs",
+    "ll": [
+     41.9884,
+     2.8257
+    ]
+   },
+   {
+    "n": "Museu del Cinema",
+    "ll": [
+     41.9837,
+     2.8223
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Girona"
+  ],
+  "auto": 1,
+  "q": "Q7038",
+  "arw": "جرندة",
+  "t": [
+   14,
+   15,
+   17,
+   20,
+   23,
+   28,
+   31,
+   31,
+   27,
+   22,
+   17,
+   14
+  ],
+  "r": [
+   5,
+   4,
+   5,
+   7,
+   7,
+   5,
+   4,
+   5,
+   7,
+   7,
+   5,
+   4
+  ],
+  "st": "Girona Airport (1991-2020), extremes (1973-present) — Agencia Estatal de Meteorología",
+  "u": "https://en.wikipedia.org/wiki/Girona#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Girona_des_de_l_aire_edited.jpg/960px-Girona_des_de_l_aire_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Girona_des_de_l_aire_edited.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "spain_toledo",
+  "n": "طليطلة",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   39.8567,
+   -4.0244
+  ],
+  "f": [
+   "بلدة قديمة على قائمة اليونسكو",
+   "إطلالة ميرادور ديل فايي",
+   "قصر طليطلة"
+  ],
+  "v": "مدينة تاريخية على تلة يحيط بها نهر تاجة، فيها أثر أندلسي واضح. قريبة من مدريد بالقطار السريع.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Casona de la Reina",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.casonadelareyna.com/toledohotel/eng/location.html",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hesperia Toledo",
+    "tier": 2,
+    "p": "From €59",
+    "u": "http://www.nh-hotels.com/nh/en/hotels/spain/toledo/hesperia-toledo.html",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Layos Golf",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Parador de Toledo",
+    "tier": 3,
+    "p": "",
+    "u": "http://paradores-spain.com/spain/ptoledo.html",
+    "su": "",
+    "ll": [
+     39.84888,
+     -4.02302
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "The Alcazar",
+    "ll": [
+     39.85806,
+     -4.02056
+    ]
+   },
+   {
+    "n": "El Greco Museum",
+    "ll": [
+     39.8559,
+     -4.0293
+    ]
+   },
+   {
+    "n": "Museum of the Army",
+    "ll": [
+     39.8587,
+     -4.0205
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Toledo"
+  ],
+  "auto": 1,
+  "q": "Q5836",
+  "arw": "طليطلة",
+  "t": [
+   12,
+   14,
+   18,
+   21,
+   25,
+   31,
+   35,
+   35,
+   29,
+   23,
+   16,
+   12
+  ],
+  "r": [
+   5,
+   5,
+   5,
+   6,
+   6,
+   3,
+   1,
+   2,
+   3,
+   7,
+   6,
+   6
+  ],
+  "st": "Toledo, Spain, altitude  (1991–2020), extremes (1982–present) — }}",
+  "u": "https://en.wikipedia.org/wiki/Toledo,_Spain#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Toledo_%2837737041515%29.jpg/960px-Toledo_%2837737041515%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Toledo_%2837737041515%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "spain_cadiz",
+  "n": "قادس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   36.533,
+   -6.283
+  ],
+  "f": [
+   "شاطئ لا كاليتا",
+   "برج تافيرا وإطلالته",
+   "واجهة بحرية للمشي"
+  ],
+  "v": "مدينة بحرية قديمة شبه محاطة بالماء، بشواطئ داخل المدينة وأزقة بيضاء.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Pension La Cantarera",
+    "tier": 1,
+    "p": "B&B double €50",
+    "u": "https://www.hotelesyo.com/pension-cantarera/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Parador de Cádiz",
+    "tier": 2,
+    "p": "B&B double €250",
+    "u": "https://paradores.es/es/parador-de-cadiz",
+    "su": "",
+    "ll": [
+     36.5348,
+     -6.3057
+    ]
+   },
+   {
+    "n": "Las Cortes de Cádiz",
+    "tier": 2,
+    "p": "B&B double €160",
+    "u": "https://www.hotellascortes.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Argantonio",
+    "tier": 2,
+    "p": "B&B double €140",
+    "u": "https://hotelargantonio.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Torre Tavira",
+    "ll": [
+     36.532,
+     -6.2984
+    ]
+   },
+   {
+    "n": "Teatro Romano",
+    "ll": [
+     36.5283,
+     -6.2897
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Cádiz"
+  ],
+  "auto": 1,
+  "q": "Q15682",
+  "arw": "قادس",
+  "t": [
+   16,
+   17,
+   19,
+   20,
+   23,
+   26,
+   28,
+   28,
+   26,
+   24,
+   20,
+   17
+  ],
+  "r": [
+   9,
+   8,
+   8,
+   7,
+   5,
+   1,
+   0,
+   1,
+   3,
+   8,
+   9,
+   10
+  ],
+  "st": "Cádiz<br>WMO ID: 08452; Climate ID: 5973; coordinates ; elevation: ; 1991–2020 p — State Meteorological Agency/AEMET OpenData (Percent possible sunshine 1991-2013)",
+  "u": "https://en.wikipedia.org/wiki/Cádiz#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/3/35/Cadiz_aerea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Cadiz_aerea.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "spain_grancanaria",
+  "n": "غران كناريا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   27.9667,
+   -15.6
+  ],
+  "f": [
+   "كثبان ماسبالوماس",
+   "روكي نوبلو وجبال الداخل",
+   "شاطئ لاس كانتيراس"
+  ],
+  "v": "جزيرة في الكناري بكثبان رملية وشواطئ وجبال داخلية، وجوها معتدل في الشتاء.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Gran_Canaria"
+  ],
+  "auto": 1,
+  "q": "Q178925",
+  "arw": "كناريا الكبرى",
+  "t": [
+   21,
+   21,
+   22,
+   23,
+   24,
+   25,
+   27,
+   28,
+   27,
+   26,
+   24,
+   22
+  ],
+  "r": [
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "st": "Gran Canaria Airport (1981–2010 normals, 1951-2025 extremes), altitude: — Agencia Estatal de Meteorología",
+  "u": "https://en.wikipedia.org/wiki/Gran_Canaria#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Roque_Nublo_2024-12-14.jpg/960px-Roque_Nublo_2024-12-14.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Roque_Nublo_2024-12-14.jpg"
+  ],
+  "tg": [
+   "بحر"
+  ],
+  "imgt": "Roque Nublo"
  }
 ]

@@ -1,0 +1,802 @@
+[
+ {
+  "q": "Q43463",
+  "wv": "Fortaleza",
+  "ar": "فورتاليزا",
+  "arw": "فورتاليزا",
+  "enw": "Fortaleza",
+  "ll": [
+   -3.7306,
+   -38.5218
+  ],
+  "see": 25,
+  "bed": 15,
+  "lang": 112,
+  "lvl": "guide",
+  "near": [
+   677,
+   "br_noronha"
+  ],
+  "score": 33.7
+ },
+ {
+  "q": "Q48344",
+  "wv": "Recife",
+  "ar": "ريسيفي",
+  "arw": "ريسيفي",
+  "enw": "Recife",
+  "ll": [
+   -8.05,
+   -34.9
+  ],
+  "see": 56,
+  "bed": 13,
+  "lang": 110,
+  "lvl": "guide",
+  "near": [
+   542,
+   "br_noronha"
+  ],
+  "score": 33.5
+ },
+ {
+  "q": "Q40236",
+  "wv": "Manaus",
+  "ar": "ماناوس",
+  "arw": "ماناوس",
+  "enw": "Manaus",
+  "ll": [
+   -3.1,
+   -60.0167
+  ],
+  "see": 41,
+  "bed": 11,
+  "lang": 116,
+  "lvl": "usable",
+  "near": [
+   2562,
+   "br_foz"
+  ],
+  "score": 31.0
+ },
+ {
+  "q": "Q132997",
+  "wv": "Florianopolis",
+  "ar": "فلوريانوبوليس",
+  "arw": "فلوريانوبوليس",
+  "enw": "Florianópolis",
+  "ll": [
+   -27.5717,
+   -48.6256
+  ],
+  "see": 30,
+  "bed": 17,
+  "lang": 88,
+  "lvl": "usable",
+  "near": [
+   634,
+   "br_foz"
+  ],
+  "score": 28.7
+ },
+ {
+  "q": "Q2844",
+  "wv": "Brasilia",
+  "ar": "برازيليا",
+  "arw": "برازيليا",
+  "enw": "Brasília",
+  "ll": [
+   -15.844,
+   -47.8353
+  ],
+  "see": 22,
+  "bed": 5,
+  "lang": 204,
+  "lvl": "usable",
+  "near": [
+   925,
+   "rio"
+  ],
+  "score": 28.5
+ },
+ {
+  "q": "Q40269",
+  "wv": "Porto Alegre",
+  "ar": "بورتو أليغري",
+  "arw": "بورتو أليغري",
+  "enw": "Porto Alegre",
+  "ll": [
+   -30.0331,
+   -51.23
+  ],
+  "see": 12,
+  "bed": 10,
+  "lang": 113,
+  "lvl": "usable",
+  "near": [
+   598,
+   "br_foz"
+  ],
+  "score": 25.5
+ },
+ {
+  "q": "Q131620",
+  "wv": "Natal",
+  "ar": "ناتال",
+  "arw": "ناتال",
+  "enw": "Natal, Rio Grande do Norte",
+  "ll": [
+   -5.795,
+   -35.2089
+  ],
+  "see": 18,
+  "bed": 7,
+  "lang": 89,
+  "lvl": "usable",
+  "near": [
+   377,
+   "br_noronha"
+  ],
+  "score": 24.9
+ },
+ {
+  "q": "Q188905",
+  "wv": "Ouro Preto",
+  "ar": "أورو براتو",
+  "arw": "أورو براتو",
+  "enw": "Ouro Preto",
+  "ll": [
+   -20.3853,
+   -43.5036
+  ],
+  "see": 14,
+  "bed": 12,
+  "lang": 59,
+  "lvl": "guide",
+  "near": [
+   283,
+   "rio"
+  ],
+  "score": 24.9
+ },
+ {
+  "q": "Q4361",
+  "wv": "Curitiba",
+  "ar": "كوريتيبا",
+  "arw": "كوريتيبا",
+  "enw": "Curitiba",
+  "ll": [
+   -25.4167,
+   -49.25
+  ],
+  "see": 32,
+  "bed": 4,
+  "lang": 243,
+  "lvl": "usable",
+  "near": [
+   535,
+   "br_foz"
+  ],
+  "score": 24.3
+ },
+ {
+  "q": "Q168376",
+  "wv": "Vitória",
+  "ar": "فيتوريا، البرازيل",
+  "arw": "فيتوريا (البرازيل)",
+  "enw": "Vitória, Espírito Santo",
+  "ll": [
+   -20.3189,
+   -40.3378
+  ],
+  "see": 18,
+  "bed": 6,
+  "lang": 75,
+  "lvl": "usable",
+  "near": [
+   411,
+   "rio"
+  ],
+  "score": 23.4
+ },
+ {
+  "q": "Q42800",
+  "wv": "Belo Horizonte",
+  "ar": "بيلو هوريزونتي",
+  "arw": "بيلو هوريزونتي",
+  "enw": "Belo Horizonte",
+  "ll": [
+   -19.9167,
+   -43.9333
+  ],
+  "see": 9,
+  "bed": 5,
+  "lang": 123,
+  "lvl": "usable",
+  "near": [
+   342,
+   "rio"
+  ],
+  "score": 23.3
+ },
+ {
+  "q": "Q36947",
+  "wv": "Salvador",
+  "ar": "سالفادور",
+  "arw": "سلفادور (باهيا)",
+  "enw": "Salvador, Bahia",
+  "ll": [
+   -12.9801,
+   -38.4824
+  ],
+  "see": 5,
+  "bed": 39,
+  "lang": 122,
+  "lvl": "usable",
+  "near": [
+   1210,
+   "rio"
+  ],
+  "score": 23.3
+ },
+ {
+  "q": "Q28441",
+  "wv": "São Luís",
+  "ar": "ساو لويز",
+  "arw": "ساو لويز",
+  "enw": "São Luís, Maranhão",
+  "ll": [
+   -2.4862,
+   -44.242
+  ],
+  "see": 12,
+  "bed": 11,
+  "lang": 81,
+  "lvl": "usable",
+  "near": [
+   1321,
+   "br_noronha"
+  ],
+  "score": 22.9
+ },
+ {
+  "q": "Q36332",
+  "wv": "Iguaçu Falls",
+  "ar": "شلالات إجوازو",
+  "arw": "شلالات إجوازو",
+  "enw": "Iguazu Falls",
+  "ll": [
+   -25.695,
+   -54.436
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 91,
+  "lvl": "guide",
+  "near": [
+   22,
+   "br_foz"
+  ],
+  "score": 20.4
+ },
+ {
+  "q": "Q83189",
+  "wv": "Goiânia",
+  "ar": "غويانيا",
+  "arw": "غويانيا",
+  "enw": "Goiânia",
+  "ll": [
+   -16.6667,
+   -49.25
+  ],
+  "see": 18,
+  "bed": 7,
+  "lang": 92,
+  "lvl": "usable",
+  "near": [
+   941,
+   "rio"
+  ],
+  "score": 20.2
+ },
+ {
+  "q": "Q168929",
+  "wv": "Campo Grande",
+  "ar": "كامبو غراندي",
+  "arw": "كامبو غراندي",
+  "enw": "Campo Grande",
+  "ll": [
+   -20.46,
+   -54.61
+  ],
+  "see": 8,
+  "bed": 7,
+  "lang": 79,
+  "lvl": "usable",
+  "near": [
+   565,
+   "br_foz"
+  ],
+  "score": 20.1
+ },
+ {
+  "q": "Q271215",
+  "wv": "Corumbá",
+  "ar": "كورومبا",
+  "arw": "كورومبا",
+  "enw": "Corumbá",
+  "ll": [
+   -19.0089,
+   -57.6528
+  ],
+  "see": 13,
+  "bed": 9,
+  "lang": 47,
+  "lvl": "usable",
+  "near": [
+   792,
+   "br_foz"
+  ],
+  "score": 20.1
+ },
+ {
+  "q": "Q8678",
+  "wv": "Rio de Janeiro",
+  "ar": "ريو دي جانيرو",
+  "arw": "ريو دي جانيرو",
+  "enw": "Rio de Janeiro",
+  "ll": [
+   -22.9094,
+   -43.455
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 264,
+  "lvl": "usable",
+  "near": [
+   29,
+   "rio"
+  ],
+  "score": 19.2
+ },
+ {
+  "q": "Q174",
+  "wv": "São Paulo",
+  "ar": "ساو باولو",
+  "arw": "ساو باولو",
+  "enw": "São Paulo",
+  "ll": [
+   -23.55,
+   -46.6333
+  ],
+  "see": 2,
+  "bed": 0,
+  "lang": 226,
+  "lvl": "usable",
+  "near": [
+   361,
+   "rio"
+  ],
+  "score": 18.8
+ },
+ {
+  "q": "Q167436",
+  "wv": "João Pessoa",
+  "ar": "جواو بيسوا",
+  "arw": "جواو بيسوا",
+  "enw": "João Pessoa, Paraíba",
+  "ll": [
+   -7.0833,
+   -34.8333
+  ],
+  "see": 4,
+  "bed": 7,
+  "lang": 74,
+  "lvl": "usable",
+  "near": [
+   448,
+   "br_noronha"
+  ],
+  "score": 18.1
+ },
+ {
+  "q": "Q168888",
+  "wv": "Maceió",
+  "ar": "ماسايو",
+  "arw": "ماسايو",
+  "enw": "Maceió",
+  "ll": [
+   -9.6658,
+   -35.735
+  ],
+  "see": 6,
+  "bed": 1,
+  "lang": 83,
+  "lvl": "usable",
+  "near": [
+   743,
+   "br_noronha"
+  ],
+  "score": 17.6
+ },
+ {
+  "q": "Q156819",
+  "wv": "Joinville",
+  "ar": "جوينفيل",
+  "arw": "جوينفيل",
+  "enw": "Joinville",
+  "ll": [
+   -26.3039,
+   -48.8458
+  ],
+  "see": 17,
+  "bed": 7,
+  "lang": 57,
+  "lvl": "usable",
+  "near": [
+   580,
+   "br_foz"
+  ],
+  "score": 16.9
+ },
+ {
+  "q": "Q170762",
+  "wv": "Cuiabá",
+  "ar": "كويابا",
+  "arw": "كويابا",
+  "enw": "Cuiabá",
+  "ll": [
+   -15.5958,
+   -56.0969
+  ],
+  "see": 0,
+  "bed": 4,
+  "lang": 81,
+  "lvl": "usable",
+  "near": [
+   1117,
+   "br_foz"
+  ],
+  "score": 16.1
+ },
+ {
+  "q": "Q694833",
+  "wv": "Gramado",
+  "ar": "جرامودا",
+  "arw": "جرامودا",
+  "enw": "Gramado",
+  "ll": [
+   -29.38,
+   -50.87
+  ],
+  "see": 7,
+  "bed": 5,
+  "lang": 42,
+  "lvl": "usable",
+  "near": [
+   562,
+   "br_foz"
+  ],
+  "score": 16.0
+ },
+ {
+  "q": "Q81882",
+  "wv": "Santos",
+  "ar": "سانتوس",
+  "arw": "سانتوس، ساو باولو",
+  "enw": "Santos, São Paulo",
+  "ll": [
+   -23.937,
+   -46.3251
+  ],
+  "see": 6,
+  "bed": 11,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   342,
+   "rio"
+  ],
+  "score": 16.0
+ },
+ {
+  "q": "Q165341",
+  "wv": "Teresina",
+  "ar": "تيريسينا",
+  "arw": "تيريسينا",
+  "enw": "Teresina",
+  "ll": [
+   -5.0949,
+   -42.8042
+  ],
+  "see": 8,
+  "bed": 7,
+  "lang": 74,
+  "lvl": "usable",
+  "near": [
+   1159,
+   "br_noronha"
+  ],
+  "score": 14.7
+ },
+ {
+  "q": "Q12829733",
+  "wv": "Belém",
+  "ar": "بليم",
+  "arw": "بليم",
+  "enw": "Belém",
+  "ll": [
+   -1.45,
+   -48.5
+  ],
+  "see": 1,
+  "bed": 8,
+  "lang": 100,
+  "lvl": "usable",
+  "near": [
+   1806,
+   "br_noronha"
+  ],
+  "score": 14.4
+ },
+ {
+  "q": "Q40040",
+  "wv": "Amazonas (Brazil)",
+  "ar": "الأمازون",
+  "arw": "الأمازون (ولاية)",
+  "enw": "Amazonas (Brazilian state)",
+  "ll": [
+   -5,
+   -63
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 106,
+  "lvl": "outline",
+  "near": [
+   2454,
+   "br_foz"
+  ],
+  "score": 13.8
+ },
+ {
+  "q": "Q242906",
+  "wv": "Ponta Grossa",
+  "ar": "بونتا غروسا",
+  "arw": "بونتا غروسا",
+  "enw": "Ponta Grossa",
+  "ll": [
+   -25.09,
+   -50.16
+  ],
+  "see": 12,
+  "bed": 3,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   447,
+   "br_foz"
+  ],
+  "score": 12.9
+ },
+ {
+  "q": "Q155557",
+  "wv": "Blumenau",
+  "ar": "بلوميناو",
+  "arw": "بلوميناو",
+  "enw": "Blumenau",
+  "ll": [
+   -26.9333,
+   -49.05
+  ],
+  "see": 9,
+  "bed": 4,
+  "lang": 57,
+  "lvl": "usable",
+  "near": [
+   573,
+   "br_foz"
+  ],
+  "score": 12.7
+ },
+ {
+  "q": "Q427697",
+  "wv": "Goiás (city)",
+  "ar": "غوياس (مدينة)",
+  "arw": "غوياس (مدينة)",
+  "enw": "Goiás, Goiás",
+  "ll": [
+   -15.9222,
+   -50.1378
+  ],
+  "see": 8,
+  "bed": 6,
+  "lang": 50,
+  "lvl": "usable",
+  "near": [
+   1066,
+   "rio"
+  ],
+  "score": 12.4
+ },
+ {
+  "q": "Q180215",
+  "wv": "Macapá",
+  "ar": "ماكابا",
+  "arw": "ماكابا",
+  "enw": "Macapá",
+  "ll": [
+   0.0339,
+   -51.0664
+  ],
+  "see": 5,
+  "bed": 5,
+  "lang": 69,
+  "lvl": "usable",
+  "near": [
+   2116,
+   "br_noronha"
+  ],
+  "score": 12.4
+ },
+ {
+  "q": "Q157603",
+  "wv": "Pantanal",
+  "ar": "بَنتَنال",
+  "arw": "بانتانال",
+  "enw": "Pantanal",
+  "ll": [
+   -18,
+   -56.5
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 66,
+  "lvl": "outline",
+  "near": [
+   861,
+   "br_foz"
+  ],
+  "score": 11.7
+ },
+ {
+  "q": "Q988797",
+  "wv": "Pirenópolis",
+  "ar": "بيرونوبوليس",
+  "arw": "بيرونوبوليس",
+  "enw": "Pirenópolis",
+  "ll": [
+   -15.85,
+   -48.95
+  ],
+  "see": 3,
+  "bed": 9,
+  "lang": 31,
+  "lvl": "usable",
+  "near": [
+   992,
+   "rio"
+  ],
+  "score": 9.8
+ },
+ {
+  "q": "Q4777",
+  "wv": "Mount Roraima",
+  "ar": "جبل رورايما",
+  "arw": "جبل رورايما",
+  "enw": "Mount Roraima",
+  "ll": [
+   5.1433,
+   -60.7625
+  ],
+  "see": 7,
+  "bed": 4,
+  "lang": 58,
+  "lvl": "outline",
+  "near": [
+   3303,
+   "br_noronha"
+  ],
+  "score": 9.0
+ },
+ {
+  "q": "Q647777",
+  "wv": "Lençóis Maranhenses",
+  "ar": "منتزه لينسويس مارنيانسيس الوطني",
+  "arw": "منتزه لينسويس مارنيانسيس الوطني",
+  "enw": "Lençóis Maranhenses National Park",
+  "ll": [
+   -2.5333,
+   -43.1167
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 46,
+  "lvl": "outline",
+  "near": [
+   1197,
+   "br_noronha"
+  ],
+  "score": 8.8
+ },
+ {
+  "q": "Q869571",
+  "wv": "Rio Grande (Rio Grande do Sul)",
+  "ar": "ريو غراندي، ريو غراندي دو سول",
+  "arw": "ريو غراندي، ريو غراندي دو سول",
+  "enw": "Rio Grande, Rio Grande do Sul",
+  "ll": [
+   -32.035,
+   -52.0986
+  ],
+  "see": 3,
+  "bed": 3,
+  "lang": 38,
+  "lvl": "usable",
+  "near": [
+   762,
+   "br_foz"
+  ],
+  "score": 8.4
+ },
+ {
+  "q": "Q267394",
+  "wv": "Serra da Capivara National Park",
+  "ar": "حديقة سيرا دا كابيفارا الوطنية",
+  "arw": "حديقة سيرا دا كابيفارا الوطنية",
+  "enw": "Serra da Capivara National Park",
+  "ll": [
+   -8.6667,
+   -42.55
+  ],
+  "see": 5,
+  "bed": 4,
+  "lang": 44,
+  "lvl": "outline",
+  "near": [
+   1241,
+   "br_noronha"
+  ],
+  "score": 7.0
+ },
+ {
+  "q": "Q2266463",
+  "wv": "Chapada Diamantina National Park",
+  "ar": "حديقة تشابادا ديامانتينا الوطنية",
+  "arw": "حديقة تشابادا ديامانتينا الوطنية",
+  "enw": "Chapada Diamantina National Park",
+  "ll": [
+   -12.8803,
+   -41.3722
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 21,
+  "lvl": "outline",
+  "near": [
+   1131,
+   "rio"
+  ],
+  "score": 6.8
+ },
+ {
+  "q": "Q14218946",
+  "wv": "Ilha do Mosqueiro",
+  "ar": "موسكيرو",
+  "arw": "موسكيرو",
+  "enw": "Mosqueiro",
+  "ll": [
+   -1.164,
+   -48.469
+  ],
+  "see": 4,
+  "bed": 1,
+  "lang": 7,
+  "lvl": "outline",
+  "near": [
+   1808,
+   "br_noronha"
+  ],
+  "score": 2.5
+ }
+]

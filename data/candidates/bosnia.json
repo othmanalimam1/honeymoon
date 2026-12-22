@@ -1,0 +1,262 @@
+[
+ {
+  "q": "Q131127",
+  "wv": "Banja Luka",
+  "ar": "بانيا لوكا",
+  "arw": "بانيا لوكا",
+  "enw": "Banja Luka",
+  "ll": [
+   44.7667,
+   17.1833
+  ],
+  "see": 16,
+  "bed": 12,
+  "lang": 89,
+  "lvl": "usable",
+  "near": [
+   141,
+   "sarajevo"
+  ],
+  "score": 25.1
+ },
+ {
+  "q": "Q174684",
+  "wv": "Tuzla",
+  "ar": "طوزلة",
+  "arw": "طوزلة (البوسنة والهرسك)",
+  "enw": "Tuzla",
+  "ll": [
+   44.5381,
+   18.6761
+  ],
+  "see": 2,
+  "bed": 6,
+  "lang": 79,
+  "lvl": "usable",
+  "near": [
+   78,
+   "sarajevo"
+  ],
+  "score": 17.4
+ },
+ {
+  "q": "Q320623",
+  "wv": "Neum",
+  "ar": "نيوم",
+  "arw": "نيوم (البوسنة والهرسك)",
+  "enw": "Neum",
+  "ll": [
+   42.9167,
+   17.6167
+  ],
+  "see": 1,
+  "bed": 5,
+  "lang": 52,
+  "lvl": "usable",
+  "near": [
+   50,
+   "mostar"
+  ],
+  "score": 14.4
+ },
+ {
+  "q": "Q204434",
+  "wv": "Bihać",
+  "ar": "بيخاتش",
+  "arw": "بيخاتش",
+  "enw": "Bihać",
+  "ll": [
+   44.8167,
+   15.8667
+  ],
+  "see": 2,
+  "bed": 5,
+  "lang": 66,
+  "lvl": "outline",
+  "near": [
+   226,
+   "mostar"
+  ],
+  "score": 13.0
+ },
+ {
+  "q": "Q3179381",
+  "wv": "Una National Park",
+  "ar": "محمية أونا الوطنية",
+  "arw": "محمية أونا الوطنية",
+  "enw": "Una National Park",
+  "ll": [
+   44.4969,
+   16.1581
+  ],
+  "see": 5,
+  "bed": 1,
+  "lang": 28,
+  "lvl": "usable",
+  "near": [
+   185,
+   "mostar"
+  ],
+  "score": 12.7
+ },
+ {
+  "q": "Q180753",
+  "wv": "Teslic",
+  "ar": "تسليتش",
+  "arw": "تسليتش",
+  "enw": "Teslić",
+  "ll": [
+   44.6067,
+   17.86
+  ],
+  "see": 1,
+  "bed": 0,
+  "lang": 33,
+  "lvl": "usable",
+  "near": [
+   94,
+   "sarajevo"
+  ],
+  "score": 11.2
+ },
+ {
+  "q": "Q184046",
+  "wv": "Zenica",
+  "ar": "زينيتسا",
+  "arw": "زينيتسا",
+  "enw": "Zenica",
+  "ll": [
+   44.2,
+   17.9333
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 70,
+  "lvl": "outline",
+  "near": [
+   54,
+   "sarajevo"
+  ],
+  "score": 10.8
+ },
+ {
+  "q": "Q258429",
+  "wv": "Jajce",
+  "ar": "يائجة",
+  "arw": "يايتسي",
+  "enw": "Jajce",
+  "ll": [
+   44.3403,
+   17.2572
+  ],
+  "see": 3,
+  "bed": 1,
+  "lang": 45,
+  "lvl": "outline",
+  "near": [
+   107,
+   "sarajevo"
+  ],
+  "score": 10.3
+ },
+ {
+  "q": "Q156053",
+  "wv": "Srebrenica",
+  "ar": "سربرنيتسا",
+  "arw": "سربرنيتسا",
+  "enw": "Srebrenica",
+  "ll": [
+   44.106,
+   19.297
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 64,
+  "lvl": "outline",
+  "near": [
+   75,
+   "sarajevo"
+  ],
+  "score": 10.3
+ },
+ {
+  "q": "Q94950",
+  "wv": "Međugorje",
+  "ar": "ميديوغوريه",
+  "arw": "ميديوغوريه",
+  "enw": "Medjugorje",
+  "ll": [
+   43.1902,
+   17.6779
+  ],
+  "see": 2,
+  "bed": 0,
+  "lang": 45,
+  "lvl": "outline",
+  "near": [
+   20,
+   "mostar"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q690052",
+  "wv": "Trebinje",
+  "ar": "تريبينيي",
+  "arw": "تريبينيي",
+  "enw": "Trebinje",
+  "ll": [
+   42.71,
+   18.3471
+  ],
+  "see": 7,
+  "bed": 2,
+  "lang": 55,
+  "lvl": "outline",
+  "near": [
+   82,
+   "mostar"
+  ],
+  "score": 8.0
+ },
+ {
+  "q": "Q2418337",
+  "wv": "Kozara National Park",
+  "ar": "محمية كوزارا الوطنية",
+  "arw": "محمية كوزارا الوطنية",
+  "enw": "Kozara National Park",
+  "ll": [
+   45.0083,
+   16.8917
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 32,
+  "lvl": "outline",
+  "near": [
+   176,
+   "sarajevo"
+  ],
+  "score": 7.7
+ },
+ {
+  "q": "Q974745",
+  "wv": "Konjic",
+  "ar": "كونييتش",
+  "arw": "كونييتش",
+  "enw": "Konjic",
+  "ll": [
+   43.65,
+   17.967
+  ],
+  "see": 10,
+  "bed": 1,
+  "lang": 38,
+  "lvl": "outline",
+  "near": [
+   37,
+   "mostar"
+  ],
+  "score": 7.5
+ }
+]

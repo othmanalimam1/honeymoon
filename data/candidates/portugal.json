@@ -1,0 +1,662 @@
+[
+ {
+  "q": "Q45412",
+  "wv": "Coimbra",
+  "ar": "قلمرية",
+  "arw": "قلمرية",
+  "enw": "Coimbra",
+  "ll": [
+   40.2112,
+   -8.4292
+  ],
+  "see": 13,
+  "bed": 9,
+  "lang": 97,
+  "lvl": "guide",
+  "near": [
+   105,
+   "porto"
+  ],
+  "score": 27.3
+ },
+ {
+  "q": "Q275689",
+  "wv": "Caldas da Rainha",
+  "ar": "كالداس دا رينها",
+  "arw": "كالداس دا رينها",
+  "enw": "Caldas da Rainha",
+  "ll": [
+   39.4072,
+   -9.1358
+  ],
+  "see": 50,
+  "bed": 20,
+  "lang": 37,
+  "lvl": "star",
+  "near": [
+   77,
+   "lisbon"
+  ],
+  "score": 24.4
+ },
+ {
+  "q": "Q25444",
+  "wv": "Funchal",
+  "ar": "فُنْشال",
+  "arw": "فونشال",
+  "enw": "Funchal",
+  "ll": [
+   32.6333,
+   -16.9
+  ],
+  "see": 12,
+  "bed": 21,
+  "lang": 97,
+  "lvl": "usable",
+  "near": [
+   973,
+   "lisbon"
+  ],
+  "score": 24.2
+ },
+ {
+  "q": "Q179948",
+  "wv": "Évora",
+  "ar": "يابرة",
+  "arw": "يابرة",
+  "enw": "Évora",
+  "ll": [
+   38.5714,
+   -7.9086
+  ],
+  "see": 9,
+  "bed": 7,
+  "lang": 73,
+  "lvl": "guide",
+  "near": [
+   108,
+   "lisbon"
+  ],
+  "score": 23.0
+ },
+ {
+  "q": "Q485581",
+  "wv": "Aveiro",
+  "ar": "أفيرو",
+  "arw": "أفيرو",
+  "enw": "Aveiro, Portugal",
+  "ll": [
+   40.6333,
+   -8.65
+  ],
+  "see": 8,
+  "bed": 6,
+  "lang": 76,
+  "lvl": "usable",
+  "near": [
+   57,
+   "porto"
+  ],
+  "score": 19.5
+ },
+ {
+  "q": "Q83247",
+  "wv": "Braga",
+  "ar": "براقرة",
+  "arw": "براقرة",
+  "enw": "Braga",
+  "ll": [
+   41.5442,
+   -8.4219
+  ],
+  "see": 6,
+  "bed": 2,
+  "lang": 93,
+  "lvl": "usable",
+  "near": [
+   47,
+   "porto"
+  ],
+  "score": 18.8
+ },
+ {
+  "q": "Q190187",
+  "wv": "Sintra",
+  "ar": "شنترة",
+  "arw": "شنترة",
+  "enw": "Sintra",
+  "ll": [
+   38.7974,
+   -9.3904
+  ],
+  "see": 6,
+  "bed": 8,
+  "lang": 66,
+  "lvl": "usable",
+  "near": [
+   24,
+   "lisbon"
+  ],
+  "score": 18.6
+ },
+ {
+  "q": "Q170903",
+  "wv": "Guimarães",
+  "ar": "غِمَرَيْش",
+  "arw": "غيمارايش",
+  "enw": "Guimarães",
+  "ll": [
+   41.445,
+   -8.2908
+  ],
+  "see": 8,
+  "bed": 2,
+  "lang": 73,
+  "lvl": "usable",
+  "near": [
+   43,
+   "porto"
+  ],
+  "score": 17.9
+ },
+ {
+  "q": "Q193677",
+  "wv": "Angra do Heroísmo",
+  "ar": "آنغرا دو هروئيسمو",
+  "arw": "آنغرا دو هروئيسمو",
+  "enw": "Angra do Heroísmo",
+  "ll": [
+   38.6558,
+   -27.2153
+  ],
+  "see": 6,
+  "bed": 2,
+  "lang": 59,
+  "lvl": "usable",
+  "near": [
+   1566,
+   "lisbon"
+  ],
+  "score": 16.0
+ },
+ {
+  "q": "Q159457",
+  "wv": "Faro",
+  "ar": "فارو",
+  "arw": "فارو",
+  "enw": "Faro, Portugal",
+  "ll": [
+   37.0333,
+   -7.9167
+  ],
+  "see": 6,
+  "bed": 7,
+  "lang": 81,
+  "lvl": "usable",
+  "near": [
+   215,
+   "lisbon"
+  ],
+  "score": 14.5
+ },
+ {
+  "q": "Q117676",
+  "wv": "Viseu",
+  "ar": "بازو",
+  "arw": "بازو",
+  "enw": "Viseu",
+  "ll": [
+   40.6667,
+   -7.9167
+  ],
+  "see": 3,
+  "bed": 13,
+  "lang": 65,
+  "lvl": "usable",
+  "near": [
+   79,
+   "porto"
+  ],
+  "score": 13.0
+ },
+ {
+  "q": "Q213251",
+  "wv": "Beja",
+  "ar": "باجة",
+  "arw": "باجة (البرتغال)",
+  "enw": "Beja, Portugal",
+  "ll": [
+   38.0333,
+   -7.8833
+  ],
+  "see": 10,
+  "bed": 3,
+  "lang": 58,
+  "lvl": "usable",
+  "near": [
+   133,
+   "lisbon"
+  ],
+  "score": 12.8
+ },
+ {
+  "q": "Q191133",
+  "wv": "Fátima",
+  "ar": "فاطمة",
+  "arw": "فاطمة (مدينة)",
+  "enw": "Fátima, Portugal",
+  "ll": [
+   39.6256,
+   -8.6659
+  ],
+  "see": 9,
+  "bed": 3,
+  "lang": 62,
+  "lvl": "usable",
+  "near": [
+   109,
+   "lisbon"
+  ],
+  "score": 12.8
+ },
+ {
+  "q": "Q537471",
+  "wv": "Vila Nova de Foz Côa",
+  "ar": "فيلانوفا ديفوزكوا",
+  "arw": "فيلانوفا ديفوزكوا",
+  "enw": "Vila Nova de Foz Côa",
+  "ll": [
+   41.0833,
+   -7.1333
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 32,
+  "lvl": "usable",
+  "near": [
+   124,
+   "porto"
+  ],
+  "score": 12.5
+ },
+ {
+  "q": "Q543542",
+  "wv": "Portimão",
+  "ar": "بُرتِماو",
+  "arw": "برتماو",
+  "enw": "Portimão",
+  "ll": [
+   37.1333,
+   -8.7
+  ],
+  "see": 8,
+  "bed": 4,
+  "lang": 57,
+  "lvl": "usable",
+  "near": [
+   180,
+   "lisbon"
+  ],
+  "score": 12.3
+ },
+ {
+  "q": "Q208158",
+  "wv": "Viana do Castelo",
+  "ar": "فيانا دو كاستيلو",
+  "arw": "فيانا دو كاستيلو",
+  "enw": "Viana do Castelo",
+  "ll": [
+   41.7,
+   -8.8333
+  ],
+  "see": 9,
+  "bed": 3,
+  "lang": 53,
+  "lvl": "usable",
+  "near": [
+   64,
+   "porto"
+  ],
+  "score": 12.0
+ },
+ {
+  "q": "Q373813",
+  "wv": "Albufeira",
+  "ar": "ألبوفيرا",
+  "arw": "ألبوفيرا",
+  "enw": "Albufeira",
+  "ll": [
+   37.0833,
+   -8.25
+  ],
+  "see": 3,
+  "bed": 9,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   197,
+   "lisbon"
+  ],
+  "score": 11.2
+ },
+ {
+  "q": "Q206933",
+  "wv": "Leiria",
+  "ar": "لَيرِية",
+  "arw": "ليرية",
+  "enw": "Leiria",
+  "ll": [
+   39.744,
+   -8.807
+  ],
+  "see": 5,
+  "bed": 2,
+  "lang": 63,
+  "lvl": "usable",
+  "near": [
+   118,
+   "lisbon"
+  ],
+  "score": 10.9
+ },
+ {
+  "q": "Q454875",
+  "wv": "Amarante",
+  "ar": "أمارنتة",
+  "arw": "أمارنتة",
+  "enw": "Amarante, Portugal",
+  "ll": [
+   41.27,
+   -8.07
+  ],
+  "see": 5,
+  "bed": 7,
+  "lang": 42,
+  "lvl": "usable",
+  "near": [
+   47,
+   "porto"
+  ],
+  "score": 10.8
+ },
+ {
+  "q": "Q372840",
+  "wv": "Tavira",
+  "ar": "طبيرة",
+  "arw": "طبيرة",
+  "enw": "Tavira",
+  "ll": [
+   37.1167,
+   -7.65
+  ],
+  "see": 6,
+  "bed": 3,
+  "lang": 51,
+  "lvl": "usable",
+  "near": [
+   220,
+   "lisbon"
+  ],
+  "score": 10.7
+ },
+ {
+  "q": "Q768261",
+  "wv": "Bragança",
+  "ar": "بَرغَنسة",
+  "arw": "برغنسة",
+  "enw": "Bragança, Portugal",
+  "ll": [
+   41.8,
+   -6.75
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 54,
+  "lvl": "usable",
+  "near": [
+   171,
+   "porto"
+  ],
+  "score": 9.8
+ },
+ {
+  "q": "Q243849",
+  "wv": "Elvas",
+  "ar": "الواس",
+  "arw": "الواس",
+  "enw": "Elvas",
+  "ll": [
+   38.88,
+   -7.1628
+  ],
+  "see": 3,
+  "bed": 3,
+  "lang": 53,
+  "lvl": "usable",
+  "near": [
+   172,
+   "lisbon"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q551669",
+  "wv": "Odemira",
+  "ar": "وادي ميرة",
+  "arw": "وادي ميرة",
+  "enw": "Odemira",
+  "ll": [
+   37.5252,
+   -8.7841
+  ],
+  "see": 6,
+  "bed": 4,
+  "lang": 35,
+  "lvl": "usable",
+  "near": [
+   136,
+   "lisbon"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q117591",
+  "wv": "Lamego",
+  "ar": "لميقة",
+  "arw": "لميقة",
+  "enw": "Lamego",
+  "ll": [
+   41.1,
+   -7.8167
+  ],
+  "see": 5,
+  "bed": 4,
+  "lang": 39,
+  "lvl": "usable",
+  "near": [
+   67,
+   "porto"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q850697",
+  "wv": "Alcácer do Sal",
+  "ar": "قصر الملح",
+  "arw": "قصر أبي دانس",
+  "enw": "Alcácer do Sal",
+  "ll": [
+   38.3804,
+   -8.786
+  ],
+  "see": 4,
+  "bed": 6,
+  "lang": 34,
+  "lvl": "usable",
+  "near": [
+   48,
+   "lisbon"
+  ],
+  "score": 9.4
+ },
+ {
+  "q": "Q27320",
+  "wv": "Porto Santo",
+  "ar": "بورتو سانتو",
+  "arw": "بورتو سانتو",
+  "enw": "Porto Santo Island",
+  "ll": [
+   33.0844,
+   -16.3222
+  ],
+  "see": 4,
+  "bed": 5,
+  "lang": 38,
+  "lvl": "usable",
+  "near": [
+   900,
+   "lisbon"
+  ],
+  "score": 9.4
+ },
+ {
+  "q": "Q373720",
+  "wv": "Castelo Branco",
+  "ar": "كاستيلو برانكو",
+  "arw": "كاستيلو برانكو",
+  "enw": "Castelo Branco, Portugal",
+  "ll": [
+   39.8333,
+   -7.4667
+  ],
+  "see": 4,
+  "bed": 1,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   175,
+   "porto"
+  ],
+  "score": 9.0
+ },
+ {
+  "q": "Q749180",
+  "wv": "Silves",
+  "ar": "شلب",
+  "arw": "شلب",
+  "enw": "Silves, Portugal",
+  "ll": [
+   37.1869,
+   -8.4389
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   180,
+   "lisbon"
+  ],
+  "score": 8.9
+ },
+ {
+  "q": "Q651997",
+  "wv": "Alcobaça",
+  "ar": "القُباسة",
+  "arw": "القباسة",
+  "enw": "Alcobaça, Portugal",
+  "ll": [
+   39.5524,
+   -8.9766
+  ],
+  "see": 1,
+  "bed": 5,
+  "lang": 45,
+  "lvl": "usable",
+  "near": [
+   94,
+   "lisbon"
+  ],
+  "score": 8.8
+ },
+ {
+  "q": "Q750578",
+  "wv": "Vila Real de Santo António",
+  "ar": "فيلا ريال دي سان أنطونيو",
+  "arw": "فيلا ريال دي سان أنطونيو",
+  "enw": "Vila Real de Santo António",
+  "ll": [
+   37.2,
+   -7.4167
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 40,
+  "lvl": "usable",
+  "near": [
+   226,
+   "lisbon"
+  ],
+  "score": 8.6
+ },
+ {
+  "q": "Q941967",
+  "wv": "Peniche",
+  "ar": "بينيتشي",
+  "arw": "بينيتشي",
+  "enw": "Peniche, Portugal",
+  "ll": [
+   39.35,
+   -9.3667
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 40,
+  "lvl": "usable",
+  "near": [
+   74,
+   "lisbon"
+  ],
+  "score": 8.2
+ },
+ {
+  "q": "Q990433",
+  "wv": "Santiago do Cacém",
+  "ar": "سانتياغو دو كاسيم",
+  "arw": "سانتياغو دو كاسيم",
+  "enw": "Santiago do Cacém",
+  "ll": [
+   38.0167,
+   -8.7
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 33,
+  "lvl": "usable",
+  "near": [
+   86,
+   "lisbon"
+  ],
+  "score": 7.6
+ },
+ {
+  "q": "Q1020826",
+  "wv": "Quarteira",
+  "ar": "قورطيرة",
+  "arw": "قورطيرة",
+  "enw": "Quarteira",
+  "ll": [
+   37.0667,
+   -8.1
+  ],
+  "see": 4,
+  "bed": 3,
+  "lang": 23,
+  "lvl": "usable",
+  "near": [
+   204,
+   "lisbon"
+  ],
+  "score": 7.5
+ }
+]

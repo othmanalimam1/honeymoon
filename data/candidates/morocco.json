@@ -1,0 +1,362 @@
+[
+ {
+  "q": "Q126148",
+  "wv": "Tangier",
+  "ar": "طنجة",
+  "arw": "طنجة",
+  "enw": "Tangier",
+  "ll": [
+   35.8,
+   -5.8333
+  ],
+  "see": 16,
+  "bed": 22,
+  "lang": 108,
+  "lvl": "guide",
+  "near": [
+   87,
+   "ma_chefchaouen"
+  ],
+  "score": 29.7
+ },
+ {
+  "q": "Q3551",
+  "wv": "Rabat",
+  "ar": "الرباط",
+  "arw": "الرباط",
+  "enw": "Rabat",
+  "ll": [
+   33.9966,
+   -6.8443
+  ],
+  "see": 16,
+  "bed": 11,
+  "lang": 171,
+  "lvl": "usable",
+  "near": [
+   172,
+   "fes"
+  ],
+  "score": 27.7
+ },
+ {
+  "q": "Q7903",
+  "wv": "Casablanca",
+  "ar": "الدار البيضاء",
+  "arw": "الدار البيضاء",
+  "enw": "Casablanca",
+  "ll": [
+   33.65,
+   -7.5833
+  ],
+  "see": 15,
+  "bed": 9,
+  "lang": 134,
+  "lvl": "usable",
+  "near": [
+   228,
+   "marrakesh"
+  ],
+  "score": 27.0
+ },
+ {
+  "q": "Q178663",
+  "wv": "Meknes",
+  "ar": "مكناس",
+  "arw": "مكناس",
+  "enw": "Meknes",
+  "ll": [
+   33.895,
+   -5.5547
+  ],
+  "see": 15,
+  "bed": 15,
+  "lang": 86,
+  "lvl": "usable",
+  "near": [
+   56,
+   "fes"
+  ],
+  "score": 24.5
+ },
+ {
+  "q": "Q170525",
+  "wv": "Agadir",
+  "ar": "أكادير",
+  "arw": "أكادير",
+  "enw": "Agadir",
+  "ll": [
+   30.4333,
+   -9.6
+  ],
+  "see": 10,
+  "bed": 10,
+  "lang": 92,
+  "lvl": "outline",
+  "near": [
+   121,
+   "ma_essaouira"
+  ],
+  "score": 20.0
+ },
+ {
+  "q": "Q185157",
+  "wv": "Tétouan",
+  "ar": "تطوان",
+  "arw": "تطوان",
+  "enw": "Tétouan",
+  "ll": [
+   35.5667,
+   -5.3667
+  ],
+  "see": 15,
+  "bed": 6,
+  "lang": 77,
+  "lvl": "usable",
+  "near": [
+   45,
+   "ma_chefchaouen"
+  ],
+  "score": 17.4
+ },
+ {
+  "q": "Q1922278",
+  "wv": "Merzouga",
+  "ar": "مرزوكة",
+  "arw": "مرزوكة (مدينة)",
+  "enw": "Merzouga",
+  "ll": [
+   31.0992,
+   -4.0117
+  ],
+  "see": 7,
+  "bed": 23,
+  "lang": 17,
+  "lvl": "usable",
+  "near": [
+   342,
+   "fes"
+  ],
+  "score": 15.6
+ },
+ {
+  "q": "Q505208",
+  "wv": "Ouarzazate",
+  "ar": "ورزازات",
+  "arw": "ورزازات",
+  "enw": "Ouarzazate",
+  "ll": [
+   30.9167,
+   -6.9167
+  ],
+  "see": 7,
+  "bed": 14,
+  "lang": 53,
+  "lvl": "outline",
+  "near": [
+   130,
+   "marrakesh"
+  ],
+  "score": 15.6
+ },
+ {
+  "q": "Q1014625",
+  "wv": "M'Hamid",
+  "ar": "امحاميد الغزلان",
+  "arw": "محاميد الغزلان",
+  "enw": "M'Hamid El Ghizlane",
+  "ll": [
+   29.8222,
+   -5.7208
+  ],
+  "see": 2,
+  "bed": 7,
+  "lang": 15,
+  "lvl": "outline",
+  "near": [
+   296,
+   "marrakesh"
+  ],
+  "score": 9.4
+ },
+ {
+  "q": "Q193802",
+  "wv": "Oujda",
+  "ar": "وجدة",
+  "arw": "وجدة",
+  "enw": "Oujda",
+  "ll": [
+   34.6867,
+   -1.9114
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 71,
+  "lvl": "outline",
+  "near": [
+   290,
+   "fes"
+  ],
+  "score": 8.2
+ },
+ {
+  "q": "Q824594",
+  "wv": "Nador",
+  "ar": "الناظور",
+  "arw": "الناظور (المغرب)",
+  "enw": "Nador",
+  "ll": [
+   35.1671,
+   -2.9303
+  ],
+  "see": 8,
+  "bed": 3,
+  "lang": 48,
+  "lvl": "outline",
+  "near": [
+   213,
+   "ma_chefchaouen"
+  ],
+  "score": 8.2
+ },
+ {
+  "q": "Q335141",
+  "wv": "Tinerhir",
+  "ar": "تنغير",
+  "arw": "تنغير",
+  "enw": "Tinghir",
+  "ll": [
+   31.5167,
+   -5.5333
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 29,
+  "lvl": "outline",
+  "near": [
+   234,
+   "marrakesh"
+  ],
+  "score": 7.4
+ },
+ {
+  "q": "Q219583",
+  "wv": "El Jadida",
+  "ar": "الجديدة",
+  "arw": "الجديدة (المغرب)",
+  "enw": "El Jadida",
+  "ll": [
+   33.2333,
+   -8.5
+  ],
+  "see": 4,
+  "bed": 3,
+  "lang": 56,
+  "lvl": "outline",
+  "near": [
+   184,
+   "marrakesh"
+  ],
+  "score": 7.3
+ },
+ {
+  "q": "Q183405",
+  "wv": "Safi",
+  "ar": "آسفي",
+  "arw": "آسفي",
+  "enw": "Safi, Morocco",
+  "ll": [
+   32.2833,
+   -9.2333
+  ],
+  "see": 3,
+  "bed": 3,
+  "lang": 60,
+  "lvl": "outline",
+  "near": [
+   100,
+   "ma_essaouira"
+  ],
+  "score": 7.2
+ },
+ {
+  "q": "Q606775",
+  "wv": "Larache",
+  "ar": "العرائش",
+  "arw": "العرائش",
+  "enw": "Larache",
+  "ll": [
+   35.1833,
+   -6.15
+  ],
+  "see": 4,
+  "bed": 5,
+  "lang": 41,
+  "lvl": "outline",
+  "near": [
+   80,
+   "ma_chefchaouen"
+  ],
+  "score": 6.7
+ },
+ {
+  "q": "Q3299405",
+  "wv": "Mirleft",
+  "ar": "مير اللفت",
+  "arw": "مير اللفت",
+  "enw": "Mirleft",
+  "ll": [
+   29.5797,
+   -10.0351
+  ],
+  "see": 10,
+  "bed": 3,
+  "lang": 12,
+  "lvl": "outline",
+  "near": [
+   216,
+   "ma_essaouira"
+  ],
+  "score": 6.0
+ },
+ {
+  "q": "Q1001887",
+  "wv": "Ifrane",
+  "ar": "إفران",
+  "arw": "إفران",
+  "enw": "Ifrane",
+  "ll": [
+   33.5333,
+   -5.1167
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 37,
+  "lvl": "outline",
+  "near": [
+   60,
+   "fes"
+  ],
+  "score": 5.4
+ },
+ {
+  "q": "Q593222",
+  "wv": "Moulay Idriss",
+  "ar": "مولاي إدريس زرهون",
+  "arw": "مولاي ادريس زرهون",
+  "enw": "Moulay Idriss Zerhoun",
+  "ll": [
+   34.0542,
+   -5.5272
+  ],
+  "see": 7,
+  "bed": 0,
+  "lang": 26,
+  "lvl": "outline",
+  "near": [
+   51,
+   "fes"
+  ],
+  "score": 5.0
+ }
+]

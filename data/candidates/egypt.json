@@ -1,0 +1,402 @@
+[
+ {
+  "q": "Q87",
+  "wv": "Alexandria",
+  "ar": "الإسكندرية",
+  "arw": "الإسكندرية",
+  "enw": "Alexandria",
+  "ll": [
+   31.1993,
+   29.9093
+  ],
+  "see": 20,
+  "bed": 20,
+  "lang": 154,
+  "lvl": "guide",
+  "near": [
+   181,
+   "cairo"
+  ],
+  "score": 32.3
+ },
+ {
+  "q": "Q29888",
+  "wv": "Aswan",
+  "ar": "أسوان",
+  "arw": "أسوان",
+  "enw": "Aswan",
+  "ll": [
+   24.0889,
+   32.8997
+  ],
+  "see": 21,
+  "bed": 16,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   180,
+   "eg_luxoraswan"
+  ],
+  "score": 27.0
+ },
+ {
+  "q": "Q286510",
+  "wv": "El Gouna",
+  "ar": "الجونة",
+  "arw": "الجونة",
+  "enw": "El Gouna",
+  "ll": [
+   27.385,
+   33.6792
+  ],
+  "see": 31,
+  "bed": 19,
+  "lang": 22,
+  "lvl": "guide",
+  "near": [
+   25,
+   "hurghada"
+  ],
+  "score": 21.2
+ },
+ {
+  "q": "Q134509",
+  "wv": "Port Said",
+  "ar": "بورسعيد",
+  "arw": "بورسعيد",
+  "enw": "Port Said",
+  "ll": [
+   31.25,
+   32.2833
+  ],
+  "see": 9,
+  "bed": 7,
+  "lang": 83,
+  "lvl": "usable",
+  "near": [
+   168,
+   "cairo"
+  ],
+  "score": 20.9
+ },
+ {
+  "q": "Q2008735",
+  "wv": "Siwa",
+  "ar": "سيوة",
+  "arw": "سيوة",
+  "enw": "Siwa Oasis",
+  "ll": [
+   29.1833,
+   25.55
+  ],
+  "see": 10,
+  "bed": 9,
+  "lang": 57,
+  "lvl": "usable",
+  "near": [
+   558,
+   "cairo"
+  ],
+  "score": 19.8
+ },
+ {
+  "q": "Q134140",
+  "wv": "Abu Simbel",
+  "ar": "أبو سمبل",
+  "arw": "أبو سمبل",
+  "enw": "Abu Simbel",
+  "ll": [
+   22.3369,
+   31.6256
+  ],
+  "see": 1,
+  "bed": 5,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   387,
+   "eg_luxoraswan"
+  ],
+  "score": 17.3
+ },
+ {
+  "q": "Q377485",
+  "wv": "Mount Sinai",
+  "ar": "طور سيناء",
+  "arw": "جبل موسى (مصر)",
+  "enw": "Mount Sinai",
+  "ll": [
+   28.5342,
+   33.9736
+  ],
+  "see": 1,
+  "bed": 10,
+  "lang": 84,
+  "lvl": "guide",
+  "near": [
+   53,
+   "eg_dahab"
+  ],
+  "score": 16.7
+ },
+ {
+  "q": "Q204439",
+  "wv": "El Alamein",
+  "ar": "العلمين",
+  "arw": "العلمين",
+  "enw": "El Alamein",
+  "ll": [
+   30.83,
+   28.95
+  ],
+  "see": 9,
+  "bed": 10,
+  "lang": 58,
+  "lvl": "usable",
+  "near": [
+   236,
+   "cairo"
+  ],
+  "score": 14.8
+ },
+ {
+  "q": "Q5715",
+  "wv": "Memphis (Egypt)",
+  "ar": "منف",
+  "arw": "منف",
+  "enw": "Memphis, Egypt",
+  "ll": [
+   29.8447,
+   31.2509
+  ],
+  "see": 1,
+  "bed": 0,
+  "lang": 83,
+  "lvl": "outline",
+  "near": [
+   22,
+   "cairo"
+  ],
+  "score": 12.3
+ },
+ {
+  "q": "Q2538716",
+  "wv": "Wadi El Gemal National Park",
+  "ar": "محمية وادي الجمال وجبل حماطة",
+  "arw": "محمية وادي الجمال وجبل حماطة",
+  "enw": "Wadi El Gemal National Park",
+  "ll": [
+   24.4333,
+   34.8667
+  ],
+  "see": 31,
+  "bed": 2,
+  "lang": 13,
+  "lvl": "outline",
+  "near": [
+   264,
+   "eg_luxoraswan"
+  ],
+  "score": 11.8
+ },
+ {
+  "q": "Q5736",
+  "wv": "Amarna",
+  "ar": "تل العمارنة",
+  "arw": "تل العمارنة",
+  "enw": "Amarna",
+  "ll": [
+   27.6617,
+   30.9056
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   266,
+   "cairo"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q134514",
+  "wv": "Port Suez",
+  "ar": "السويس",
+  "arw": "السويس",
+  "enw": "Suez",
+  "ll": [
+   29.9667,
+   32.5333
+  ],
+  "see": 1,
+  "bed": 7,
+  "lang": 81,
+  "lvl": "outline",
+  "near": [
+   125,
+   "cairo"
+  ],
+  "score": 9.5
+ },
+ {
+  "q": "Q310751",
+  "wv": "El Quseir",
+  "ar": "القصير",
+  "arw": "القصير (مصر)",
+  "enw": "El Qoseir",
+  "ll": [
+   26.1075,
+   34.2722
+  ],
+  "see": 2,
+  "bed": 3,
+  "lang": 27,
+  "lvl": "outline",
+  "near": [
+   130,
+   "hurghada"
+  ],
+  "score": 9.1
+ },
+ {
+  "q": "Q217156",
+  "wv": "Ismailia",
+  "ar": "الإسماعيلية",
+  "arw": "الإسماعيلية (مدينة)",
+  "enw": "Ismailia",
+  "ll": [
+   30.5833,
+   32.2667
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 66,
+  "lvl": "outline",
+  "near": [
+   116,
+   "cairo"
+  ],
+  "score": 7.8
+ },
+ {
+  "q": "Q395863",
+  "wv": "Desouk",
+  "ar": "دسوق",
+  "arw": "دسوق",
+  "enw": "Desouk",
+  "ll": [
+   31.1289,
+   30.6501
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 56,
+  "lvl": "outline",
+  "near": [
+   134,
+   "cairo"
+  ],
+  "score": 7.1
+ },
+ {
+  "q": "Q1011488",
+  "wv": "Nuweiba",
+  "ar": "نويبع",
+  "arw": "نويبع",
+  "enw": "Nuweiba",
+  "ll": [
+   29.05,
+   34.6667
+  ],
+  "see": 1,
+  "bed": 14,
+  "lang": 31,
+  "lvl": "outline",
+  "near": [
+   63,
+   "eg_dahab"
+  ],
+  "score": 6.3
+ },
+ {
+  "q": "Q310117",
+  "wv": "Minya",
+  "ar": "المنيا",
+  "arw": "المنيا (مدينة)",
+  "enw": "Minya, Egypt",
+  "ll": [
+   28.1194,
+   30.7444
+  ],
+  "see": 3,
+  "bed": 3,
+  "lang": 48,
+  "lvl": "outline",
+  "near": [
+   219,
+   "cairo"
+  ],
+  "score": 6.2
+ },
+ {
+  "q": "Q140304",
+  "wv": "Zagazig",
+  "ar": "الزقازيق",
+  "arw": "الزقازيق",
+  "enw": "Zagazig",
+  "ll": [
+   30.5667,
+   31.5
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 58,
+  "lvl": "outline",
+  "near": [
+   64,
+   "cairo"
+  ],
+  "score": 6.0
+ },
+ {
+  "q": "Q19588497",
+  "wv": "New Capital",
+  "ar": "العاصمة الجديدة",
+  "arw": "العاصمة الجديدة",
+  "enw": "The New Capital",
+  "ll": [
+   30.0275,
+   31.765
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 43,
+  "lvl": "outline",
+  "near": [
+   51,
+   "cairo"
+  ],
+  "score": 5.9
+ },
+ {
+  "q": "Q12199863",
+  "wv": "Port Ghalib",
+  "ar": "بورت غالب",
+  "arw": "بورت غالب",
+  "enw": "",
+  "ll": [
+   25.5342,
+   34.6372
+  ],
+  "see": 1,
+  "bed": 5,
+  "lang": 5,
+  "lvl": "usable",
+  "near": [
+   201,
+   "eg_luxoraswan"
+  ],
+  "score": 5.5
+ }
+]

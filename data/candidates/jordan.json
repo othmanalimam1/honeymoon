@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Q1683958",
+  "wv": "Madaba",
+  "ar": "مادبا",
+  "arw": "مادبا",
+  "enw": "Madaba",
+  "ll": [
+   31.7167,
+   35.8
+  ],
+  "see": 10,
+  "bed": 7,
+  "lang": 45,
+  "lvl": "usable",
+  "near": [
+   20,
+   "jo_deadsea"
+  ],
+  "score": 18.1
+ },
+ {
+  "q": "Q31565",
+  "wv": "Jerash",
+  "ar": "جرش",
+  "arw": "جرش",
+  "enw": "Jerash",
+  "ll": [
+   32.2723,
+   35.8914
+  ],
+  "see": 11,
+  "bed": 3,
+  "lang": 51,
+  "lvl": "usable",
+  "near": [
+   36,
+   "amman"
+  ],
+  "score": 17.6
+ },
+ {
+  "q": "Q31572",
+  "wv": "Kerak",
+  "ar": "الكرك",
+  "arw": "الكرك",
+  "enw": "Al-Karak",
+  "ll": [
+   31.1806,
+   35.7014
+  ],
+  "see": 8,
+  "bed": 5,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   61,
+   "jo_deadsea"
+  ],
+  "score": 16.9
+ },
+ {
+  "q": "Q194165",
+  "wv": "Irbid",
+  "ar": "إربد",
+  "arw": "إربد",
+  "enw": "Irbid",
+  "ll": [
+   32.55,
+   35.85
+  ],
+  "see": 5,
+  "bed": 2,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   67,
+   "amman"
+  ],
+  "score": 15.2
+ },
+ {
+  "q": "Q864750",
+  "wv": "Dana Nature Reserve",
+  "ar": "محمية ضانا الطبيعية",
+  "arw": "محمية ضانا للمحيط الحيوي",
+  "enw": "Dana Biosphere Reserve",
+  "ll": [
+   30.6836,
+   35.6169
+  ],
+  "see": 0,
+  "bed": 7,
+  "lang": 23,
+  "lvl": "usable",
+  "near": [
+   43,
+   "jo_petra"
+  ],
+  "score": 12.2
+ },
+ {
+  "q": "Q1688297",
+  "wv": "Desert castles",
+  "ar": "قلاع الصحراء",
+  "arw": "القصور الأموية الصحراوية",
+  "enw": "Desert castles",
+  "ll": [
+   31.1395,
+   36.6385
+  ],
+  "see": 11,
+  "bed": 0,
+  "lang": 23,
+  "lvl": "outline",
+  "near": [
+   112,
+   "amman"
+  ],
+  "score": 11.3
+ },
+ {
+  "q": "Q131955",
+  "wv": "Umm Qais",
+  "ar": "أم قيس",
+  "arw": "أم قيس (إربد)",
+  "enw": "Umm Qais",
+  "ll": [
+   32.65,
+   35.6833
+  ],
+  "see": 9,
+  "bed": 1,
+  "lang": 25,
+  "lvl": "outline",
+  "near": [
+   81,
+   "amman"
+  ],
+  "score": 11.0
+ },
+ {
+  "q": "Q867586",
+  "wv": "Salt",
+  "ar": "السلط",
+  "arw": "السلط",
+  "enw": "As-Salt",
+  "ll": [
+   32.0333,
+   35.7333
+  ],
+  "see": 3,
+  "bed": 1,
+  "lang": 47,
+  "lvl": "outline",
+  "near": [
+   21,
+   "amman"
+  ],
+  "score": 10.4
+ },
+ {
+  "q": "Q1141858",
+  "wv": "Ajlun",
+  "ar": "عجلون",
+  "arw": "عجلون",
+  "enw": "Ajloun",
+  "ll": [
+   32.3336,
+   35.7522
+  ],
+  "see": 3,
+  "bed": 3,
+  "lang": 36,
+  "lvl": "outline",
+  "near": [
+   46,
+   "amman"
+  ],
+  "score": 10.2
+ }
+]

@@ -1,0 +1,1762 @@
+[
+ {
+  "q": "Q456",
+  "wv": "Lyon",
+  "ar": "ليون",
+  "arw": "ليون",
+  "enw": "Lyon",
+  "ll": [
+   45.7597,
+   4.8422
+  ],
+  "see": 74,
+  "bed": 14,
+  "lang": 167,
+  "lvl": "guide",
+  "near": [
+   298,
+   "nice"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q23482",
+  "wv": "Marseille",
+  "ar": "مرسيليا",
+  "arw": "مرسيليا",
+  "enw": "Marseille",
+  "ll": [
+   43.2964,
+   5.37
+  ],
+  "see": 31,
+  "bed": 10,
+  "lang": 164,
+  "lvl": "usable",
+  "near": [
+   158,
+   "nice"
+  ],
+  "score": 31.3
+ },
+ {
+  "q": "Q6602",
+  "wv": "Strasbourg",
+  "ar": "ستراسبورغ",
+  "arw": "ستراسبورغ",
+  "enw": "Strasbourg",
+  "ll": [
+   48.5833,
+   7.75
+  ],
+  "see": 23,
+  "bed": 14,
+  "lang": 158,
+  "lvl": "usable",
+  "near": [
+   397,
+   "paris"
+  ],
+  "score": 30.5
+ },
+ {
+  "q": "Q648",
+  "wv": "Lille",
+  "ar": "ليل",
+  "arw": "ليل (مدينة)",
+  "enw": "Lille",
+  "ll": [
+   50.6372,
+   3.0633
+  ],
+  "see": 21,
+  "bed": 8,
+  "lang": 145,
+  "lvl": "usable",
+  "near": [
+   204,
+   "paris"
+  ],
+  "score": 29.1
+ },
+ {
+  "q": "Q7880",
+  "wv": "Toulouse",
+  "ar": "تولوز",
+  "arw": "تولوز",
+  "enw": "Toulouse",
+  "ll": [
+   43.6045,
+   1.444
+  ],
+  "see": 20,
+  "bed": 8,
+  "lang": 154,
+  "lvl": "usable",
+  "near": [
+   468,
+   "nice"
+  ],
+  "score": 28.7
+ },
+ {
+  "q": "Q6730",
+  "wv": "Perpignan",
+  "ar": "بربنية",
+  "arw": "بربنية",
+  "enw": "Perpignan",
+  "ll": [
+   42.6986,
+   2.8956
+  ],
+  "see": 22,
+  "bed": 19,
+  "lang": 103,
+  "lvl": "guide",
+  "near": [
+   370,
+   "nice"
+  ],
+  "score": 26.7
+ },
+ {
+  "q": "Q1479",
+  "wv": "Bordeaux",
+  "ar": "بوردو",
+  "arw": "بوردو",
+  "enw": "Bordeaux",
+  "ll": [
+   44.8386,
+   -0.5783
+  ],
+  "see": 12,
+  "bed": 13,
+  "lang": 165,
+  "lvl": "usable",
+  "near": [
+   499,
+   "paris"
+  ],
+  "score": 26.1
+ },
+ {
+  "q": "Q81909",
+  "wv": "Royan",
+  "ar": "رويان",
+  "arw": "رويان (فرنسا)",
+  "enw": "Royan",
+  "ll": [
+   45.6268,
+   -1.0262
+  ],
+  "see": 43,
+  "bed": 9,
+  "lang": 78,
+  "lvl": "guide",
+  "near": [
+   441,
+   "paris"
+  ],
+  "score": 25.5
+ },
+ {
+  "q": "Q40898",
+  "wv": "Nancy",
+  "ar": "نانسي",
+  "arw": "نانسي",
+  "enw": "Nancy, France",
+  "ll": [
+   48.6833,
+   6.2
+  ],
+  "see": 34,
+  "bed": 7,
+  "lang": 110,
+  "lvl": "usable",
+  "near": [
+   283,
+   "paris"
+  ],
+  "score": 24.5
+ },
+ {
+  "q": "Q30974",
+  "wv": "Rouen",
+  "ar": "روان",
+  "arw": "روان",
+  "enw": "Rouen",
+  "ll": [
+   49.4412,
+   1.0963
+  ],
+  "see": 21,
+  "bed": 7,
+  "lang": 144,
+  "lvl": "usable",
+  "near": [
+   112,
+   "paris"
+  ],
+  "score": 23.7
+ },
+ {
+  "q": "Q12191",
+  "wv": "Nantes",
+  "ar": "نانت",
+  "arw": "نانت",
+  "enw": "Nantes",
+  "ll": [
+   47.2181,
+   -1.5528
+  ],
+  "see": 6,
+  "bed": 9,
+  "lang": 140,
+  "lvl": "usable",
+  "near": [
+   343,
+   "paris"
+  ],
+  "score": 23.4
+ },
+ {
+  "q": "Q1289",
+  "wv": "Grenoble",
+  "ar": "غرونوبل",
+  "arw": "غرونوبل",
+  "enw": "Grenoble",
+  "ll": [
+   45.2002,
+   5.7222
+  ],
+  "see": 15,
+  "bed": 12,
+  "lang": 131,
+  "lvl": "usable",
+  "near": [
+   207,
+   "nice"
+  ],
+  "score": 22.3
+ },
+ {
+  "q": "Q6441",
+  "wv": "Montpellier",
+  "ar": "مونبلييه",
+  "arw": "مونبلييه",
+  "enw": "Montpellier",
+  "ll": [
+   43.6119,
+   3.8772
+  ],
+  "see": 18,
+  "bed": 4,
+  "lang": 132,
+  "lvl": "usable",
+  "near": [
+   272,
+   "nice"
+  ],
+  "score": 21.5
+ },
+ {
+  "q": "Q647",
+  "wv": "Rennes",
+  "ar": "رين",
+  "arw": "رين",
+  "enw": "Rennes",
+  "ll": [
+   48.1147,
+   -1.6794
+  ],
+  "see": 13,
+  "bed": 9,
+  "lang": 131,
+  "lvl": "usable",
+  "near": [
+   308,
+   "paris"
+  ],
+  "score": 21.2
+ },
+ {
+  "q": "Q6454",
+  "wv": "Calais",
+  "ar": "كاليه",
+  "arw": "كاليه",
+  "enw": "Calais",
+  "ll": [
+   50.95,
+   1.85
+  ],
+  "see": 21,
+  "bed": 3,
+  "lang": 105,
+  "lvl": "usable",
+  "near": [
+   235,
+   "paris"
+  ],
+  "score": 21.1
+ },
+ {
+  "q": "Q39984",
+  "wv": "Cannes",
+  "ar": "كان",
+  "arw": "كان (بروفانس)",
+  "enw": "Cannes",
+  "ll": [
+   43.55,
+   7.0167
+  ],
+  "see": 6,
+  "bed": 14,
+  "lang": 111,
+  "lvl": "guide",
+  "near": [
+   25,
+   "nice"
+  ],
+  "score": 21.0
+ },
+ {
+  "q": "Q83236",
+  "wv": "Chamonix",
+  "ar": "شاموني",
+  "arw": "شاموني",
+  "enw": "Chamonix",
+  "ll": [
+   45.916,
+   6.866
+  ],
+  "see": 19,
+  "bed": 8,
+  "lang": 89,
+  "lvl": "usable",
+  "near": [
+   249,
+   "nice"
+  ],
+  "score": 20.7
+ },
+ {
+  "q": "Q47465",
+  "wv": "Aix-en-Provence",
+  "ar": "آكس أون بروفانس",
+  "arw": "آكس أون بروفانس",
+  "enw": "Aix-en-Provence",
+  "ll": [
+   43.5263,
+   5.4454
+  ],
+  "see": 16,
+  "bed": 8,
+  "lang": 99,
+  "lvl": "usable",
+  "near": [
+   147,
+   "nice"
+  ],
+  "score": 20.3
+ },
+ {
+  "q": "Q41876",
+  "wv": "Reims",
+  "ar": "رانس",
+  "arw": "رانس",
+  "enw": "Reims",
+  "ll": [
+   49.2628,
+   4.0347
+  ],
+  "see": 16,
+  "bed": 5,
+  "lang": 110,
+  "lvl": "usable",
+  "near": [
+   131,
+   "paris"
+  ],
+  "score": 20.2
+ },
+ {
+  "q": "Q6397",
+  "wv": "Avignon",
+  "ar": "أفنيون",
+  "arw": "أفنيون",
+  "enw": "Avignon",
+  "ll": [
+   43.9493,
+   4.8059
+  ],
+  "see": 9,
+  "bed": 10,
+  "lang": 108,
+  "lvl": "usable",
+  "near": [
+   199,
+   "nice"
+  ],
+  "score": 18.9
+ },
+ {
+  "q": "Q656699",
+  "wv": "Montsoreau",
+  "ar": "مونسورو",
+  "arw": "مونسورو",
+  "enw": "Montsoreau",
+  "ll": [
+   47.2157,
+   0.0625
+  ],
+  "see": 12,
+  "bed": 3,
+  "lang": 152,
+  "lvl": "usable",
+  "near": [
+   250,
+   "paris"
+  ],
+  "score": 18.8
+ },
+ {
+  "q": "Q42716",
+  "wv": "Saint-Étienne",
+  "ar": "سانت إتيان",
+  "arw": "سانت إتيان",
+  "enw": "Saint-Étienne",
+  "ll": [
+   45.4347,
+   4.3903
+  ],
+  "see": 6,
+  "bed": 21,
+  "lang": 113,
+  "lvl": "usable",
+  "near": [
+   298,
+   "nice"
+  ],
+  "score": 18.1
+ },
+ {
+  "q": "Q82185",
+  "wv": "La Rochelle",
+  "ar": "لا روشيل",
+  "arw": "لا روشيل",
+  "enw": "La Rochelle",
+  "ll": [
+   46.1603,
+   -1.15
+  ],
+  "see": 9,
+  "bed": 10,
+  "lang": 96,
+  "lvl": "usable",
+  "near": [
+   399,
+   "paris"
+  ],
+  "score": 17.9
+ },
+ {
+  "q": "Q7003",
+  "wv": "Dijon",
+  "ar": "ديجون",
+  "arw": "ديجون",
+  "enw": "Dijon",
+  "ll": [
+   47.3239,
+   5.0428
+  ],
+  "see": 10,
+  "bed": 2,
+  "lang": 120,
+  "lvl": "usable",
+  "near": [
+   263,
+   "paris"
+  ],
+  "score": 17.7
+ },
+ {
+  "q": "Q48292",
+  "wv": "Arles",
+  "ar": "آرل",
+  "arw": "آرل",
+  "enw": "Arles",
+  "ll": [
+   43.6767,
+   4.6278
+  ],
+  "see": 16,
+  "bed": 2,
+  "lang": 91,
+  "lvl": "usable",
+  "near": [
+   211,
+   "nice"
+  ],
+  "score": 17.6
+ },
+ {
+  "q": "Q42810",
+  "wv": "Le Havre",
+  "ar": "لو هافر",
+  "arw": "لو هافر",
+  "enw": "Le Havre",
+  "ll": [
+   49.49,
+   0.1
+  ],
+  "see": 5,
+  "bed": 9,
+  "lang": 114,
+  "lvl": "usable",
+  "near": [
+   178,
+   "paris"
+  ],
+  "score": 17.5
+ },
+ {
+  "q": "Q134674",
+  "wv": "Bayonne (France)",
+  "ar": "بيونة",
+  "arw": "بيونة (فرنسا)",
+  "enw": "Bayonne",
+  "ll": [
+   43.4936,
+   -1.475
+  ],
+  "see": 9,
+  "bed": 12,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   665,
+   "paris"
+  ],
+  "score": 17.2
+ },
+ {
+  "q": "Q44160",
+  "wv": "Toulon",
+  "ar": "تولون",
+  "arw": "تولون",
+  "enw": "Toulon",
+  "ll": [
+   43.13,
+   5.92
+  ],
+  "see": 9,
+  "bed": 4,
+  "lang": 108,
+  "lvl": "usable",
+  "near": [
+   125,
+   "nice"
+  ],
+  "score": 16.9
+ },
+ {
+  "q": "Q130994",
+  "wv": "Colmar",
+  "ar": "كولمار",
+  "arw": "كولمار",
+  "enw": "Colmar",
+  "ll": [
+   48.0817,
+   7.3556
+  ],
+  "see": 9,
+  "bed": 3,
+  "lang": 98,
+  "lvl": "usable",
+  "near": [
+   379,
+   "paris"
+  ],
+  "score": 15.8
+ },
+ {
+  "q": "Q42807",
+  "wv": "Nîmes",
+  "ar": "نيم",
+  "arw": "نيم",
+  "enw": "Nîmes",
+  "ll": [
+   43.8333,
+   4.3667
+  ],
+  "see": 10,
+  "bed": 8,
+  "lang": 109,
+  "lvl": "outline",
+  "near": [
+   233,
+   "nice"
+  ],
+  "score": 15.8
+ },
+ {
+  "q": "Q22690",
+  "wv": "Metz",
+  "ar": "متز",
+  "arw": "متز",
+  "enw": "Metz",
+  "ll": [
+   49.1203,
+   6.1778
+  ],
+  "see": 8,
+  "bed": 0,
+  "lang": 113,
+  "lvl": "usable",
+  "near": [
+   281,
+   "paris"
+  ],
+  "score": 15.6
+ },
+ {
+  "q": "Q40104",
+  "wv": "Ajaccio",
+  "ar": "أجاكسيو",
+  "arw": "أجاكسيو",
+  "enw": "Ajaccio",
+  "ll": [
+   41.9267,
+   8.7369
+  ],
+  "see": 6,
+  "bed": 1,
+  "lang": 114,
+  "lvl": "usable",
+  "near": [
+   231,
+   "nice"
+  ],
+  "score": 15.2
+ },
+ {
+  "q": "Q181269",
+  "wv": "Alençon",
+  "ar": "ألونسون",
+  "arw": "ألونسون",
+  "enw": "Alençon",
+  "ll": [
+   48.4297,
+   0.0919
+  ],
+  "see": 9,
+  "bed": 5,
+  "lang": 83,
+  "lvl": "usable",
+  "near": [
+   173,
+   "paris"
+  ],
+  "score": 15.2
+ },
+ {
+  "q": "Q41604",
+  "wv": "Amiens",
+  "ar": "أميان",
+  "arw": "أميان",
+  "enw": "Amiens",
+  "ll": [
+   49.892,
+   2.299
+  ],
+  "see": 5,
+  "bed": 3,
+  "lang": 110,
+  "lvl": "usable",
+  "near": [
+   115,
+   "paris"
+  ],
+  "score": 15.2
+ },
+ {
+  "q": "Q38380",
+  "wv": "Angers",
+  "ar": "أنجيه",
+  "arw": "أنجيه",
+  "enw": "Angers",
+  "ll": [
+   47.4736,
+   -0.5542
+  ],
+  "see": 13,
+  "bed": 0,
+  "lang": 119,
+  "lvl": "outline",
+  "near": [
+   265,
+   "paris"
+  ],
+  "score": 15.1
+ },
+ {
+  "q": "Q42168",
+  "wv": "Clermont-Ferrand",
+  "ar": "كليرمون فيران",
+  "arw": "كليرمون فيران",
+  "enw": "Clermont-Ferrand",
+  "ll": [
+   45.7831,
+   3.0824
+  ],
+  "see": 5,
+  "bed": 1,
+  "lang": 115,
+  "lvl": "usable",
+  "near": [
+   347,
+   "paris"
+  ],
+  "score": 14.9
+ },
+ {
+  "q": "Q41185",
+  "wv": "Caen",
+  "ar": "كان",
+  "arw": "كان (نرمندية)",
+  "enw": "Caen",
+  "ll": [
+   49.1831,
+   -0.3694
+  ],
+  "see": 7,
+  "bed": 0,
+  "lang": 105,
+  "lvl": "usable",
+  "near": [
+   202,
+   "paris"
+  ],
+  "score": 14.6
+ },
+ {
+  "q": "Q163108",
+  "wv": "Saint-Malo",
+  "ar": "سان مالو",
+  "arw": "سان مالو",
+  "enw": "Saint-Malo",
+  "ll": [
+   48.6481,
+   -2.0075
+  ],
+  "see": 5,
+  "bed": 7,
+  "lang": 86,
+  "lvl": "usable",
+  "near": [
+   320,
+   "paris"
+  ],
+  "score": 14.5
+ },
+ {
+  "q": "Q204051",
+  "wv": "Bonifacio",
+  "ar": "بونيفاسيو",
+  "arw": "بونيفاسيو",
+  "enw": "Bonifacio, Corse-du-Sud",
+  "ll": [
+   41.3887,
+   9.1581
+  ],
+  "see": 10,
+  "bed": 5,
+  "lang": 68,
+  "lvl": "usable",
+  "near": [
+   300,
+   "nice"
+  ],
+  "score": 14.3
+ },
+ {
+  "q": "Q6548",
+  "wv": "Orléans",
+  "ar": "أورليان",
+  "arw": "أورليان",
+  "enw": "Orléans",
+  "ll": [
+   47.9031,
+   1.905
+  ],
+  "see": 10,
+  "bed": 2,
+  "lang": 114,
+  "lvl": "outline",
+  "near": [
+   111,
+   "paris"
+  ],
+  "score": 14.2
+ },
+ {
+  "q": "Q288",
+  "wv": "Tours",
+  "ar": "تور",
+  "arw": "تور (مدينة)",
+  "enw": "Tours",
+  "ll": [
+   47.3936,
+   0.6892
+  ],
+  "see": 13,
+  "bed": 0,
+  "lang": 106,
+  "lvl": "outline",
+  "near": [
+   204,
+   "paris"
+  ],
+  "score": 14.0
+ },
+ {
+  "q": "Q231720",
+  "wv": "Honfleur",
+  "ar": "هنفلات",
+  "arw": "هنفلات",
+  "enw": "Honfleur",
+  "ll": [
+   49.4194,
+   0.2325
+  ],
+  "see": 10,
+  "bed": 4,
+  "lang": 66,
+  "lvl": "usable",
+  "near": [
+   166,
+   "paris"
+  ],
+  "score": 13.8
+ },
+ {
+  "q": "Q165090",
+  "wv": "Chambéry",
+  "ar": "شامبيري",
+  "arw": "شامبيري",
+  "enw": "Chambéry",
+  "ll": [
+   45.57,
+   5.9118
+  ],
+  "see": 8,
+  "bed": 2,
+  "lang": 83,
+  "lvl": "usable",
+  "near": [
+   234,
+   "nice"
+  ],
+  "score": 13.8
+ },
+ {
+  "q": "Q1476",
+  "wv": "Le Mans",
+  "ar": "لو مان",
+  "arw": "لو مان",
+  "enw": "Le Mans",
+  "ll": [
+   48.0077,
+   0.1984
+  ],
+  "see": 3,
+  "bed": 5,
+  "lang": 94,
+  "lvl": "usable",
+  "near": [
+   185,
+   "paris"
+  ],
+  "score": 13.7
+ },
+ {
+  "q": "Q50189",
+  "wv": "Annecy",
+  "ar": "آنسي",
+  "arw": "أنسي",
+  "enw": "Annecy",
+  "ll": [
+   45.916,
+   6.133
+  ],
+  "see": 6,
+  "bed": 2,
+  "lang": 90,
+  "lvl": "usable",
+  "near": [
+   262,
+   "nice"
+  ],
+  "score": 13.6
+ },
+ {
+  "q": "Q182872",
+  "wv": "Fontainebleau",
+  "ar": "فونتينبلو",
+  "arw": "فونتينبلو",
+  "enw": "Fontainebleau",
+  "ll": [
+   48.4097,
+   2.7025
+  ],
+  "see": 8,
+  "bed": 4,
+  "lang": 70,
+  "lvl": "usable",
+  "near": [
+   56,
+   "paris"
+  ],
+  "score": 13.4
+ },
+ {
+  "q": "Q28520",
+  "wv": "Abbeville",
+  "ar": "أبفيل",
+  "arw": "أبفيل",
+  "enw": "Abbeville",
+  "ll": [
+   50.1058,
+   1.8344
+  ],
+  "see": 7,
+  "bed": 2,
+  "lang": 81,
+  "lvl": "usable",
+  "near": [
+   143,
+   "paris"
+  ],
+  "score": 13.2
+ },
+ {
+  "q": "Q79815",
+  "wv": "Mulhouse",
+  "ar": "ميلوز",
+  "arw": "ميلوز",
+  "enw": "Mulhouse",
+  "ll": [
+   47.7495,
+   7.3399
+  ],
+  "see": 10,
+  "bed": 2,
+  "lang": 103,
+  "lvl": "outline",
+  "near": [
+   389,
+   "paris"
+  ],
+  "score": 13.2
+ },
+ {
+  "q": "Q183557",
+  "wv": "Dieppe",
+  "ar": "ديابة",
+  "arw": "ديابة",
+  "enw": "Dieppe",
+  "ll": [
+   49.9222,
+   1.0786
+  ],
+  "see": 5,
+  "bed": 3,
+  "lang": 81,
+  "lvl": "usable",
+  "near": [
+   150,
+   "paris"
+  ],
+  "score": 12.8
+ },
+ {
+  "q": "Q130272",
+  "wv": "Chartres",
+  "ar": "شارتر",
+  "arw": "شارتر",
+  "enw": "Chartres",
+  "ll": [
+   48.4558,
+   1.4842
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 94,
+  "lvl": "usable",
+  "near": [
+   78,
+   "paris"
+  ],
+  "score": 12.7
+ },
+ {
+  "q": "Q37776",
+  "wv": "Besançon",
+  "ar": "بيزنسون",
+  "arw": "بيزنسون",
+  "enw": "Besançon",
+  "ll": [
+   47.2431,
+   6.0219
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 124,
+  "lvl": "outline",
+  "near": [
+   327,
+   "paris"
+  ],
+  "score": 12.4
+ },
+ {
+  "q": "Q45797",
+  "wv": "Dunkirk",
+  "ar": "دنكيرك",
+  "arw": "دنكيرك",
+  "enw": "Dunkirk",
+  "ll": [
+   51.0383,
+   2.3775
+  ],
+  "see": 7,
+  "bed": 0,
+  "lang": 115,
+  "lvl": "outline",
+  "near": [
+   242,
+   "paris"
+  ],
+  "score": 12.4
+ },
+ {
+  "q": "Q16121",
+  "wv": "Beaune",
+  "ar": "بوون",
+  "arw": "بوون",
+  "enw": "Beaune",
+  "ll": [
+   47.025,
+   4.8397
+  ],
+  "see": 6,
+  "bed": 2,
+  "lang": 71,
+  "lvl": "usable",
+  "near": [
+   276,
+   "paris"
+  ],
+  "score": 12.0
+ },
+ {
+  "q": "Q206521",
+  "wv": "Disneyland Paris",
+  "ar": "باريس ديزني لاند",
+  "arw": "باريس ديزني لاند",
+  "enw": "Disneyland Paris",
+  "ll": [
+   48.8687,
+   2.7818
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 47,
+  "lvl": "usable",
+  "near": [
+   32,
+   "paris"
+  ],
+  "score": 11.9
+ },
+ {
+  "q": "Q183910",
+  "wv": "Bayeux",
+  "ar": "بياوش",
+  "arw": "بياوش",
+  "enw": "Bayeux",
+  "ll": [
+   49.2794,
+   -0.7028
+  ],
+  "see": 3,
+  "bed": 5,
+  "lang": 73,
+  "lvl": "usable",
+  "near": [
+   227,
+   "paris"
+  ],
+  "score": 11.9
+ },
+ {
+  "q": "Q241567",
+  "wv": "Porto-Vecchio",
+  "ar": "بورتو فيكيو",
+  "arw": "بورتو فيكيو",
+  "enw": "Porto-Vecchio",
+  "ll": [
+   41.5833,
+   9.2833
+  ],
+  "see": 3,
+  "bed": 7,
+  "lang": 59,
+  "lvl": "usable",
+  "near": [
+   287,
+   "nice"
+  ],
+  "score": 11.5
+ },
+ {
+  "q": "Q6582",
+  "wv": "Carcassonne",
+  "ar": "قرقسونة",
+  "arw": "قرقشونة",
+  "enw": "Carcassonne",
+  "ll": [
+   43.213,
+   2.352
+  ],
+  "see": 4,
+  "bed": 5,
+  "lang": 98,
+  "lvl": "outline",
+  "near": [
+   399,
+   "nice"
+  ],
+  "score": 11.4
+ },
+ {
+  "q": "Q131329",
+  "wv": "Arras",
+  "ar": "أراس",
+  "arw": "أراس",
+  "enw": "Arras",
+  "ll": [
+   50.2897,
+   2.7808
+  ],
+  "see": 9,
+  "bed": 0,
+  "lang": 92,
+  "lvl": "outline",
+  "near": [
+   162,
+   "paris"
+  ],
+  "score": 11.3
+ },
+ {
+  "q": "Q12193",
+  "wv": "Brest (France)",
+  "ar": "بريست",
+  "arw": "بريست (فرنسا)",
+  "enw": "Brest, France",
+  "ll": [
+   48.3908,
+   -4.4856
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 109,
+  "lvl": "outline",
+  "near": [
+   505,
+   "paris"
+  ],
+  "score": 11.1
+ },
+ {
+  "q": "Q45656",
+  "wv": "Limoges",
+  "ar": "ليموج",
+  "arw": "ليموج",
+  "enw": "Limoges",
+  "ll": [
+   45.82,
+   1.25
+  ],
+  "see": 5,
+  "bed": 1,
+  "lang": 99,
+  "lvl": "outline",
+  "near": [
+   348,
+   "paris"
+  ],
+  "score": 10.6
+ },
+ {
+  "q": "Q132801",
+  "wv": "Albi",
+  "ar": "ألبي",
+  "arw": "ألبي",
+  "enw": "Albi",
+  "ll": [
+   43.93,
+   2.15
+  ],
+  "see": 6,
+  "bed": 2,
+  "lang": 89,
+  "lvl": "outline",
+  "near": [
+   410,
+   "nice"
+  ],
+  "score": 10.5
+ },
+ {
+  "q": "Q204979",
+  "wv": "Vézelay",
+  "ar": "فيزليه",
+  "arw": "فيزليه",
+  "enw": "Vézelay",
+  "ll": [
+   47.4667,
+   3.75
+  ],
+  "see": 3,
+  "bed": 4,
+  "lang": 57,
+  "lvl": "usable",
+  "near": [
+   186,
+   "paris"
+  ],
+  "score": 10.3
+ },
+ {
+  "q": "Q71724",
+  "wv": "Lorient",
+  "ar": "لوريان",
+  "arw": "لوريون",
+  "enw": "Lorient",
+  "ll": [
+   47.75,
+   -3.36
+  ],
+  "see": 6,
+  "bed": 1,
+  "lang": 89,
+  "lvl": "outline",
+  "near": [
+   440,
+   "paris"
+  ],
+  "score": 10.2
+ },
+ {
+  "q": "Q81997",
+  "wv": "Boulogne-sur-Mer",
+  "ar": "بولوني سور مير",
+  "arw": "بولوني سور مير",
+  "enw": "Boulogne-sur-Mer",
+  "ll": [
+   50.7167,
+   1.6
+  ],
+  "see": 6,
+  "bed": 1,
+  "lang": 90,
+  "lvl": "outline",
+  "near": [
+   213,
+   "paris"
+  ],
+  "score": 10.2
+ },
+ {
+  "q": "Q323164",
+  "wv": "Le Touquet",
+  "ar": "لو توكيه-باري بلاج",
+  "arw": "لو توكيه",
+  "enw": "Le Touquet",
+  "ll": [
+   50.5186,
+   1.595
+  ],
+  "see": 10,
+  "bed": 5,
+  "lang": 55,
+  "lvl": "outline",
+  "near": [
+   192,
+   "paris"
+  ],
+  "score": 10.2
+ },
+ {
+  "q": "Q165061",
+  "wv": "Giverny",
+  "ar": "جيفرني",
+  "arw": "جيفرني",
+  "enw": "Giverny",
+  "ll": [
+   49.0833,
+   1.5333
+  ],
+  "see": 3,
+  "bed": 3,
+  "lang": 58,
+  "lvl": "usable",
+  "near": [
+   65,
+   "paris"
+  ],
+  "score": 10.0
+ },
+ {
+  "q": "Q214432",
+  "wv": "Nogent-le-Rotrou",
+  "ar": "نوجينت لو روترو",
+  "arw": "نوجينت لو روترو",
+  "enw": "Nogent-le-Rotrou",
+  "ll": [
+   48.3225,
+   0.8225
+  ],
+  "see": 1,
+  "bed": 6,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   127,
+   "paris"
+  ],
+  "score": 10.0
+ },
+ {
+  "q": "Q6616",
+  "wv": "Poitiers",
+  "ar": "بواتييه",
+  "arw": "بواتييه",
+  "enw": "Poitiers",
+  "ll": [
+   46.5819,
+   0.3361
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 106,
+  "lvl": "outline",
+  "near": [
+   295,
+   "paris"
+  ],
+  "score": 10.0
+ },
+ {
+  "q": "Q6555",
+  "wv": "Narbonne",
+  "ar": "أربونة",
+  "arw": "أربونة",
+  "enw": "Narbonne",
+  "ll": [
+   43.1833,
+   3.0167
+  ],
+  "see": 7,
+  "bed": 0,
+  "lang": 85,
+  "lvl": "outline",
+  "near": [
+   347,
+   "nice"
+  ],
+  "score": 9.9
+ },
+ {
+  "q": "Q203285",
+  "wv": "Provins",
+  "ar": "بروفين",
+  "arw": "بروفين",
+  "enw": "Provins",
+  "ll": [
+   48.56,
+   3.299
+  ],
+  "see": 10,
+  "bed": 0,
+  "lang": 70,
+  "lvl": "outline",
+  "near": [
+   77,
+   "paris"
+  ],
+  "score": 9.8
+ },
+ {
+  "q": "Q218151",
+  "wv": "Camargue",
+  "ar": "كامارج",
+  "arw": "كامارج",
+  "enw": "Camargue",
+  "ll": [
+   43.53,
+   4.5
+  ],
+  "see": 1,
+  "bed": 1,
+  "lang": 46,
+  "lvl": "outline",
+  "near": [
+   223,
+   "nice"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q213555",
+  "wv": "Corte",
+  "ar": "كورتي",
+  "arw": "كورتي (كورسيكا)",
+  "enw": "Corte, Haute-Corse",
+  "ll": [
+   42.3,
+   9.15
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 57,
+  "lvl": "usable",
+  "near": [
+   219,
+   "nice"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q160927",
+  "wv": "Blois",
+  "ar": "بلوة",
+  "arw": "بلوا",
+  "enw": "Blois",
+  "ll": [
+   47.5939,
+   1.3281
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 87,
+  "lvl": "outline",
+  "near": [
+   160,
+   "paris"
+  ],
+  "score": 9.1
+ },
+ {
+  "q": "Q12694",
+  "wv": "Puy-de-Dôme",
+  "ar": "بوي دي دوم",
+  "arw": "بوي دي دوم (إقليم فرنسي)",
+  "enw": "Puy-de-Dôme",
+  "ll": [
+   45.7,
+   3.2167
+  ],
+  "see": 3,
+  "bed": 1,
+  "lang": 91,
+  "lvl": "outline",
+  "near": [
+   357,
+   "paris"
+  ],
+  "score": 9.1
+ },
+ {
+  "q": "Q152027",
+  "wv": "Saint-Nazaire",
+  "ar": "سان نازير",
+  "arw": "سان نازير",
+  "enw": "Saint-Nazaire",
+  "ll": [
+   47.2806,
+   -2.2086
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 83,
+  "lvl": "outline",
+  "near": [
+   381,
+   "paris"
+  ],
+  "score": 8.9
+ },
+ {
+  "q": "Q342",
+  "wv": "Quimper",
+  "ar": "كامبار",
+  "arw": "كامبار",
+  "enw": "Quimper",
+  "ll": [
+   47.9967,
+   -4.0964
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 90,
+  "lvl": "outline",
+  "near": [
+   485,
+   "paris"
+  ],
+  "score": 8.7
+ },
+ {
+  "q": "Q193821",
+  "wv": "Saumur",
+  "ar": "سومور",
+  "arw": "سومور",
+  "enw": "Saumur",
+  "ll": [
+   47.26,
+   -0.0769
+  ],
+  "see": 5,
+  "bed": 2,
+  "lang": 73,
+  "lvl": "outline",
+  "near": [
+   253,
+   "paris"
+  ],
+  "score": 8.7
+ },
+ {
+  "q": "Q165271",
+  "wv": "Lens",
+  "ar": "لنس",
+  "arw": "لانس",
+  "enw": "Lens, Pas-de-Calais",
+  "ll": [
+   50.4322,
+   2.8333
+  ],
+  "see": 4,
+  "bed": 0,
+  "lang": 85,
+  "lvl": "outline",
+  "near": [
+   178,
+   "paris"
+  ],
+  "score": 8.7
+ },
+ {
+  "q": "Q193826",
+  "wv": "Douai",
+  "ar": "دويه",
+  "arw": "دويه",
+  "enw": "Douai",
+  "ll": [
+   50.3714,
+   3.08
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 74,
+  "lvl": "outline",
+  "near": [
+   176,
+   "paris"
+  ],
+  "score": 8.6
+ },
+ {
+  "q": "Q166997",
+  "wv": "Nevers",
+  "ar": "نيفير",
+  "arw": "نفير (نيفر)",
+  "enw": "Nevers",
+  "ll": [
+   46.983,
+   3.167
+  ],
+  "see": 3,
+  "bed": 1,
+  "lang": 82,
+  "lvl": "outline",
+  "near": [
+   217,
+   "paris"
+  ],
+  "score": 8.4
+ },
+ {
+  "q": "Q134346",
+  "wv": "Angoulême",
+  "ar": "أنغوليم",
+  "arw": "أنغوليم",
+  "enw": "Angoulême",
+  "ll": [
+   45.65,
+   0.1603
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 82,
+  "lvl": "outline",
+  "near": [
+   393,
+   "paris"
+  ],
+  "score": 8.0
+ },
+ {
+  "q": "Q205116",
+  "wv": "Amboise",
+  "ar": "أمبواز",
+  "arw": "أمبواز",
+  "enw": "Amboise",
+  "ll": [
+   47.4042,
+   0.98
+  ],
+  "see": 4,
+  "bed": 3,
+  "lang": 58,
+  "lvl": "outline",
+  "near": [
+   191,
+   "paris"
+  ],
+  "score": 7.4
+ },
+ {
+  "q": "Q194138",
+  "wv": "Chinon",
+  "ar": "شينون",
+  "arw": "شينون",
+  "enw": "Chinon",
+  "ll": [
+   47.1678,
+   0.2436
+  ],
+  "see": 4,
+  "bed": 1,
+  "lang": 65,
+  "lvl": "outline",
+  "near": [
+   245,
+   "paris"
+  ],
+  "score": 7.4
+ },
+ {
+  "q": "Q212399",
+  "wv": "Aléria",
+  "ar": "علالية",
+  "arw": "علالية",
+  "enw": "Aléria",
+  "ll": [
+   42.1147,
+   9.5133
+  ],
+  "see": 3,
+  "bed": 4,
+  "lang": 53,
+  "lvl": "outline",
+  "near": [
+   254,
+   "nice"
+  ],
+  "score": 7.0
+ },
+ {
+  "q": "Q201311",
+  "wv": "Dinan",
+  "ar": "دينان",
+  "arw": "دينان",
+  "enw": "Dinan",
+  "ll": [
+   48.4564,
+   -2.0489
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 65,
+  "lvl": "outline",
+  "near": [
+   326,
+   "paris"
+  ],
+  "score": 6.6
+ },
+ {
+  "q": "Q126675",
+  "wv": "Chantilly",
+  "ar": "شانتيل",
+  "arw": "شانتيه",
+  "enw": "Chantilly, Oise",
+  "ll": [
+   49.2,
+   2.4667
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 56,
+  "lvl": "outline",
+  "near": [
+   39,
+   "paris"
+  ],
+  "score": 5.9
+ },
+ {
+  "q": "Q738435",
+  "wv": "Pyrénées National Park",
+  "ar": "متنزه البرانس الوطني",
+  "arw": "متنزه البرانس الوطني",
+  "enw": "Pyrénées National Park",
+  "ll": [
+   42.8275,
+   -0.1758
+  ],
+  "see": 5,
+  "bed": 2,
+  "lang": 33,
+  "lvl": "outline",
+  "near": [
+   609,
+   "nice"
+  ],
+  "score": 5.4
+ },
+ {
+  "q": "Q383472",
+  "wv": "Clisson",
+  "ar": "كليسون",
+  "arw": "كليسون",
+  "enw": "Clisson",
+  "ll": [
+   47.0878,
+   -1.2825
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 48,
+  "lvl": "outline",
+  "near": [
+   335,
+   "paris"
+  ],
+  "score": 5.2
+ }
+]

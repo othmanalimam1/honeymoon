@@ -1,0 +1,262 @@
+[
+ {
+  "q": "Q5806",
+  "wv": "Mecca",
+  "ar": "مكة المكرمة",
+  "arw": "مكة",
+  "enw": "Mecca",
+  "ll": [
+   21.4,
+   39.8
+  ],
+  "see": 19,
+  "bed": 8,
+  "lang": 200,
+  "lvl": "guide",
+  "near": [
+   61,
+   "sa_taif"
+  ],
+  "score": 31.3
+ },
+ {
+  "q": "Q35484",
+  "wv": "Medina",
+  "ar": "المدينة المنورة",
+  "arw": "المدينة المنورة",
+  "enw": "Medina",
+  "ll": [
+   24.4667,
+   39.6
+  ],
+  "see": 10,
+  "bed": 10,
+  "lang": 147,
+  "lvl": "outline",
+  "near": [
+   293,
+   "alula"
+  ],
+  "score": 22.3
+ },
+ {
+  "q": "Q27356",
+  "wv": "Hegra",
+  "ar": "مدائن صالح",
+  "arw": "مدائن صالح",
+  "enw": "Hegra",
+  "ll": [
+   26.8142,
+   37.9475
+  ],
+  "see": 7,
+  "bed": 1,
+  "lang": 57,
+  "lvl": "usable",
+  "near": [
+   22,
+   "alula"
+  ],
+  "score": 15.9
+ },
+ {
+  "q": "Q42310572",
+  "wv": "Neom",
+  "ar": "نيوم",
+  "arw": "نيوم",
+  "enw": "Neom",
+  "ll": [
+   28.0064,
+   35.2025
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 42,
+  "lvl": "usable",
+  "near": [
+   310,
+   "alula"
+  ],
+  "score": 13.4
+ },
+ {
+  "q": "Q27430",
+  "wv": "Jubail",
+  "ar": "الجبيل",
+  "arw": "الجبيل",
+  "enw": "Jubail",
+  "ll": [
+   27,
+   49.6667
+  ],
+  "see": 0,
+  "bed": 5,
+  "lang": 47,
+  "lvl": "outline",
+  "near": [
+   395,
+   "sa_riyadh"
+  ],
+  "score": 10.6
+ },
+ {
+  "q": "Q160320",
+  "wv": "Dammam",
+  "ar": "الدمام",
+  "arw": "الدمام",
+  "enw": "Dammam",
+  "ll": [
+   26.2833,
+   50.2
+  ],
+  "see": 6,
+  "bed": 2,
+  "lang": 80,
+  "lvl": "outline",
+  "near": [
+   397,
+   "sa_riyadh"
+  ],
+  "score": 9.7
+ },
+ {
+  "q": "Q27174",
+  "wv": "Najran",
+  "ar": "نجران",
+  "arw": "نجران",
+  "enw": "Najran",
+  "ll": [
+   17.4917,
+   44.1322
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 49,
+  "lvl": "outline",
+  "near": [
+   191,
+   "abha"
+  ],
+  "score": 9.1
+ },
+ {
+  "q": "Q27660",
+  "wv": "Jizan",
+  "ar": "جيزان",
+  "arw": "جيزان",
+  "enw": "Jizan",
+  "ll": [
+   16.5321,
+   42.334
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 45,
+  "lvl": "outline",
+  "near": [
+   189,
+   "abha"
+  ],
+  "score": 5.6
+ },
+ {
+  "q": "Q27136",
+  "wv": "Hofuf",
+  "ar": "الهفوف",
+  "arw": "الهفوف",
+  "enw": "Hofuf",
+  "ll": [
+   25.3833,
+   49.5833
+  ],
+  "see": 3,
+  "bed": 1,
+  "lang": 46,
+  "lvl": "outline",
+  "near": [
+   306,
+   "sa_riyadh"
+  ],
+  "score": 5.4
+ },
+ {
+  "q": "Q27469",
+  "wv": "Sakakah",
+  "ar": "سكاكا",
+  "arw": "سكاكا",
+  "enw": "Sakaka, Saudi Arabia",
+  "ll": [
+   29.9697,
+   40.2
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 42,
+  "lvl": "outline",
+  "near": [
+   434,
+   "alula"
+  ],
+  "score": 4.7
+ },
+ {
+  "q": "Q85870241",
+  "wv": "Al-Aflaj",
+  "ar": "محافظة الأفلاج",
+  "arw": "محافظة الأفلاج",
+  "enw": "Al Aflaj Governorate",
+  "ll": [
+   22.2833,
+   46.7333
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 5,
+  "lvl": "usable",
+  "near": [
+   271,
+   "sa_riyadh"
+  ],
+  "score": 4.6
+ },
+ {
+  "q": "Q27125",
+  "wv": "Khaybar",
+  "ar": "خيبر",
+  "arw": "خيبر",
+  "enw": "Khaybar",
+  "ll": [
+   25.6986,
+   39.2925
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 34,
+  "lvl": "outline",
+  "near": [
+   171,
+   "alula"
+  ],
+  "score": 4.0
+ },
+ {
+  "q": "Q20394549",
+  "wv": "Al Juwain",
+  "ar": "الجوين",
+  "arw": "الجوين",
+  "enw": "Al Juwain",
+  "ll": [
+   17.5376,
+   42.8504
+  ],
+  "see": 4,
+  "bed": 0,
+  "lang": 4,
+  "lvl": "outline",
+  "near": [
+   84,
+   "abha"
+  ],
+  "score": 1.9
+ }
+]

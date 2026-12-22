@@ -1,0 +1,222 @@
+[
+ {
+  "q": "Q426646",
+  "wv": "Khasab",
+  "ar": "ولاية خصب",
+  "arw": "ولاية خصب",
+  "enw": "Khasab",
+  "ll": [
+   26.1833,
+   56.25
+  ],
+  "see": 17,
+  "bed": 6,
+  "lang": 40,
+  "lvl": "guide",
+  "near": [
+   361,
+   "muscat"
+  ],
+  "score": 18.1
+ },
+ {
+  "q": "Q3246200",
+  "wv": "Musandam Peninsula",
+  "ar": "شبه جزيرة مسندم",
+  "arw": "شبه جزيرة مسندم",
+  "enw": "Musandam Peninsula",
+  "ll": [
+   25.9536,
+   56.2726
+  ],
+  "see": 8,
+  "bed": 0,
+  "lang": 31,
+  "lvl": "guide",
+  "near": [
+   340,
+   "muscat"
+  ],
+  "score": 16.8
+ },
+ {
+  "q": "Q737270",
+  "wv": "Sur",
+  "ar": "ولاية صور",
+  "arw": "ولاية صور",
+  "enw": "Sur, Oman",
+  "ll": [
+   22.5667,
+   59.5289
+  ],
+  "see": 9,
+  "bed": 4,
+  "lang": 38,
+  "lvl": "usable",
+  "near": [
+   89,
+   "om_wahiba"
+  ],
+  "score": 16.1
+ },
+ {
+  "q": "Q943270",
+  "wv": "Sohar",
+  "ar": "ولاية صحار",
+  "arw": "ولاية صحار",
+  "enw": "Sohar",
+  "ll": [
+   24.342,
+   56.7299
+  ],
+  "see": 4,
+  "bed": 5,
+  "lang": 40,
+  "lvl": "usable",
+  "near": [
+   170,
+   "om_jebelakhdar"
+  ],
+  "score": 14.6
+ },
+ {
+  "q": "Q1883385",
+  "wv": "Madha",
+  "ar": "ولاية مدحاء",
+  "arw": "ولاية مدحاء",
+  "enw": "Madha",
+  "ll": [
+   25.2844,
+   56.3331
+  ],
+  "see": 1,
+  "bed": 0,
+  "lang": 35,
+  "lvl": "outline",
+  "near": [
+   280,
+   "om_jebelakhdar"
+  ],
+  "score": 8.3
+ },
+ {
+  "q": "Q800253",
+  "wv": "Bahla",
+  "ar": "بهلا",
+  "arw": "بهلا",
+  "enw": "Bahla",
+  "ll": [
+   22.9667,
+   57.3
+  ],
+  "see": 2,
+  "bed": 1,
+  "lang": 23,
+  "lvl": "outline",
+  "near": [
+   38,
+   "om_jebelakhdar"
+  ],
+  "score": 8.1
+ },
+ {
+  "q": "Q1938064",
+  "wv": "Mirbat",
+  "ar": "ولاية مرباط",
+  "arw": "ولاية مرباط",
+  "enw": "Mirbat",
+  "ll": [
+   16.9718,
+   54.7195
+  ],
+  "see": 6,
+  "bed": 1,
+  "lang": 15,
+  "lvl": "usable",
+  "near": [
+   67,
+   "salalah"
+  ],
+  "score": 7.0
+ },
+ {
+  "q": "Q166427",
+  "wv": "Buraimi",
+  "ar": "ولاية البريمي",
+  "arw": "البريمي",
+  "enw": "Al-Buraimi",
+  "ll": [
+   24.25,
+   55.75
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 21,
+  "lvl": "outline",
+  "near": [
+   234,
+   "om_jebelakhdar"
+  ],
+  "score": 6.8
+ },
+ {
+  "q": "Q1655950",
+  "wv": "Ibra",
+  "ar": "ولاية إبراء",
+  "arw": "ولاية إبراء",
+  "enw": "Ibra",
+  "ll": [
+   22.6833,
+   58.55
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 22,
+  "lvl": "outline",
+  "near": [
+   40,
+   "om_wahiba"
+  ],
+  "score": 6.8
+ },
+ {
+  "q": "Q1023534",
+  "wv": "Taqah",
+  "ar": "طاقة",
+  "arw": "ولاية طاقة",
+  "enw": "Taqah",
+  "ll": [
+   17.0488,
+   54.4042
+  ],
+  "see": 6,
+  "bed": 1,
+  "lang": 10,
+  "lvl": "usable",
+  "near": [
+   34,
+   "salalah"
+  ],
+  "score": 6.6
+ },
+ {
+  "q": "Q225376",
+  "wv": "Ibri",
+  "ar": "عبري",
+  "arw": "عبري (سلطنة عمان)",
+  "enw": "Ibri",
+  "ll": [
+   23.2364,
+   56.5044
+  ],
+  "see": 7,
+  "bed": 1,
+  "lang": 31,
+  "lvl": "outline",
+  "near": [
+   119,
+   "om_jebelakhdar"
+  ],
+  "score": 5.7
+ }
+]

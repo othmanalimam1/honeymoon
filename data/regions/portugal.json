@@ -238,5 +238,1033 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG/960px-Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG"
   ]
+ },
+ {
+  "k": "portugal_coimbra",
+  "n": "كويمبرا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.2112,
+   -8.4292
+  ],
+  "f": [
+   "جامعة كويمبرا ومكتبتها",
+   "حديقة نباتية",
+   "آثار كونيمبريغا الرومانية القريبة"
+  ],
+  "v": "مدينة جامعية عريقة على تلة فوق النهر، محطة مناسبة بين لشبونة وبورتو.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Residencial Gouveia",
+    "tier": 1,
+    "p": "–",
+    "u": "http://www.residencialgouveia.com",
+    "su": "",
+    "ll": [
+     40.213,
+     -8.4315
+    ]
+   },
+   {
+    "n": "Residencia Aeminium Coimbra",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.2093,
+     -8.4314
+    ]
+   },
+   {
+    "n": "Hotel Ibis Coimbra",
+    "tier": 2,
+    "p": "",
+    "u": "https://all.accor.com/hotel/1672/index.en.shtml",
+    "su": "",
+    "ll": [
+     40.20784,
+     -8.43055
+    ]
+   },
+   {
+    "n": "Tryp Coimbra",
+    "tier": 2,
+    "p": "–",
+    "u": "https://www.trypcoimbra.com/en",
+    "su": "",
+    "ll": [
+     40.216,
+     -8.4137
+    ]
+   },
+   {
+    "n": "Oslo Hotel Coimbra",
+    "tier": 2,
+    "p": "–",
+    "u": "https://www.hoteloslo-coimbra.pt/en/",
+    "su": "",
+    "ll": [
+     40.2093,
+     -8.4314
+    ]
+   },
+   {
+    "n": "Quinta das Lágrimas",
+    "tier": 3,
+    "p": "–",
+    "u": "http://www.quintadaslagrimas.pt",
+    "su": "",
+    "ll": [
+     40.1981,
+     -8.4337
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Medieval Downtown",
+    "ll": [
+     40.2089,
+     -8.4291
+    ]
+   },
+   {
+    "n": "Estádio Cidade de Coimbra",
+    "ll": [
+     40.20333,
+     -8.40778
+    ]
+   },
+   {
+    "n": "Botanical Garden",
+    "ll": [
+     40.2058,
+     -8.4214
+    ]
+   },
+   {
+    "n": "Parque Dr. Manuel Braga",
+    "ll": [
+     40.2048,
+     -8.4273
+    ]
+   },
+   {
+    "n": "Parque Verde do Mondego",
+    "ll": [
+     40.2014,
+     -8.425
+    ]
+   },
+   {
+    "n": "Penedo da Saudade",
+    "ll": [
+     40.20517,
+     -8.41483
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Coimbra"
+  ],
+  "auto": 1,
+  "q": "Q45412",
+  "arw": "قلمرية",
+  "t": [
+   15,
+   16,
+   19,
+   21,
+   23,
+   26,
+   28,
+   29,
+   27,
+   23,
+   18,
+   16
+  ],
+  "r": [
+   11,
+   9,
+   9,
+   11,
+   9,
+   4,
+   2,
+   2,
+   5,
+   10,
+   12,
+   11
+  ],
+  "st": "Coimbra (Mesura), 1991-2020 normals, extremes (1971-2020) — IPMA",
+  "u": "https://en.wikipedia.org/wiki/Coimbra#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Coimbra_e_o_rio_Mondego_%286167200429%29_%28cropped%29.jpg/960px-Coimbra_e_o_rio_Mondego_%286167200429%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Coimbra_e_o_rio_Mondego_%286167200429%29_%28cropped%29.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "portugal_funchal",
+  "n": "فونشال (ماديرا)",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   32.6333,
+   -16.9
+  ],
+  "f": [
+   "تلفريك مونتي وحدائقه",
+   "مسارات القنوات المائية",
+   "قمم وإطلالات فوق الغيوم"
+  ],
+  "v": "عاصمة جزيرة ماديرا الخضراء، جوها معتدل طول السنة، وفيها جبال ومسارات مشي بإطلالة على المحيط.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Residencial Monaco",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.residencialmonaco.com/",
+    "su": "",
+    "ll": [
+     32.65069,
+     -16.90594
+    ]
+   },
+   {
+    "n": "Residencial Melba",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.facebook.com/ResidencialMelba1/",
+    "su": "",
+    "ll": [
+     32.6414,
+     -16.9283
+    ]
+   },
+   {
+    "n": "Quinta Da Casa Branca",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.quintacasabranca.pt/",
+    "su": "",
+    "ll": [
+     32.6418,
+     -16.9271
+    ]
+   },
+   {
+    "n": "Hotel Monte Carlo",
+    "tier": 2,
+    "p": "",
+    "u": "https://hotelnamadeira.top",
+    "su": "",
+    "ll": [
+     32.6526,
+     -16.9138
+    ]
+   },
+   {
+    "n": "Hotel Porto Santa Maria",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.portobay.com/en/hotels/madeira-hotels/porto-santa-maria/",
+    "su": "",
+    "ll": [
+     32.647,
+     -16.8999
+    ]
+   },
+   {
+    "n": "The Cliff Bay",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.portobay.com/",
+    "su": "",
+    "ll": [
+     32.63929,
+     -16.92602
+    ]
+   },
+   {
+    "n": "Pestana Ocean Bay",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.pestana.com/en/hotel/pestana-ocean-bay",
+    "su": "",
+    "ll": [
+     32.6383,
+     -16.9491
+    ]
+   },
+   {
+    "n": "Pestana Carlton Madeira",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.pestana.com/en/hotel/pestana-carlton-madeira",
+    "su": "",
+    "ll": [
+     32.6426,
+     -16.9219
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Quinta do Palheiro Ferreiro Park",
+    "ll": [
+     32.66293,
+     -16.8686
+    ]
+   },
+   {
+    "n": "Madeira Botanical Garden",
+    "ll": [
+     32.66222,
+     -16.89583
+    ]
+   },
+   {
+    "n": "Mercado Dos Lavradores",
+    "ll": [
+     32.64912,
+     -16.90373
+    ]
+   },
+   {
+    "n": "Monte Palace Hotel Gardens",
+    "ll": [
+     32.67551,
+     -16.90058
+    ]
+   },
+   {
+    "n": "IBTAM Museum",
+    "ll": [
+     32.65087,
+     -16.90303
+    ]
+   },
+   {
+    "n": "Palheiro Golf Course",
+    "ll": [
+     32.65313,
+     -16.87216
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Funchal"
+  ],
+  "auto": 1,
+  "q": "Q25444",
+  "arw": "فونشال",
+  "t": [
+   20,
+   20,
+   21,
+   21,
+   22,
+   24,
+   25,
+   27,
+   27,
+   25,
+   23,
+   21
+  ],
+  "r": [
+   6,
+   6,
+   6,
+   5,
+   3,
+   1,
+   0,
+   0,
+   3,
+   7,
+   7,
+   9
+  ],
+  "st": "Funchal Observatory, 1991-2020, altitude: — Instituto Português do Mar e da Atmosfera (average daily max UV recorded in 2015-2020)",
+  "u": "https://en.wikipedia.org/wiki/Funchal#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Funchal%2C_Jardins_da_Quinta_Vigia_%28lookout%29.jpg/960px-Funchal%2C_Jardins_da_Quinta_Vigia_%28lookout%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Funchal%2C_Jardins_da_Quinta_Vigia_%28lookout%29.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "portugal_evora",
+  "n": "إيفورا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   38.5714,
+   -7.9086
+  ],
+  "f": [
+   "وسط تاريخي على قائمة اليونسكو",
+   "قناة الماء القديمة",
+   "ساحة جيرالدو"
+  ],
+  "v": "بلدة تاريخية هادئة في سهول ألينتيجو، على قائمة اليونسكو وتُزار مشيًا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Albergaria do Calvário",
+    "tier": 2,
+    "p": "",
+    "u": "https://adcevora.com/",
+    "su": "",
+    "ll": [
+     38.5748,
+     -7.914
+    ]
+   },
+   {
+    "n": "Casa Palma",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.facebook.com/Casa-Palma-161226253921599/",
+    "su": "",
+    "ll": [
+     38.5696,
+     -7.9101
+    ]
+   },
+   {
+    "n": "Convento do Espinheiro",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.conventodoespinheiro.com/en/",
+    "su": "",
+    "ll": [
+     38.6009,
+     -7.8885
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Prata Aqueduct",
+    "ll": [
+     38.57915,
+     -7.91937
+    ]
+   },
+   {
+    "n": "Fountain of Portas de Moura",
+    "ll": [
+     38.5704,
+     -7.90529
+    ]
+   },
+   {
+    "n": "Royal Palace of Évora",
+    "ll": [
+     38.56778,
+     -7.90944
+    ]
+   },
+   {
+    "n": "Palace of the Counts of Basto",
+    "ll": [
+     38.57274,
+     -7.90588
+    ]
+   },
+   {
+    "n": "Palace of the Dukes of Cadaval",
+    "ll": [
+     38.57346,
+     -7.90744
+    ]
+   },
+   {
+    "n": "Almendres Cromlech",
+    "ll": [
+     38.5575,
+     -8.06108
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Évora"
+  ],
+  "auto": 1,
+  "q": "Q179948",
+  "arw": "يابرة",
+  "t": [
+   14,
+   16,
+   19,
+   21,
+   25,
+   30,
+   33,
+   34,
+   30,
+   24,
+   18,
+   15
+  ],
+  "r": [
+   9,
+   7,
+   8,
+   8,
+   6,
+   2,
+   1,
+   1,
+   4,
+   8,
+   9,
+   9
+  ],
+  "st": "Évora, elevation: , 1991-2020 normals, extremes 1991-present — IPMA",
+  "u": "https://en.wikipedia.org/wiki/Évora#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Agua_de_Prata_Aqueduct_%2850866672371%29.jpg/960px-Agua_de_Prata_Aqueduct_%2850866672371%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Agua_de_Prata_Aqueduct_%2850866672371%29.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ],
+  "imgt": "Água de Prata Aqueduct"
+ },
+ {
+  "k": "portugal_aveiro",
+  "n": "أفيرو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.6333,
+   -8.65
+  ],
+  "f": [
+   "جولة قوارب موليسيرو",
+   "بيوت كوستا نوفا المخططة",
+   "ملاحات المدينة"
+  ],
+  "v": "مدينة قنوات صغيرة قرب بورتو، بقوارب ملونة وشاطئ بيوته مخططة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Afonso V",
+    "tier": 2,
+    "p": "",
+    "u": "https://hotelafonsov.pt/",
+    "su": "",
+    "ll": [
+     40.6372,
+     -8.6472
+    ]
+   },
+   {
+    "n": "Hotel Imperial",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.hotelimperial.pt/",
+    "su": "",
+    "ll": [
+     40.6397,
+     -8.6526
+    ]
+   },
+   {
+    "n": "Hotel Moliceiro",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.hotelmoliceiro.pt/",
+    "su": "",
+    "ll": [
+     40.6419,
+     -8.6559
+    ]
+   },
+   {
+    "n": "Hotel as Américas",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.hotelasamericas.com/",
+    "su": "",
+    "ll": [
+     40.6443,
+     -8.6458
+    ]
+   },
+   {
+    "n": "Meliá Ria Hotel & Spa",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.meliaria.com/",
+    "su": "",
+    "ll": [
+     40.6383,
+     -8.6451
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Antiga Capitania do Porto de Aveiro",
+    "ll": [
+     40.6415,
+     -8.65268
+    ]
+   },
+   {
+    "n": "Praça do Peixe",
+    "ll": [
+     40.6424,
+     -8.6554
+    ]
+   },
+   {
+    "n": "Salineira Aveirense",
+    "ll": [
+     40.6467,
+     -8.6515
+    ]
+   },
+   {
+    "n": "Hiking in the Dunas de São Jacinto",
+    "ll": [
+     40.67088,
+     -8.72488
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Aveiro"
+  ],
+  "auto": 1,
+  "q": "Q485581",
+  "arw": "أفيرو",
+  "t": [
+   15,
+   16,
+   18,
+   19,
+   21,
+   23,
+   24,
+   25,
+   24,
+   21,
+   17,
+   15
+  ],
+  "r": [
+   13,
+   9,
+   9,
+   10,
+   8,
+   4,
+   2,
+   2,
+   5,
+   11,
+   12,
+   11
+  ],
+  "st": "Aveiro, 1991–2020 normals — Instituto Português do Mar e da Atmosfera",
+  "u": "https://en.wikipedia.org/wiki/Aveiro,_Portugal#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Canal_Central_de_Aveiro_em_Setembro_2025_-_Foto_07.jpg/960px-Canal_Central_de_Aveiro_em_Setembro_2025_-_Foto_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Canal_Central_de_Aveiro_em_Setembro_2025_-_Foto_07.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "portugal_sintra",
+  "n": "سينترا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   38.7974,
+   -9.3904
+  ],
+  "f": [
+   "قصر بينا الملون",
+   "قلعة المور",
+   "حدائق كينتا دا ريغاليرا"
+  ],
+  "v": "بلدة قصور ملونة بين الغابات قرب لشبونة، تكفيها زيارة يوم أو ليلة هادئة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Sintra Marmòris Palace",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.sintramarmoris.com",
+    "su": "",
+    "ll": [
+     38.8016,
+     -9.3876
+    ]
+   },
+   {
+    "n": "Oh Casa Sintra",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.ohcasa.com",
+    "su": "",
+    "ll": [
+     38.80044,
+     -9.3826
+    ]
+   },
+   {
+    "n": "Tivoli Palacio de Seteais Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.minorhotels.com/en/tivoli/tivoli-palacio-de-seteais",
+    "su": "",
+    "ll": [
+     38.79611,
+     -9.39833
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Pena National Palace",
+    "ll": [
+     38.7878,
+     -9.39055
+    ]
+   },
+   {
+    "n": "Moorish Castle",
+    "ll": [
+     38.79258,
+     -9.38934
+    ]
+   },
+   {
+    "n": "Sintra National Palace",
+    "ll": [
+     38.79767,
+     -9.39067
+    ]
+   },
+   {
+    "n": "Quintinha de Monserrate",
+    "ll": [
+     38.79421,
+     -9.42063
+    ]
+   },
+   {
+    "n": "Quinta da Regaleira",
+    "ll": [
+     38.7964,
+     -9.396
+    ]
+   },
+   {
+    "n": "Cabo da Roca",
+    "ll": [
+     38.7833,
+     -9.5
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sintra"
+  ],
+  "auto": 1,
+  "q": "Q190187",
+  "arw": "شنترة",
+  "t": [
+   14,
+   15,
+   17,
+   17,
+   19,
+   22,
+   25,
+   25,
+   25,
+   21,
+   18,
+   15
+  ],
+  "r": [
+   14,
+   15,
+   11,
+   13,
+   11,
+   6,
+   4,
+   3,
+   7,
+   12,
+   14,
+   16
+  ],
+  "st": "Sintra (Sintra Air Base) 1971–2000 — Instituto Português do Mar e da Atmosfera",
+  "u": "https://en.wikipedia.org/wiki/Sintra#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Sintra_-_Palacio_da_Pena_%2820332995770%29_%28cropped2%29.jpg/960px-Sintra_-_Palacio_da_Pena_%2820332995770%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Sintra_-_Palacio_da_Pena_%2820332995770%29_%28cropped2%29.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "portugal_guimaraes",
+  "n": "غيمارايش",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.445,
+   -8.2908
+  ],
+  "f": [
+   "قلعة غيمارايش",
+   "قصر دوقات براغانزا",
+   "تلفريك جبل بينيا"
+  ],
+  "v": "بلدة قديمة شمال البرتغال على قائمة اليونسكو، رحلة قصيرة من بورتو.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Ibis Guimarães Centro Hotel",
+    "tier": 1,
+    "p": "–",
+    "u": "https://all.accor.com/hotel/3230/index.en.shtml",
+    "su": "",
+    "ll": [
+     41.4416,
+     -8.3023
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Guimarães Castle",
+    "ll": [
+     41.44793,
+     -8.29042
+    ]
+   },
+   {
+    "n": "Dukes of Braganza Palace",
+    "ll": [
+     41.4465,
+     -8.29104
+    ]
+   },
+   {
+    "n": "Penha Mountain",
+    "ll": [
+     41.4308,
+     -8.2685
+    ]
+   },
+   {
+    "n": "Largo da Oliveira",
+    "ll": [
+     41.44294,
+     -8.29289
+    ]
+   },
+   {
+    "n": "Casa de Sezim",
+    "ll": [
+     41.42176,
+     -8.3161
+    ]
+   },
+   {
+    "n": "Citânia de briteiros",
+    "ll": [
+     41.52644,
+     -8.31741
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Guimarães"
+  ],
+  "auto": 1,
+  "q": "Q170903",
+  "arw": "غيمارايش",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Guimaraes-Portugal.jpg/960px-Guimaraes-Portugal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Guimaraes-Portugal.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "portugal_albufeira",
+  "n": "ألبوفيرا (الغارف)",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   37.0833,
+   -8.25
+  ],
+  "f": [
+   "كهف بيناجيل البحري",
+   "شواطئ بين الصخور الذهبية",
+   "رحلات قوارب ومشاهدة الدلافين"
+  ],
+  "v": "أشهر مدن ساحل الغارف، بشواطئ بين صخور ذهبية ومنتجعات عائلية وكهوف بحرية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Varandas de Albufeira",
+    "tier": 2,
+    "p": "Rates start at",
+    "u": "http://www.varandasdealbufeira.com/",
+    "su": "",
+    "ll": [
+     37.0908,
+     -8.2389
+    ]
+   },
+   {
+    "n": "Luna Miramar Club",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.lunahoteis.com/en/luna-miramar/the-hotel.html",
+    "su": "",
+    "ll": [
+     37.0897,
+     -8.2409
+    ]
+   },
+   {
+    "n": "Vila Galé Cerro Alagoa",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.vilagale.com/en/hotels/algarve/vila-gale-cerro-alagoa",
+    "su": "",
+    "ll": [
+     37.0906,
+     -8.2439
+    ]
+   },
+   {
+    "n": "Eden Resort",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.edenresort.pt/",
+    "su": "",
+    "ll": [
+     37.1019,
+     -8.2604
+    ]
+   },
+   {
+    "n": "Encosta da Orada",
+    "tier": 3,
+    "p": "Rates start at",
+    "u": "http://www.apartamentos-encosta-da-orada-albufeira.vivealbufeira.com/en/",
+    "su": "",
+    "ll": [
+     37.0885,
+     -8.2608
+    ]
+   },
+   {
+    "n": "Jardins de Santa Eulália",
+    "tier": 3,
+    "p": "Rates start at",
+    "u": "https://www.agoda.com/condominio-jardins-santa-eulalia-by-garvetur/hotel/albufeira-pt.html?cid=1742069",
+    "su": "",
+    "ll": [
+     37.0916,
+     -8.2183
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Castelo de Paderne",
+    "ll": [
+     37.15814,
+     -8.21103
+    ]
+   },
+   {
+    "n": "Zoomarine",
+    "ll": [
+     37.12667,
+     -8.31369
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Albufeira"
+  ],
+  "auto": 1,
+  "q": "Q373813",
+  "arw": "ألبوفيرا",
+  "t": [
+   16,
+   17,
+   19,
+   21,
+   23,
+   27,
+   29,
+   29,
+   26,
+   23,
+   19,
+   17
+  ],
+  "r": null,
+  "st": "Albufeira (12m amsl) — Met Office",
+  "u": "https://en.wikipedia.org/wiki/Albufeira#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Albufeira_%28Portugal%29_%2810311600764%29.jpg/960px-Albufeira_%28Portugal%29_%2810311600764%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Albufeira_%28Portugal%29_%2810311600764%29.jpg"
+  ],
+  "tg": [
+   "ترفيه وحدائق"
+  ]
  }
 ]

@@ -1,0 +1,622 @@
+[
+ {
+  "q": "Q231318",
+  "wv": "Johor Bahru",
+  "ar": "جوهر بهرو",
+  "arw": "جوهر بهرو",
+  "enw": "Johor Bahru",
+  "ll": [
+   1.4833,
+   103.7333
+  ],
+  "see": 90,
+  "bed": 26,
+  "lang": 79,
+  "lvl": "guide",
+  "near": [
+   292,
+   "kl"
+  ],
+  "score": 30.9
+ },
+ {
+  "q": "Q61089",
+  "wv": "Malacca",
+  "ar": "مدينة ملقا",
+  "arw": "مدينة ملقا",
+  "enw": "Malacca City",
+  "ll": [
+   2.2058,
+   102.2563
+  ],
+  "see": 27,
+  "bed": 27,
+  "lang": 77,
+  "lvl": "guide",
+  "near": [
+   121,
+   "kl"
+  ],
+  "score": 30.8
+ },
+ {
+  "q": "Q271619",
+  "wv": "Ipoh",
+  "ar": "إيبوه",
+  "arw": "إيبوه",
+  "enw": "Ipoh",
+  "ll": [
+   4.6,
+   101.07
+  ],
+  "see": 30,
+  "bed": 19,
+  "lang": 69,
+  "lvl": "guide",
+  "near": [
+   37,
+   "cameron"
+  ],
+  "score": 30.1
+ },
+ {
+  "q": "Q220445",
+  "wv": "Kuching",
+  "ar": "كوتشينغ",
+  "arw": "كوتشينغ",
+  "enw": "Kuching",
+  "ll": [
+   1.56,
+   110.345
+  ],
+  "see": 20,
+  "bed": 19,
+  "lang": 74,
+  "lvl": "guide",
+  "near": [
+   803,
+   "my_kotakinabalu"
+  ],
+  "score": 28.5
+ },
+ {
+  "q": "Q273303",
+  "wv": "Langkawi",
+  "ar": "لانكاوي",
+  "arw": "لانكاوي",
+  "enw": "Langkawi",
+  "ll": [
+   6.53,
+   99.8
+  ],
+  "see": 20,
+  "bed": 46,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   22,
+   "langkawi"
+  ],
+  "score": 23.4
+ },
+ {
+  "q": "Q728141",
+  "wv": "Taman Negara",
+  "ar": "تامان نيجارا",
+  "arw": "تامان نيجارا",
+  "enw": "Taman Negara",
+  "ll": [
+   4.7,
+   102.4667
+  ],
+  "see": 16,
+  "bed": 13,
+  "lang": 33,
+  "lvl": "usable",
+  "near": [
+   122,
+   "cameron"
+  ],
+  "score": 20.5
+ },
+ {
+  "q": "Q2070782",
+  "wv": "Perhentian Islands",
+  "ar": "جزر فرهنتين",
+  "arw": "جزر فرهنتين",
+  "enw": "Perhentian Islands",
+  "ll": [
+   5.9167,
+   102.7333
+  ],
+  "see": 16,
+  "bed": 28,
+  "lang": 18,
+  "lvl": "usable",
+  "near": [
+   218,
+   "cameron"
+  ],
+  "score": 19.2
+ },
+ {
+  "q": "Q4650216",
+  "wv": "Iskandar Puteri",
+  "ar": "إسكندر بوتري",
+  "arw": "إسكندر بوتري",
+  "enw": "Iskandar Puteri",
+  "ll": [
+   1.47,
+   103.6
+  ],
+  "see": 34,
+  "bed": 21,
+  "lang": 20,
+  "lvl": "usable",
+  "near": [
+   282,
+   "kl"
+  ],
+  "score": 18.0
+ },
+ {
+  "q": "Q1018693",
+  "wv": "Pasir Gudang",
+  "ar": "باسير جودانج",
+  "arw": "باسير جودانج",
+  "enw": "Pasir Gudang",
+  "ll": [
+   1.45,
+   103.89
+  ],
+  "see": 27,
+  "bed": 8,
+  "lang": 24,
+  "lvl": "usable",
+  "near": [
+   308,
+   "kl"
+  ],
+  "score": 17.7
+ },
+ {
+  "q": "Q986803",
+  "wv": "Miri",
+  "ar": "ميري",
+  "arw": "ميري (ماليزيا)",
+  "enw": "Miri",
+  "ll": [
+   4.4028,
+   113.9933
+  ],
+  "see": 5,
+  "bed": 14,
+  "lang": 43,
+  "lvl": "usable",
+  "near": [
+   289,
+   "my_kotakinabalu"
+  ],
+  "score": 16.9
+ },
+ {
+  "q": "Q817578",
+  "wv": "Kuantan",
+  "ar": "كوانتان",
+  "arw": "كوانتان",
+  "enw": "Kuantan",
+  "ll": [
+   3.8,
+   103.3333
+  ],
+  "see": 2,
+  "bed": 14,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   197,
+   "kl"
+  ],
+  "score": 16.8
+ },
+ {
+  "q": "Q651131",
+  "wv": "Kota Bharu",
+  "ar": "كوتا بهارو",
+  "arw": "كوتا بهارو",
+  "enw": "Kota Bharu",
+  "ll": [
+   6.1333,
+   102.25
+  ],
+  "see": 12,
+  "bed": 16,
+  "lang": 62,
+  "lvl": "usable",
+  "near": [
+   206,
+   "cameron"
+  ],
+  "score": 16.3
+ },
+ {
+  "q": "Q214504",
+  "wv": "Labuan",
+  "ar": "لابوان",
+  "arw": "لابوان",
+  "enw": "Labuan",
+  "ll": [
+   5.316,
+   115.219
+  ],
+  "see": 7,
+  "bed": 17,
+  "lang": 67,
+  "lvl": "usable",
+  "near": [
+   120,
+   "my_kotakinabalu"
+  ],
+  "score": 14.7
+ },
+ {
+  "q": "Q474868",
+  "wv": "Alor Setar",
+  "ar": "ألور ستار",
+  "arw": "ألور ستار",
+  "enw": "Alor Setar",
+  "ll": [
+   6.1167,
+   100.3667
+  ],
+  "see": 10,
+  "bed": 7,
+  "lang": 58,
+  "lvl": "usable",
+  "near": [
+   68,
+   "langkawi"
+  ],
+  "score": 14.2
+ },
+ {
+  "q": "Q1412482",
+  "wv": "Sipadan",
+  "ar": "سيبادان",
+  "arw": "سيبادان",
+  "enw": "Sipadan",
+  "ll": [
+   4.1147,
+   118.6288
+  ],
+  "see": 8,
+  "bed": 0,
+  "lang": 30,
+  "lvl": "usable",
+  "near": [
+   351,
+   "my_kotakinabalu"
+  ],
+  "score": 13.7
+ },
+ {
+  "q": "Q1048700",
+  "wv": "Sibu",
+  "ar": "سيبو",
+  "arw": "سيبو (ماليزيا)",
+  "enw": "Sibu",
+  "ll": [
+   2.3,
+   111.8167
+  ],
+  "see": 10,
+  "bed": 13,
+  "lang": 39,
+  "lvl": "usable",
+  "near": [
+   624,
+   "my_kotakinabalu"
+  ],
+  "score": 13.6
+ },
+ {
+  "q": "Q137203",
+  "wv": "Sandakan",
+  "ar": "سانداكان",
+  "arw": "سانداكان",
+  "enw": "Sandakan",
+  "ll": [
+   5.8333,
+   118.1167
+  ],
+  "see": 8,
+  "bed": 10,
+  "lang": 46,
+  "lvl": "usable",
+  "near": [
+   227,
+   "my_kotakinabalu"
+  ],
+  "score": 13.4
+ },
+ {
+  "q": "Q856003",
+  "wv": "Klang",
+  "ar": "كلاغ",
+  "arw": "كلاغ",
+  "enw": "Klang (city)",
+  "ll": [
+   3.0333,
+   101.45
+  ],
+  "see": 7,
+  "bed": 9,
+  "lang": 51,
+  "lvl": "usable",
+  "near": [
+   29,
+   "kl"
+  ],
+  "score": 13.1
+ },
+ {
+  "q": "Q1897123",
+  "wv": "Redang",
+  "ar": "جزيرة رداغ",
+  "arw": "جزيرة رداغ",
+  "enw": "Redang Island",
+  "ll": [
+   5.775,
+   103.015
+  ],
+  "see": 1,
+  "bed": 8,
+  "lang": 22,
+  "lvl": "usable",
+  "near": [
+   230,
+   "cameron"
+  ],
+  "score": 12.9
+ },
+ {
+  "q": "Q834893",
+  "wv": "Mount Kinabalu",
+  "ar": "منتزه كينابالو",
+  "arw": "منتزه كينابالو",
+  "enw": "Kinabalu Park",
+  "ll": [
+   6.0833,
+   116.55
+  ],
+  "see": 2,
+  "bed": 11,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   54,
+   "my_kotakinabalu"
+  ],
+  "score": 11.7
+ },
+ {
+  "q": "Q1545708",
+  "wv": "Pangkor",
+  "ar": "جزيرة بانكور",
+  "arw": "جزيرة بانكور",
+  "enw": "Pangkor Island",
+  "ll": [
+   4.22,
+   100.555
+  ],
+  "see": 8,
+  "bed": 16,
+  "lang": 23,
+  "lvl": "usable",
+  "near": [
+   97,
+   "cameron"
+  ],
+  "score": 11.5
+ },
+ {
+  "q": "Q594209",
+  "wv": "Bintulu",
+  "ar": "بينتولو",
+  "arw": "بينتولو",
+  "enw": "Bintulu",
+  "ll": [
+   3.1667,
+   113.0333
+  ],
+  "see": 7,
+  "bed": 37,
+  "lang": 27,
+  "lvl": "usable",
+  "near": [
+   459,
+   "my_kotakinabalu"
+  ],
+  "score": 11.4
+ },
+ {
+  "q": "Q846502",
+  "wv": "Kuala Terengganu",
+  "ar": "كوالا ترينغانو",
+  "arw": "كوالا ترغكانو",
+  "enw": "Kuala Terengganu",
+  "ll": [
+   5.3333,
+   103.1333
+  ],
+  "see": 10,
+  "bed": 4,
+  "lang": 52,
+  "lvl": "outline",
+  "near": [
+   215,
+   "cameron"
+  ],
+  "score": 9.7
+ },
+ {
+  "q": "Q61535",
+  "wv": "Gunung Mulu National Park",
+  "ar": "حديقة جبل مولو الوطنية",
+  "arw": "حديقة جبل مولو الوطنية",
+  "enw": "Gunung Mulu National Park",
+  "ll": [
+   4.132,
+   114.919
+  ],
+  "see": 7,
+  "bed": 0,
+  "lang": 46,
+  "lvl": "usable",
+  "near": [
+   242,
+   "my_kotakinabalu"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q1790832",
+  "wv": "Kuala Kangsar",
+  "ar": "كوالا كنغسار",
+  "arw": "كوالا كنغسار",
+  "enw": "Kuala Kangsar (town)",
+  "ll": [
+   4.7667,
+   100.9333
+  ],
+  "see": 12,
+  "bed": 4,
+  "lang": 27,
+  "lvl": "outline",
+  "near": [
+   59,
+   "cameron"
+  ],
+  "score": 8.4
+ },
+ {
+  "q": "Q847610",
+  "wv": "Seremban",
+  "ar": "سرمبن",
+  "arw": "سرمبن",
+  "enw": "Seremban",
+  "ll": [
+   2.7167,
+   101.95
+  ],
+  "see": 1,
+  "bed": 5,
+  "lang": 53,
+  "lvl": "outline",
+  "near": [
+   55,
+   "kl"
+  ],
+  "score": 6.5
+ },
+ {
+  "q": "Q921155",
+  "wv": "Kangar",
+  "ar": "كانجار",
+  "arw": "كانجار",
+  "enw": "Kangar",
+  "ll": [
+   6.4333,
+   100.2
+  ],
+  "see": 3,
+  "bed": 3,
+  "lang": 46,
+  "lvl": "outline",
+  "near": [
+   47,
+   "langkawi"
+  ],
+  "score": 6.0
+ },
+ {
+  "q": "Q23041",
+  "wv": "Kudat",
+  "ar": "كودات",
+  "arw": "كودات",
+  "enw": "Kudat",
+  "ll": [
+   6.8833,
+   116.85
+  ],
+  "see": 6,
+  "bed": 4,
+  "lang": 24,
+  "lvl": "outline",
+  "near": [
+   132,
+   "my_kotakinabalu"
+  ],
+  "score": 5.7
+ },
+ {
+  "q": "Q995163",
+  "wv": "Tawau",
+  "ar": "تاواو",
+  "arw": "تاواو",
+  "enw": "Tawau",
+  "ll": [
+   4.2981,
+   117.8831
+  ],
+  "see": 2,
+  "bed": 6,
+  "lang": 35,
+  "lvl": "outline",
+  "near": [
+   274,
+   "my_kotakinabalu"
+  ],
+  "score": 5.7
+ },
+ {
+  "q": "Q1924217",
+  "wv": "Mabul",
+  "ar": "مابول",
+  "arw": "مابول (جزيرة)",
+  "enw": "Mabul Island",
+  "ll": [
+   4.246,
+   118.6311
+  ],
+  "see": 0,
+  "bed": 11,
+  "lang": 13,
+  "lvl": "outline",
+  "near": [
+   343,
+   "my_kotakinabalu"
+  ],
+  "score": 4.4
+ },
+ {
+  "q": "Q1011955",
+  "wv": "Tenom",
+  "ar": "تينوم",
+  "arw": "تينوم",
+  "enw": "Tenom",
+  "ll": [
+   5.1333,
+   115.95
+  ],
+  "see": 0,
+  "bed": 7,
+  "lang": 17,
+  "lvl": "outline",
+  "near": [
+   95,
+   "my_kotakinabalu"
+  ],
+  "score": 3.8
+ }
+]

@@ -1,0 +1,1022 @@
+[
+ {
+  "q": "Q40191",
+  "wv": "Hobart",
+  "ar": "هوبرت",
+  "arw": "هوبرت (أستراليا)",
+  "enw": "Hobart",
+  "ll": [
+   -42.8509,
+   147.291
+  ],
+  "see": 35,
+  "bed": 15,
+  "lang": 123,
+  "lvl": "guide",
+  "near": [
+   594,
+   "au_melbourne"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q34932",
+  "wv": "Brisbane",
+  "ar": "بريزبان",
+  "arw": "بريزبان",
+  "enw": "Brisbane",
+  "ll": [
+   -27.4728,
+   153.0278
+  ],
+  "see": 47,
+  "bed": 42,
+  "lang": 151,
+  "lvl": "usable",
+  "near": [
+   71,
+   "goldcoast"
+  ],
+  "score": 31.3
+ },
+ {
+  "q": "Q189133",
+  "wv": "Cairns",
+  "ar": "كيرنز",
+  "arw": "كيرنز (ولاية كوينزلاند)",
+  "enw": "Cairns",
+  "ll": [
+   -16.9256,
+   145.7753
+  ],
+  "see": 19,
+  "bed": 31,
+  "lang": 73,
+  "lvl": "guide",
+  "near": [
+   1460,
+   "goldcoast"
+  ],
+  "score": 28.0
+ },
+ {
+  "q": "Q11568",
+  "wv": "Darwin",
+  "ar": "داروين، الإقليم الشمالي",
+  "arw": "داروين (الإقليم الشمالي)",
+  "enw": "Darwin, Northern Territory",
+  "ll": [
+   -12.45,
+   130.8333
+  ],
+  "see": 28,
+  "bed": 9,
+  "lang": 121,
+  "lvl": "outline",
+  "near": [
+   2914,
+   "goldcoast"
+  ],
+  "score": 28.0
+ },
+ {
+  "q": "Q3114",
+  "wv": "Canberra",
+  "ar": "كانبرا",
+  "arw": "كانبرا",
+  "enw": "Canberra",
+  "ll": [
+   -35.2827,
+   149.1313
+  ],
+  "see": 13,
+  "bed": 0,
+  "lang": 189,
+  "lvl": "guide",
+  "near": [
+   247,
+   "sydney"
+  ],
+  "score": 26.2
+ },
+ {
+  "q": "Q57278",
+  "wv": "Newcastle (New South Wales)",
+  "ar": "نيوكاسل",
+  "arw": "نيوكاسل (أستراليا)",
+  "enw": "Newcastle, New South Wales",
+  "ll": [
+   -32.916,
+   151.766
+  ],
+  "see": 21,
+  "bed": 11,
+  "lang": 93,
+  "lvl": "guide",
+  "near": [
+   118,
+   "sydney"
+  ],
+  "score": 25.5
+ },
+ {
+  "q": "Q17872",
+  "wv": "Alice Springs",
+  "ar": "أليس سبرينغز",
+  "arw": "أليس سبرينغز",
+  "enw": "Alice Springs",
+  "ll": [
+   -23.7,
+   133.87
+  ],
+  "see": 23,
+  "bed": 9,
+  "lang": 73,
+  "lvl": "guide",
+  "near": [
+   1890,
+   "au_melbourne"
+  ],
+  "score": 24.3
+ },
+ {
+  "q": "Q3183",
+  "wv": "Perth",
+  "ar": "برث",
+  "arw": "برث",
+  "enw": "Perth",
+  "ll": [
+   -31.9522,
+   115.8589
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 156,
+  "lvl": "guide",
+  "near": [
+   2721,
+   "au_melbourne"
+  ],
+  "score": 23.4
+ },
+ {
+  "q": "Q189657",
+  "wv": "Kakadu National Park",
+  "ar": "حديقة كاكادو الوطنية",
+  "arw": "متنزه كاكادو الوطني",
+  "enw": "Kakadu National Park",
+  "ll": [
+   -13.0206,
+   132.5281
+  ],
+  "see": 14,
+  "bed": 5,
+  "lang": 59,
+  "lvl": "guide",
+  "near": [
+   2733,
+   "goldcoast"
+  ],
+  "score": 23.2
+ },
+ {
+  "q": "Q7343",
+  "wv": "Great Barrier Reef",
+  "ar": "الحيد المرجاني العظيم",
+  "arw": "الحيد المرجاني العظيم",
+  "enw": "Great Barrier Reef",
+  "ll": [
+   -19.266,
+   148.587
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 144,
+  "lvl": "guide",
+  "near": [
+   1089,
+   "goldcoast"
+  ],
+  "score": 23.0
+ },
+ {
+  "q": "Q187861",
+  "wv": "Wollongong",
+  "ar": "ولونغونغ",
+  "arw": "ولونغونغ",
+  "enw": "Wollongong",
+  "ll": [
+   -34.4219,
+   150.901
+  ],
+  "see": 24,
+  "bed": 11,
+  "lang": 80,
+  "lvl": "usable",
+  "near": [
+   68,
+   "sydney"
+  ],
+  "score": 22.6
+ },
+ {
+  "q": "Q190021",
+  "wv": "Townsville",
+  "ar": "تاونسفيل",
+  "arw": "تاونسفيل",
+  "enw": "Townsville",
+  "ll": [
+   -19.255,
+   146.816
+  ],
+  "see": 31,
+  "bed": 14,
+  "lang": 65,
+  "lvl": "usable",
+  "near": [
+   1182,
+   "goldcoast"
+  ],
+  "score": 21.8
+ },
+ {
+  "q": "Q5112",
+  "wv": "Adelaide",
+  "ar": "أديلايد",
+  "arw": "أديلايد",
+  "enw": "Adelaide",
+  "ll": [
+   -34.9267,
+   138.5991
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 143,
+  "lvl": "guide",
+  "near": [
+   653,
+   "au_melbourne"
+  ],
+  "score": 21.0
+ },
+ {
+  "q": "Q828357",
+  "wv": "Sunshine Coast",
+  "ar": "سن شاين كوست",
+  "arw": "صن شاين كوست",
+  "enw": "Sunshine Coast, Queensland",
+  "ll": [
+   -26.65,
+   153.0667
+  ],
+  "see": 50,
+  "bed": 31,
+  "lang": 50,
+  "lvl": "usable",
+  "near": [
+   154,
+   "goldcoast"
+  ],
+  "score": 20.5
+ },
+ {
+  "q": "Q17856",
+  "wv": "Ballarat",
+  "ar": "بالارات",
+  "arw": "بالارات",
+  "enw": "Ballarat",
+  "ll": [
+   -37.55,
+   143.85
+  ],
+  "see": 13,
+  "bed": 7,
+  "lang": 63,
+  "lvl": "guide",
+  "near": [
+   102,
+   "au_melbourne"
+  ],
+  "score": 18.8
+ },
+ {
+  "q": "Q5209517",
+  "wv": "Daintree Rainforest",
+  "ar": "غابة دينتري المطيرة",
+  "arw": "غابة دينتري المطيرة",
+  "enw": "Daintree Rainforest",
+  "ll": [
+   -15.959,
+   145.401
+  ],
+  "see": 8,
+  "bed": 7,
+  "lang": 11,
+  "lvl": "guide",
+  "near": [
+   1573,
+   "goldcoast"
+  ],
+  "score": 17.5
+ },
+ {
+  "q": "Q704257",
+  "wv": "Albany (Western Australia)",
+  "ar": "ألباني",
+  "arw": "ألباني (أستراليا)",
+  "enw": "Albany, Western Australia",
+  "ll": [
+   -35.0228,
+   117.8814
+  ],
+  "see": 15,
+  "bed": 48,
+  "lang": 45,
+  "lvl": "usable",
+  "near": [
+   2434,
+   "au_melbourne"
+  ],
+  "score": 16.1
+ },
+ {
+  "q": "Q1110973",
+  "wv": "Kununurra",
+  "ar": "كورونورا",
+  "arw": "كورونورا",
+  "enw": "Kununurra, Western Australia",
+  "ll": [
+   -15.7737,
+   128.7387
+  ],
+  "see": 3,
+  "bed": 13,
+  "lang": 28,
+  "lvl": "star",
+  "near": [
+   2879,
+   "goldcoast"
+  ],
+  "score": 14.9
+ },
+ {
+  "q": "Q1434796",
+  "wv": "Tamworth (New South Wales)",
+  "ar": "تامورث",
+  "arw": "تامورث",
+  "enw": "Tamworth, New South Wales",
+  "ll": [
+   -31.0833,
+   150.9167
+  ],
+  "see": 5,
+  "bed": 13,
+  "lang": 39,
+  "lvl": "guide",
+  "near": [
+   311,
+   "sydney"
+  ],
+  "score": 14.6
+ },
+ {
+  "q": "Q270734",
+  "wv": "Broken Hill",
+  "ar": "بروكن هيل",
+  "arw": "بروكن هيل",
+  "enw": "Broken Hill",
+  "ll": [
+   -31.9616,
+   141.4601
+  ],
+  "see": 13,
+  "bed": 4,
+  "lang": 47,
+  "lvl": "usable",
+  "near": [
+   724,
+   "au_melbourne"
+  ],
+  "score": 13.5
+ },
+ {
+  "q": "Q459600",
+  "wv": "Wagga Wagga",
+  "ar": "واغا واغا",
+  "arw": "واجا واجا",
+  "enw": "Wagga Wagga",
+  "ll": [
+   -35.1189,
+   147.3689
+  ],
+  "see": 10,
+  "bed": 6,
+  "lang": 54,
+  "lvl": "usable",
+  "near": [
+   369,
+   "au_melbourne"
+  ],
+  "score": 13.5
+ },
+ {
+  "q": "Q18015",
+  "wv": "Tennant Creek",
+  "ar": "تينانت كريك",
+  "arw": "تينانت كريك",
+  "enw": "Tennant Creek",
+  "ll": [
+   -19.65,
+   134.2
+  ],
+  "see": 8,
+  "bed": 5,
+  "lang": 29,
+  "lvl": "guide",
+  "near": [
+   2161,
+   "goldcoast"
+  ],
+  "score": 13.3
+ },
+ {
+  "q": "Q17980",
+  "wv": "Katherine",
+  "ar": "كاترين",
+  "arw": "كاثرين",
+  "enw": "Katherine, Northern Territory",
+  "ll": [
+   -14.4667,
+   132.2667
+  ],
+  "see": 10,
+  "bed": 14,
+  "lang": 34,
+  "lvl": "usable",
+  "near": [
+   2652,
+   "goldcoast"
+  ],
+  "score": 13.2
+ },
+ {
+  "q": "Q679568",
+  "wv": "Purnululu National Park",
+  "ar": "منتزه بورنولولو الوطني",
+  "arw": "منتزه بورنولولو الوطني",
+  "enw": "Purnululu National Park",
+  "ll": [
+   -17.463,
+   128.564
+  ],
+  "see": 0,
+  "bed": 4,
+  "lang": 47,
+  "lvl": "usable",
+  "near": [
+   2770,
+   "au_melbourne"
+  ],
+  "score": 13.2
+ },
+ {
+  "q": "Q231765",
+  "wv": "Geelong",
+  "ar": "غيلونغ",
+  "arw": "غيلونغ",
+  "enw": "Geelong",
+  "ll": [
+   -38.15,
+   144.35
+  ],
+  "see": 7,
+  "bed": 4,
+  "lang": 72,
+  "lvl": "usable",
+  "near": [
+   65,
+   "au_melbourne"
+  ],
+  "score": 13.1
+ },
+ {
+  "q": "Q329503",
+  "wv": "Kalgoorlie–Boulder",
+  "ar": "كالغورلي",
+  "arw": "كالغورلي",
+  "enw": "Kalgoorlie",
+  "ll": [
+   -30.7489,
+   121.4658
+  ],
+  "see": 9,
+  "bed": 8,
+  "lang": 46,
+  "lvl": "usable",
+  "near": [
+   2289,
+   "au_melbourne"
+  ],
+  "score": 13.1
+ },
+ {
+  "q": "Q1413210",
+  "wv": "Mornington Peninsula",
+  "ar": "شبه جزيرة مورنينجتون",
+  "arw": "شبه جزيرة مورنينجتون",
+  "enw": "Mornington Peninsula",
+  "ll": [
+   -38.351,
+   145.064
+  ],
+  "see": 13,
+  "bed": 13,
+  "lang": 11,
+  "lvl": "usable",
+  "near": [
+   61,
+   "au_melbourne"
+  ],
+  "score": 12.5
+ },
+ {
+  "q": "Q706105",
+  "wv": "Dubbo",
+  "ar": "دوبو",
+  "arw": "دوبو",
+  "enw": "Dubbo",
+  "ll": [
+   -32.2569,
+   148.6011
+  ],
+  "see": 6,
+  "bed": 9,
+  "lang": 45,
+  "lvl": "usable",
+  "near": [
+   302,
+   "sydney"
+  ],
+  "score": 12.2
+ },
+ {
+  "q": "Q606162",
+  "wv": "Rockhampton",
+  "ar": "روكهامبتون",
+  "arw": "روكامبتون",
+  "enw": "Rockhampton",
+  "ll": [
+   -23.375,
+   150.5117
+  ],
+  "see": 11,
+  "bed": 2,
+  "lang": 46,
+  "lvl": "usable",
+  "near": [
+   592,
+   "goldcoast"
+  ],
+  "score": 11.9
+ },
+ {
+  "q": "Q705867",
+  "wv": "Warrnambool",
+  "ar": "وارنامبول",
+  "arw": "وارنامبول",
+  "enw": "Warrnambool",
+  "ll": [
+   -38.38,
+   142.48
+  ],
+  "see": 10,
+  "bed": 4,
+  "lang": 41,
+  "lvl": "usable",
+  "near": [
+   226,
+   "au_melbourne"
+  ],
+  "score": 11.8
+ },
+ {
+  "q": "Q1755161",
+  "wv": "Kosciuszko National Park",
+  "ar": "متنزه كوسيوسكو الوطني",
+  "arw": "متنزه كوسيوسكو الوطني",
+  "enw": "Kosciuszko National Park",
+  "ll": [
+   -36.45,
+   148.26
+  ],
+  "see": 22,
+  "bed": 1,
+  "lang": 26,
+  "lvl": "outline",
+  "near": [
+   329,
+   "au_melbourne"
+  ],
+  "score": 11.3
+ },
+ {
+  "q": "Q329884",
+  "wv": "Arnhem Land",
+  "ar": "أرض أرنهيم",
+  "arw": "أرض أرنهيم",
+  "enw": "Arnhem Land",
+  "ll": [
+   -12.7308,
+   134.5928
+  ],
+  "see": 6,
+  "bed": 6,
+  "lang": 46,
+  "lvl": "usable",
+  "near": [
+   2589,
+   "goldcoast"
+  ],
+  "score": 11.2
+ },
+ {
+  "q": "Q185404",
+  "wv": "Bundaberg",
+  "ar": "بوندابيرج",
+  "arw": "بوندابيرج",
+  "enw": "Bundaberg",
+  "ll": [
+   -24.85,
+   152.35
+  ],
+  "see": 7,
+  "bed": 5,
+  "lang": 44,
+  "lvl": "usable",
+  "near": [
+   367,
+   "goldcoast"
+  ],
+  "score": 11.1
+ },
+ {
+  "q": "Q497793",
+  "wv": "Bendigo",
+  "ar": "بنديجو",
+  "arw": "بنديجو",
+  "enw": "Bendigo",
+  "ll": [
+   -36.75,
+   144.2667
+  ],
+  "see": 6,
+  "bed": 1,
+  "lang": 63,
+  "lvl": "usable",
+  "near": [
+   133,
+   "au_melbourne"
+  ],
+  "score": 11.0
+ },
+ {
+  "q": "Q705829",
+  "wv": "Mildura",
+  "ar": "ميلدورا",
+  "arw": "ميلدورا",
+  "enw": "Mildura",
+  "ll": [
+   -34.1833,
+   142.15
+  ],
+  "see": 8,
+  "bed": 4,
+  "lang": 42,
+  "lvl": "usable",
+  "near": [
+   476,
+   "au_melbourne"
+  ],
+  "score": 11.0
+ },
+ {
+  "q": "Q1670250",
+  "wv": "Jenolan Caves",
+  "ar": "كهوف جينولان",
+  "arw": "كهوف جينولان",
+  "enw": "Jenolan Caves",
+  "ll": [
+   -33.8167,
+   150.0333
+  ],
+  "see": 2,
+  "bed": 6,
+  "lang": 16,
+  "lvl": "guide",
+  "near": [
+   109,
+   "sydney"
+  ],
+  "score": 10.1
+ },
+ {
+  "q": "Q606288",
+  "wv": "Port Augusta",
+  "ar": "ميناء أوغستا",
+  "arw": "ميناء أوغستا",
+  "enw": "Port Augusta",
+  "ll": [
+   -32.4833,
+   137.7667
+  ],
+  "see": 5,
+  "bed": 4,
+  "lang": 45,
+  "lvl": "usable",
+  "near": [
+   882,
+   "au_melbourne"
+  ],
+  "score": 10.1
+ },
+ {
+  "q": "Q706029",
+  "wv": "Whyalla",
+  "ar": "وايللا",
+  "arw": "وايللا",
+  "enw": "Whyalla",
+  "ll": [
+   -33.0333,
+   137.5667
+  ],
+  "see": 6,
+  "bed": 2,
+  "lang": 43,
+  "lvl": "usable",
+  "near": [
+   854,
+   "au_melbourne"
+  ],
+  "score": 9.7
+ },
+ {
+  "q": "Q751274",
+  "wv": "Lamington National Park",
+  "ar": "منتزه لامينغتون الوطني",
+  "arw": "منتزه لامينغتون الوطني",
+  "enw": "Lamington National Park",
+  "ll": [
+   -28.2167,
+   153.15
+  ],
+  "see": 11,
+  "bed": 2,
+  "lang": 20,
+  "lvl": "usable",
+  "near": [
+   36,
+   "goldcoast"
+  ],
+  "score": 9.7
+ },
+ {
+  "q": "Q606169",
+  "wv": "Armidale",
+  "ar": "آرمدال",
+  "arw": "آرمدال",
+  "enw": "Armidale",
+  "ll": [
+   -30.5,
+   151.65
+  ],
+  "see": 5,
+  "bed": 3,
+  "lang": 43,
+  "lvl": "usable",
+  "near": [
+   327,
+   "goldcoast"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q1364325",
+  "wv": "Port Douglas",
+  "ar": "بورت دوغلاس",
+  "arw": "بورت دوغلاس",
+  "enw": "Port Douglas",
+  "ll": [
+   -16.4836,
+   145.4653
+  ],
+  "see": 4,
+  "bed": 10,
+  "lang": 20,
+  "lvl": "usable",
+  "near": [
+   1519,
+   "goldcoast"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q1007665",
+  "wv": "Esperance",
+  "ar": "اسبرانس",
+  "arw": "اسبرانس",
+  "enw": "Esperance, Western Australia",
+  "ll": [
+   -33.8611,
+   121.8919
+  ],
+  "see": 7,
+  "bed": 2,
+  "lang": 37,
+  "lvl": "usable",
+  "near": [
+   2120,
+   "au_melbourne"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q779188",
+  "wv": "Coober Pedy",
+  "ar": "كوبر بيدي",
+  "arw": "كوبر بيدي",
+  "enw": "Coober Pedy",
+  "ll": [
+   -29.0111,
+   134.7556
+  ],
+  "see": 4,
+  "bed": 3,
+  "lang": 47,
+  "lvl": "usable",
+  "near": [
+   1360,
+   "au_melbourne"
+  ],
+  "score": 9.5
+ },
+ {
+  "q": "Q606268",
+  "wv": "Port Lincoln",
+  "ar": "بورت لينكولن",
+  "arw": "بورت لينكولن",
+  "enw": "Port Lincoln",
+  "ll": [
+   -34.7322,
+   135.8586
+  ],
+  "see": 6,
+  "bed": 2,
+  "lang": 41,
+  "lvl": "usable",
+  "near": [
+   884,
+   "au_melbourne"
+  ],
+  "score": 9.5
+ },
+ {
+  "q": "Q604283",
+  "wv": "Coffs Harbour",
+  "ar": "كوفس هاربور",
+  "arw": "كوفس هاربور",
+  "enw": "Coffs Harbour",
+  "ll": [
+   -30.3022,
+   153.1189
+  ],
+  "see": 6,
+  "bed": 9,
+  "lang": 48,
+  "lvl": "outline",
+  "near": [
+   257,
+   "goldcoast"
+  ],
+  "score": 9.4
+ },
+ {
+  "q": "Q18042",
+  "wv": "Yulara",
+  "ar": "بولارا",
+  "arw": "يولارا",
+  "enw": "Yulara, Northern Territory",
+  "ll": [
+   -25.2333,
+   130.9833
+  ],
+  "see": 4,
+  "bed": 7,
+  "lang": 26,
+  "lvl": "usable",
+  "near": [
+   1922,
+   "au_melbourne"
+  ],
+  "score": 9.1
+ },
+ {
+  "q": "Q327348",
+  "wv": "Mount Gambier",
+  "ar": "مونت غامبير",
+  "arw": "مونت غامبير",
+  "enw": "Mount Gambier",
+  "ll": [
+   -37.8294,
+   140.7828
+  ],
+  "see": 3,
+  "bed": 3,
+  "lang": 39,
+  "lvl": "usable",
+  "near": [
+   367,
+   "au_melbourne"
+  ],
+  "score": 8.4
+ },
+ {
+  "q": "Q1015796",
+  "wv": "Victor Harbor",
+  "ar": "فكتور هاربور",
+  "arw": "فكتور هاربور",
+  "enw": "Victor Harbor, South Australia",
+  "ll": [
+   -35.55,
+   138.6167
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 37,
+  "lvl": "usable",
+  "near": [
+   619,
+   "au_melbourne"
+  ],
+  "score": 8.4
+ },
+ {
+  "q": "Q642631",
+  "wv": "Busselton",
+  "ar": "بوسلتون",
+  "arw": "بوسلتون",
+  "enw": "Busselton",
+  "ll": [
+   -33.647,
+   115.345
+  ],
+  "see": 6,
+  "bed": 1,
+  "lang": 28,
+  "lvl": "usable",
+  "near": [
+   2701,
+   "au_melbourne"
+  ],
+  "score": 8.1
+ },
+ {
+  "q": "Q1159413",
+  "wv": "Dandenong Ranges",
+  "ar": "سلسلة جبال داندينونج",
+  "arw": "سلسلة جبال داندينونج",
+  "enw": "Dandenong Ranges",
+  "ll": [
+   -37.83,
+   145.35
+  ],
+  "see": 8,
+  "bed": 2,
+  "lang": 13,
+  "lvl": "usable",
+  "near": [
+   34,
+   "au_melbourne"
+  ],
+  "score": 8.0
+ },
+ {
+  "q": "Q803960",
+  "wv": "Bairnsdale",
+  "ar": "محافظة بايرنسدال",
+  "arw": "محافظة بايرنسدال",
+  "enw": "Bairnsdale",
+  "ll": [
+   -37.83,
+   147.61
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 27,
+  "lvl": "usable",
+  "near": [
+   233,
+   "au_melbourne"
+  ],
+  "score": 7.5
+ }
+]

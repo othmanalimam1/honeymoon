@@ -301,5 +301,2515 @@
     "https://www.visitscotland.com/see-do/events/edinburgh-festivals-fringe/edinburgh-tattoo/"
    ]
   ]
+ },
+ {
+  "k": "uk_york",
+  "n": "يورك",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   53.9626,
+   -1.0776
+  ],
+  "f": [
+   "المشي على أسوار المدينة",
+   "زقاق ذا شامبلز",
+   "متحف القطارات الوطني"
+  ],
+  "v": "مدينة تاريخية مسوّرة شمال إنجلترا، أزقتها الضيقة ومحلاتها القديمة تُزار مشيًا. تكفيها ليلة أو ليلتان.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Diamonds Guest House",
+    "tier": 1,
+    "p": "From £38",
+    "u": "https://www.diamondsguesthouse.com/",
+    "su": "",
+    "ll": [
+     53.9482,
+     -1.085
+    ]
+   },
+   {
+    "n": "Holmlea Guest House",
+    "tier": 1,
+    "p": "From £25 pppn",
+    "u": "http://www.yorkbedbreakfast.com/",
+    "su": "",
+    "ll": [
+     53.9491,
+     -1.0868
+    ]
+   },
+   {
+    "n": "Park View Guest House",
+    "tier": 1,
+    "p": "From £20 pppn",
+    "u": "https://parkviewguesthouse.york-hotels.net/en/",
+    "su": "",
+    "ll": [
+     53.9686,
+     -1.0799
+    ]
+   },
+   {
+    "n": "Holiday Inn York City Centre",
+    "tier": 2,
+    "p": "From £55",
+    "u": "https://www.ihg.com/holidayinn/hotels/gb/en/york/qqyct/hoteldetail",
+    "su": "",
+    "ll": [
+     53.9549,
+     -1.0764
+    ]
+   },
+   {
+    "n": "Ibis York Centre",
+    "tier": 2,
+    "p": "From £49",
+    "u": "https://all.accor.com/hotel/6390/index.en.shtml",
+    "su": "",
+    "ll": [
+     53.9533,
+     -1.0939
+    ]
+   },
+   {
+    "n": "Marmadukes Hotel",
+    "tier": 2,
+    "p": "From £69",
+    "u": "https://www.clementinestownhouse.co.uk/",
+    "su": "",
+    "ll": [
+     53.9673,
+     -1.0918
+    ]
+   },
+   {
+    "n": "The Dean Court Hotel",
+    "tier": 3,
+    "p": "From £80 pppn. Valet parking £20 pn",
+    "u": "https://www.bestwestern.co.uk/hotels/dean-court-hotel-bw-premier-collection-83119",
+    "su": "",
+    "ll": [
+     53.96201,
+     -1.08405
+    ]
+   },
+   {
+    "n": "The Grand Hotel",
+    "tier": 3,
+    "p": "From £128 pppn. Valet parking £35 pn. Dog £25 per stay",
+    "u": "https://www.thegrandyork.co.uk",
+    "su": "",
+    "ll": [
+     53.9588,
+     -1.0891
+    ]
+   },
+   {
+    "n": "The Grange Hotel",
+    "tier": 3,
+    "p": "From £89 pppn. Breakfast £15.95 pp. Parking £10 pn. Dog £20 ",
+    "u": "http://www.grangehotel.co.uk",
+    "su": "",
+    "ll": [
+     53.9658,
+     -1.0911
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Clifford's Tower",
+    "ll": [
+     53.95586,
+     -1.07999
+    ]
+   },
+   {
+    "n": "Fairfax House",
+    "ll": [
+     53.9568,
+     -1.08006
+    ]
+   },
+   {
+    "n": "Guildhall",
+    "ll": [
+     53.95973,
+     -1.08547
+    ]
+   },
+   {
+    "n": "King's Manor",
+    "ll": [
+     53.96238,
+     -1.08661
+    ]
+   },
+   {
+    "n": "Merchant Adventurers' Hall",
+    "ll": [
+     53.95785,
+     -1.0788
+    ]
+   },
+   {
+    "n": "National Railway Museum",
+    "ll": [
+     53.9598,
+     -1.09771
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/York"
+  ],
+  "auto": 1,
+  "q": "Q42462",
+  "arw": "يورك",
+  "t": [
+   7,
+   8,
+   10,
+   13,
+   16,
+   19,
+   21,
+   21,
+   18,
+   14,
+   10,
+   7
+  ],
+  "r": [
+   11,
+   10,
+   9,
+   9,
+   9,
+   10,
+   9,
+   10,
+   9,
+   11,
+   12,
+   12
+  ],
+  "st": "RAF Linton-on-Ouse, 15 km north-west of York — BBC Weather",
+  "u": "https://en.wikipedia.org/wiki/York#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Shambles_shopper_8686.jpg/960px-Shambles_shopper_8686.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Shambles_shopper_8686.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "The Shambles"
+ },
+ {
+  "k": "uk_glasgow",
+  "n": "غلاسكو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   55.8646,
+   -4.2665
+  ],
+  "f": [
+   "متحف كلفنغروف",
+   "شارع بيوكانان للتسوق",
+   "بحيرة لوموند القريبة"
+  ],
+  "v": "أكبر مدن اسكتلندا، متاحفها كثيرة وشوارع التسوق فيها طويلة، ومنها تصلون إلى بحيرة لوموند.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Holiday Inn Express",
+    "tier": 1,
+    "p": "B&B double £150",
+    "u": "https://www.ihg.com/holidayinnexpress/hotels/gb/en/glasgow/glwst/hoteldetail",
+    "su": "",
+    "ll": [
+     55.8549,
+     -4.2505
+    ]
+   },
+   {
+    "n": "Hotel ibis Glasgow City Centre",
+    "tier": 2,
+    "p": "",
+    "u": "https://all.accor.com/hotel/3139/index.en.shtml",
+    "su": "",
+    "ll": [
+     55.8642,
+     -4.2658
+    ]
+   },
+   {
+    "n": "DoubleTree by Hilton Glasgow Central",
+    "tier": 2,
+    "p": "B&B double £250",
+    "u": "https://www.hilton.com/en/hotels/glagwdi-doubletree-glasgow-central/",
+    "su": "",
+    "ll": [
+     55.8661,
+     -4.2597
+    ]
+   },
+   {
+    "n": "Best Western",
+    "tier": 2,
+    "p": "B&B double £200",
+    "u": "",
+    "su": "",
+    "ll": [
+     55.8658,
+     -4.2856
+    ]
+   },
+   {
+    "n": "Marriott Glasgow",
+    "tier": 3,
+    "p": "B&B double £220",
+    "u": "https://www.marriott.com/hotels/travel/gladt-glasgow-marriott-hotel/",
+    "su": "",
+    "ll": [
+     55.8602,
+     -4.2691
+    ]
+   },
+   {
+    "n": "Hilton Glasgow",
+    "tier": 3,
+    "p": "B&B double £180",
+    "u": "https://www.hilton.com/en/hotels/glahitw-hilton-glasgow",
+    "su": "",
+    "ll": [
+     55.8616,
+     -4.2689
+    ]
+   },
+   {
+    "n": "Glasgow Grosvenor Hotel",
+    "tier": 3,
+    "p": "B&B double £170",
+    "u": "https://www.gghotel.co.uk/",
+    "su": "",
+    "ll": [
+     55.8779,
+     -4.2913
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Glasgow Vintage Vehicle Trust",
+    "ll": [
+     55.84971,
+     -4.22544
+    ]
+   },
+   {
+    "n": "George Square",
+    "ll": [
+     55.86111,
+     -4.25028
+    ]
+   },
+   {
+    "n": "City Chambers",
+    "ll": [
+     55.8609,
+     -4.2486
+    ]
+   },
+   {
+    "n": "Gallery of Modern Art",
+    "ll": [
+     55.86,
+     -4.2523
+    ]
+   },
+   {
+    "n": "Glasgow Cross",
+    "ll": [
+     55.8567,
+     -4.2438
+    ]
+   },
+   {
+    "n": "Glasgow Police Museum",
+    "ll": [
+     55.8579,
+     -4.2448
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Glasgow"
+  ],
+  "auto": 1,
+  "q": "Q4093",
+  "arw": "غلاسكو",
+  "t": [
+   7,
+   8,
+   10,
+   13,
+   16,
+   18,
+   20,
+   19,
+   17,
+   13,
+   10,
+   7
+  ],
+  "r": [
+   18,
+   15,
+   14,
+   12,
+   12,
+   12,
+   13,
+   14,
+   14,
+   16,
+   17,
+   17
+  ],
+  "st": "Paisley from the Glasgow city centre.}}, elevation:  1991–2020 normals, extremes — Met Office",
+  "u": "https://en.wikipedia.org/wiki/Glasgow#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Glasgow_-_aerial_-_2025-04-17_14.jpg/960px-Glasgow_-_aerial_-_2025-04-17_14.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Glasgow_-_aerial_-_2025-04-17_14.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "uk_liverpool",
+  "n": "ليفربول",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   53.4103,
+   -2.9856
+  ],
+  "f": [
+   "رصيف ألبرت الملكي",
+   "ملعب أنفيلد",
+   "متاحف الواجهة البحرية"
+  ],
+  "v": "مدينة بحرية بواجهة ميناء تاريخية ومتاحف كثيرة وملاعب كرة قدم.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Belvedere Hotel",
+    "tier": 1,
+    "p": "£25 single room",
+    "u": "",
+    "su": "",
+    "ll": [
+     53.404,
+     -2.9735
+    ]
+   },
+   {
+    "n": "YHA Liverpool Albert Dock",
+    "tier": 1,
+    "p": "From £21.95",
+    "u": "https://www.yha.org.uk/hostel/yha-liverpool-albert-dock",
+    "su": "",
+    "ll": [
+     53.39803,
+     -2.9859
+    ]
+   },
+   {
+    "n": "Cocoon International Inn",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     53.4021,
+     -2.9713
+    ]
+   },
+   {
+    "n": "The Liner",
+    "tier": 2,
+    "p": "£70-150",
+    "u": "http://www.theliner.co.uk/",
+    "su": "",
+    "ll": [
+     53.40808,
+     -2.97601
+    ]
+   },
+   {
+    "n": "Hampton by Hilton Liverpool City Centre",
+    "tier": 2,
+    "p": "",
+    "u": "http://hamptoninn.hilton.com/",
+    "su": "",
+    "ll": [
+     53.39849,
+     -2.98621
+    ]
+   },
+   {
+    "n": "Crowne Plaza Liverpool Airport",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.ihg.com/crowneplaza/hotels/gb/en/liverpool/lplcp/hoteldetail",
+    "su": "",
+    "ll": [
+     53.34754,
+     -2.8806
+    ]
+   },
+   {
+    "n": "Marriott Aloft Liverpool",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.marriott.com/hotels/travel/lplal-aloft-liverpool/",
+    "su": "",
+    "ll": [
+     53.40745,
+     -2.9894
+    ]
+   },
+   {
+    "n": "The Resident",
+    "tier": 3,
+    "p": "B&B double £110",
+    "u": "https://www.residenthotels.com/the-resident-liverpool/",
+    "su": "",
+    "ll": [
+     53.40264,
+     -2.98068
+    ]
+   },
+   {
+    "n": "Ibis Styles Dale Street",
+    "tier": 3,
+    "p": "",
+    "u": "https://all.accor.com/hotel/7601/index.en.shtml",
+    "su": "",
+    "ll": [
+     53.40849,
+     -2.98783
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Museum of Liverpool",
+    "ll": [
+     53.40294,
+     -2.99562
+    ]
+   },
+   {
+    "n": "Royal Liver Building",
+    "ll": [
+     53.40585,
+     -2.99592
+    ]
+   },
+   {
+    "n": "Canada Boulevard",
+    "ll": [
+     53.40454,
+     -2.99605
+    ]
+   },
+   {
+    "n": "British Music Experience",
+    "ll": [
+     53.40523,
+     -2.99538
+    ]
+   },
+   {
+    "n": "Open Eye Gallery",
+    "ll": [
+     53.40378,
+     -2.99363
+    ]
+   },
+   {
+    "n": "RIBA North",
+    "ll": [
+     53.40409,
+     -2.99387
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Liverpool"
+  ],
+  "auto": 1,
+  "q": "Q24826",
+  "arw": "ليفربول",
+  "t": [
+   8,
+   8,
+   10,
+   13,
+   16,
+   18,
+   20,
+   20,
+   18,
+   14,
+   11,
+   8
+  ],
+  "r": [
+   14,
+   12,
+   11,
+   10,
+   10,
+   10,
+   11,
+   12,
+   12,
+   14,
+   16,
+   15
+  ],
+  "st": "Crosby from the Liverpool city centre.}}<br>WMO ID: 03316; coordinates ; elevati — Met Office",
+  "u": "https://en.wikipedia.org/wiki/Liverpool#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Pier_Head%2C_Liverpool_-_geograph.org.uk_-_3059094.jpg/960px-Pier_Head%2C_Liverpool_-_geograph.org.uk_-_3059094.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Pier_Head%2C_Liverpool_-_geograph.org.uk_-_3059094.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "uk_cambridge",
+  "n": "كامبريدج",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   52.2053,
+   0.1218
+  ],
+  "f": [
+   "جولة قوارب على نهر كام",
+   "حدائق الكليات على النهر",
+   "متحف فيتزويليام"
+  ],
+  "v": "مدينة جامعية هادئة على نهر كام، تُزار من لندن ليوم أو تكفيها ليلة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Travelodge Cambridge Central",
+    "tier": 1,
+    "p": "Double room £40-70",
+    "u": "https://www.travelodge.co.uk/hotels/577/Cambridge-Newmarket-Road-hotel",
+    "su": "",
+    "ll": [
+     52.19041,
+     0.13548
+    ]
+   },
+   {
+    "n": "Travelodge Cambridge Newmarket Road",
+    "tier": 1,
+    "p": "Double room £30-80 depending on availability",
+    "u": "https://www.travelodge.co.uk/hotels/577/Cambridge-Newmarket-Road-hotel",
+    "su": "",
+    "ll": [
+     52.20901,
+     0.14209
+    ]
+   },
+   {
+    "n": "A&B Guesthouse",
+    "tier": 2,
+    "p": "£70 double, includes hot English breakfast",
+    "u": "https://www.aandbguesthousecambridge.com/",
+    "su": "",
+    "ll": [
+     52.19695,
+     0.1352
+    ]
+   },
+   {
+    "n": "ibis Cambridge Central Station",
+    "tier": 2,
+    "p": "",
+    "u": "https://ibis.accor.com/en.html",
+    "su": "",
+    "ll": [
+     52.1953,
+     0.13779
+    ]
+   },
+   {
+    "n": "Duke House",
+    "tier": 2,
+    "p": "B&B double £140",
+    "u": "https://www.dukehousecambridge.co.uk/",
+    "su": "",
+    "ll": [
+     52.20518,
+     0.12644
+    ]
+   },
+   {
+    "n": "Gonville Hotel",
+    "tier": 3,
+    "p": "B&B double £190",
+    "u": "https://www.gonvillehotel.co.uk/",
+    "su": "",
+    "ll": [
+     52.20002,
+     0.12886
+    ]
+   },
+   {
+    "n": "South Farm",
+    "tier": 3,
+    "p": "",
+    "u": "https://south-farm.co.uk/",
+    "su": "",
+    "ll": [
+     52.09956,
+     -0.09249
+    ]
+   },
+   {
+    "n": "Hilton Cambridge City Centre",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.hilton.com/en/hotels/stnhchi-hilton-cambridge-city-centre/",
+    "su": "",
+    "ll": [
+     52.20327,
+     0.12197
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Queens' College",
+    "ll": [
+     52.2022,
+     0.1156
+    ]
+   },
+   {
+    "n": "Trinity College",
+    "ll": [
+     52.2069,
+     0.1168
+    ]
+   },
+   {
+    "n": "St John's College",
+    "ll": [
+     52.208,
+     0.1173
+    ]
+   },
+   {
+    "n": "Jesus College",
+    "ll": [
+     52.2086,
+     0.1233
+    ]
+   },
+   {
+    "n": "Pembroke College",
+    "ll": [
+     52.202,
+     0.1198
+    ]
+   },
+   {
+    "n": "Clare College",
+    "ll": [
+     52.2051,
+     0.1152
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Cambridge"
+  ],
+  "auto": 1,
+  "q": "Q350",
+  "arw": "كامبريدج",
+  "t": [
+   8,
+   9,
+   12,
+   15,
+   18,
+   21,
+   23,
+   23,
+   20,
+   15,
+   11,
+   8
+  ],
+  "r": [
+   11,
+   9,
+   8,
+   8,
+   7,
+   9,
+   8,
+   9,
+   8,
+   10,
+   11,
+   10
+  ],
+  "st": "Cambridge University Botanic Garden, from the Cambridge city centre.}} elevation — ECA&D",
+  "u": "https://en.wikipedia.org/wiki/Cambridge#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Cambridge_-_Kings_College_vue_des_backs.jpg/960px-Cambridge_-_Kings_College_vue_des_backs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Cambridge_-_Kings_College_vue_des_backs.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "uk_oxford",
+  "n": "أكسفورد",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   51.7518,
+   -1.2553
+  ],
+  "f": [
+   "مباني الكليات القديمة ومكتبة بودليان",
+   "متحف أشموليان",
+   "قصر بلينهايم القريب"
+  ],
+  "v": "مدينة جامعية بمبانٍ حجرية عريقة ومكتبات مشهورة، وبوابة ريف كوتسوولدز.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Travelodge (Pear Tree)",
+    "tier": 1,
+    "p": "From £49 per night",
+    "u": "https://www.travelodge.co.uk/hotels/60/Oxford-Peartree-hotel",
+    "su": "",
+    "ll": [
+     51.79451,
+     -1.28282
+    ]
+   },
+   {
+    "n": "Travelodge (Abingdon Road)",
+    "tier": 1,
+    "p": "From £57 per night",
+    "u": "https://www.travelodge.co.uk/hotels/599/Oxford-Abingdon-Road-hotel",
+    "su": "",
+    "ll": [
+     51.73128,
+     -1.249
+    ]
+   },
+   {
+    "n": "Travelodge (Wheatley)",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.travelodge.co.uk/hotels/61/Oxford-Wheatley-hotel",
+    "su": "",
+    "ll": [
+     51.74194,
+     -1.1156
+    ]
+   },
+   {
+    "n": "Leonardo Hotel",
+    "tier": 2,
+    "p": "From £125 per night",
+    "u": "https://www.leonardohotels.co.uk/hotels/oxford",
+    "su": "",
+    "ll": [
+     51.7876,
+     -1.2836
+    ]
+   },
+   {
+    "n": "Remont Boutique B&B Oxford Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.remont-oxford.co.uk",
+    "su": "",
+    "ll": [
+     51.78463,
+     -1.26908
+    ]
+   },
+   {
+    "n": "The Galaxie Hotel 4-Star B&B Summertown",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     51.77521,
+     -1.26381
+    ]
+   },
+   {
+    "n": "Macdonald Randolph Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.randolph-hotel.com/",
+    "su": "",
+    "ll": [
+     51.75503,
+     -1.25966
+    ]
+   },
+   {
+    "n": "Malmaison Oxford Prison Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.malmaison.com/locations/oxford/",
+    "su": "",
+    "ll": [
+     51.75155,
+     -1.26252
+    ]
+   },
+   {
+    "n": "Le Manoir aux Quat Saisons",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.belmond.com/le-manoir-aux-quat-saisons-oxfordshire/",
+    "su": "",
+    "ll": [
+     51.71601,
+     -1.09151
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Bodleian Library",
+    "ll": [
+     51.7547,
+     -1.25733
+    ]
+   },
+   {
+    "n": "Radcliffe Camera",
+    "ll": [
+     51.75343,
+     -1.25401
+    ]
+   },
+   {
+    "n": "Hertford Bridge",
+    "ll": [
+     51.75449,
+     -1.25374
+    ]
+   },
+   {
+    "n": "Sheldonian Theatre",
+    "ll": [
+     51.75427,
+     -1.25494
+    ]
+   },
+   {
+    "n": "Taylorian Institute",
+    "ll": [
+     51.75764,
+     -1.26054
+    ]
+   },
+   {
+    "n": "Tolkien's House",
+    "ll": [
+     51.77106,
+     -1.26017
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Oxford"
+  ],
+  "auto": 1,
+  "q": "Q34217",
+  "arw": "أكسفورد",
+  "t": [
+   8,
+   9,
+   11,
+   14,
+   18,
+   21,
+   23,
+   23,
+   19,
+   15,
+   11,
+   8
+  ],
+  "r": [
+   12,
+   9,
+   9,
+   9,
+   10,
+   8,
+   8,
+   9,
+   9,
+   11,
+   11,
+   12
+  ],
+  "st": "Oxford (RMS), from Oxford city centre.}} elevation: , 1991–2020 normals, extreme — Met Office",
+  "u": "https://en.wikipedia.org/wiki/Oxford#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg/960px-Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ],
+  "imgt": "Radcliffe Camera"
+ },
+ {
+  "k": "uk_cardiff",
+  "n": "كارديف",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   51.4833,
+   -3.1833
+  ],
+  "f": [
+   "قلعة كارديف",
+   "خليج كارديف",
+   "ممرات التسوق الفيكتورية"
+  ],
+  "v": "عاصمة ويلز، مدينة متوسطة بقلعة وسطها وواجهة بحرية وممرات تسوق مسقوفة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Austins Guesthouse - Cardiff",
+    "tier": 2,
+    "p": "",
+    "u": "https://hotelcardiff.com/",
+    "su": "",
+    "ll": [
+     51.47988,
+     -3.18606
+    ]
+   },
+   {
+    "n": "New House Country Hotel",
+    "tier": 2,
+    "p": "B&B double £130",
+    "u": "https://www.townandcountrycollective.co.uk/newhouse/",
+    "su": "",
+    "ll": [
+     51.55,
+     -3.214
+    ]
+   },
+   {
+    "n": "Clayton Hotel Cardiff",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.claytonhotelcardiff.com/",
+    "su": "",
+    "ll": [
+     51.47611,
+     -3.17668
+    ]
+   },
+   {
+    "n": "St. David's Hotel and Spa",
+    "tier": 3,
+    "p": "Rooms from £99",
+    "u": "http://www.thestdavidshotel.com/",
+    "su": "",
+    "ll": [
+     51.46166,
+     -3.16824
+    ]
+   },
+   {
+    "n": "Cardiff Hilton",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Park Inn by Radisson Cardiff City Centre",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.radissonhotels.com/en-us/hotels/park-inn-cardiff-city-centre",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Cardiff Castle",
+    "ll": [
+     51.4824,
+     -3.1837
+    ]
+   },
+   {
+    "n": "The Millennium Stadium",
+    "ll": [
+     51.47806,
+     -3.1825
+    ]
+   },
+   {
+    "n": "The Wales Millennium Centre",
+    "ll": [
+     51.46504,
+     -3.16353
+    ]
+   },
+   {
+    "n": "The Welsh Parliament or Senedd Cymru",
+    "ll": [
+     51.4639,
+     -3.16208
+    ]
+   },
+   {
+    "n": "Castell Coch",
+    "ll": [
+     51.5354,
+     -3.2536
+    ]
+   },
+   {
+    "n": "City Hall",
+    "ll": [
+     51.48504,
+     -3.17857
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Cardiff"
+  ],
+  "auto": 1,
+  "q": "Q10690",
+  "arw": "كارديف",
+  "t": [
+   9,
+   9,
+   11,
+   14,
+   17,
+   20,
+   22,
+   21,
+   19,
+   15,
+   12,
+   9
+  ],
+  "r": [
+   16,
+   12,
+   12,
+   11,
+   11,
+   10,
+   11,
+   12,
+   12,
+   15,
+   16,
+   15
+  ],
+  "st": "Cardiff (Bute Park)<br>WMO ID: 99610; coordinates ; elevation: ; 1991–2020 norma — Met Office",
+  "u": "https://en.wikipedia.org/wiki/Cardiff#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/1/1f/Cardiff_Bay_WMC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Cardiff_Bay_WMC.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "uk_bath",
+  "n": "باث",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   51.38,
+   -2.36
+  ],
+  "f": [
+   "الحمامات الرومانية",
+   "رويال كريسنت",
+   "جسر بولتني على النهر"
+  ],
+  "v": "مدينة أنيقة بمبانٍ حجرية ذهبية وحمامات رومانية، من أكثر مدن إنجلترا رومانسية وقريبة من لندن بالقطار.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Travelodges",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Express by Holiday Inn",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.ichotelsgroup.com/h/d/ex/1/en/hotel/qqzba",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "The Abbey Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.abbeyhotelbath.com/",
+    "su": "",
+    "ll": [
+     51.38064,
+     -2.35773
+    ]
+   },
+   {
+    "n": "Gray's",
+    "tier": 2,
+    "p": "B&B double £120",
+    "u": "http://www.graysbath.co.uk/",
+    "su": "",
+    "ll": [
+     51.375,
+     -2.37
+    ]
+   },
+   {
+    "n": "The Queensberry",
+    "tier": 2,
+    "p": "B&B double from £130",
+    "u": "https://www.thequeensberry.co.uk/",
+    "su": "",
+    "ll": [
+     51.387,
+     -2.363
+    ]
+   },
+   {
+    "n": "The Royal Crescent Hotel",
+    "tier": 3,
+    "p": "B&B double £330",
+    "u": "http://www.royalcrescent.co.uk/",
+    "su": "",
+    "ll": [
+     51.38744,
+     -2.36807
+    ]
+   },
+   {
+    "n": "Macdonald Bath Spa Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://macdonaldhotels.co.uk/bathspa/",
+    "su": "",
+    "ll": [
+     51.38587,
+     -2.34454
+    ]
+   },
+   {
+    "n": "Roseate Villa",
+    "tier": 3,
+    "p": "B&B double £150",
+    "u": "https://www.roseatehotels.com/bath/theroseatevilla/",
+    "su": "",
+    "ll": [
+     51.386,
+     -2.357
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Roman Baths",
+    "ll": [
+     51.3809,
+     -2.3595
+    ]
+   },
+   {
+    "n": "Pulteney Bridge & Pulteney Weir",
+    "ll": [
+     51.38306,
+     -2.35778
+    ]
+   },
+   {
+    "n": "Great Pulteney Street",
+    "ll": [
+     51.385,
+     -2.353
+    ]
+   },
+   {
+    "n": "Royal Crescent",
+    "ll": [
+     51.38694,
+     -2.36833
+    ]
+   },
+   {
+    "n": "Sion Hill",
+    "ll": [
+     51.3947,
+     -2.3725
+    ]
+   },
+   {
+    "n": "Sally Lunn's Refreshment House & Museum",
+    "ll": [
+     51.38074,
+     -2.35829
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bath"
+  ],
+  "auto": 1,
+  "q": "Q22889",
+  "arw": "باث",
+  "t": [
+   8,
+   9,
+   11,
+   14,
+   17,
+   20,
+   22,
+   22,
+   19,
+   15,
+   11,
+   9
+  ],
+  "r": [
+   13,
+   11,
+   10,
+   10,
+   10,
+   10,
+   10,
+   11,
+   10,
+   12,
+   14,
+   14
+  ],
+  "st": "Bath (1991–2020 normals, extremes 1959–2005) — Met Office",
+  "u": "https://en.wikipedia.org/wiki/Bath,_Somerset#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Roman_Baths_in_Bath_Spa%2C_England_-_July_2006.jpg/960px-Roman_Baths_in_Bath_Spa%2C_England_-_July_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa%2C_England_-_July_2006.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "uk_brighton",
+  "n": "برايتون",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   50.8241,
+   -0.134
+  ],
+  "f": [
+   "رصيف برايتون",
+   "الجناح الملكي",
+   "منحدرات سفن سيسترز البيضاء"
+  ],
+  "v": "مدينة شاطئية قريبة من لندن بالقطار، بشاطئ حصى ورصيف ألعاب ومنحدرات بيضاء حولها.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "OYO Gullivers",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.oyorooms.com/gb/188563/",
+    "su": "",
+    "ll": [
+     50.82021,
+     -0.13192
+    ]
+   },
+   {
+    "n": "The Brighton Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://kingshotelbrighton.co.uk/",
+    "su": "",
+    "ll": [
+     50.82262,
+     -0.15437
+    ]
+   },
+   {
+    "n": "Granville Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     50.8217,
+     -0.1496
+    ]
+   },
+   {
+    "n": "Mercure Brighton Seafront Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.mercurebrighton.co.uk/",
+    "su": "",
+    "ll": [
+     50.82286,
+     -0.15536
+    ]
+   },
+   {
+    "n": "Grand Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.grandbrighton.co.uk/",
+    "su": "",
+    "ll": [
+     50.82139,
+     -0.14722
+    ]
+   },
+   {
+    "n": "Hotel Du Vin",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.hotelduvin.com/locations/brighton/",
+    "su": "",
+    "ll": [
+     50.82066,
+     -0.14234
+    ]
+   },
+   {
+    "n": "The Claremont",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.theclaremont.eu/",
+    "su": "",
+    "ll": [
+     50.82638,
+     -0.16665
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Brighton Pier",
+    "ll": [
+     50.81689,
+     -0.13681
+    ]
+   },
+   {
+    "n": "Brighton Beach",
+    "ll": [
+     50.81889,
+     -0.13522
+    ]
+   },
+   {
+    "n": "Royal Pavilion",
+    "ll": [
+     50.82235,
+     -0.13769
+    ]
+   },
+   {
+    "n": "Brighton Museum and Art Gallery",
+    "ll": [
+     50.822,
+     -0.138
+    ]
+   },
+   {
+    "n": "Brighton Toy and Model Museum",
+    "ll": [
+     50.82865,
+     -0.14093
+    ]
+   },
+   {
+    "n": "Roedean School",
+    "ll": [
+     50.813,
+     -0.08436
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Brighton"
+  ],
+  "auto": 1,
+  "q": "Q131491",
+  "arw": "برايتون",
+  "t": [
+   8,
+   9,
+   11,
+   14,
+   17,
+   19,
+   21,
+   21,
+   19,
+   16,
+   12,
+   9
+  ],
+  "r": null,
+  "st": "Brighton — WeatherOnline}}",
+  "u": "https://en.wikipedia.org/wiki/Brighton#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/At_Brighton%2C_East_Sussex_2024_019.jpg/960px-At_Brighton%2C_East_Sussex_2024_019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:At_Brighton%2C_East_Sussex_2024_019.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "uk_inverness",
+  "n": "إنفرنيس وبحيرة لوخ نس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   57.4717,
+   -4.2254
+  ],
+  "f": [
+   "بحيرة لوخ نس وقلعة أوركهارت",
+   "ممشى نهر نس وجزره",
+   "طرق المرتفعات الاسكتلندية"
+  ],
+  "v": "بوابة المرتفعات الاسكتلندية، مدينة صغيرة على النهر وقاعدة لبحيرة لوخ نس والقلاع.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Dunhallin House",
+    "tier": 2,
+    "p": "B&B double £150",
+    "u": "https://www.dunhallin.co.uk/",
+    "su": "",
+    "ll": [
+     57.4547,
+     -4.2202
+    ]
+   },
+   {
+    "n": "Moyness House",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.moyness.co.uk/",
+    "su": "",
+    "ll": [
+     57.47425,
+     -4.23514
+    ]
+   },
+   {
+    "n": "Park Guest House",
+    "tier": 2,
+    "p": "B&B double £80",
+    "u": "https://parkguesthouseinverness.co.uk/",
+    "su": "",
+    "ll": [
+     57.46949,
+     -4.23709
+    ]
+   },
+   {
+    "n": "Ness Walk Hotel",
+    "tier": 3,
+    "p": "B&B double £400",
+    "u": "https://www.nesswalk.com/",
+    "su": "",
+    "ll": [
+     57.4697,
+     -4.2311
+    ]
+   },
+   {
+    "n": "Glenmoriston Town House",
+    "tier": 3,
+    "p": "B&B double £130",
+    "u": "https://www.glenmoristontownhouse.com/",
+    "su": "",
+    "ll": [
+     57.4728,
+     -4.2273
+    ]
+   },
+   {
+    "n": "Bunchrew House",
+    "tier": 3,
+    "p": "B&B double £200",
+    "u": "https://www.bunchrewhousehotel.com/",
+    "su": "",
+    "ll": [
+     57.4825,
+     -4.3006
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Inverness Castle",
+    "ll": [
+     57.4763,
+     -4.2255
+    ]
+   },
+   {
+    "n": "Inverness Museum & Art Gallery",
+    "ll": [
+     57.47708,
+     -4.22603
+    ]
+   },
+   {
+    "n": "Victorian Market",
+    "ll": [
+     57.47922,
+     -4.22466
+    ]
+   },
+   {
+    "n": "Abertarff House",
+    "ll": [
+     57.4792,
+     -4.2277
+    ]
+   },
+   {
+    "n": "Balnain House",
+    "ll": [
+     57.4788,
+     -4.23123
+    ]
+   },
+   {
+    "n": "Knocknagael Boar Stone",
+    "ll": [
+     57.47304,
+     -4.23395
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Inverness"
+  ],
+  "auto": 1,
+  "q": "Q160493",
+  "arw": "إنفرنيس",
+  "t": [
+   7,
+   8,
+   10,
+   12,
+   15,
+   17,
+   19,
+   19,
+   17,
+   13,
+   10,
+   7
+  ],
+  "r": [
+   14,
+   12,
+   13,
+   10,
+   11,
+   12,
+   12,
+   12,
+   12,
+   14,
+   13,
+   14
+  ],
+  "st": "Inverness, elevation: , 1991–2020 normals, extremes 1960–present — Met Office",
+  "u": "https://en.wikipedia.org/wiki/Inverness#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Inverness_Castle%2C_Scotland_-_Diliff.jpg/960px-Inverness_Castle%2C_Scotland_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Inverness_Castle%2C_Scotland_-_Diliff.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "تسوق"
+  ]
+ },
+ {
+  "k": "uk_manchester",
+  "n": "مانشستر",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   53.48,
+   -2.25
+  ],
+  "f": [
+   "ملعبا أولد ترافورد والاتحاد",
+   "تسوق في مركز ترافورد",
+   "متحف العلوم والصناعة"
+  ],
+  "v": "مدينة كبيرة للتسوق وكرة القدم، والأكل الحلال فيها سهل، وقاعدة مناسبة لمنطقة البحيرات.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Sachas Hotel",
+    "tier": 1,
+    "p": "From £26 for a single room",
+    "u": "http://www.sachashotelmanchester.com/",
+    "su": "",
+    "ll": [
+     53.48214,
+     -2.23701
+    ]
+   },
+   {
+    "n": "easyHotel",
+    "tier": 1,
+    "p": "From £40",
+    "u": "https://www.easyhotel.com/hotels/united-kingdom/manchester/manchester-city-centre",
+    "su": "",
+    "ll": [
+     53.48172,
+     -2.23298
+    ]
+   },
+   {
+    "n": "Holiday Inn Express Manchester",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.hiemanchester.co.uk/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "The Alan",
+    "tier": 2,
+    "p": "from £125",
+    "u": "https://thealanhotel.com/",
+    "su": "",
+    "ll": [
+     53.47823,
+     -2.24183
+    ]
+   },
+   {
+    "n": "Britannia Hotel Manchester",
+    "tier": 2,
+    "p": "From £26 for a single room",
+    "u": "https://www.thebritanniahotelmanchester.co.uk/",
+    "su": "",
+    "ll": [
+     53.47893,
+     -2.23733
+    ]
+   },
+   {
+    "n": "DoubleTree by Hilton Hotel Manchester - Piccadilly",
+    "tier": 2,
+    "p": "£68",
+    "u": "https://www.hilton.com/en/hotels/manpddi-doubletree-manchester-piccadilly/",
+    "su": "",
+    "ll": [
+     53.47873,
+     -2.23329
+    ]
+   },
+   {
+    "n": "The Lowry Hotel",
+    "tier": 3,
+    "p": "Rooms from £195",
+    "u": "http://www.thelowryhotel.com",
+    "su": "",
+    "ll": [
+     53.48321,
+     -2.25102
+    ]
+   },
+   {
+    "n": "Kimpton Clocktower Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.kimptonclocktowerhotel.com/",
+    "su": "",
+    "ll": [
+     53.47378,
+     -2.24028
+    ]
+   },
+   {
+    "n": "Hilton Manchester Deansgate",
+    "tier": 3,
+    "p": "",
+    "u": "https://www3.hilton.com/en/hotels/united-kingdom/hilton-manchester-deansgate-MANDGHI/index.html",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "The Portico Library and Gallery",
+    "ll": [
+     53.47974,
+     -2.24056
+    ]
+   },
+   {
+    "n": "Imperial Chinese Archway",
+    "ll": [
+     53.47837,
+     -2.23989
+    ]
+   },
+   {
+    "n": "Piccadilly Gardens",
+    "ll": [
+     53.48111,
+     -2.23722
+    ]
+   },
+   {
+    "n": "Museum of Transport",
+    "ll": [
+     53.5029,
+     -2.2332
+    ]
+   },
+   {
+    "n": "Heaton Park",
+    "ll": [
+     53.5347,
+     -2.2561
+    ]
+   },
+   {
+    "n": "Sportcity",
+    "ll": [
+     53.4857,
+     -2.2016
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Manchester"
+  ],
+  "auto": 1,
+  "q": "Q18125",
+  "arw": "مانشستر",
+  "t": [
+   7,
+   8,
+   10,
+   13,
+   16,
+   19,
+   21,
+   21,
+   18,
+   14,
+   10,
+   7
+  ],
+  "r": [
+   13,
+   10,
+   12,
+   11,
+   10,
+   11,
+   11,
+   12,
+   11,
+   14,
+   14,
+   14
+  ],
+  "st": "Manchester (MAN),  amsl, 1991–2020 normals, extremes 1949–2004, precipitation da — Starlings Roost Weather",
+  "u": "https://en.wikipedia.org/wiki/Manchester#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tower_Blocks_over_Knott_Mill%2C_geograph_6866152_by_David_Dixon.jpg/960px-Tower_Blocks_over_Knott_Mill%2C_geograph_6866152_by_David_Dixon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Tower_Blocks_over_Knott_Mill%2C_geograph_6866152_by_David_Dixon.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "uk_bournemouth",
+  "n": "بورنموث",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   50.72,
+   -1.88
+  ],
+  "f": [
+   "شاطئ رملي طويل",
+   "حدائق وسط المدينة",
+   "ساحل الجوراسي وقوس دردل دور"
+  ],
+  "v": "مدينة ساحلية جنوبية بشاطئ رملي طويل، وقريبة من ساحل الجوراسي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Round Hotel Bournemouth",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.britanniahotels.com/hotels/the-roundhouse-hotel-bournemouth/",
+    "su": "",
+    "ll": [
+     50.72146,
+     -1.86635
+    ]
+   },
+   {
+    "n": "Russell Court Hotel",
+    "tier": 1,
+    "p": "from £79, breakfast from £11.95",
+    "u": "",
+    "su": "",
+    "ll": [
+     50.71901,
+     -1.87122
+    ]
+   },
+   {
+    "n": "Travelodge",
+    "tier": 1,
+    "p": "from £49 per night (providing you book in advance!)",
+    "u": "https://www.travelodge.co.uk/hotels/267/Bournemouth-hotel",
+    "su": "",
+    "ll": [
+     50.72272,
+     -1.85481
+    ]
+   },
+   {
+    "n": "The Chine Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     50.72142,
+     -1.84582
+    ]
+   },
+   {
+    "n": "Carrington House Hotel",
+    "tier": 2,
+    "p": "£90",
+    "u": "http://www.carringtonhousehotel.co.uk/",
+    "su": "",
+    "ll": [
+     50.72453,
+     -1.85249
+    ]
+   },
+   {
+    "n": "The Green House",
+    "tier": 2,
+    "p": "£200–300",
+    "u": "https://www.thegreenhousehotel.co.uk/",
+    "su": "",
+    "ll": [
+     50.719,
+     -1.868
+    ]
+   },
+   {
+    "n": "Royal Bath Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.britanniahotels.com/hotels/the-royal-bath-hotel-bournemouth",
+    "su": "",
+    "ll": [
+     50.7176,
+     -1.8725
+    ]
+   },
+   {
+    "n": "The Nici",
+    "tier": 3,
+    "p": "B&B double £180",
+    "u": "https://www.nicihotels.com/",
+    "su": "",
+    "ll": [
+     50.7159,
+     -1.8843
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Russell-Cotes Art Gallery and Museum",
+    "ll": [
+     50.71745,
+     -1.87055
+    ]
+   },
+   {
+    "n": "TheGallery",
+    "ll": [
+     50.74244,
+     -1.89706
+    ]
+   },
+   {
+    "n": "The Atrium Gallery",
+    "ll": [
+     50.74325,
+     -1.89653
+    ]
+   },
+   {
+    "n": "Bournemouth Pier",
+    "ll": [
+     50.7145,
+     -1.87495
+    ]
+   },
+   {
+    "n": "Central Gardens",
+    "ll": [
+     50.72179,
+     -1.88349
+    ]
+   },
+   {
+    "n": "Bournemouth International Centre",
+    "ll": [
+     50.71667,
+     -1.87806
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bournemouth"
+  ],
+  "auto": 1,
+  "q": "Q170478",
+  "arw": "بورنموث",
+  "t": [
+   9,
+   9,
+   11,
+   14,
+   17,
+   20,
+   22,
+   22,
+   20,
+   16,
+   12,
+   9
+  ],
+  "r": [
+   13,
+   11,
+   10,
+   10,
+   8,
+   8,
+   8,
+   8,
+   10,
+   13,
+   14,
+   14
+  ],
+  "st": "Bournemouth - Hurn (BOH), elevation:  (1991-2020 normals, extremes 1957-present) — Met Office",
+  "u": "https://en.wikipedia.org/wiki/Bournemouth#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/b/b4/Bournemouth_-_Seafront_-_geograph.org.uk_-_838983.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Bournemouth_-_Seafront_-_geograph.org.uk_-_838983.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "uk_llandudno",
+  "n": "لاندودنو وشمال ويلز",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   53.32,
+   -3.82
+  ],
+  "f": [
+   "رصيف لاندودنو",
+   "ترام وتلفريك غريت أورم",
+   "قلعة كونوي وجبال سنودونيا"
+  ],
+  "v": "بلدة ساحلية هادئة شمال ويلز، قريبة من جبال سنودونيا وقلعة كونوي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Lansdowne House Hotel",
+    "tier": 2,
+    "p": "From £45 pppn b&b",
+    "u": "http://www.lansdowne-llandudno.co.uk",
+    "su": "",
+    "ll": [
+     53.32455,
+     -3.83647
+    ]
+   },
+   {
+    "n": "Cae Mor Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.caemorhotel.co.uk/",
+    "su": "",
+    "ll": [
+     53.3224,
+     -3.82068
+    ]
+   },
+   {
+    "n": "Elm Tree Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.elmtreehotel.co.uk/",
+    "su": "",
+    "ll": [
+     53.32791,
+     -3.83094
+    ]
+   },
+   {
+    "n": "The Empire",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.empirehotel.co.uk/",
+    "su": "",
+    "ll": [
+     53.32748,
+     -3.83329
+    ]
+   },
+   {
+    "n": "Escape B&B",
+    "tier": 3,
+    "p": "B&B double from £120",
+    "u": "http://www.escapebandb.co.uk/",
+    "su": "",
+    "ll": [
+     53.325,
+     -3.838
+    ]
+   },
+   {
+    "n": "St Georges Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.stgeorgeswales.co.uk",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Bronze Age Copper Mines",
+    "ll": [
+     53.32999,
+     -3.84733
+    ]
+   },
+   {
+    "n": "Oriel Mostyn Gallery",
+    "ll": [
+     53.32141,
+     -3.82504
+    ]
+   },
+   {
+    "n": "Victorian Pier",
+    "ll": [
+     53.33,
+     -3.82729
+    ]
+   },
+   {
+    "n": "Great Orme Tramway",
+    "ll": [
+     53.32725,
+     -3.83561
+    ]
+   },
+   {
+    "n": "Llandudno Cable Car",
+    "ll": [
+     53.32941,
+     -3.82929
+    ]
+   },
+   {
+    "n": "Walks over the Great Orme",
+    "ll": [
+     53.33203,
+     -3.85032
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Llandudno"
+  ],
+  "auto": 1,
+  "q": "Q996492",
+  "arw": "لانديدنو",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Llandudno1-P7230365T.jpg/960px-Llandudno1-P7230365T.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Llandudno1-P7230365T.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "uk_lakedistrictnationalpark",
+  "n": "منطقة البحيرات",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   54.5,
+   -3.1667
+  ],
+  "f": [
+   "بحيرة ويندرمير ورحلاتها",
+   "مسارات مشي بين التلال",
+   "قرى هادئة مثل أمبلسايد وغراسمير"
+  ],
+  "v": "بحيرات وجبال وقرى حجرية شمال غرب إنجلترا، من أجمل أماكن الريف الإنجليزي للهدوء والمشي. الأفضل معها سيارة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Heart Of The Lakes",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.heartofthelakes.co.uk/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Lakelovers Lake District Cottages",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.lakelovers.co.uk/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Sally's Cottages",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.sallyscottages.co.uk/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lake_District_National_Park"
+  ],
+  "auto": 1,
+  "q": "Q211778",
+  "arw": "ليك ديستريكت",
+  "t": [
+   7,
+   8,
+   10,
+   12,
+   16,
+   18,
+   20,
+   19,
+   17,
+   14,
+   10,
+   8
+  ],
+  "r": [
+   17,
+   14,
+   14,
+   13,
+   12,
+   13,
+   14,
+   15,
+   14,
+   17,
+   18,
+   18
+  ],
+  "st": "Keswick, Lake District (1991–2020 averages) — UK Met Office",
+  "u": "https://en.wikipedia.org/wiki/Lake_District#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Derwent_Water%2C_Lake_District%2C_Cumbria_-_June_2009.jpg/960px-Derwent_Water%2C_Lake_District%2C_Cumbria_-_June_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Derwent_Water%2C_Lake_District%2C_Cumbria_-_June_2009.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "uk_truroengland",
+  "n": "كورنوال",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   50.26,
+   -5.051
+  ],
+  "f": [
+   "شواطئ بلدة سانت آيفز",
+   "مشروع إيدن للنباتات",
+   "طرق ساحلية وقرى صيادين"
+  ],
+  "v": "أقصى جنوب غرب إنجلترا، قرى صيادين وشواطئ ومنحدرات خضراء. ترورو في وسطها قاعدة مناسبة للتنقل.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Mannings Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.manningshotels.co.uk/",
+    "su": "",
+    "ll": [
+     50.26269,
+     -5.05134
+    ]
+   },
+   {
+    "n": "County Arms",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.countyarmstruro.co.uk/",
+    "su": "",
+    "ll": [
+     50.2612,
+     -5.0733
+    ]
+   },
+   {
+    "n": "The Alverton Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://thealverton.co.uk/",
+    "su": "",
+    "ll": [
+     50.2663,
+     -5.0443
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Royal Cornwall Museum",
+    "ll": [
+     50.26381,
+     -5.05482
+    ]
+   },
+   {
+    "n": "Victoria Gardens",
+    "ll": [
+     50.265,
+     -5.05733
+    ]
+   },
+   {
+    "n": "Trelissick Garden",
+    "ll": [
+     50.21724,
+     -5.03378
+    ]
+   },
+   {
+    "n": "Hall for Cornwall",
+    "ll": [
+     50.26267,
+     -5.05058
+    ]
+   },
+   {
+    "n": "Plaza Cinema",
+    "ll": [
+     50.26189,
+     -5.05215
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Truro_(England)"
+  ],
+  "auto": 1,
+  "q": "Q180803",
+  "arw": "ترورو (كورنوال)",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/5/54/Stives1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Stives1.jpg"
+  ],
+  "tg": [
+   "متاحف",
+   "ترفيه وحدائق"
+  ],
+  "imgt": "St Ives, Cornwall"
+ },
+ {
+  "k": "uk_skye",
+  "n": "جزيرة سكاي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   57.333,
+   -6.266
+  ],
+  "f": [
+   "صخرة أولد مان أوف ستور",
+   "برك فيري بولز",
+   "قلعة دنفيغان"
+  ],
+  "v": "جزيرة اسكتلندية بجبال وبحيرات وشلالات وطبيعة مفتوحة. تحتاج سيارة وليلتين على الأقل، وجوها متقلب.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Skye"
+  ],
+  "auto": 1,
+  "q": "Q107393",
+  "arw": "جزيرة سكاي",
+  "t": [
+   7,
+   7,
+   8,
+   10,
+   12,
+   14,
+   15,
+   16,
+   14,
+   12,
+   9,
+   8
+  ],
+  "r": null,
+  "st": "Duntulm, Skye — Cooper (1983)",
+  "u": "https://en.wikipedia.org/wiki/Isle_of_Skye#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Storr_by_Grinner.jpg/960px-The_Storr_by_Grinner.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:The_Storr_by_Grinner.jpg"
+  ],
+  "tg": [
+   "بحر"
+  ],
+  "imgt": "The Storr"
  }
 ]

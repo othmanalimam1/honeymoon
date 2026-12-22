@@ -1,0 +1,422 @@
+[
+ {
+  "q": "Q102397",
+  "wv": "Miskolc",
+  "ar": "ميشكولتس",
+  "arw": "ميشكولتس",
+  "enw": "Miskolc",
+  "ll": [
+   48.1042,
+   20.7917
+  ],
+  "see": 24,
+  "bed": 15,
+  "lang": 97,
+  "lvl": "guide",
+  "near": [
+   39,
+   "hu_eger"
+  ],
+  "score": 32.0
+ },
+ {
+  "q": "Q79880",
+  "wv": "Debrecen",
+  "ar": "دبرتسن",
+  "arw": "دبرتسن",
+  "enw": "Debrecen",
+  "ll": [
+   47.53,
+   21.6392
+  ],
+  "see": 73,
+  "bed": 9,
+  "lang": 108,
+  "lvl": "usable",
+  "near": [
+   103,
+   "hu_eger"
+  ],
+  "score": 30.0
+ },
+ {
+  "q": "Q45779",
+  "wv": "Pécs",
+  "ar": "بيتش",
+  "arw": "بيتش (المجر)",
+  "enw": "Pécs",
+  "ll": [
+   46.0711,
+   18.233
+  ],
+  "see": 35,
+  "bed": 15,
+  "lang": 100,
+  "lvl": "usable",
+  "near": [
+   113,
+   "hu_heviz"
+  ],
+  "score": 29.7
+ },
+ {
+  "q": "Q134494",
+  "wv": "Győr",
+  "ar": "جيور",
+  "arw": "جيور",
+  "enw": "Győr",
+  "ll": [
+   47.684,
+   17.634
+  ],
+  "see": 89,
+  "bed": 39,
+  "lang": 92,
+  "lvl": "usable",
+  "near": [
+   105,
+   "hu_heviz"
+  ],
+  "score": 29.0
+ },
+ {
+  "q": "Q130212",
+  "wv": "Székesfehérvár",
+  "ar": "سيكشفهيرفار",
+  "arw": "سيكشفهيرفار",
+  "enw": "Székesfehérvár",
+  "ll": [
+   47.2,
+   18.417
+  ],
+  "see": 68,
+  "bed": 6,
+  "lang": 90,
+  "lvl": "usable",
+  "near": [
+   58,
+   "budapest"
+  ],
+  "score": 27.5
+ },
+ {
+  "q": "Q171357",
+  "wv": "Kecskemét",
+  "ar": "كيشكاميت",
+  "arw": "كيشكاميت",
+  "enw": "Kecskemét",
+  "ll": [
+   46.9061,
+   19.6897
+  ],
+  "see": 46,
+  "bed": 4,
+  "lang": 85,
+  "lvl": "usable",
+  "near": [
+   81,
+   "budapest"
+  ],
+  "score": 26.4
+ },
+ {
+  "q": "Q81581",
+  "wv": "Szeged",
+  "ar": "سيجد",
+  "arw": "سيجد",
+  "enw": "Szeged",
+  "ll": [
+   46.25,
+   20.1667
+  ],
+  "see": 17,
+  "bed": 16,
+  "lang": 97,
+  "lvl": "usable",
+  "near": [
+   162,
+   "budapest"
+  ],
+  "score": 26.2
+ },
+ {
+  "q": "Q168648",
+  "wv": "Sopron",
+  "ar": "شوبرون",
+  "arw": "شوبرون",
+  "enw": "Sopron",
+  "ll": [
+   47.684,
+   16.583
+  ],
+  "see": 128,
+  "bed": 41,
+  "lang": 81,
+  "lvl": "guide",
+  "near": [
+   109,
+   "hu_heviz"
+  ],
+  "score": 26.1
+ },
+ {
+  "q": "Q60037",
+  "wv": "Zalaegerszeg",
+  "ar": "زالاجيرسيج",
+  "arw": "زالاجيرسيج",
+  "enw": "Zalaegerszeg",
+  "ll": [
+   46.8454,
+   16.8472
+  ],
+  "see": 35,
+  "bed": 23,
+  "lang": 76,
+  "lvl": "guide",
+  "near": [
+   27,
+   "hu_heviz"
+  ],
+  "score": 25.7
+ },
+ {
+  "q": "Q14424",
+  "wv": "Nagykanizsa",
+  "ar": "ناجيكانيزسا",
+  "arw": "ناجيكانيزسا",
+  "enw": "Nagykanizsa",
+  "ll": [
+   46.4547,
+   16.9925
+  ],
+  "see": 45,
+  "bed": 31,
+  "lang": 60,
+  "lvl": "guide",
+  "near": [
+   40,
+   "hu_heviz"
+  ],
+  "score": 24.3
+ },
+ {
+  "q": "Q171223",
+  "wv": "Nyíregyháza",
+  "ar": "نيرغهازا",
+  "arw": "نيرغهازا",
+  "enw": "Nyíregyháza",
+  "ll": [
+   47.95,
+   21.7167
+  ],
+  "see": 13,
+  "bed": 10,
+  "lang": 83,
+  "lvl": "usable",
+  "near": [
+   100,
+   "hu_eger"
+  ],
+  "score": 23.5
+ },
+ {
+  "q": "Q146317",
+  "wv": "Veszprém",
+  "ar": "فيسبرم",
+  "arw": "فيسبرم",
+  "enw": "Veszprém",
+  "ll": [
+   47.093,
+   17.9138
+  ],
+  "see": 60,
+  "bed": 16,
+  "lang": 81,
+  "lvl": "usable",
+  "near": [
+   64,
+   "hu_heviz"
+  ],
+  "score": 23.1
+ },
+ {
+  "q": "Q613813",
+  "wv": "Kőszeg",
+  "ar": "كوسيغ",
+  "arw": "كوسيغ",
+  "enw": "Kőszeg",
+  "ll": [
+   47.382,
+   16.552
+  ],
+  "see": 86,
+  "bed": 28,
+  "lang": 37,
+  "lvl": "guide",
+  "near": [
+   82,
+   "hu_heviz"
+  ],
+  "score": 22.4
+ },
+ {
+  "q": "Q42007",
+  "wv": "Szombathely",
+  "ar": "زومباثلي",
+  "arw": "زومباثلي",
+  "enw": "Szombathely",
+  "ll": [
+   47.233,
+   16.617
+  ],
+  "see": 35,
+  "bed": 2,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   66,
+   "hu_heviz"
+  ],
+  "score": 20.9
+ },
+ {
+  "q": "Q171353",
+  "wv": "Esztergom",
+  "ar": "ازترغوم",
+  "arw": "ازترغوم",
+  "enw": "Esztergom",
+  "ll": [
+   47.7856,
+   18.7403
+  ],
+  "see": 44,
+  "bed": 3,
+  "lang": 79,
+  "lvl": "usable",
+  "near": [
+   28,
+   "hu_szentendre"
+  ],
+  "score": 20.6
+ },
+ {
+  "q": "Q181276",
+  "wv": "Szolnok",
+  "ar": "سولنوك",
+  "arw": "سولنوك",
+  "enw": "Szolnok",
+  "ll": [
+   47.1747,
+   20.1763
+  ],
+  "see": 19,
+  "bed": 4,
+  "lang": 81,
+  "lvl": "usable",
+  "near": [
+   82,
+   "hu_eger"
+  ],
+  "score": 18.7
+ },
+ {
+  "q": "Q209988",
+  "wv": "Gödöllő",
+  "ar": "غودولو",
+  "arw": "غودولو",
+  "enw": "Gödöllő",
+  "ll": [
+   47.6,
+   19.3667
+  ],
+  "see": 37,
+  "bed": 2,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   24,
+   "hu_szentendre"
+  ],
+  "score": 17.7
+ },
+ {
+  "q": "Q214948",
+  "wv": "Cegléd",
+  "ar": "سغليد",
+  "arw": "سغليد",
+  "enw": "Cegléd",
+  "ll": [
+   47.171,
+   19.796
+  ],
+  "see": 14,
+  "bed": 4,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   67,
+   "budapest"
+  ],
+  "score": 14.0
+ },
+ {
+  "q": "Q189769",
+  "wv": "Salgótarján",
+  "ar": "سالجوتارجان",
+  "arw": "شالغوتاريان",
+  "enw": "Salgótarján",
+  "ll": [
+   48.1,
+   19.8
+  ],
+  "see": 6,
+  "bed": 5,
+  "lang": 68,
+  "lvl": "outline",
+  "near": [
+   48,
+   "hu_eger"
+  ],
+  "score": 9.7
+ },
+ {
+  "q": "Q187812",
+  "wv": "Dunaújváros",
+  "ar": "دوناوجفاروس",
+  "arw": "دوناويفاروش",
+  "enw": "Dunaújváros",
+  "ll": [
+   46.9669,
+   18.9396
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 60,
+  "lvl": "outline",
+  "near": [
+   59,
+   "budapest"
+  ],
+  "score": 7.4
+ },
+ {
+  "q": "Q203344",
+  "wv": "Baja (Hungary)",
+  "ar": "باجا",
+  "arw": "باجا (المجر)",
+  "enw": "Baja, Hungary",
+  "ll": [
+   46.183,
+   18.954
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 54,
+  "lvl": "outline",
+  "near": [
+   146,
+   "budapest"
+  ],
+  "score": 5.7
+ }
+]

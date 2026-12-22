@@ -1,0 +1,462 @@
+[
+ {
+  "q": "Q3926",
+  "wv": "Pretoria",
+  "ar": "بريتوريا",
+  "arw": "بريتوريا",
+  "enw": "Pretoria",
+  "ll": [
+   -25.75,
+   28.2
+  ],
+  "see": 23,
+  "bed": 18,
+  "lang": 171,
+  "lvl": "usable",
+  "near": [
+   351,
+   "za_kruger"
+  ],
+  "score": 30.5
+ },
+ {
+  "q": "Q37701",
+  "wv": "Bloemfontein",
+  "ar": "بلومفونتين",
+  "arw": "بلومفونتين",
+  "enw": "Bloemfontein",
+  "ll": [
+   -29.1167,
+   26.2333
+  ],
+  "see": 14,
+  "bed": 12,
+  "lang": 132,
+  "lvl": "usable",
+  "near": [
+   473,
+   "za_durban"
+  ],
+  "score": 26.9
+ },
+ {
+  "q": "Q24451",
+  "wv": "Kruger National Park",
+  "ar": "متنزه كروغر الوطني",
+  "arw": "متنزه كروغر الوطني",
+  "enw": "Kruger National Park",
+  "ll": [
+   -24,
+   31.6667
+  ],
+  "see": 31,
+  "bed": 52,
+  "lang": 58,
+  "lvl": "usable",
+  "near": [
+   110,
+   "za_kruger"
+  ],
+  "score": 26.2
+ },
+ {
+  "q": "Q125434",
+  "wv": "Port Elizabeth",
+  "ar": "بورت إليزابيث",
+  "arw": "بورت إليزابيث",
+  "enw": "Gqeberha",
+  "ll": [
+   -33.9667,
+   25.6
+  ],
+  "see": 23,
+  "bed": 22,
+  "lang": 93,
+  "lvl": "usable",
+  "near": [
+   235,
+   "za_gardenroute"
+  ],
+  "score": 23.3
+ },
+ {
+  "q": "Q34647",
+  "wv": "Johannesburg",
+  "ar": "جوهانسبرغ",
+  "arw": "جوهانسبرغ",
+  "enw": "Johannesburg",
+  "ll": [
+   -26.1667,
+   28.0333
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 163,
+  "lvl": "usable",
+  "near": [
+   380,
+   "za_kruger"
+  ],
+  "score": 19.2
+ },
+ {
+  "q": "Q131662",
+  "wv": "Polokwane",
+  "ar": "بولوكوان",
+  "arw": "بولوكوان",
+  "enw": "Polokwane",
+  "ll": [
+   -23.9015,
+   29.455
+  ],
+  "see": 13,
+  "bed": 6,
+  "lang": 79,
+  "lvl": "outline",
+  "near": [
+   248,
+   "za_kruger"
+  ],
+  "score": 18.8
+ },
+ {
+  "q": "Q1018144",
+  "wv": "Paarl",
+  "ar": "بارل",
+  "arw": "بارل",
+  "enw": "Paarl",
+  "ll": [
+   -33.75,
+   18.9667
+  ],
+  "see": 15,
+  "bed": 12,
+  "lang": 36,
+  "lvl": "usable",
+  "near": [
+   54,
+   "capetown"
+  ],
+  "score": 15.3
+ },
+ {
+  "q": "Q5460",
+  "wv": "Stellenbosch",
+  "ar": "ستيلينبوش",
+  "arw": "ستيلينبوش",
+  "enw": "Stellenbosch",
+  "ll": [
+   -33.9333,
+   18.85
+  ],
+  "see": 9,
+  "bed": 17,
+  "lang": 50,
+  "lvl": "usable",
+  "near": [
+   40,
+   "capetown"
+  ],
+  "score": 14.1
+ },
+ {
+  "q": "Q125905",
+  "wv": "Kimberley (Northern Cape)",
+  "ar": "كيمبرلي",
+  "arw": "كيمبرلي (جنوب إفريقيا)",
+  "enw": "Kimberley, South Africa",
+  "ll": [
+   -28.75,
+   24.7667
+  ],
+  "see": 16,
+  "bed": 2,
+  "lang": 76,
+  "lvl": "outline",
+  "near": [
+   610,
+   "za_gardenroute"
+  ],
+  "score": 13.4
+ },
+ {
+  "q": "Q1004667",
+  "wv": "Graaff-Reinet",
+  "ar": "جراف رينيت",
+  "arw": "جراف رينيت",
+  "enw": "Graaff-Reinet",
+  "ll": [
+   -32.25,
+   24.5333
+  ],
+  "see": 9,
+  "bed": 12,
+  "lang": 34,
+  "lvl": "usable",
+  "near": [
+   242,
+   "za_gardenroute"
+  ],
+  "score": 12.8
+ },
+ {
+  "q": "Q209537",
+  "wv": "East London",
+  "ar": "إيست لندن",
+  "arw": "إيست لندن",
+  "enw": "East London, South Africa",
+  "ll": [
+   -33,
+   27.9
+  ],
+  "see": 8,
+  "bed": 4,
+  "lang": 61,
+  "lvl": "usable",
+  "near": [
+   464,
+   "za_gardenroute"
+  ],
+  "score": 12.6
+ },
+ {
+  "q": "Q170313",
+  "wv": "Mbombela",
+  "ar": "نيلسبرويت",
+  "arw": "نيلسبرويت",
+  "enw": "Mbombela",
+  "ll": [
+   -25.4667,
+   30.9667
+  ],
+  "see": 2,
+  "bed": 6,
+  "lang": 75,
+  "lvl": "usable",
+  "near": [
+   82,
+   "za_kruger"
+  ],
+  "score": 12.1
+ },
+ {
+  "q": "Q1130112",
+  "wv": "Cradle of Humankind",
+  "ar": "مهد البشرية",
+  "arw": "مهد البشرية",
+  "enw": "Cradle of Humankind",
+  "ll": [
+   -25.9672,
+   27.6624
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 48,
+  "lvl": "outline",
+  "near": [
+   409,
+   "za_kruger"
+  ],
+  "score": 10.9
+ },
+ {
+  "q": "Q182049",
+  "wv": "Rustenburg",
+  "ar": "روستنبرغ",
+  "arw": "روستنبرغ",
+  "enw": "Rustenburg",
+  "ll": [
+   -25.6597,
+   27.2433
+  ],
+  "see": 6,
+  "bed": 7,
+  "lang": 67,
+  "lvl": "outline",
+  "near": [
+   443,
+   "za_kruger"
+  ],
+  "score": 10.3
+ },
+ {
+  "q": "Q995615",
+  "wv": "Mossel Bay",
+  "ar": "خليج موسيل",
+  "arw": "خليج موسيل",
+  "enw": "Mossel Bay",
+  "ll": [
+   -34.1833,
+   22.1333
+  ],
+  "see": 4,
+  "bed": 7,
+  "lang": 33,
+  "lvl": "usable",
+  "near": [
+   86,
+   "za_gardenroute"
+  ],
+  "score": 9.7
+ },
+ {
+  "q": "Q185591",
+  "wv": "Pietermaritzburg",
+  "ar": "بيترماريتزبرغ",
+  "arw": "بيترماريتزبرغ",
+  "enw": "Pietermaritzburg",
+  "ll": [
+   -29.6,
+   30.4
+  ],
+  "see": 5,
+  "bed": 3,
+  "lang": 79,
+  "lvl": "outline",
+  "near": [
+   67,
+   "za_durban"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q1424093",
+  "wv": "Pilanesberg National Park",
+  "ar": "منتزه بيلانسبرغ الوطني",
+  "arw": "منتزه بيلانسبرغ الوطني",
+  "enw": "Pilanesberg National Park",
+  "ll": [
+   -25.243,
+   27.082
+  ],
+  "see": 1,
+  "bed": 3,
+  "lang": 15,
+  "lvl": "outline",
+  "near": [
+   455,
+   "za_kruger"
+  ],
+  "score": 7.7
+ },
+ {
+  "q": "Q211055",
+  "wv": "Mahikeng",
+  "ar": "مافكينج",
+  "arw": "ماهيكينغ",
+  "enw": "Mafikeng",
+  "ll": [
+   -25.85,
+   25.6333
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 66,
+  "lvl": "outline",
+  "near": [
+   606,
+   "za_kruger"
+  ],
+  "score": 7.4
+ },
+ {
+  "q": "Q605167",
+  "wv": "Potchefstroom",
+  "ar": "بوتشيفستروم",
+  "arw": "بوتشيفستروم",
+  "enw": "Potchefstroom",
+  "ll": [
+   -26.715,
+   27.1033
+  ],
+  "see": 6,
+  "bed": 2,
+  "lang": 38,
+  "lvl": "outline",
+  "near": [
+   488,
+   "za_kruger"
+  ],
+  "score": 6.2
+ },
+ {
+  "q": "Q886892",
+  "wv": "Blyde River Canyon",
+  "ar": "أخدود بليد ريفر",
+  "arw": "خانق بليد ريفر",
+  "enw": "Blyde River Canyon",
+  "ll": [
+   -24.5639,
+   30.8075
+  ],
+  "see": 9,
+  "bed": 2,
+  "lang": 17,
+  "lvl": "outline",
+  "near": [
+   92,
+   "za_kruger"
+  ],
+  "score": 5.7
+ },
+ {
+  "q": "Q370456",
+  "wv": "George",
+  "ar": "جورج",
+  "arw": "جورج (جنوب إفريقيا)",
+  "enw": "George, South Africa",
+  "ll": [
+   -33.95,
+   22.4667
+  ],
+  "see": 5,
+  "bed": 2,
+  "lang": 35,
+  "lvl": "outline",
+  "near": [
+   55,
+   "za_gardenroute"
+  ],
+  "score": 5.6
+ },
+ {
+  "q": "Q503056",
+  "wv": "Vereeniging",
+  "ar": "فيرينخن",
+  "arw": "فيرينخن",
+  "enw": "Vereeniging",
+  "ll": [
+   -26.6833,
+   27.9333
+  ],
+  "see": 4,
+  "bed": 1,
+  "lang": 41,
+  "lvl": "outline",
+  "near": [
+   412,
+   "za_kruger"
+  ],
+  "score": 5.3
+ },
+ {
+  "q": "Q1503458",
+  "wv": "Howick",
+  "ar": "هويك",
+  "arw": "هويك",
+  "enw": "Howick, South Africa",
+  "ll": [
+   -29.5,
+   30.25
+  ],
+  "see": 7,
+  "bed": 2,
+  "lang": 20,
+  "lvl": "outline",
+  "near": [
+   84,
+   "za_durban"
+  ],
+  "score": 5.1
+ }
+]

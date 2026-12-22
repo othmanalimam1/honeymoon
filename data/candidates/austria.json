@@ -1,0 +1,462 @@
+[
+ {
+  "q": "Q1735",
+  "wv": "Innsbruck",
+  "ar": "إنسبروك",
+  "arw": "إنسبروك",
+  "enw": "Innsbruck",
+  "ll": [
+   47.2667,
+   11.3833
+  ],
+  "see": 34,
+  "bed": 11,
+  "lang": 132,
+  "lvl": "usable",
+  "near": [
+   107,
+   "at_zellamsee"
+  ],
+  "score": 31.3
+ },
+ {
+  "q": "Q41329",
+  "wv": "Linz",
+  "ar": "لينتس",
+  "arw": "لينتس",
+  "enw": "Linz",
+  "ll": [
+   48.3031,
+   14.2906
+  ],
+  "see": 31,
+  "bed": 14,
+  "lang": 126,
+  "lvl": "usable",
+  "near": [
+   108,
+   "salzburg"
+  ],
+  "score": 31.3
+ },
+ {
+  "q": "Q13298",
+  "wv": "Graz",
+  "ar": "غراتس",
+  "arw": "غراتس",
+  "enw": "Graz",
+  "ll": [
+   47.0667,
+   15.4333
+  ],
+  "see": 17,
+  "bed": 19,
+  "lang": 136,
+  "lvl": "usable",
+  "near": [
+   145,
+   "vienna"
+  ],
+  "score": 28.1
+ },
+ {
+  "q": "Q1737",
+  "wv": "Bregenz",
+  "ar": "بريغنز",
+  "arw": "بريغنز",
+  "enw": "Bregenz",
+  "ll": [
+   47.505,
+   9.7492
+  ],
+  "see": 17,
+  "bed": 12,
+  "lang": 93,
+  "lvl": "usable",
+  "near": [
+   230,
+   "at_zellamsee"
+  ],
+  "score": 25.9
+ },
+ {
+  "q": "Q483522",
+  "wv": "Villach",
+  "ar": "فيلاخ",
+  "arw": "فيلاخ",
+  "enw": "Villach",
+  "ll": [
+   46.6147,
+   13.8461
+  ],
+  "see": 16,
+  "bed": 7,
+  "lang": 81,
+  "lvl": "usable",
+  "near": [
+   112,
+   "at_zellamsee"
+  ],
+  "score": 23.5
+ },
+ {
+  "q": "Q41753",
+  "wv": "Klagenfurt",
+  "ar": "كلاغنفورت",
+  "arw": "كلاغنفورت",
+  "enw": "Klagenfurt",
+  "ll": [
+   46.6167,
+   14.3
+  ],
+  "see": 9,
+  "bed": 6,
+  "lang": 106,
+  "lvl": "usable",
+  "near": [
+   138,
+   "at_zellamsee"
+  ],
+  "score": 22.4
+ },
+ {
+  "q": "Q183104",
+  "wv": "Feldkirch",
+  "ar": "فيلدكيرخ",
+  "arw": "فيلدكيرخ",
+  "enw": "Feldkirch, Vorarlberg",
+  "ll": [
+   47.2394,
+   9.5959
+  ],
+  "see": 16,
+  "bed": 3,
+  "lang": 69,
+  "lvl": "usable",
+  "near": [
+   242,
+   "at_zellamsee"
+  ],
+  "score": 16.1
+ },
+ {
+  "q": "Q486450",
+  "wv": "Baden (Austria)",
+  "ar": "بادن",
+  "arw": "بادن (النمسا السفلى)",
+  "enw": "Baden bei Wien",
+  "ll": [
+   48.0033,
+   16.2311
+  ],
+  "see": 15,
+  "bed": 3,
+  "lang": 64,
+  "lvl": "usable",
+  "near": [
+   25,
+   "vienna"
+  ],
+  "score": 15.3
+ },
+ {
+  "q": "Q131612",
+  "wv": "Wiener Neustadt",
+  "ar": "فينر نويشتات",
+  "arw": "فينر نويشتات",
+  "enw": "Wiener Neustadt",
+  "ll": [
+   47.8167,
+   16.25
+  ],
+  "see": 12,
+  "bed": 3,
+  "lang": 78,
+  "lvl": "usable",
+  "near": [
+   45,
+   "vienna"
+  ],
+  "score": 15.3
+ },
+ {
+  "q": "Q82500",
+  "wv": "St. Pölten",
+  "ar": "سانت بولتن",
+  "arw": "سانت بولتن",
+  "enw": "St. Pölten",
+  "ll": [
+   48.2,
+   15.6167
+  ],
+  "see": 9,
+  "bed": 2,
+  "lang": 95,
+  "lvl": "usable",
+  "near": [
+   56,
+   "vienna"
+  ],
+  "score": 15.2
+ },
+ {
+  "q": "Q126321",
+  "wv": "Eisenstadt",
+  "ar": "آيزنشتات",
+  "arw": "آيزنشتات",
+  "enw": "Eisenstadt",
+  "ll": [
+   47.85,
+   16.5167
+  ],
+  "see": 2,
+  "bed": 3,
+  "lang": 96,
+  "lvl": "outline",
+  "near": [
+   41,
+   "vienna"
+  ],
+  "score": 14.8
+ },
+ {
+  "q": "Q131633",
+  "wv": "Hallstatt",
+  "ar": "هالشتات",
+  "arw": "هالشتات",
+  "enw": "Hallstatt",
+  "ll": [
+   47.5558,
+   13.6467
+  ],
+  "see": 8,
+  "bed": 2,
+  "lang": 75,
+  "lvl": "usable",
+  "near": [
+   52,
+   "salzburg"
+  ],
+  "score": 13.1
+ },
+ {
+  "q": "Q494504",
+  "wv": "Bludenz",
+  "ar": "بلودنز",
+  "arw": "بلودنز",
+  "enw": "Bludenz",
+  "ll": [
+   47.1533,
+   9.8219
+  ],
+  "see": 19,
+  "bed": 0,
+  "lang": 57,
+  "lvl": "outline",
+  "near": [
+   226,
+   "at_zellamsee"
+  ],
+  "score": 12.3
+ },
+ {
+  "q": "Q623049",
+  "wv": "Kapfenberg",
+  "ar": "كابفنبرج",
+  "arw": "كابفنبرج",
+  "enw": "Kapfenberg",
+  "ll": [
+   47.4333,
+   15.2833
+  ],
+  "see": 8,
+  "bed": 2,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   119,
+   "vienna"
+  ],
+  "score": 11.5
+ },
+ {
+  "q": "Q546146",
+  "wv": "Wörthersee",
+  "ar": "بحيرة ورثير سي",
+  "arw": "بحيرة ورثير سي",
+  "enw": "Wörthersee",
+  "ll": [
+   46.6333,
+   14.15
+  ],
+  "see": 1,
+  "bed": 0,
+  "lang": 36,
+  "lvl": "outline",
+  "near": [
+   128,
+   "at_zellamsee"
+  ],
+  "score": 8.4
+ },
+ {
+  "q": "Q583485",
+  "wv": "Schwaz",
+  "ar": "شفاتس",
+  "arw": "شفاتس",
+  "enw": "Schwaz",
+  "ll": [
+   47.35,
+   11.7
+  ],
+  "see": 9,
+  "bed": 0,
+  "lang": 56,
+  "lvl": "outline",
+  "near": [
+   83,
+   "at_zellamsee"
+  ],
+  "score": 8.3
+ },
+ {
+  "q": "Q178582",
+  "wv": "Wels",
+  "ar": "فيلز",
+  "arw": "فيلز",
+  "enw": "Wels",
+  "ll": [
+   48.15,
+   14.0167
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 75,
+  "lvl": "outline",
+  "near": [
+   82,
+   "salzburg"
+  ],
+  "score": 8.2
+ },
+ {
+  "q": "Q698591",
+  "wv": "Hohenems",
+  "ar": "هوونامس",
+  "arw": "هوونامس",
+  "enw": "Hohenems",
+  "ll": [
+   47.364,
+   9.687
+  ],
+  "see": 9,
+  "bed": 0,
+  "lang": 51,
+  "lvl": "outline",
+  "near": [
+   235,
+   "at_zellamsee"
+  ],
+  "score": 7.8
+ },
+ {
+  "q": "Q487500",
+  "wv": "Spittal an der Drau",
+  "ar": "سبيتال دراو",
+  "arw": "سبيتال دراو",
+  "enw": "Spittal an der Drau",
+  "ll": [
+   46.78,
+   13.48
+  ],
+  "see": 5,
+  "bed": 1,
+  "lang": 62,
+  "lvl": "outline",
+  "near": [
+   79,
+   "at_zellamsee"
+  ],
+  "score": 7.5
+ },
+ {
+  "q": "Q485294",
+  "wv": "Leoben",
+  "ar": "ليوبن",
+  "arw": "ليوبن",
+  "enw": "Leoben",
+  "ll": [
+   47.3817,
+   15.0972
+  ],
+  "see": 4,
+  "bed": 0,
+  "lang": 69,
+  "lvl": "outline",
+  "near": [
+   133,
+   "vienna"
+  ],
+  "score": 7.3
+ },
+ {
+  "q": "Q254165",
+  "wv": "Bischofshofen",
+  "ar": "بيشوفسهوفن",
+  "arw": "بيشوفسهوفن",
+  "enw": "Bischofshofen",
+  "ll": [
+   47.4172,
+   13.2194
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 58,
+  "lvl": "outline",
+  "near": [
+   33,
+   "at_zellamsee"
+  ],
+  "score": 6.8
+ },
+ {
+  "q": "Q254835",
+  "wv": "Bad Gastein",
+  "ar": "وادي غاشتاين",
+  "arw": "وادي غاشتاين",
+  "enw": "Bad Gastein",
+  "ll": [
+   47.1124,
+   13.1326
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 52,
+  "lvl": "outline",
+  "near": [
+   34,
+   "at_zellamsee"
+  ],
+  "score": 6.7
+ },
+ {
+  "q": "Q660935",
+  "wv": "Wattens",
+  "ar": "واتينز",
+  "arw": "واتينز",
+  "enw": "Wattens",
+  "ll": [
+   47.283,
+   11.583
+  ],
+  "see": 4,
+  "bed": 1,
+  "lang": 39,
+  "lvl": "outline",
+  "near": [
+   92,
+   "at_zellamsee"
+  ],
+  "score": 5.2
+ }
+]

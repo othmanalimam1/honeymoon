@@ -1,0 +1,1882 @@
+[
+ {
+  "q": "Q42462",
+  "wv": "York",
+  "ar": "يورك",
+  "arw": "يورك",
+  "enw": "York",
+  "ll": [
+   53.9626,
+   -1.0776
+  ],
+  "see": 47,
+  "bed": 29,
+  "lang": 115,
+  "lvl": "star",
+  "near": [
+   259,
+   "edinburgh"
+  ],
+  "score": 35.9
+ },
+ {
+  "q": "Q23154",
+  "wv": "Bristol",
+  "ar": "برستل",
+  "arw": "برستل",
+  "enw": "Bristol",
+  "ll": [
+   51.4556,
+   -2.5945
+  ],
+  "see": 76,
+  "bed": 21,
+  "lang": 130,
+  "lvl": "guide",
+  "near": [
+   171,
+   "london"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q4093",
+  "wv": "Glasgow",
+  "ar": "غلاسكو",
+  "arw": "غلاسكو",
+  "enw": "Glasgow",
+  "ll": [
+   55.8646,
+   -4.2665
+  ],
+  "see": 75,
+  "bed": 21,
+  "lang": 151,
+  "lvl": "guide",
+  "near": [
+   68,
+   "edinburgh"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q36405",
+  "wv": "Aberdeen",
+  "ar": "أبردين",
+  "arw": "أبردين",
+  "enw": "Aberdeen",
+  "ll": [
+   57.1526,
+   -2.11
+  ],
+  "see": 27,
+  "bed": 14,
+  "lang": 116,
+  "lvl": "guide",
+  "near": [
+   149,
+   "edinburgh"
+  ],
+  "score": 34.0
+ },
+ {
+  "q": "Q1425428",
+  "wv": "Newcastle upon Tyne",
+  "ar": "نيوكاسل أبون تاين",
+  "arw": "نيوكاسل أبون تاين",
+  "enw": "Newcastle upon Tyne",
+  "ll": [
+   54.9774,
+   -1.6126
+  ],
+  "see": 24,
+  "bed": 20,
+  "lang": 108,
+  "lvl": "guide",
+  "near": [
+   147,
+   "edinburgh"
+  ],
+  "score": 32.9
+ },
+ {
+  "q": "Q24826",
+  "wv": "Liverpool",
+  "ar": "ليفربول",
+  "arw": "ليفربول",
+  "enw": "Liverpool",
+  "ll": [
+   53.4103,
+   -2.9856
+  ],
+  "see": 51,
+  "bed": 50,
+  "lang": 155,
+  "lvl": "usable",
+  "near": [
+   283,
+   "edinburgh"
+  ],
+  "score": 31.3
+ },
+ {
+  "q": "Q41262",
+  "wv": "Nottingham",
+  "ar": "نوتنغهام",
+  "arw": "نوتنغهام",
+  "enw": "Nottingham",
+  "ll": [
+   52.9548,
+   -1.1581
+  ],
+  "see": 33,
+  "bed": 16,
+  "lang": 112,
+  "lvl": "usable",
+  "near": [
+   175,
+   "london"
+  ],
+  "score": 30.7
+ },
+ {
+  "q": "Q2256",
+  "wv": "Birmingham",
+  "ar": "برمنغهام",
+  "arw": "برمنغهام",
+  "enw": "Birmingham",
+  "ll": [
+   52.48,
+   -1.89
+  ],
+  "see": 71,
+  "bed": 48,
+  "lang": 146,
+  "lvl": "guide",
+  "near": [
+   162,
+   "london"
+  ],
+  "score": 29.3
+ },
+ {
+  "q": "Q350",
+  "wv": "Cambridge",
+  "ar": "كامبريدج",
+  "arw": "كامبريدج",
+  "enw": "Cambridge",
+  "ll": [
+   52.2053,
+   0.1218
+  ],
+  "see": 47,
+  "bed": 17,
+  "lang": 131,
+  "lvl": "guide",
+  "near": [
+   79,
+   "london"
+  ],
+  "score": 29.3
+ },
+ {
+  "q": "Q34217",
+  "wv": "Oxford",
+  "ar": "أكسفورد",
+  "arw": "أكسفورد",
+  "enw": "Oxford",
+  "ll": [
+   51.7518,
+   -1.2553
+  ],
+  "see": 35,
+  "bed": 27,
+  "lang": 135,
+  "lvl": "guide",
+  "near": [
+   82,
+   "london"
+  ],
+  "score": 29.3
+ },
+ {
+  "q": "Q10690",
+  "wv": "Cardiff",
+  "ar": "كارديف",
+  "arw": "كارديف",
+  "enw": "Cardiff",
+  "ll": [
+   51.4833,
+   -3.1833
+  ],
+  "see": 24,
+  "bed": 18,
+  "lang": 142,
+  "lvl": "guide",
+  "near": [
+   211,
+   "london"
+  ],
+  "score": 28.9
+ },
+ {
+  "q": "Q42448",
+  "wv": "Sheffield",
+  "ar": "شفيلد",
+  "arw": "شيفيلد",
+  "enw": "Sheffield",
+  "ll": [
+   53.3788,
+   -1.4647
+  ],
+  "see": 100,
+  "bed": 14,
+  "lang": 110,
+  "lvl": "guide",
+  "near": [
+   227,
+   "london"
+  ],
+  "score": 28.5
+ },
+ {
+  "q": "Q22889",
+  "wv": "Bath",
+  "ar": "باث",
+  "arw": "باث",
+  "enw": "Bath, Somerset",
+  "ll": [
+   51.38,
+   -2.36
+  ],
+  "see": 36,
+  "bed": 24,
+  "lang": 100,
+  "lvl": "guide",
+  "near": [
+   155,
+   "london"
+  ],
+  "score": 27.7
+ },
+ {
+  "q": "Q123709",
+  "wv": "Dundee",
+  "ar": "دندي",
+  "arw": "دندي",
+  "enw": "Dundee",
+  "ll": [
+   56.464,
+   -2.97
+  ],
+  "see": 21,
+  "bed": 18,
+  "lang": 95,
+  "lvl": "usable",
+  "near": [
+   59,
+   "edinburgh"
+  ],
+  "score": 27.6
+ },
+ {
+  "q": "Q23051",
+  "wv": "Swansea",
+  "ar": "سونزي",
+  "arw": "سوانزي",
+  "enw": "Swansea",
+  "ll": [
+   51.621,
+   -3.947
+  ],
+  "see": 90,
+  "bed": 42,
+  "lang": 93,
+  "lvl": "guide",
+  "near": [
+   264,
+   "london"
+  ],
+  "score": 27.1
+ },
+ {
+  "q": "Q43475",
+  "wv": "Derby",
+  "ar": "ديربي",
+  "arw": "دربي (إنجلترا)",
+  "enw": "Derby",
+  "ll": [
+   52.9209,
+   -1.4756
+  ],
+  "see": 24,
+  "bed": 8,
+  "lang": 97,
+  "lvl": "guide",
+  "near": [
+   182,
+   "london"
+  ],
+  "score": 26.4
+ },
+ {
+  "q": "Q134672",
+  "wv": "Exeter",
+  "ar": "إكستر",
+  "arw": "إكستر",
+  "enw": "Exeter",
+  "ll": [
+   50.7218,
+   -3.5336
+  ],
+  "see": 24,
+  "bed": 13,
+  "lang": 90,
+  "lvl": "guide",
+  "near": [
+   253,
+   "london"
+  ],
+  "score": 26.4
+ },
+ {
+  "q": "Q128147",
+  "wv": "Kingston upon Hull",
+  "ar": "كينغستون أبون هال",
+  "arw": "كينغستون أبون هال",
+  "enw": "Kingston upon Hull",
+  "ll": [
+   53.766,
+   -0.337
+  ],
+  "see": 25,
+  "bed": 7,
+  "lang": 87,
+  "lvl": "guide",
+  "near": [
+   251,
+   "london"
+  ],
+  "score": 25.6
+ },
+ {
+  "q": "Q131491",
+  "wv": "Brighton",
+  "ar": "برايتون",
+  "arw": "برايتون",
+  "enw": "Brighton",
+  "ll": [
+   50.8241,
+   -0.134
+  ],
+  "see": 25,
+  "bed": 19,
+  "lang": 89,
+  "lvl": "usable",
+  "near": [
+   76,
+   "london"
+  ],
+  "score": 23.8
+ },
+ {
+  "q": "Q72259",
+  "wv": "Portsmouth",
+  "ar": "بورتسموث",
+  "arw": "بورتسموث",
+  "enw": "Portsmouth",
+  "ll": [
+   50.793,
+   -1.0916
+  ],
+  "see": 22,
+  "bed": 10,
+  "lang": 102,
+  "lvl": "usable",
+  "near": [
+   104,
+   "london"
+  ],
+  "score": 23.6
+ },
+ {
+  "q": "Q6225",
+  "wv": "Coventry",
+  "ar": "كوفنتري",
+  "arw": "كوفنتري",
+  "enw": "Coventry",
+  "ll": [
+   52.4081,
+   -1.5106
+  ],
+  "see": 26,
+  "bed": 7,
+  "lang": 98,
+  "lvl": "usable",
+  "near": [
+   138,
+   "london"
+  ],
+  "score": 23.5
+ },
+ {
+  "q": "Q180057",
+  "wv": "Lincoln",
+  "ar": "لينكن",
+  "arw": "لينكولن (إنجلترا)",
+  "enw": "Lincoln, England",
+  "ll": [
+   53.25,
+   -0.55
+  ],
+  "see": 28,
+  "bed": 18,
+  "lang": 81,
+  "lvl": "usable",
+  "near": [
+   196,
+   "london"
+  ],
+  "score": 23.1
+ },
+ {
+  "q": "Q43382",
+  "wv": "Plymouth (England)",
+  "ar": "بليموث",
+  "arw": "بليموث",
+  "enw": "Plymouth",
+  "ll": [
+   50.3712,
+   -4.1426
+  ],
+  "see": 21,
+  "bed": 7,
+  "lang": 104,
+  "lvl": "usable",
+  "near": [
+   308,
+   "london"
+  ],
+  "score": 22.4
+ },
+ {
+  "q": "Q203000",
+  "wv": "Perth (Scotland)",
+  "ar": "برث",
+  "arw": "برث (إسكتلندا)",
+  "enw": "Perth, Scotland",
+  "ll": [
+   56.3955,
+   -3.4343
+  ],
+  "see": 13,
+  "bed": 13,
+  "lang": 65,
+  "lvl": "usable",
+  "near": [
+   52,
+   "edinburgh"
+  ],
+  "score": 22.0
+ },
+ {
+  "q": "Q83065",
+  "wv": "Leicester",
+  "ar": "ليستر",
+  "arw": "ليستر",
+  "enw": "Leicester",
+  "ll": [
+   52.631,
+   -1.14
+  ],
+  "see": 18,
+  "bed": 8,
+  "lang": 107,
+  "lvl": "usable",
+  "near": [
+   142,
+   "london"
+  ],
+  "score": 21.8
+ },
+ {
+  "q": "Q130191",
+  "wv": "Norwich",
+  "ar": "نورتش",
+  "arw": "نورتش",
+  "enw": "Norwich",
+  "ll": [
+   52.6309,
+   1.2973
+  ],
+  "see": 19,
+  "bed": 12,
+  "lang": 95,
+  "lvl": "usable",
+  "near": [
+   158,
+   "london"
+  ],
+  "score": 21.8
+ },
+ {
+  "q": "Q160493",
+  "wv": "Inverness",
+  "ar": "إنفرنيس",
+  "arw": "إنفرنيس",
+  "enw": "Inverness",
+  "ll": [
+   57.4717,
+   -4.2254
+  ],
+  "see": 8,
+  "bed": 15,
+  "lang": 85,
+  "lvl": "usable",
+  "near": [
+   181,
+   "edinburgh"
+  ],
+  "score": 21.6
+ },
+ {
+  "q": "Q39671",
+  "wv": "Stonehenge",
+  "ar": "ستونهنج",
+  "arw": "ستونهنج",
+  "enw": "Stonehenge",
+  "ll": [
+   51.1788,
+   -1.8261
+  ],
+  "see": 7,
+  "bed": 1,
+  "lang": 120,
+  "lvl": "usable",
+  "near": [
+   123,
+   "london"
+  ],
+  "score": 21.1
+ },
+ {
+  "q": "Q170377",
+  "wv": "Blackpool",
+  "ar": "بلاكبول",
+  "arw": "بلاكبول",
+  "enw": "Blackpool",
+  "ll": [
+   53.8139,
+   -3.0536
+  ],
+  "see": 13,
+  "bed": 20,
+  "lang": 79,
+  "lvl": "guide",
+  "near": [
+   238,
+   "edinburgh"
+  ],
+  "score": 21.1
+ },
+ {
+  "q": "Q18125",
+  "wv": "Manchester",
+  "ar": "مانشستر",
+  "arw": "مانشستر",
+  "enw": "Manchester",
+  "ll": [
+   53.48,
+   -2.25
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 150,
+  "lvl": "guide",
+  "near": [
+   262,
+   "london"
+  ],
+  "score": 21.0
+ },
+ {
+  "q": "Q203995",
+  "wv": "Southend-on-Sea",
+  "ar": "ساوثند أون سي",
+  "arw": "ساوثند أون سي",
+  "enw": "Southend-on-Sea",
+  "ll": [
+   51.5379,
+   0.7138
+  ],
+  "see": 28,
+  "bed": 7,
+  "lang": 65,
+  "lvl": "usable",
+  "near": [
+   58,
+   "london"
+  ],
+  "score": 20.8
+ },
+ {
+  "q": "Q6226",
+  "wv": "St Albans",
+  "ar": "سانت ألبانز",
+  "arw": "سانت ألبانز",
+  "enw": "St Albans",
+  "ll": [
+   51.755,
+   -0.336
+  ],
+  "see": 26,
+  "bed": 8,
+  "lang": 60,
+  "lvl": "usable",
+  "near": [
+   31,
+   "london"
+  ],
+  "score": 20.7
+ },
+ {
+  "q": "Q211873",
+  "wv": "Isle of Arran",
+  "ar": "جزيرة أران",
+  "arw": "جزيرة أران",
+  "enw": "Isle of Arran",
+  "ll": [
+   55.5735,
+   -5.2533
+  ],
+  "see": 10,
+  "bed": 18,
+  "lang": 54,
+  "lvl": "usable",
+  "near": [
+   136,
+   "edinburgh"
+  ],
+  "score": 19.8
+ },
+ {
+  "q": "Q180209",
+  "wv": "Isles of Scilly",
+  "ar": "جزر سيلي",
+  "arw": "جزر سيلي",
+  "enw": "Isles of Scilly",
+  "ll": [
+   49.9361,
+   -6.3228
+  ],
+  "see": 6,
+  "bed": 10,
+  "lang": 73,
+  "lvl": "usable",
+  "near": [
+   470,
+   "london"
+  ],
+  "score": 19.8
+ },
+ {
+  "q": "Q1646181",
+  "wv": "Worcester (England)",
+  "ar": "ورسستر",
+  "arw": "ووستر (المملكة المتحدة)",
+  "enw": "Worcester, England",
+  "ll": [
+   52.1912,
+   -2.2223
+  ],
+  "see": 20,
+  "bed": 6,
+  "lang": 80,
+  "lvl": "usable",
+  "near": [
+   162,
+   "london"
+  ],
+  "score": 19.7
+ },
+ {
+  "q": "Q79848",
+  "wv": "Southampton",
+  "ar": "ساوثهامبتون",
+  "arw": "ساوثهامبتون",
+  "enw": "Southampton",
+  "ll": [
+   50.9098,
+   -1.4044
+  ],
+  "see": 16,
+  "bed": 4,
+  "lang": 107,
+  "lvl": "usable",
+  "near": [
+   111,
+   "london"
+  ],
+  "score": 19.6
+ },
+ {
+  "q": "Q170478",
+  "wv": "Bournemouth",
+  "ar": "بورنموث",
+  "arw": "بورنموث",
+  "enw": "Bournemouth",
+  "ll": [
+   50.72,
+   -1.88
+  ],
+  "see": 16,
+  "bed": 13,
+  "lang": 80,
+  "lvl": "usable",
+  "near": [
+   150,
+   "london"
+  ],
+  "score": 19.4
+ },
+ {
+  "q": "Q170263",
+  "wv": "Chester",
+  "ar": "تشستر",
+  "arw": "تشستر",
+  "enw": "Chester",
+  "ll": [
+   53.1926,
+   -2.8918
+  ],
+  "see": 15,
+  "bed": 10,
+  "lang": 83,
+  "lvl": "usable",
+  "near": [
+   265,
+   "london"
+  ],
+  "score": 19.2
+ },
+ {
+  "q": "Q134902",
+  "wv": "Stoke-on-Trent",
+  "ar": "ستوك أون ترينت",
+  "arw": "ستوك أون ترينت",
+  "enw": "Stoke-on-Trent",
+  "ll": [
+   53,
+   -2.183
+  ],
+  "see": 19,
+  "bed": 4,
+  "lang": 84,
+  "lvl": "usable",
+  "near": [
+   217,
+   "london"
+  ],
+  "score": 18.9
+ },
+ {
+  "q": "Q211950",
+  "wv": "Dunfermline",
+  "ar": "دنفيرملين",
+  "arw": "دنفيرملين",
+  "enw": "Dunfermline",
+  "ll": [
+   56.0714,
+   -3.4617
+  ],
+  "see": 8,
+  "bed": 8,
+  "lang": 58,
+  "lvl": "usable",
+  "near": [
+   22,
+   "edinburgh"
+  ],
+  "score": 18.7
+ },
+ {
+  "q": "Q182923",
+  "wv": "Stirling",
+  "ar": "إستيرلينغ",
+  "arw": "إستيرلينغ",
+  "enw": "Stirling",
+  "ll": [
+   56.1172,
+   -3.9397
+  ],
+  "see": 6,
+  "bed": 6,
+  "lang": 74,
+  "lvl": "usable",
+  "near": [
+   50,
+   "edinburgh"
+  ],
+  "score": 18.6
+ },
+ {
+  "q": "Q184775",
+  "wv": "Ipswich (England)",
+  "ar": "إبسوتش",
+  "arw": "إبسوتش",
+  "enw": "Ipswich",
+  "ll": [
+   52.0594,
+   1.1556
+  ],
+  "see": 21,
+  "bed": 0,
+  "lang": 80,
+  "lvl": "usable",
+  "near": [
+   107,
+   "london"
+  ],
+  "score": 18.1
+ },
+ {
+  "q": "Q170497",
+  "wv": "Gloucester (England)",
+  "ar": "غلوستر",
+  "arw": "غلوستر",
+  "enw": "Gloucester",
+  "ll": [
+   51.87,
+   -2.24
+  ],
+  "see": 16,
+  "bed": 4,
+  "lang": 85,
+  "lvl": "usable",
+  "near": [
+   151,
+   "london"
+  ],
+  "score": 17.8
+ },
+ {
+  "q": "Q160642",
+  "wv": "Salisbury (England)",
+  "ar": "ساليسبري",
+  "arw": "سالزبوري (إنجلترا)",
+  "enw": "Salisbury",
+  "ll": [
+   51.074,
+   -1.7936
+  ],
+  "see": 13,
+  "bed": 8,
+  "lang": 83,
+  "lvl": "usable",
+  "near": [
+   125,
+   "london"
+  ],
+  "score": 17.8
+ },
+ {
+  "q": "Q207639",
+  "wv": "Chichester",
+  "ar": "تشيتشستر",
+  "arw": "تشيتشستر",
+  "enw": "Chichester",
+  "ll": [
+   50.8365,
+   -0.7792
+  ],
+  "see": 14,
+  "bed": 9,
+  "lang": 73,
+  "lvl": "usable",
+  "near": [
+   88,
+   "london"
+  ],
+  "score": 17.7
+ },
+ {
+  "q": "Q648732",
+  "wv": "St Davids",
+  "ar": "سانت ديفيدز",
+  "arw": "سانت ديفيدز",
+  "enw": "St Davids",
+  "ll": [
+   51.88,
+   -5.27
+  ],
+  "see": 9,
+  "bed": 15,
+  "lang": 56,
+  "lvl": "guide",
+  "near": [
+   357,
+   "london"
+  ],
+  "score": 17.6
+ },
+ {
+  "q": "Q184163",
+  "wv": "Colchester",
+  "ar": "كولشيستر",
+  "arw": "كولشيستر",
+  "enw": "Colchester",
+  "ll": [
+   51.8886,
+   0.9036
+  ],
+  "see": 15,
+  "bed": 7,
+  "lang": 74,
+  "lvl": "usable",
+  "near": [
+   83,
+   "london"
+  ],
+  "score": 17.5
+ },
+ {
+  "q": "Q57357",
+  "wv": "Hadrian's Wall",
+  "ar": "سور هادريان",
+  "arw": "سور هادريان",
+  "enw": "Hadrian's Wall",
+  "ll": [
+   55.0242,
+   -2.2925
+  ],
+  "see": 4,
+  "bed": 4,
+  "lang": 77,
+  "lvl": "usable",
+  "near": [
+   117,
+   "edinburgh"
+  ],
+  "score": 17.4
+ },
+ {
+  "q": "Q101254",
+  "wv": "Newport (Monmouthshire)",
+  "ar": "نيوبورت",
+  "arw": "نيوبورت",
+  "enw": "Newport, Wales",
+  "ll": [
+   51.5877,
+   -2.9983
+  ],
+  "see": 12,
+  "bed": 7,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   199,
+   "london"
+  ],
+  "score": 17.4
+ },
+ {
+  "q": "Q273",
+  "wv": "Islay",
+  "ar": "إيلاي",
+  "arw": "إيلاي",
+  "enw": "Islay",
+  "ll": [
+   55.7667,
+   -6.15
+  ],
+  "see": 6,
+  "bed": 8,
+  "lang": 51,
+  "lvl": "usable",
+  "near": [
+   186,
+   "edinburgh"
+  ],
+  "score": 17.3
+ },
+ {
+  "q": "Q29245",
+  "wv": "Hastings (England)",
+  "ar": "هيستينغز",
+  "arw": "هيستينغز",
+  "enw": "Hastings",
+  "ll": [
+   50.85,
+   0.57
+  ],
+  "see": 12,
+  "bed": 14,
+  "lang": 65,
+  "lvl": "usable",
+  "near": [
+   88,
+   "london"
+  ],
+  "score": 16.6
+ },
+ {
+  "q": "Q996492",
+  "wv": "Llandudno",
+  "ar": "خلنددنو",
+  "arw": "لانديدنو",
+  "enw": "Llandudno",
+  "ll": [
+   53.32,
+   -3.82
+  ],
+  "see": 16,
+  "bed": 24,
+  "lang": 38,
+  "lvl": "usable",
+  "near": [
+   295,
+   "edinburgh"
+  ],
+  "score": 15.9
+ },
+ {
+  "q": "Q29303",
+  "wv": "Canterbury (England)",
+  "ar": "كانتربيري",
+  "arw": "كانتربيري",
+  "enw": "Canterbury",
+  "ll": [
+   51.2783,
+   1.0775
+  ],
+  "see": 8,
+  "bed": 6,
+  "lang": 90,
+  "lvl": "usable",
+  "near": [
+   88,
+   "london"
+  ],
+  "score": 15.7
+ },
+ {
+  "q": "Q201970",
+  "wv": "Shrewsbury (England)",
+  "ar": "شرزبرة",
+  "arw": "شروزبري (المملكة المتحدة)",
+  "enw": "Shrewsbury",
+  "ll": [
+   52.7077,
+   -2.7541
+  ],
+  "see": 10,
+  "bed": 9,
+  "lang": 68,
+  "lvl": "usable",
+  "near": [
+   223,
+   "london"
+  ],
+  "score": 15.7
+ },
+ {
+  "q": "Q184090",
+  "wv": "Preston",
+  "ar": "برسطن",
+  "arw": "برسطن",
+  "enw": "Preston, Lancashire",
+  "ll": [
+   53.759,
+   -2.699
+  ],
+  "see": 8,
+  "bed": 11,
+  "lang": 71,
+  "lvl": "usable",
+  "near": [
+   246,
+   "edinburgh"
+  ],
+  "score": 15.5
+ },
+ {
+  "q": "Q168159",
+  "wv": "Anglesey",
+  "ar": "أنغلزي",
+  "arw": "أنغلزي",
+  "enw": "Anglesey",
+  "ll": [
+   53.28,
+   -4.375
+  ],
+  "see": 2,
+  "bed": 0,
+  "lang": 77,
+  "lvl": "usable",
+  "near": [
+   307,
+   "edinburgh"
+  ],
+  "score": 15.2
+ },
+ {
+  "q": "Q211778",
+  "wv": "Lake District National Park",
+  "ar": "ليك ديستريكت",
+  "arw": "ليك ديستريكت",
+  "enw": "Lake District",
+  "ll": [
+   54.5,
+   -3.1667
+  ],
+  "see": 2,
+  "bed": 5,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   161,
+   "edinburgh"
+  ],
+  "score": 15.1
+ },
+ {
+  "q": "Q192896",
+  "wv": "Carlisle",
+  "ar": "كارلايل، كمبريا",
+  "arw": "كارلايل (كمبريا)",
+  "enw": "Carlisle",
+  "ll": [
+   54.891,
+   -2.9439
+  ],
+  "see": 10,
+  "bed": 6,
+  "lang": 73,
+  "lvl": "usable",
+  "near": [
+   119,
+   "edinburgh"
+  ],
+  "score": 15.1
+ },
+ {
+  "q": "Q179224",
+  "wv": "Dover (England)",
+  "ar": "دوفر",
+  "arw": "دوفر",
+  "enw": "Dover",
+  "ll": [
+   51.1295,
+   1.3089
+  ],
+  "see": 12,
+  "bed": 3,
+  "lang": 76,
+  "lvl": "usable",
+  "near": [
+   109,
+   "london"
+  ],
+  "score": 15.1
+ },
+ {
+  "q": "Q39121",
+  "wv": "Leeds",
+  "ar": "ليدز",
+  "arw": "ليدز",
+  "enw": "Leeds",
+  "ll": [
+   53.7997,
+   -1.5492
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 122,
+  "lvl": "usable",
+  "near": [
+   261,
+   "edinburgh"
+  ],
+  "score": 15.0
+ },
+ {
+  "q": "Q204720",
+  "wv": "Hereford",
+  "ar": "هيرفورد",
+  "arw": "هيرفورد",
+  "enw": "Hereford",
+  "ll": [
+   52.0565,
+   -2.716
+  ],
+  "see": 11,
+  "bed": 4,
+  "lang": 73,
+  "lvl": "usable",
+  "near": [
+   188,
+   "london"
+  ],
+  "score": 14.8
+ },
+ {
+  "q": "Q443909",
+  "wv": "Alton Towers",
+  "ar": "ألتون تاورز",
+  "arw": "ألتون تاورز",
+  "enw": "Alton Towers Resort",
+  "ll": [
+   52.99,
+   -1.89
+  ],
+  "see": 22,
+  "bed": 5,
+  "lang": 15,
+  "lvl": "usable",
+  "near": [
+   204,
+   "london"
+  ],
+  "score": 14.7
+ },
+ {
+  "q": "Q171866",
+  "wv": "Middlesbrough",
+  "ar": "ميدلزبرة",
+  "arw": "ميدلزبرة",
+  "enw": "Middlesbrough",
+  "ll": [
+   54.5753,
+   -1.2342
+  ],
+  "see": 8,
+  "bed": 5,
+  "lang": 80,
+  "lvl": "usable",
+  "near": [
+   197,
+   "edinburgh"
+  ],
+  "score": 14.5
+ },
+ {
+  "q": "Q496368",
+  "wv": "Wrexham",
+  "ar": "ورکسام",
+  "arw": "ريكسهام",
+  "enw": "Wrexham",
+  "ll": [
+   53.0463,
+   -2.9932
+  ],
+  "see": 12,
+  "bed": 6,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   259,
+   "london"
+  ],
+  "score": 14.4
+ },
+ {
+  "q": "Q180803",
+  "wv": "Truro (England)",
+  "ar": "ترورو",
+  "arw": "ترورو (كورنوال)",
+  "enw": "Truro",
+  "ll": [
+   50.26,
+   -5.051
+  ],
+  "see": 5,
+  "bed": 8,
+  "lang": 80,
+  "lvl": "usable",
+  "near": [
+   372,
+   "london"
+  ],
+  "score": 14.3
+ },
+ {
+  "q": "Q126269",
+  "wv": "Wolverhampton",
+  "ar": "ولفرهامبتن",
+  "arw": "ولفرهامبتن",
+  "enw": "Wolverhampton",
+  "ll": [
+   52.5833,
+   -2.1333
+  ],
+  "see": 12,
+  "bed": 6,
+  "lang": 87,
+  "lvl": "outline",
+  "near": [
+   182,
+   "london"
+  ],
+  "score": 14.1
+ },
+ {
+  "q": "Q192240",
+  "wv": "Northampton (England)",
+  "ar": "نورثامبتون",
+  "arw": "نورثامبتون",
+  "enw": "Northampton",
+  "ll": [
+   52.2333,
+   -0.9
+  ],
+  "see": 10,
+  "bed": 3,
+  "lang": 71,
+  "lvl": "usable",
+  "near": [
+   96,
+   "london"
+  ],
+  "score": 13.9
+ },
+ {
+  "q": "Q213154",
+  "wv": "Aberystwyth",
+  "ar": "آبريستويث",
+  "arw": "آبريستويث",
+  "enw": "Aberystwyth",
+  "ll": [
+   52.4077,
+   -4.0592
+  ],
+  "see": 7,
+  "bed": 10,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   287,
+   "london"
+  ],
+  "score": 13.8
+ },
+ {
+  "q": "Q428829",
+  "wv": "Caernarfon",
+  "ar": "كارنارفون",
+  "arw": "كارنارفون (منطقة)",
+  "enw": "Caernarfon",
+  "ll": [
+   53.14,
+   -4.27
+  ],
+  "see": 8,
+  "bed": 11,
+  "lang": 51,
+  "lvl": "usable",
+  "near": [
+   320,
+   "edinburgh"
+  ],
+  "score": 13.8
+ },
+ {
+  "q": "Q234178",
+  "wv": "Bangor (Wales)",
+  "ar": "بانجور",
+  "arw": "بانغور (غوينذ)",
+  "enw": "Bangor, Gwynedd",
+  "ll": [
+   53.228,
+   -4.135
+  ],
+  "see": 6,
+  "bed": 10,
+  "lang": 60,
+  "lvl": "usable",
+  "near": [
+   309,
+   "edinburgh"
+  ],
+  "score": 13.7
+ },
+ {
+  "q": "Q172438",
+  "wv": "Peterborough",
+  "ar": "بيتربرة",
+  "arw": "بيتربرة",
+  "enw": "Peterborough",
+  "ll": [
+   52.5833,
+   -0.25
+  ],
+  "see": 6,
+  "bed": 5,
+  "lang": 80,
+  "lvl": "usable",
+  "near": [
+   120,
+   "london"
+  ],
+  "score": 13.7
+ },
+ {
+  "q": "Q107393",
+  "wv": "Skye",
+  "ar": "جزيرة سكاي",
+  "arw": "جزيرة سكاي",
+  "enw": "Isle of Skye",
+  "ll": [
+   57.333,
+   -6.266
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 66,
+  "lvl": "usable",
+  "near": [
+   243,
+   "edinburgh"
+  ],
+  "score": 13.5
+ },
+ {
+  "q": "Q212283",
+  "wv": "Wells",
+  "ar": "ولز",
+  "arw": "ولز (سومرست)",
+  "enw": "Wells, Somerset",
+  "ll": [
+   51.2092,
+   -2.6508
+  ],
+  "see": 11,
+  "bed": 4,
+  "lang": 57,
+  "lvl": "usable",
+  "near": [
+   178,
+   "london"
+  ],
+  "score": 13.5
+ },
+ {
+  "q": "Q558878",
+  "wv": "Tenby",
+  "ar": "تينبي",
+  "arw": "تينبي",
+  "enw": "Tenby",
+  "ll": [
+   51.6745,
+   -4.7044
+  ],
+  "see": 12,
+  "bed": 19,
+  "lang": 27,
+  "lvl": "usable",
+  "near": [
+   316,
+   "london"
+  ],
+  "score": 13.4
+ },
+ {
+  "q": "Q216638",
+  "wv": "Wakefield (England)",
+  "ar": "ويكفيلد",
+  "arw": "ويكفيلد",
+  "enw": "Wakefield",
+  "ll": [
+   53.6801,
+   -1.492
+  ],
+  "see": 5,
+  "bed": 9,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   258,
+   "london"
+  ],
+  "score": 12.7
+ },
+ {
+  "q": "Q549761",
+  "wv": "Warwick (England)",
+  "ar": "ووريك",
+  "arw": "ورك (إنجلترا)",
+  "enw": "Warwick",
+  "ll": [
+   52.28,
+   -1.59
+  ],
+  "see": 9,
+  "bed": 3,
+  "lang": 60,
+  "lvl": "usable",
+  "near": [
+   132,
+   "london"
+  ],
+  "score": 12.6
+ },
+ {
+  "q": "Q1002793",
+  "wv": "Llangollen",
+  "ar": "لانغولين",
+  "arw": "لانغولين",
+  "enw": "Llangollen",
+  "ll": [
+   52.97,
+   -3.17
+  ],
+  "see": 9,
+  "bed": 11,
+  "lang": 29,
+  "lvl": "usable",
+  "near": [
+   263,
+   "london"
+  ],
+  "score": 12.3
+ },
+ {
+  "q": "Q209176",
+  "wv": "Ely (England)",
+  "ar": "إيلي",
+  "arw": "إيلي (كامبريدجشير)",
+  "enw": "Ely, Cambridgeshire",
+  "ll": [
+   52.3995,
+   0.2632
+  ],
+  "see": 5,
+  "bed": 4,
+  "lang": 68,
+  "lvl": "usable",
+  "near": [
+   103,
+   "london"
+  ],
+  "score": 12.0
+ },
+ {
+  "q": "Q277755",
+  "wv": "New Forest",
+  "ar": "حديقة نيو فوريست",
+  "arw": "حديقة نيو فوريست",
+  "enw": "New Forest",
+  "ll": [
+   50.8667,
+   -1.5667
+  ],
+  "see": 1,
+  "bed": 0,
+  "lang": 31,
+  "lvl": "usable",
+  "near": [
+   123,
+   "london"
+  ],
+  "score": 11.0
+ },
+ {
+  "q": "Q22905",
+  "wv": "Bradford",
+  "ar": "برادفورد",
+  "arw": "برادفورد",
+  "enw": "Bradford",
+  "ll": [
+   53.8,
+   -1.7521
+  ],
+  "see": 5,
+  "bed": 6,
+  "lang": 82,
+  "lvl": "outline",
+  "near": [
+   256,
+   "edinburgh"
+  ],
+  "score": 10.8
+ },
+ {
+  "q": "Q1012401",
+  "wv": "Jedburgh",
+  "ar": "جيدبورغ",
+  "arw": "جيدبورغ (بلدة)",
+  "enw": "Jedburgh",
+  "ll": [
+   55.477,
+   -2.546
+  ],
+  "see": 7,
+  "bed": 7,
+  "lang": 30,
+  "lvl": "usable",
+  "near": [
+   66,
+   "edinburgh"
+  ],
+  "score": 10.6
+ },
+ {
+  "q": "Q971223",
+  "wv": "Buxton",
+  "ar": "باكستون",
+  "arw": "باكيستون",
+  "enw": "Buxton",
+  "ll": [
+   53.259,
+   -1.911
+  ],
+  "see": 5,
+  "bed": 8,
+  "lang": 34,
+  "lvl": "usable",
+  "near": [
+   229,
+   "london"
+  ],
+  "score": 10.5
+ },
+ {
+  "q": "Q324812",
+  "wv": "Lundy",
+  "ar": "جزيرة لوندي",
+  "arw": "جزيرة لوندي",
+  "enw": "Lundy",
+  "ll": [
+   51.1667,
+   -4.6667
+  ],
+  "see": 9,
+  "bed": 3,
+  "lang": 35,
+  "lvl": "usable",
+  "near": [
+   317,
+   "london"
+  ],
+  "score": 10.5
+ },
+ {
+  "q": "Q156990",
+  "wv": "Monmouth (Wales)",
+  "ar": "منمث",
+  "arw": "مونموث (ويلز)",
+  "enw": "Monmouth",
+  "ll": [
+   51.8101,
+   -2.7163
+  ],
+  "see": 2,
+  "bed": 6,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   181,
+   "london"
+  ],
+  "score": 10.5
+ },
+ {
+  "q": "Q205905",
+  "wv": "Lancaster (England)",
+  "ar": "لانكاستر، لانكشاير",
+  "arw": "لانكستر (إنجلترا)",
+  "enw": "Lancaster, Lancashire",
+  "ll": [
+   54.047,
+   -2.801
+  ],
+  "see": 8,
+  "bed": 3,
+  "lang": 70,
+  "lvl": "outline",
+  "near": [
+   213,
+   "edinburgh"
+  ],
+  "score": 10.0
+ },
+ {
+  "q": "Q977613",
+  "wv": "Yorkshire Dales",
+  "ar": "يوركشاير ديليز",
+  "arw": "يوركشاير ديليز",
+  "enw": "Yorkshire Dales",
+  "ll": [
+   54.267,
+   -2.083
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 20,
+  "lvl": "usable",
+  "near": [
+   200,
+   "edinburgh"
+  ],
+  "score": 9.7
+ },
+ {
+  "q": "Q623687",
+  "wv": "Falkirk",
+  "ar": "فلكرك",
+  "arw": "فلكرك",
+  "enw": "Falkirk",
+  "ll": [
+   55.999,
+   -3.785
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   37,
+   "edinburgh"
+  ],
+  "score": 9.4
+ },
+ {
+  "q": "Q207371",
+  "wv": "Lichfield",
+  "ar": "ليشفيلد",
+  "arw": "ليتشفيلد (المملكة المتحدة)",
+  "enw": "Lichfield",
+  "ll": [
+   52.6835,
+   -1.8265
+  ],
+  "see": 6,
+  "bed": 4,
+  "lang": 62,
+  "lvl": "outline",
+  "near": [
+   175,
+   "london"
+  ],
+  "score": 8.9
+ },
+ {
+  "q": "Q904472",
+  "wv": "Brecon",
+  "ar": "بريكون",
+  "arw": "بريكون",
+  "enw": "Brecon",
+  "ll": [
+   51.9468,
+   -3.3909
+  ],
+  "see": 5,
+  "bed": 2,
+  "lang": 36,
+  "lvl": "usable",
+  "near": [
+   230,
+   "london"
+  ],
+  "score": 8.7
+ },
+ {
+  "q": "Q174734",
+  "wv": "Hay-on-Wye",
+  "ar": "هاي أون واي",
+  "arw": "هاي أون واي",
+  "enw": "Hay-on-Wye",
+  "ll": [
+   52.08,
+   -3.13
+  ],
+  "see": 2,
+  "bed": 7,
+  "lang": 30,
+  "lvl": "usable",
+  "near": [
+   216,
+   "london"
+  ],
+  "score": 8.6
+ },
+ {
+  "q": "Q169532",
+  "wv": "Land's End",
+  "ar": "لاندز إند",
+  "arw": "لاندز إند",
+  "enw": "Land's End",
+  "ll": [
+   50.0686,
+   -5.7161
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 44,
+  "lvl": "usable",
+  "near": [
+   424,
+   "london"
+  ],
+  "score": 8.5
+ },
+ {
+  "q": "Q1012054",
+  "wv": "North Berwick",
+  "ar": "نورث بيرك",
+  "arw": "نورث بيرك",
+  "enw": "North Berwick",
+  "ll": [
+   56.0582,
+   -2.717
+  ],
+  "see": 3,
+  "bed": 5,
+  "lang": 24,
+  "lvl": "usable",
+  "near": [
+   32,
+   "edinburgh"
+  ],
+  "score": 7.9
+ },
+ {
+  "q": "Q1000915",
+  "wv": "Cromford",
+  "ar": "كرومفورد",
+  "arw": "كرومفورد",
+  "enw": "Cromford",
+  "ll": [
+   53.1088,
+   -1.5602
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 17,
+  "lvl": "usable",
+  "near": [
+   203,
+   "london"
+  ],
+  "score": 6.7
+ },
+ {
+  "q": "Q593627",
+  "wv": "Exmoor National Park",
+  "ar": "إكسمور",
+  "arw": "إكسمور",
+  "enw": "Exmoor",
+  "ll": [
+   51.09,
+   -3.56
+  ],
+  "see": 6,
+  "bed": 3,
+  "lang": 27,
+  "lvl": "outline",
+  "near": [
+   243,
+   "london"
+  ],
+  "score": 5.7
+ }
+]

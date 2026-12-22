@@ -254,5 +254,1291 @@
     "https://www.visitgreece.gr/en/events/festival/epidaurus-festival-2026"
    ]
   ]
+ },
+ {
+  "k": "greece_thessaloniki",
+  "n": "سالونيك",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.625,
+   22.9725
+  ],
+  "f": [
+   "البرج الأبيض والكورنيش",
+   "البلدة العليا وإطلالتها",
+   "المتحف الأثري"
+  ],
+  "v": "ثاني مدن اليونان، مدينة ساحلية بكورنيش طويل وأسواق وآثار من عصور مختلفة منها العثماني.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Studios Arabas",
+    "tier": 1,
+    "p": "€11.50 for dorm",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.64427,
+     22.94409
+    ]
+   },
+   {
+    "n": "Rex Hotel",
+    "tier": 1,
+    "p": "Two-bedroom in peak season €60",
+    "u": "http://www.rexhotelthessaloniki.gr/",
+    "su": "",
+    "ll": [
+     40.64224,
+     22.93114
+    ]
+   },
+   {
+    "n": "Alexandria Hotel",
+    "tier": 1,
+    "p": "€33 for twin room",
+    "u": "http://www.alexandriahotel.gr/en/homepage.asp",
+    "su": "",
+    "ll": [
+     40.63935,
+     22.93788
+    ]
+   },
+   {
+    "n": "Heaven Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.heavenhotel.gr",
+    "su": "",
+    "ll": [
+     40.48899,
+     23.03159
+    ]
+   },
+   {
+    "n": "Zaliki Boutique Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.zalikihotel.gr",
+    "su": "",
+    "ll": [
+     40.63844,
+     22.9427
+    ]
+   },
+   {
+    "n": "El Greco Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotelelgreco.gr",
+    "su": "",
+    "ll": [
+     40.6399,
+     22.9364
+    ]
+   },
+   {
+    "n": "Electra Palace Hotel Thessaloniki",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.electrahotels.gr",
+    "su": "",
+    "ll": [
+     40.63311,
+     22.94111
+    ]
+   },
+   {
+    "n": "Makedonia Palace",
+    "tier": 3,
+    "p": "",
+    "u": "https://makedoniapalace.com/",
+    "su": "",
+    "ll": [
+     40.61835,
+     22.95315
+    ]
+   },
+   {
+    "n": "Hyatt Regency Thessaloniki",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.hyatt.com/hyatt-regency/en-US/thess-hyatt-regency-thessaloniki",
+    "su": "",
+    "ll": [
+     40.52238,
+     22.99972
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Palace of Galerius",
+    "ll": [
+     40.63034,
+     22.94931
+    ]
+   },
+   {
+    "n": "Roman Forum",
+    "ll": [
+     40.63794,
+     22.94597
+    ]
+   },
+   {
+    "n": "Rotunda",
+    "ll": [
+     40.6333,
+     22.9529
+    ]
+   },
+   {
+    "n": "White Tower",
+    "ll": [
+     40.62637,
+     22.94843
+    ]
+   },
+   {
+    "n": "Trigoniou tower",
+    "ll": [
+     40.64058,
+     22.96011
+    ]
+   },
+   {
+    "n": "Thessaloniki Archaeological Museum",
+    "ll": [
+     40.625,
+     22.9539
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Thessaloniki"
+  ],
+  "auto": 1,
+  "q": "Q17151",
+  "arw": "سالونيك",
+  "t": [
+   11,
+   12,
+   16,
+   20,
+   25,
+   30,
+   32,
+   32,
+   28,
+   22,
+   17,
+   12
+  ],
+  "r": null,
+  "st": "Aristotle University of Thessaloniki,  a.s.l., (1991–2020 normals, extremes 1930 — Aristotle University of Thessaloniki,",
+  "u": "https://en.wikipedia.org/wiki/Thessaloniki#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Tessaloniki_BW_2017-10-05_18-22-47.jpg/960px-Tessaloniki_BW_2017-10-05_18-22-47.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Tessaloniki_BW_2017-10-05_18-22-47.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "greece_mykonos",
+  "n": "ميكونوس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   37.4449,
+   25.3291
+  ],
+  "f": [
+   "طواحين الهواء",
+   "حي فينيسيا الصغيرة وقت الغروب",
+   "أزقة البلدة البيضاء"
+  ],
+  "v": "جزيرة بيوت بيضاء وشواطئ وفنادق راقية، سهلة الجمع مع سانتوريني بالعبّارة. مزدحمة وغالية في يوليو وأغسطس، والأهدأ مايو وسبتمبر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Artemoula's Studios",
+    "tier": 1,
+    "p": "Studios €50-130",
+    "u": "http://www.artemoulas-orpheas.gr/artemoulas_studios_mykonos/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Nazos Hotel",
+    "tier": 1,
+    "p": "€60-125",
+    "u": "http://www.hotelnazos.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Orpheas Rooms",
+    "tier": 1,
+    "p": "Basic rooms €40-130",
+    "u": "http://www.artemoulas-orpheas.gr/orpheas_rooms_mykonos/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Mykonos Hoteliers Association",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.mha.gr/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Mykonos Association of Rooms, Studios & Apartments",
+    "tier": 2,
+    "p": "",
+    "u": "https://mykonosrna.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Mykonos Accommodation Center",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.mykonos-accommodation.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Elia Mykonos Resort by the Sea",
+    "tier": 3,
+    "p": "",
+    "u": "http://eliamykonos.gr/",
+    "su": "",
+    "ll": [
+     37.42529,
+     25.38912
+    ]
+   },
+   {
+    "n": "Cova Suites",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.covamykonos.com",
+    "su": "",
+    "ll": [
+     37.42086,
+     25.39552
+    ]
+   },
+   {
+    "n": "Greco Philia Hotel Boutique",
+    "tier": 3,
+    "p": "€200 - 1100",
+    "u": "http://www.grecophilia.com",
+    "su": "",
+    "ll": [
+     37.41977,
+     25.3941
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Archaeological Museum of Mykonos",
+    "ll": [
+     37.45,
+     25.32972
+    ]
+   },
+   {
+    "n": "Folklore Museum",
+    "ll": [
+     37.4475,
+     25.3258
+    ]
+   },
+   {
+    "n": "Lena's House Museum",
+    "ll": [
+     37.4453,
+     25.32851
+    ]
+   },
+   {
+    "n": "Aegean Maritime Museum",
+    "ll": [
+     37.4453,
+     25.3284
+    ]
+   },
+   {
+    "n": "Agricultural Museum",
+    "ll": [
+     37.44661,
+     25.33079
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Mykonos"
+  ],
+  "auto": 1,
+  "q": "Q190210",
+  "arw": "ميكونوس",
+  "t": [
+   15,
+   15,
+   16,
+   19,
+   23,
+   26,
+   28,
+   28,
+   26,
+   22,
+   19,
+   16
+  ],
+  "r": null,
+  "st": "Mykonos (10 m a.s.l.) <br>Climate: Hot semi-arid climate (BSh) • USDA: 10b (4.25 — National Observatory of Athens Monthly Bulletins (Jul 2008-May 2026)",
+  "u": "https://en.wikipedia.org/wiki/Mykonos#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Against_Greek_skies%2C_one_of_the_Mykonos_Island_Windmills%2C_Chora._Cyclades%2C_Agean_Sea%2C_Greece.jpg/960px-Against_Greek_skies%2C_one_of_the_Mykonos_Island_Windmills%2C_Chora._Cyclades%2C_Agean_Sea%2C_Greece.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Against_Greek_skies%2C_one_of_the_Mykonos_Island_Windmills%2C_Chora._Cyclades%2C_Agean_Sea%2C_Greece.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "Mykonos windmills"
+ },
+ {
+  "k": "greece_heraklion",
+  "n": "هيراكليون (كريت)",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   35.3333,
+   25.1333
+  ],
+  "f": [
+   "قصر كنوسوس",
+   "متحف هيراكليون الأثري",
+   "قلعة كوليس على الميناء"
+  ],
+  "v": "أكبر مدن جزيرة كريت، قاعدة لزيارة قصر كنوسوس وشواطئ الشمال.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Prince of Lillies Hotel",
+    "tier": 1,
+    "p": "singles from €30, doubles from €35",
+    "u": "http://www.princeoflillies.gr/gr/index.html",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Mirabello Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.mirabello-hotel.gr",
+    "su": "",
+    "ll": [
+     35.34124,
+     25.13248
+    ]
+   },
+   {
+    "n": "Life Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.hotelife.gr/el/Arxikh",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Candia Maris Resort - Adults Only",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.candiamaris.gr/",
+    "su": "",
+    "ll": [
+     35.33558,
+     25.0843
+    ]
+   },
+   {
+    "n": "Aquila Atlantis Hotel",
+    "tier": 3,
+    "p": "Double €179-380",
+    "u": "http://www.theatlantishotel.gr",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Astoria Capsis Hotel",
+    "tier": 3,
+    "p": "€73.5-250",
+    "u": "http://www.capsishotels.gr/el/astoria",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Heraklion Archaeological Museum",
+    "ll": [
+     35.33915,
+     25.13741
+    ]
+   },
+   {
+    "n": "Palace of Knossos",
+    "ll": [
+     35.29806,
+     25.16306
+    ]
+   },
+   {
+    "n": "Koules",
+    "ll": [
+     35.34464,
+     25.13685
+    ]
+   },
+   {
+    "n": "Fortifications of Heraklion",
+    "ll": [
+     35.33271,
+     25.13066
+    ]
+   },
+   {
+    "n": "Historical Museum of Crete",
+    "ll": [
+     35.34181,
+     25.13117
+    ]
+   },
+   {
+    "n": "Loggia",
+    "ll": [
+     35.33983,
+     25.134
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Heraklion"
+  ],
+  "auto": 1,
+  "q": "Q160544",
+  "arw": "كاندية",
+  "t": [
+   16,
+   16,
+   17,
+   20,
+   23,
+   26,
+   28,
+   28,
+   26,
+   23,
+   21,
+   18
+  ],
+  "r": null,
+  "st": "Heraklion Port 10 m a.s.l. (2007-2024) — National Observatory of Athens Monthly Bulletins (May 2007 -  Jan 2024) |source 2 = Herakl",
+  "u": "https://en.wikipedia.org/wiki/Heraklion#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Venetian_Fortress_of_Koules.jpg/960px-Venetian_Fortress_of_Koules.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Venetian_Fortress_of_Koules.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ],
+  "imgt": "Koules Fortress"
+ },
+ {
+  "k": "greece_rhodescity",
+  "n": "رودس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   36.44,
+   28.22
+  ],
+  "f": [
+   "المدينة القديمة المسوّرة",
+   "قرية ليندوس وقلعتها",
+   "شاطئ أنتوني كوين"
+  ],
+  "v": "جزيرة كبيرة بمدينة مسوّرة من العصور الوسطى وشواطئ كثيرة وصيف طويل.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Alia Studios",
+    "tier": 1,
+    "p": "€35 incl. breakfast",
+    "u": "",
+    "su": "",
+    "ll": [
+     36.16725,
+     28.09376
+    ]
+   },
+   {
+    "n": "Apollo Guesthouse",
+    "tier": 1,
+    "p": "US$35-60 per person",
+    "u": "",
+    "su": "",
+    "ll": [
+     36.4411,
+     28.22695
+    ]
+   },
+   {
+    "n": "Carina Hotel",
+    "tier": 1,
+    "p": "Prices from €25",
+    "u": "http://www.carinahotel.gr/",
+    "su": "",
+    "ll": [
+     36.45242,
+     28.21919
+    ]
+   },
+   {
+    "n": "Rhodes4vacation",
+    "tier": 2,
+    "p": "€25 - 1200",
+    "u": "http://www.rhodes4vacation.com",
+    "su": "",
+    "ll": [
+     36.4411,
+     28.2306
+    ]
+   },
+   {
+    "n": "Europa Hotel",
+    "tier": 2,
+    "p": "US$50-100 per person",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Elysium Resort & Spa",
+    "tier": 3,
+    "p": "Prices from €115",
+    "u": "http://www.elysium.gr/",
+    "su": "",
+    "ll": [
+     36.37254,
+     28.22426
+    ]
+   },
+   {
+    "n": "Rodos Palladium Leisure & Wellness",
+    "tier": 3,
+    "p": "From €142",
+    "u": "http://www.rodospalladium.gr/",
+    "su": "",
+    "ll": [
+     36.36922,
+     28.22087
+    ]
+   },
+   {
+    "n": "Camelot Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://camelothotel.gr/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Palace of the Grand Master of the Knights of Rhodes",
+    "ll": [
+     36.44578,
+     28.22406
+    ]
+   },
+   {
+    "n": "Rhodes Archaeological Museum",
+    "ll": [
+     36.44483,
+     28.22706
+    ]
+   },
+   {
+    "n": "Museum of Modern Greek Art",
+    "ll": [
+     36.44605,
+     28.22696
+    ]
+   },
+   {
+    "n": "Folk Museum",
+    "ll": [
+     36.4453,
+     28.22707
+    ]
+   },
+   {
+    "n": "Nymphaeums",
+    "ll": [
+     36.43946,
+     28.2108
+    ]
+   },
+   {
+    "n": "Odeon",
+    "ll": [
+     36.44013,
+     28.21174
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Rhodes_(city)"
+  ],
+  "auto": 1,
+  "q": "Q188731",
+  "arw": "رودس (مدينة)",
+  "t": [
+   16,
+   16,
+   17,
+   20,
+   24,
+   28,
+   31,
+   31,
+   29,
+   26,
+   22,
+   18
+  ],
+  "r": null,
+  "st": "Rhodes Port 4 m a.s.l. — Municipal Port Fund of South Dodecanese (Jan 2019-Mar 2025)",
+  "u": "https://en.wikipedia.org/wiki/Rhodes_(city)#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Medieval_City_of_Rhodes_03.jpg/960px-Medieval_City_of_Rhodes_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Medieval_City_of_Rhodes_03.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "greece_zakynthos",
+  "n": "زاكينثوس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   37.8,
+   20.75
+  ],
+  "f": [
+   "إطلالة شاطئ نافاجيو",
+   "الكهوف الزرقاء",
+   "سلاحف خليج لاغاناس"
+  ],
+  "v": "جزيرة مشهورة بشاطئ نافاجيو بين المنحدرات والكهوف الزرقاء. تأكدوا من حالة الدخول إلى نافاجيو قبل الرحلة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Daphnes Villas and Apartments",
+    "tier": 2,
+    "p": "€25 person/day",
+    "u": "http://www.daphnes-zakynthos.com",
+    "su": "",
+    "ll": [
+     37.71424,
+     20.98977
+    ]
+   },
+   {
+    "n": "Gerakas Cottage",
+    "tier": 2,
+    "p": "€30/person/day",
+    "u": "http://www.portoromaholidays.gr/gerakascottage",
+    "su": "",
+    "ll": [
+     37.70939,
+     20.98917
+    ]
+   },
+   {
+    "n": "Kioussi Zakynthos Villas",
+    "tier": 2,
+    "p": "",
+    "u": "http://zakynthos-villas.gr/",
+    "su": "",
+    "ll": [
+     37.7462,
+     20.9472
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Blue Caves",
+    "ll": [
+     37.93167,
+     20.70443
+    ]
+   },
+   {
+    "n": "Cape Skinari",
+    "ll": [
+     37.93111,
+     20.70528
+    ]
+   },
+   {
+    "n": "Dionysios Solomos Museum",
+    "ll": [
+     37.78847,
+     20.89872
+    ]
+   },
+   {
+    "n": "Shipwreck on Navagio Beach",
+    "ll": [
+     37.8596,
+     20.6247
+    ]
+   },
+   {
+    "n": "Milan Museum",
+    "ll": [
+     37.81663,
+     20.86223
+    ]
+   },
+   {
+    "n": "Venetian Castle and Bochali",
+    "ll": [
+     37.78944,
+     20.89194
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Zakynthos"
+  ],
+  "auto": 1,
+  "q": "Q144880",
+  "arw": "زاكينثوس",
+  "t": [
+   14,
+   15,
+   16,
+   19,
+   23,
+   28,
+   31,
+   31,
+   28,
+   23,
+   19,
+   16
+  ],
+  "r": [
+   13,
+   11,
+   8,
+   6,
+   3,
+   1,
+   1,
+   1,
+   3,
+   8,
+   11,
+   13
+  ],
+  "st": "Zakynthos 1961–1990 (extremes 1961–present) — NOAA, Info Climat extremes 1991-present",
+  "u": "https://en.wikipedia.org/wiki/Zakynthos#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Zakintos_-_panorama.jpg/960px-Zakintos_-_panorama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Zakintos_-_panorama.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "greece_chania",
+  "n": "خانيا (كريت)",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   35.5167,
+   24.0167
+  ],
+  "f": [
+   "الميناء القديم والمنارة",
+   "شاطئ إلافونيسي الوردي",
+   "بحيرة بالوس"
+  ],
+  "v": "أجمل مدن كريت، ميناء قديم بأزقة ملونة وقريبة من شواطئ بالوس وإلافونيسي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Villa Anna Maria",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     35.51958,
+     23.86605
+    ]
+   },
+   {
+    "n": "Yakinthos Beach Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.yakinthos-hotel.gr",
+    "su": "",
+    "ll": [
+     35.51052,
+     23.97508
+    ]
+   },
+   {
+    "n": "Iro Apartments",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Chania"
+  ],
+  "auto": 1,
+  "q": "Q182299",
+  "arw": "خانية (مدينة)",
+  "t": [
+   14,
+   14,
+   16,
+   20,
+   25,
+   29,
+   31,
+   30,
+   28,
+   23,
+   19,
+   16
+  ],
+  "r": [
+   17,
+   15,
+   12,
+   8,
+   4,
+   1,
+   0,
+   1,
+   3,
+   10,
+   11,
+   16
+  ],
+  "st": "Chania Airport (Souda) 1971–2000 — Climate Atlas-Hellenic National Meteorological Service.",
+  "u": "https://en.wikipedia.org/wiki/Chania#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Aerial_view_of_the_Old_Venetian_Harbour_in_Chania%2C_Greece.jpg/960px-Aerial_view_of_the_Old_Venetian_Harbour_in_Chania%2C_Greece.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Old_Venetian_Harbour_in_Chania%2C_Greece.jpg"
+  ],
+  "tg": [
+   "بحر"
+  ]
+ },
+ {
+  "k": "greece_kos",
+  "n": "كوس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   36.85,
+   27.2333
+  ],
+  "f": [
+   "آثار أسكليبيون",
+   "شواطئ رملية طويلة",
+   "قرية زيا وقت الغروب"
+  ],
+  "v": "جزيرة سهلة للدراجات والشواطئ، قريبة من ساحل بودروم في تركيا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Aegean Houses Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.aegeanhouses-kos.com",
+    "su": "",
+    "ll": [
+     36.90729,
+     27.27967
+    ]
+   },
+   {
+    "n": "Nissia Kamares Hotel Apartments",
+    "tier": 2,
+    "p": "Varies",
+    "u": "http://www.nissiakamares.com",
+    "su": "",
+    "ll": [
+     36.78177,
+     27.14066
+    ]
+   },
+   {
+    "n": "Ampavris Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.ampavris.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Tree of Hippocrates",
+    "ll": [
+     36.89476,
+     27.29093
+    ]
+   },
+   {
+    "n": "Castle/Fortress of Neratzia",
+    "ll": [
+     36.8964,
+     27.29
+    ]
+   },
+   {
+    "n": "Mastihari Main Beach",
+    "ll": [
+     36.84798,
+     27.07401
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kos"
+  ],
+  "auto": 1,
+  "q": "Q187027",
+  "arw": "جزيرة كوس",
+  "t": [
+   14,
+   16,
+   18,
+   20,
+   25,
+   29,
+   30,
+   31,
+   29,
+   26,
+   21,
+   17
+  ],
+  "r": null,
+  "st": "Kos Sewage Plant weather station (37m) — http://penteli.meteo.gr/stations/kos/ (2019 - 2020 averages)",
+  "u": "https://en.wikipedia.org/wiki/Kos#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Greece_kos_city.jpg/960px-Greece_kos_city.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Greece_kos_city.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "greece_corfu",
+  "n": "كورفو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   39.6667,
+   19.75
+  ],
+  "f": [
+   "بلدة قديمة على قائمة اليونسكو",
+   "شواطئ باليوكاستريتسا",
+   "قصر أخيليون"
+  ],
+  "v": "جزيرة خضراء في البحر الأيوني، بلدتها القديمة على قائمة اليونسكو وشواطئها متنوعة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Corfu"
+  ],
+  "auto": 1,
+  "q": "Q121378",
+  "arw": "قرفس",
+  "t": [
+   14,
+   14,
+   16,
+   19,
+   24,
+   28,
+   31,
+   32,
+   28,
+   23,
+   19,
+   15
+  ],
+  "r": [
+   15,
+   13,
+   13,
+   12,
+   8,
+   5,
+   3,
+   3,
+   7,
+   11,
+   15,
+   17
+  ],
+  "st": "Corfu (1955-2010) HNMS 1 m asl — Hellenic National Meteorological Service",
+  "u": "https://en.wikipedia.org/wiki/Corfu#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pontikonisi.jpg/960px-Pontikonisi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Pontikonisi.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "greece_kefalonia",
+  "n": "كيفالونيا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   38.259,
+   20.59
+  ],
+  "f": [
+   "شاطئ ميرتوس",
+   "بحيرة كهف ميليساني",
+   "قرية فيسكاردو"
+  ],
+  "v": "جزيرة واسعة وهادئة بشواطئ فيروزية وكهوف، أقل زحامًا من سانتوريني. تحتاج سيارة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Green Bay Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotelgreenbay.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Luxury Stone Villas Gaia & Nemus",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.steliata.gr",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Panas Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.panas-kefalonia.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kefalonia"
+  ],
+  "auto": 1,
+  "q": "Q178488",
+  "arw": "كيفالونيا",
+  "t": [
+   14,
+   14,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   24,
+   19,
+   16
+  ],
+  "r": [
+   9,
+   9,
+   9,
+   5,
+   3,
+   1,
+   0,
+   1,
+   3,
+   7,
+   11,
+   12
+  ],
+  "st": "Argostoli (1981–2010) — Meteo-climat-bzh",
+  "u": "https://en.wikipedia.org/wiki/Cephalonia#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Asos%2C_Kefalonia.jpg/960px-Asos%2C_Kefalonia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Asos%2C_Kefalonia.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "بحر"
+  ]
+ },
+ {
+  "k": "greece_agiosnikolaos",
+  "n": "أغيوس نيكولاوس وإلوندا (كريت)",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   35.1833,
+   25.7167
+  ],
+  "f": [
+   "منتجعات إلوندا",
+   "بحيرة فوليسميني وسط البلدة",
+   "قوارب إلى جزيرة سبينالونغا"
+  ],
+  "v": "بلدة هادئة على خليج شرق كريت، وبجنبها إلوندا المعروفة بمنتجعاتها الراقية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Artemis Beach Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.artemisbeach-crete.com/",
+    "su": "",
+    "ll": [
+     35.2156,
+     25.71239
+    ]
+   },
+   {
+    "n": "Candia Park Village",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.candiapark.com",
+    "su": "",
+    "ll": [
+     35.21836,
+     25.712
+    ]
+   },
+   {
+    "n": "Bayview Apartments",
+    "tier": 2,
+    "p": "€30-60",
+    "u": "http://www.bayviewcrete.com",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Spinalonga",
+    "ll": [
+     35.2975,
+     25.73806
+    ]
+   },
+   {
+    "n": "Semi-submarine",
+    "ll": [
+     35.19122,
+     25.72036
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Agios_Nikolaos"
+  ],
+  "auto": 1,
+  "q": "Q211463",
+  "arw": "آغيوس نيكولاوس",
+  "t": [
+   16,
+   17,
+   18,
+   21,
+   25,
+   29,
+   31,
+   32,
+   29,
+   25,
+   21,
+   17
+  ],
+  "r": null,
+  "st": "Agios Nikolaos (2010–2019) — National Observatory of Athens",
+  "u": "https://en.wikipedia.org/wiki/Agios_Nikolaos,_Crete#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Lake_Voulismeni.jpg/960px-Lake_Voulismeni.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Lake_Voulismeni.jpg"
+  ],
+  "tg": []
  }
 ]

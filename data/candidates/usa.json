@@ -1,0 +1,2982 @@
+[
+ {
+  "q": "Q351",
+  "wv": "Yellowstone National Park",
+  "ar": "متنزه يلوستون الوطني",
+  "arw": "متنزه يلوستون الوطني",
+  "enw": "Yellowstone National Park",
+  "ll": [
+   44.619,
+   -110.547
+  ],
+  "see": 127,
+  "bed": 22,
+  "lang": 101,
+  "lvl": "guide",
+  "near": [
+   2993,
+   "nyc"
+  ],
+  "score": 32.8
+ },
+ {
+  "q": "Q180402",
+  "wv": "Yosemite National Park",
+  "ar": "متنزه يوسيميتي الوطني",
+  "arw": "متنزه يوسيميتي الوطني",
+  "enw": "Yosemite National Park",
+  "ll": [
+   37.7333,
+   -119.55
+  ],
+  "see": 45,
+  "bed": 23,
+  "lang": 77,
+  "lvl": "star",
+  "near": [
+   3893,
+   "nyc"
+  ],
+  "score": 32.8
+ },
+ {
+  "q": "Q34804",
+  "wv": "Albuquerque",
+  "ar": "ألباكركي",
+  "arw": "ألبوكيركي",
+  "enw": "Albuquerque, New Mexico",
+  "ll": [
+   35.0844,
+   -106.6511
+  ],
+  "see": 39,
+  "bed": 26,
+  "lang": 125,
+  "lvl": "star",
+  "near": [
+   2734,
+   "miami"
+  ],
+  "score": 31.3
+ },
+ {
+  "q": "Q38555",
+  "wv": "Santa Fe (New Mexico)",
+  "ar": "سانتا فيه",
+  "arw": "سانتا فيه (نيومكسيكو)",
+  "enw": "Santa Fe, New Mexico",
+  "ll": [
+   35.6916,
+   -105.9374
+  ],
+  "see": 33,
+  "bed": 25,
+  "lang": 128,
+  "lvl": "star",
+  "near": [
+   2690,
+   "miami"
+  ],
+  "score": 31.3
+ },
+ {
+  "q": "Q6346",
+  "wv": "Indianapolis",
+  "ar": "إنديانابولس",
+  "arw": "إنديانابولس",
+  "enw": "Indianapolis",
+  "ll": [
+   39.7683,
+   -86.1581
+  ],
+  "see": 98,
+  "bed": 15,
+  "lang": 151,
+  "lvl": "guide",
+  "near": [
+   1036,
+   "nyc"
+  ],
+  "score": 29.3
+ },
+ {
+  "q": "Q38022",
+  "wv": "St. Louis",
+  "ar": "سانت لويس",
+  "arw": "سانت لويس (ميزوري)",
+  "enw": "St. Louis",
+  "ll": [
+   38.6295,
+   -90.2396
+  ],
+  "see": 52,
+  "bed": 10,
+  "lang": 127,
+  "lvl": "guide",
+  "near": [
+   1406,
+   "nyc"
+  ],
+  "score": 29.3
+ },
+ {
+  "q": "Q16554",
+  "wv": "Denver",
+  "ar": "دنفر",
+  "arw": "دنفر",
+  "enw": "Denver",
+  "ll": [
+   39.7402,
+   -104.9922
+  ],
+  "see": 50,
+  "bed": 22,
+  "lang": 165,
+  "lvl": "guide",
+  "near": [
+   2619,
+   "nyc"
+  ],
+  "score": 29.3
+ },
+ {
+  "q": "Q23197",
+  "wv": "Nashville",
+  "ar": "ناشفيل",
+  "arw": "ناشفيل (تينيسي)",
+  "enw": "Nashville, Tennessee",
+  "ll": [
+   36.1622,
+   -86.7743
+  ],
+  "see": 51,
+  "bed": 33,
+  "lang": 143,
+  "lvl": "guide",
+  "near": [
+   1220,
+   "nyc"
+  ],
+  "score": 29.3
+ },
+ {
+  "q": "Q975",
+  "wv": "San Antonio",
+  "ar": "سان أنطونيو",
+  "arw": "سان أنطونيو",
+  "enw": "San Antonio",
+  "ll": [
+   29.425,
+   -98.492
+  ],
+  "see": 37,
+  "bed": 30,
+  "lang": 137,
+  "lvl": "guide",
+  "near": [
+   1852,
+   "miami"
+  ],
+  "score": 29.3
+ },
+ {
+  "q": "Q43199",
+  "wv": "Omaha",
+  "ar": "أوماها",
+  "arw": "أوماها (نبراسكا)",
+  "enw": "Omaha, Nebraska",
+  "ll": [
+   41.25,
+   -96
+  ],
+  "see": 33,
+  "bed": 14,
+  "lang": 116,
+  "lvl": "guide",
+  "near": [
+   1842,
+   "nyc"
+  ],
+  "score": 29.0
+ },
+ {
+  "q": "Q220289",
+  "wv": "Grand Canyon",
+  "ar": "متنزه الأخدود العظيم الوطني",
+  "arw": "متنزه الخانق العظيم الوطني",
+  "enw": "Grand Canyon National Park",
+  "ll": [
+   36.0544,
+   -112.1394
+  ],
+  "see": 30,
+  "bed": 13,
+  "lang": 51,
+  "lvl": "guide",
+  "near": [
+   3242,
+   "miami"
+  ],
+  "score": 28.6
+ },
+ {
+  "q": "Q79867",
+  "wv": "Birmingham (Alabama)",
+  "ar": "برمنغهام",
+  "arw": "برمنغهام (ألاباما)",
+  "enw": "Birmingham, Alabama",
+  "ll": [
+   33.5194,
+   -86.7965
+  ],
+  "see": 29,
+  "bed": 11,
+  "lang": 111,
+  "lvl": "guide",
+  "near": [
+   1074,
+   "miami"
+  ],
+  "score": 28.6
+ },
+ {
+  "q": "Q18575",
+  "wv": "Tucson",
+  "ar": "توسان",
+  "arw": "توسان (أريزونا)",
+  "enw": "Tucson, Arizona",
+  "ll": [
+   32.202,
+   -110.906
+  ],
+  "see": 35,
+  "bed": 19,
+  "lang": 111,
+  "lvl": "guide",
+  "near": [
+   3065,
+   "miami"
+  ],
+  "score": 28.6
+ },
+ {
+  "q": "Q40435",
+  "wv": "Buffalo",
+  "ar": "بوفالو",
+  "arw": "بوفالو (نيويورك)",
+  "enw": "Buffalo, New York",
+  "ll": [
+   42.892,
+   -78.857
+  ],
+  "see": 29,
+  "bed": 5,
+  "lang": 106,
+  "lvl": "star",
+  "near": [
+   469,
+   "nyc"
+  ],
+  "score": 28.5
+ },
+ {
+  "q": "Q49218",
+  "wv": "Rochester (New York)",
+  "ar": "روتشستر",
+  "arw": "روتشستر (نيويورك)",
+  "enw": "Rochester, New York",
+  "ll": [
+   43.1656,
+   -77.6114
+  ],
+  "see": 94,
+  "bed": 14,
+  "lang": 94,
+  "lvl": "guide",
+  "near": [
+   404,
+   "nyc"
+  ],
+  "score": 27.2
+ },
+ {
+  "q": "Q62",
+  "wv": "San Francisco",
+  "ar": "سان فرانسيسكو",
+  "arw": "سان فرانسيسكو",
+  "enw": "San Francisco",
+  "ll": [
+   37.7857,
+   -122.4061
+  ],
+  "see": 10,
+  "bed": 0,
+  "lang": 200,
+  "lvl": "star",
+  "near": [
+   4127,
+   "nyc"
+  ],
+  "score": 27.0
+ },
+ {
+  "q": "Q187805",
+  "wv": "Spokane",
+  "ar": "سبوكين",
+  "arw": "سبوكين",
+  "enw": "Spokane, Washington",
+  "ll": [
+   47.674,
+   -117.425
+  ],
+  "see": 25,
+  "bed": 21,
+  "lang": 85,
+  "lvl": "guide",
+  "near": [
+   3499,
+   "nyc"
+  ],
+  "score": 26.4
+ },
+ {
+  "q": "Q16553",
+  "wv": "San Jose (California)",
+  "ar": "سان خوسيه",
+  "arw": "سان خوسيه (كاليفورنيا)",
+  "enw": "San Jose, California",
+  "ll": [
+   37.3434,
+   -121.883
+  ],
+  "see": 34,
+  "bed": 21,
+  "lang": 139,
+  "lvl": "usable",
+  "near": [
+   4101,
+   "nyc"
+  ],
+  "score": 26.3
+ },
+ {
+  "q": "Q16568",
+  "wv": "Jacksonville",
+  "ar": "جاكسونفيل",
+  "arw": "جاكسونفيل (فلوريدا)",
+  "enw": "Jacksonville, Florida",
+  "ll": [
+   30.3322,
+   -81.6556
+  ],
+  "see": 39,
+  "bed": 11,
+  "lang": 127,
+  "lvl": "usable",
+  "near": [
+   527,
+   "miami"
+  ],
+  "score": 26.3
+ },
+ {
+  "q": "Q37836",
+  "wv": "Milwaukee",
+  "ar": "ميلواكي",
+  "arw": "ميلواكي",
+  "enw": "Milwaukee",
+  "ll": [
+   43.0418,
+   -87.9068
+  ],
+  "see": 42,
+  "bed": 20,
+  "lang": 128,
+  "lvl": "usable",
+  "near": [
+   1178,
+   "nyc"
+  ],
+  "score": 26.3
+ },
+ {
+  "q": "Q47716",
+  "wv": "Charleston (South Carolina)",
+  "ar": "تشارلستون",
+  "arw": "تشارلستون (كارولاينا الجنوبية)",
+  "enw": "Charleston, South Carolina",
+  "ll": [
+   32.7812,
+   -79.9315
+  ],
+  "see": 25,
+  "bed": 22,
+  "lang": 84,
+  "lvl": "guide",
+  "near": [
+   778,
+   "miami"
+  ],
+  "score": 26.3
+ },
+ {
+  "q": "Q16563",
+  "wv": "Memphis",
+  "ar": "ممفيس",
+  "arw": "ممفيس (تينيسي)",
+  "enw": "Memphis, Tennessee",
+  "ll": [
+   35.1494,
+   -90.0489
+  ],
+  "see": 31,
+  "bed": 18,
+  "lang": 127,
+  "lvl": "usable",
+  "near": [
+   1408,
+   "miami"
+  ],
+  "score": 26.3
+ },
+ {
+  "q": "Q16556",
+  "wv": "Phoenix",
+  "ar": "فينيكس",
+  "arw": "فينيكس (أريزونا)",
+  "enw": "Phoenix, Arizona",
+  "ll": [
+   33.509,
+   -112.074
+  ],
+  "see": 56,
+  "bed": 30,
+  "lang": 165,
+  "lvl": "usable",
+  "near": [
+   3190,
+   "miami"
+  ],
+  "score": 26.3
+ },
+ {
+  "q": "Q41087",
+  "wv": "Raleigh",
+  "ar": "رالي",
+  "arw": "رالي (كارولاينا الشمالية)",
+  "enw": "Raleigh, North Carolina",
+  "ll": [
+   35.8189,
+   -78.6447
+  ],
+  "see": 29,
+  "bed": 14,
+  "lang": 127,
+  "lvl": "usable",
+  "near": [
+   678,
+   "nyc"
+  ],
+  "score": 26.3
+ },
+ {
+  "q": "Q23337",
+  "wv": "Salt Lake City",
+  "ar": "سولت ليك سيتي",
+  "arw": "سولت ليك (مدينة)",
+  "enw": "Salt Lake City",
+  "ll": [
+   40.7596,
+   -111.8882
+  ],
+  "see": 46,
+  "bed": 24,
+  "lang": 143,
+  "lvl": "usable",
+  "near": [
+   3166,
+   "nyc"
+  ],
+  "score": 26.3
+ },
+ {
+  "q": "Q5083",
+  "wv": "Seattle",
+  "ar": "سياتل",
+  "arw": "سياتل",
+  "enw": "Seattle",
+  "ll": [
+   47.6032,
+   -122.3303
+  ],
+  "see": 13,
+  "bed": 0,
+  "lang": 164,
+  "lvl": "guide",
+  "near": [
+   3865,
+   "nyc"
+  ],
+  "score": 26.2
+ },
+ {
+  "q": "Q16558",
+  "wv": "Fort Worth",
+  "ar": "فورت وورث",
+  "arw": "فورت وورث (تكساس)",
+  "enw": "Fort Worth, Texas",
+  "ll": [
+   32.7486,
+   -97.3293
+  ],
+  "see": 28,
+  "bed": 18,
+  "lang": 119,
+  "lvl": "usable",
+  "near": [
+   1836,
+   "miami"
+  ],
+  "score": 26.2
+ },
+ {
+  "q": "Q18013",
+  "wv": "Sacramento",
+  "ar": "ساكرامنتو",
+  "arw": "ساكرامنتو (كاليفورنيا)",
+  "enw": "Sacramento, California",
+  "ll": [
+   38.56,
+   -121.47
+  ],
+  "see": 28,
+  "bed": 9,
+  "lang": 164,
+  "lvl": "usable",
+  "near": [
+   4021,
+   "nyc"
+  ],
+  "score": 26.0
+ },
+ {
+  "q": "Q35775",
+  "wv": "Boise",
+  "ar": "بويسي",
+  "arw": "بويسي",
+  "enw": "Boise, Idaho",
+  "ll": [
+   43.6136,
+   -116.2033
+  ],
+  "see": 41,
+  "bed": 9,
+  "lang": 136,
+  "lvl": "usable",
+  "near": [
+   3455,
+   "nyc"
+  ],
+  "score": 26.0
+ },
+ {
+  "q": "Q49233",
+  "wv": "Orlando",
+  "ar": "أورلاندو",
+  "arw": "أورلاندو (فلوريدا)",
+  "enw": "Orlando, Florida",
+  "ll": [
+   28.48,
+   -81.365
+  ],
+  "see": 26,
+  "bed": 38,
+  "lang": 115,
+  "lvl": "usable",
+  "near": [
+   324,
+   "miami"
+  ],
+  "score": 25.9
+ },
+ {
+  "q": "Q41819",
+  "wv": "Kansas City",
+  "ar": "كانساس سيتي",
+  "arw": "كانساس سيتي (ميزوري)",
+  "enw": "Kansas City, Missouri",
+  "ll": [
+   39.0998,
+   -94.5788
+  ],
+  "see": 41,
+  "bed": 15,
+  "lang": 114,
+  "lvl": "usable",
+  "near": [
+   1760,
+   "nyc"
+  ],
+  "score": 25.8
+ },
+ {
+  "q": "Q39450",
+  "wv": "Anchorage",
+  "ar": "أنكوريج",
+  "arw": "أنكوريج (ألاسكا)",
+  "enw": "Anchorage, Alaska",
+  "ll": [
+   61.2226,
+   -149.8851
+  ],
+  "see": 23,
+  "bed": 11,
+  "lang": 127,
+  "lvl": "usable",
+  "near": [
+   5409,
+   "nyc"
+  ],
+  "score": 25.5
+ },
+ {
+  "q": "Q487988",
+  "wv": "St. Augustine",
+  "ar": "سانت أوغسطين",
+  "arw": "سانت أوغسطين (فلوريدا)",
+  "enw": "St. Augustine, Florida",
+  "ll": [
+   29.8946,
+   -81.3144
+  ],
+  "see": 32,
+  "bed": 18,
+  "lang": 72,
+  "lvl": "guide",
+  "near": [
+   472,
+   "miami"
+  ],
+  "score": 25.3
+ },
+ {
+  "q": "Q43668",
+  "wv": "Louisville",
+  "ar": "لويفيل",
+  "arw": "لويفيل (كنتاكي)",
+  "enw": "Louisville, Kentucky",
+  "ll": [
+   38.25,
+   -85.7667
+  ],
+  "see": 30,
+  "bed": 12,
+  "lang": 108,
+  "lvl": "usable",
+  "near": [
+   1045,
+   "nyc"
+  ],
+  "score": 25.3
+ },
+ {
+  "q": "Q486306",
+  "wv": "Pensacola",
+  "ar": "بينساكولا",
+  "arw": "بينساكولا",
+  "enw": "Pensacola, Florida",
+  "ll": [
+   30.4214,
+   -87.2169
+  ],
+  "see": 29,
+  "bed": 15,
+  "lang": 71,
+  "lvl": "guide",
+  "near": [
+   865,
+   "miami"
+  ],
+  "score": 25.2
+ },
+ {
+  "q": "Q1297",
+  "wv": "Chicago",
+  "ar": "شيكاغو",
+  "arw": "شيكاغو",
+  "enw": "Chicago",
+  "ll": [
+   41.8756,
+   -87.6276
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 240,
+  "lvl": "star",
+  "near": [
+   1144,
+   "nyc"
+  ],
+  "score": 25.0
+ },
+ {
+  "q": "Q49255",
+  "wv": "Tampa",
+  "ar": "تامبا",
+  "arw": "تامبا (فلوريدا)",
+  "enw": "Tampa, Florida",
+  "ll": [
+   27.9466,
+   -82.4593
+  ],
+  "see": 23,
+  "bed": 27,
+  "lang": 113,
+  "lvl": "usable",
+  "near": [
+   333,
+   "miami"
+  ],
+  "score": 24.9
+ },
+ {
+  "q": "Q16562",
+  "wv": "El Paso",
+  "ar": "إل باسو",
+  "arw": "إل باسو (تكساس)",
+  "enw": "El Paso, Texas",
+  "ll": [
+   31.7591,
+   -106.4876
+  ],
+  "see": 31,
+  "bed": 8,
+  "lang": 109,
+  "lvl": "usable",
+  "near": [
+   2646,
+   "miami"
+  ],
+  "score": 24.8
+ },
+ {
+  "q": "Q54264",
+  "wv": "Newport (Rhode Island)",
+  "ar": "نيوبورت",
+  "arw": "نيوبورت (رود آيلاند)",
+  "enw": "Newport, Rhode Island",
+  "ll": [
+   41.488,
+   -71.3126
+  ],
+  "see": 54,
+  "bed": 14,
+  "lang": 63,
+  "lvl": "guide",
+  "near": [
+   242,
+   "nyc"
+  ],
+  "score": 24.6
+ },
+ {
+  "q": "Q44989",
+  "wv": "Tulsa",
+  "ar": "تلسا",
+  "arw": "تلسا",
+  "enw": "Tulsa, Oklahoma",
+  "ll": [
+   36.1314,
+   -95.9372
+  ],
+  "see": 34,
+  "bed": 9,
+  "lang": 102,
+  "lvl": "usable",
+  "near": [
+   1892,
+   "miami"
+  ],
+  "score": 24.5
+ },
+ {
+  "q": "Q54140",
+  "wv": "Salem (Massachusetts)",
+  "ar": "سالم",
+  "arw": "سالم (ماساتشوستس)",
+  "enw": "Salem, Massachusetts",
+  "ll": [
+   42.5194,
+   -70.8967
+  ],
+  "see": 37,
+  "bed": 7,
+  "lang": 74,
+  "lvl": "guide",
+  "near": [
+   328,
+   "nyc"
+  ],
+  "score": 24.5
+ },
+ {
+  "q": "Q159288",
+  "wv": "Santa Barbara",
+  "ar": "سانتا باربارا",
+  "arw": "سانتا باربارا (كاليفورنيا)",
+  "enw": "Santa Barbara, California",
+  "ll": [
+   34.42,
+   -119.71
+  ],
+  "see": 35,
+  "bed": 23,
+  "lang": 93,
+  "lvl": "usable",
+  "near": [
+   3900,
+   "miami"
+  ],
+  "score": 24.1
+ },
+ {
+  "q": "Q49242",
+  "wv": "Corpus Christi",
+  "ar": "كوربوس كريستي",
+  "arw": "كوربوس كريستي",
+  "enw": "Corpus Christi, Texas",
+  "ll": [
+   27.7428,
+   -97.4019
+  ],
+  "see": 22,
+  "bed": 5,
+  "lang": 90,
+  "lvl": "guide",
+  "near": [
+   1727,
+   "miami"
+  ],
+  "score": 24.0
+ },
+ {
+  "q": "Q131335",
+  "wv": "Sioux Falls",
+  "ar": "سو فولز",
+  "arw": "سو فولز",
+  "enw": "Sioux Falls, South Dakota",
+  "ll": [
+   43.5364,
+   -96.7317
+  ],
+  "see": 31,
+  "bed": 26,
+  "lang": 91,
+  "lvl": "usable",
+  "near": [
+   1894,
+   "nyc"
+  ],
+  "score": 23.9
+ },
+ {
+  "q": "Q49258",
+  "wv": "Colorado Springs",
+  "ar": "كولورادو سبرينغز",
+  "arw": "كولورادو سبرينغز (كولورادو)",
+  "enw": "Colorado Springs, Colorado",
+  "ll": [
+   38.8361,
+   -104.8257
+  ],
+  "see": 30,
+  "bed": 6,
+  "lang": 107,
+  "lvl": "usable",
+  "near": [
+   2628,
+   "nyc"
+  ],
+  "score": 23.9
+ },
+ {
+  "q": "Q165972",
+  "wv": "Fort Lauderdale",
+  "ar": "فورت لودرديل",
+  "arw": "فورت لودرديل",
+  "enw": "Fort Lauderdale, Florida",
+  "ll": [
+   26.1239,
+   -80.1436
+  ],
+  "see": 24,
+  "bed": 21,
+  "lang": 93,
+  "lvl": "usable",
+  "near": [
+   38,
+   "miami"
+  ],
+  "score": 23.7
+ },
+ {
+  "q": "Q205325",
+  "wv": "Zion National Park",
+  "ar": "متنزه صهيون الوطني",
+  "arw": "متنزه صهيون الوطني",
+  "enw": "Zion National Park",
+  "ll": [
+   37.3,
+   -113.05
+  ],
+  "see": 28,
+  "bed": 4,
+  "lang": 52,
+  "lvl": "star",
+  "near": [
+   3350,
+   "miami"
+  ],
+  "score": 23.7
+ },
+ {
+  "q": "Q171224",
+  "wv": "Eugene",
+  "ar": "يوجين",
+  "arw": "يوجين (أوريغون)",
+  "enw": "Eugene, Oregon",
+  "ll": [
+   44.0519,
+   -123.0867
+  ],
+  "see": 40,
+  "bed": 11,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   3988,
+   "nyc"
+  ],
+  "score": 23.6
+ },
+ {
+  "q": "Q237128",
+  "wv": "Mesa Verde National Park",
+  "ar": "محمية ميسا فيردي الوطنية",
+  "arw": "محمية ميسا فيردي الوطنية",
+  "enw": "Mesa Verde National Park",
+  "ll": [
+   37.25,
+   -108.46
+  ],
+  "see": 18,
+  "bed": 2,
+  "lang": 56,
+  "lvl": "guide",
+  "near": [
+   2957,
+   "miami"
+  ],
+  "score": 23.5
+ },
+ {
+  "q": "Q34109",
+  "wv": "Fargo",
+  "ar": "فارغو",
+  "arw": "فارغو",
+  "enw": "Fargo, North Dakota",
+  "ll": [
+   46.876,
+   -96.7818
+  ],
+  "see": 23,
+  "bed": 19,
+  "lang": 94,
+  "lvl": "usable",
+  "near": [
+   1944,
+   "nyc"
+  ],
+  "score": 23.4
+ },
+ {
+  "q": "Q79638",
+  "wv": "Fairbanks",
+  "ar": "فيربانكس",
+  "arw": "فيربانكس",
+  "enw": "Fairbanks, Alaska",
+  "ll": [
+   64.8373,
+   -147.7185
+  ],
+  "see": 31,
+  "bed": 8,
+  "lang": 91,
+  "lvl": "usable",
+  "near": [
+   5237,
+   "nyc"
+  ],
+  "score": 23.2
+ },
+ {
+  "q": "Q37043",
+  "wv": "Tallahassee",
+  "ar": "تالاهاسي",
+  "arw": "تالاهاسي",
+  "enw": "Tallahassee, Florida",
+  "ll": [
+   30.455,
+   -84.2533
+  ],
+  "see": 17,
+  "bed": 14,
+  "lang": 133,
+  "lvl": "usable",
+  "near": [
+   658,
+   "miami"
+  ],
+  "score": 23.1
+ },
+ {
+  "q": "Q39042",
+  "wv": "Cheyenne",
+  "ar": "شايان",
+  "arw": "شايان (وايومنغ)",
+  "enw": "Cheyenne, Wyoming",
+  "ll": [
+   41.1355,
+   -104.8223
+  ],
+  "see": 12,
+  "bed": 7,
+  "lang": 120,
+  "lvl": "guide",
+  "near": [
+   2576,
+   "nyc"
+  ],
+  "score": 23.1
+ },
+ {
+  "q": "Q61",
+  "wv": "Washington, D.C.",
+  "ar": "واشنطن العاصمة",
+  "arw": "واشنطن العاصمة",
+  "enw": "Washington, D.C.",
+  "ll": [
+   38.9009,
+   -77.0245
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 252,
+  "lvl": "star",
+  "near": [
+   327,
+   "nyc"
+  ],
+  "score": 23.0
+ },
+ {
+  "q": "Q49201",
+  "wv": "Portland (Maine)",
+  "ar": "بورتلاند",
+  "arw": "بورتلاند (مين)",
+  "enw": "Portland, Maine",
+  "ll": [
+   43.6651,
+   -70.2691
+  ],
+  "see": 22,
+  "bed": 14,
+  "lang": 93,
+  "lvl": "usable",
+  "near": [
+   450,
+   "nyc"
+  ],
+  "score": 22.9
+ },
+ {
+  "q": "Q217136",
+  "wv": "Denali National Park",
+  "ar": "منتزه ومحمية دينالي الوطنية",
+  "arw": "متنزه ومحمية دينالي الوطنية",
+  "enw": "Denali National Park and Preserve",
+  "ll": [
+   63.21,
+   -150.65
+  ],
+  "see": 10,
+  "bed": 14,
+  "lang": 50,
+  "lvl": "guide",
+  "near": [
+   5405,
+   "nyc"
+  ],
+  "score": 22.5
+ },
+ {
+  "q": "Q49225",
+  "wv": "Reno",
+  "ar": "رينو",
+  "arw": "رينو (نيفادا)",
+  "enw": "Reno, Nevada",
+  "ll": [
+   39.5275,
+   -119.8135
+  ],
+  "see": 33,
+  "bed": 6,
+  "lang": 90,
+  "lvl": "usable",
+  "near": [
+   3852,
+   "nyc"
+  ],
+  "score": 22.5
+ },
+ {
+  "q": "Q219562",
+  "wv": "Bryce Canyon National Park",
+  "ar": "برايس كانيون",
+  "arw": "برايس كانيون",
+  "enw": "Bryce Canyon National Park",
+  "ll": [
+   37.581,
+   -112.186
+  ],
+  "see": 21,
+  "bed": 10,
+  "lang": 56,
+  "lvl": "guide",
+  "near": [
+   3284,
+   "miami"
+  ],
+  "score": 22.4
+ },
+ {
+  "q": "Q29445",
+  "wv": "Juneau",
+  "ar": "جونو",
+  "arw": "جونو (ألاسكا)",
+  "enw": "Juneau, Alaska",
+  "ll": [
+   58.302,
+   -134.4197
+  ],
+  "see": 15,
+  "bed": 12,
+  "lang": 140,
+  "lvl": "usable",
+  "near": [
+   4589,
+   "nyc"
+  ],
+  "score": 22.3
+ },
+ {
+  "q": "Q192017",
+  "wv": "Monument Valley",
+  "ar": "وادي مونيومنت",
+  "arw": "وادي مونيومنت",
+  "enw": "Monument Valley",
+  "ll": [
+   36.9833,
+   -110.1
+  ],
+  "see": 43,
+  "bed": 5,
+  "lang": 52,
+  "lvl": "guide",
+  "near": [
+   3088,
+   "miami"
+  ],
+  "score": 22.0
+ },
+ {
+  "q": "Q49273",
+  "wv": "Lubbock",
+  "ar": "لوبوك",
+  "arw": "لوبوك",
+  "enw": "Lubbock, Texas",
+  "ll": [
+   33.5778,
+   -101.8553
+  ],
+  "see": 27,
+  "bed": 7,
+  "lang": 78,
+  "lvl": "usable",
+  "near": [
+   2264,
+   "miami"
+  ],
+  "score": 21.8
+ },
+ {
+  "q": "Q43919",
+  "wv": "Salem (Oregon)",
+  "ar": "سايلم",
+  "arw": "سايلم",
+  "enw": "Salem, Oregon",
+  "ll": [
+   44.9308,
+   -123.0289
+  ],
+  "see": 19,
+  "bed": 4,
+  "lang": 117,
+  "lvl": "usable",
+  "near": [
+   3964,
+   "nyc"
+  ],
+  "score": 21.7
+ },
+ {
+  "q": "Q34404",
+  "wv": "New Orleans",
+  "ar": "نيو أورلينز",
+  "arw": "نيو أورلينز",
+  "enw": "New Orleans",
+  "ll": [
+   29.9537,
+   -90.0778
+  ],
+  "see": 8,
+  "bed": 0,
+  "lang": 147,
+  "lvl": "usable",
+  "near": [
+   1081,
+   "miami"
+  ],
+  "score": 21.2
+ },
+ {
+  "q": "Q944329",
+  "wv": "Mount Rainier National Park",
+  "ar": "حديقة جبل رينييه",
+  "arw": "حديقة جبل رينييه",
+  "enw": "Mount Rainier National Park",
+  "ll": [
+   46.87,
+   -121.71
+  ],
+  "see": 53,
+  "bed": 6,
+  "lang": 37,
+  "lvl": "guide",
+  "near": [
+   3829,
+   "nyc"
+  ],
+  "score": 21.1
+ },
+ {
+  "q": "Q100",
+  "wv": "Boston",
+  "ar": "بوسطن",
+  "arw": "بوسطن",
+  "enw": "Boston",
+  "ll": [
+   42.359,
+   -71.056
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 186,
+  "lvl": "guide",
+  "near": [
+   307,
+   "nyc"
+  ],
+  "score": 21.0
+ },
+ {
+  "q": "Q49149",
+  "wv": "Nantucket",
+  "ar": "نانتوكيت",
+  "arw": "نانتوكيت",
+  "enw": "Nantucket",
+  "ll": [
+   41.2833,
+   -70.0994
+  ],
+  "see": 16,
+  "bed": 22,
+  "lang": 63,
+  "lvl": "guide",
+  "near": [
+   334,
+   "nyc"
+  ],
+  "score": 21.0
+ },
+ {
+  "q": "Q49266",
+  "wv": "Wichita",
+  "ar": "ويتشيتا",
+  "arw": "ويتشيتا",
+  "enw": "Wichita, Kansas",
+  "ll": [
+   37.6889,
+   -97.3361
+  ],
+  "see": 18,
+  "bed": 6,
+  "lang": 104,
+  "lvl": "usable",
+  "near": [
+   2032,
+   "nyc"
+  ],
+  "score": 20.9
+ },
+ {
+  "q": "Q372093",
+  "wv": "Olympic National Park",
+  "ar": "المتنزه الأولمبي الوطني",
+  "arw": "المتنزه الأولمبي الوطني",
+  "enw": "Olympic National Park",
+  "ll": [
+   47.79,
+   -123.81
+  ],
+  "see": 41,
+  "bed": 17,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   3973,
+   "nyc"
+  ],
+  "score": 20.9
+ },
+ {
+  "q": "Q49145",
+  "wv": "New Haven",
+  "ar": "نيو هيفن",
+  "arw": "نيو هيفن (كونيتيكت)",
+  "enw": "New Haven, Connecticut",
+  "ll": [
+   41.297,
+   -72.93
+  ],
+  "see": 18,
+  "bed": 6,
+  "lang": 102,
+  "lvl": "usable",
+  "near": [
+   112,
+   "nyc"
+  ],
+  "score": 20.7
+ },
+ {
+  "q": "Q199797",
+  "wv": "Tacoma",
+  "ar": "تاكوما",
+  "arw": "تاكوما (واشنطن)",
+  "enw": "Tacoma, Washington",
+  "ll": [
+   47.241,
+   -122.46
+  ],
+  "see": 17,
+  "bed": 14,
+  "lang": 91,
+  "lvl": "usable",
+  "near": [
+   3880,
+   "nyc"
+  ],
+  "score": 20.7
+ },
+ {
+  "q": "Q1345",
+  "wv": "Philadelphia",
+  "ar": "فيلادلفيا",
+  "arw": "فيلادلفيا",
+  "enw": "Philadelphia",
+  "ll": [
+   39.9538,
+   -75.1625
+  ],
+  "see": 19,
+  "bed": 0,
+  "lang": 183,
+  "lvl": "usable",
+  "near": [
+   129,
+   "nyc"
+  ],
+  "score": 20.6
+ },
+ {
+  "q": "Q242111",
+  "wv": "Death Valley National Park",
+  "ar": "متنزه وادي الموت الوطني",
+  "arw": "متنزه وادي الموت الوطني",
+  "enw": "Death Valley National Park",
+  "ll": [
+   36.45,
+   -117.09
+  ],
+  "see": 37,
+  "bed": 14,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   3686,
+   "miami"
+  ],
+  "score": 20.4
+ },
+ {
+  "q": "Q23768",
+  "wv": "Las Vegas",
+  "ar": "لاس فيغاس",
+  "arw": "لاس فيغاس",
+  "enw": "Las Vegas",
+  "ll": [
+   36.1721,
+   -115.14
+  ],
+  "see": 10,
+  "bed": 0,
+  "lang": 170,
+  "lvl": "guide",
+  "near": [
+   3509,
+   "miami"
+  ],
+  "score": 20.0
+ },
+ {
+  "q": "Q541856",
+  "wv": "Canyonlands National Park",
+  "ar": "متنزه كانيونلاندز الوطني",
+  "arw": "متنزه كانيونلاندز الوطني",
+  "enw": "Canyonlands National Park",
+  "ll": [
+   38.1669,
+   -109.7597
+  ],
+  "see": 40,
+  "bed": 2,
+  "lang": 40,
+  "lvl": "guide",
+  "near": [
+   3062,
+   "nyc"
+  ],
+  "score": 20.0
+ },
+ {
+  "q": "Q216258",
+  "wv": "Hilo",
+  "ar": "هيلو",
+  "arw": "هيلو (هاواي)",
+  "enw": "Hilo, Hawaii",
+  "ll": [
+   19.7297,
+   -155.09
+  ],
+  "see": 14,
+  "bed": 9,
+  "lang": 64,
+  "lvl": "guide",
+  "near": [
+   7615,
+   "miami"
+  ],
+  "score": 19.9
+ },
+ {
+  "q": "Q166304",
+  "wv": "Billings",
+  "ar": "بيلينغز",
+  "arw": "بيلينغز",
+  "enw": "Billings, Montana",
+  "ll": [
+   45.7838,
+   -108.5056
+  ],
+  "see": 19,
+  "bed": 4,
+  "lang": 94,
+  "lvl": "usable",
+  "near": [
+   2827,
+   "nyc"
+  ],
+  "score": 19.8
+ },
+ {
+  "q": "Q16559",
+  "wv": "Austin",
+  "ar": "أوستن",
+  "arw": "أوستن (تكساس)",
+  "enw": "Austin, Texas",
+  "ll": [
+   30.2677,
+   -97.743
+  ],
+  "see": 17,
+  "bed": 0,
+  "lang": 157,
+  "lvl": "usable",
+  "near": [
+   1797,
+   "miami"
+  ],
+  "score": 19.8
+ },
+ {
+  "q": "Q28260",
+  "wv": "Lincoln (Nebraska)",
+  "ar": "لنكن",
+  "arw": "لينكون (نبراسكا)",
+  "enw": "Lincoln, Nebraska",
+  "ll": [
+   40.8,
+   -96.688
+  ],
+  "see": 15,
+  "bed": 2,
+  "lang": 125,
+  "lvl": "usable",
+  "near": [
+   1905,
+   "nyc"
+  ],
+  "score": 19.7
+ },
+ {
+  "q": "Q735202",
+  "wv": "Joshua Tree National Park",
+  "ar": "حديقة شجرة جوشوا الوطنية",
+  "arw": "حديقة شجرة جوشوا الوطنية",
+  "enw": "Joshua Tree National Park",
+  "ll": [
+   33.9,
+   -115.89
+  ],
+  "see": 27,
+  "bed": 9,
+  "lang": 38,
+  "lvl": "usable",
+  "near": [
+   3545,
+   "miami"
+  ],
+  "score": 19.2
+ },
+ {
+  "q": "Q163515",
+  "wv": "Isle Royale National Park",
+  "ar": "حديقة الجزيرة الملكية الوطنية",
+  "arw": "حديقة الجزيرة الملكية الوطنية",
+  "enw": "Isle Royale National Park",
+  "ll": [
+   48.03,
+   -88.82
+  ],
+  "see": 13,
+  "bed": 37,
+  "lang": 32,
+  "lvl": "star",
+  "near": [
+   1427,
+   "nyc"
+  ],
+  "score": 19.2
+ },
+ {
+  "q": "Q373567",
+  "wv": "Glacier National Park (Montana)",
+  "ar": "الحديقة الوطنية الجليدية",
+  "arw": "الحديقة الوطنية الجليدية",
+  "enw": "Glacier National Park (U.S.)",
+  "ll": [
+   48.68,
+   -113.79
+  ],
+  "see": 13,
+  "bed": 19,
+  "lang": 56,
+  "lvl": "guide",
+  "near": [
+   3226,
+   "nyc"
+  ],
+  "score": 19.2
+ },
+ {
+  "q": "Q128133",
+  "wv": "Niagara Falls (New York)",
+  "ar": "نياجارا فولز",
+  "arw": "نياجارا فولز (نيويورك)",
+  "enw": "Niagara Falls, New York",
+  "ll": [
+   43.0955,
+   -79.0558
+  ],
+  "see": 13,
+  "bed": 3,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   495,
+   "nyc"
+  ],
+  "score": 18.9
+ },
+ {
+  "q": "Q523240",
+  "wv": "Concord (Massachusetts)",
+  "ar": "كونكورد",
+  "arw": "كونكورد (ماساتشوستس)",
+  "enw": "Concord, Massachusetts",
+  "ll": [
+   42.4603,
+   -71.3494
+  ],
+  "see": 24,
+  "bed": 6,
+  "lang": 52,
+  "lvl": "usable",
+  "near": [
+   295,
+   "nyc"
+  ],
+  "score": 18.9
+ },
+ {
+  "q": "Q192517",
+  "wv": "Boulder",
+  "ar": "بولدر",
+  "arw": "بولدر (كولورادو)",
+  "enw": "Boulder, Colorado",
+  "ll": [
+   40.0159,
+   -105.2792
+  ],
+  "see": 15,
+  "bed": 13,
+  "lang": 79,
+  "lvl": "usable",
+  "near": [
+   2636,
+   "nyc"
+  ],
+  "score": 18.9
+ },
+ {
+  "q": "Q671288",
+  "wv": "Bend",
+  "ar": "بيند",
+  "arw": "بيند",
+  "enw": "Bend, Oregon",
+  "ll": [
+   44.0564,
+   -121.3081
+  ],
+  "see": 20,
+  "bed": 10,
+  "lang": 54,
+  "lvl": "usable",
+  "near": [
+   3849,
+   "nyc"
+  ],
+  "score": 18.8
+ },
+ {
+  "q": "Q31058",
+  "wv": "Burlington (Vermont)",
+  "ar": "برلينغتون",
+  "arw": "برلينغتون",
+  "enw": "Burlington, Vermont",
+  "ll": [
+   44.4762,
+   -73.2055
+  ],
+  "see": 15,
+  "bed": 8,
+  "lang": 85,
+  "lvl": "usable",
+  "near": [
+   424,
+   "nyc"
+  ],
+  "score": 18.8
+ },
+ {
+  "q": "Q16565",
+  "wv": "Charlotte",
+  "ar": "شارلوت",
+  "arw": "شارلوت (كارولاينا الشمالية)",
+  "enw": "Charlotte, North Carolina",
+  "ll": [
+   35.2269,
+   -80.8433
+  ],
+  "see": 15,
+  "bed": 0,
+  "lang": 115,
+  "lvl": "usable",
+  "near": [
+   854,
+   "nyc"
+  ],
+  "score": 18.6
+ },
+ {
+  "q": "Q65",
+  "wv": "Los Angeles",
+  "ar": "لوس أنجلوس",
+  "arw": "لوس أنجلوس",
+  "enw": "Los Angeles",
+  "ll": [
+   34.0541,
+   -118.2417
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 235,
+  "lvl": "usable",
+  "near": [
+   3763,
+   "miami"
+  ],
+  "score": 18.0
+ },
+ {
+  "q": "Q139564",
+  "wv": "Atlantic City",
+  "ar": "أتلانتيك سيتي",
+  "arw": "أتلانتيك سيتي",
+  "enw": "Atlantic City, New Jersey",
+  "ll": [
+   39.365,
+   -74.439
+  ],
+  "see": 13,
+  "bed": 17,
+  "lang": 78,
+  "lvl": "usable",
+  "near": [
+   154,
+   "nyc"
+  ],
+  "score": 18.0
+ },
+ {
+  "q": "Q430267",
+  "wv": "Bellingham (Washington)",
+  "ar": "بيلينغام",
+  "arw": "بيلينغام (مدينة)",
+  "enw": "Bellingham, Washington",
+  "ll": [
+   48.7594,
+   -122.4883
+  ],
+  "see": 19,
+  "bed": 7,
+  "lang": 61,
+  "lvl": "usable",
+  "near": [
+   3863,
+   "nyc"
+  ],
+  "score": 18.0
+ },
+ {
+  "q": "Q6106",
+  "wv": "Portland (Oregon)",
+  "ar": "بورتلاند",
+  "arw": "بورتلاند (أوريغون)",
+  "enw": "Portland, Oregon",
+  "ll": [
+   45.521,
+   -122.649
+  ],
+  "see": 4,
+  "bed": 0,
+  "lang": 125,
+  "lvl": "guide",
+  "near": [
+   3923,
+   "nyc"
+  ],
+  "score": 17.6
+ },
+ {
+  "q": "Q206859",
+  "wv": "Walt Disney World",
+  "ar": "عالم والت ديزني",
+  "arw": "عالم والت ديزني",
+  "enw": "Walt Disney World",
+  "ll": [
+   28.38,
+   -81.56
+  ],
+  "see": 0,
+  "bed": 1,
+  "lang": 50,
+  "lvl": "star",
+  "near": [
+   321,
+   "miami"
+  ],
+  "score": 17.5
+ },
+ {
+  "q": "Q28271",
+  "wv": "Annapolis",
+  "ar": "أنابولس",
+  "arw": "أنابولس",
+  "enw": "Annapolis, Maryland",
+  "ll": [
+   38.9767,
+   -76.4899
+  ],
+  "see": 12,
+  "bed": 8,
+  "lang": 122,
+  "lvl": "outline",
+  "near": [
+   286,
+   "nyc"
+  ],
+  "score": 17.5
+ },
+ {
+  "q": "Q306216",
+  "wv": "Badlands National Park",
+  "ar": "حديقة بادلاندز الوطنية",
+  "arw": "حديقة بادلاندز الوطنية",
+  "enw": "Badlands National Park",
+  "ll": [
+   43.75,
+   -102.5
+  ],
+  "see": 28,
+  "bed": 3,
+  "lang": 38,
+  "lvl": "usable",
+  "near": [
+   2358,
+   "nyc"
+  ],
+  "score": 17.2
+ },
+ {
+  "q": "Q859413",
+  "wv": "Big Sur",
+  "ar": "بيغ سور",
+  "arw": "بيغ سور",
+  "enw": "Big Sur",
+  "ll": [
+   36.1,
+   -121.6
+  ],
+  "see": 13,
+  "bed": 16,
+  "lang": 31,
+  "lvl": "guide",
+  "near": [
+   4084,
+   "miami"
+  ],
+  "score": 17.1
+ },
+ {
+  "q": "Q777183",
+  "wv": "Rocky Mountain National Park",
+  "ar": "منتزه جبل روكي الوطني",
+  "arw": "منتزه جبل روكي الوطني",
+  "enw": "Rocky Mountain National Park",
+  "ll": [
+   40.3333,
+   -105.7089
+  ],
+  "see": 13,
+  "bed": 8,
+  "lang": 38,
+  "lvl": "guide",
+  "near": [
+   2665,
+   "nyc"
+  ],
+  "score": 17.0
+ },
+ {
+  "q": "Q1012971",
+  "wv": "Lahaina",
+  "ar": "لاهاينا",
+  "arw": "لاهاينا (هاواي)",
+  "enw": "Lahaina, Hawaii",
+  "ll": [
+   20.8783,
+   -156.6825
+  ],
+  "see": 17,
+  "bed": 15,
+  "lang": 45,
+  "lvl": "usable",
+  "near": [
+   7724,
+   "miami"
+  ],
+  "score": 16.9
+ },
+ {
+  "q": "Q42735",
+  "wv": "Olympia (Washington)",
+  "ar": "أولمبيا",
+  "arw": "أولمبيا (واشنطن)",
+  "enw": "Olympia, Washington",
+  "ll": [
+   47.0425,
+   -122.8931
+  ],
+  "see": 8,
+  "bed": 2,
+  "lang": 119,
+  "lvl": "usable",
+  "near": [
+   3915,
+   "nyc"
+  ],
+  "score": 16.8
+ },
+ {
+  "q": "Q79441",
+  "wv": "Homer",
+  "ar": "هومير",
+  "arw": "هومير (ألاسكا)",
+  "enw": "Homer, Alaska",
+  "ll": [
+   59.65,
+   -151.46
+  ],
+  "see": 7,
+  "bed": 12,
+  "lang": 55,
+  "lvl": "guide",
+  "near": [
+   5532,
+   "nyc"
+  ],
+  "score": 16.7
+ },
+ {
+  "q": "Q213325",
+  "wv": "Rapid City",
+  "ar": "رابيد سيتي",
+  "arw": "رابيد سيتي",
+  "enw": "Rapid City, South Dakota",
+  "ll": [
+   44.0806,
+   -103.2311
+  ],
+  "see": 15,
+  "bed": 7,
+  "lang": 61,
+  "lvl": "usable",
+  "near": [
+   2416,
+   "nyc"
+  ],
+  "score": 16.4
+ },
+ {
+  "q": "Q464004",
+  "wv": "Great Smoky Mountains National Park",
+  "ar": "حديقة جبال غريت سموكي الوطنية",
+  "arw": "حديقة جبال غريت سموكي الوطنية",
+  "enw": "Great Smoky Mountains National Park",
+  "ll": [
+   35.6007,
+   -83.5088
+  ],
+  "see": 2,
+  "bed": 12,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   1005,
+   "nyc"
+  ],
+  "score": 16.1
+ },
+ {
+  "q": "Q169962",
+  "wv": "Lake Tahoe",
+  "ar": "بحيرة تاهو",
+  "arw": "بحيرة تاهو",
+  "enw": "Lake Tahoe",
+  "ll": [
+   39.0917,
+   -120.0417
+  ],
+  "see": 20,
+  "bed": 0,
+  "lang": 59,
+  "lvl": "usable",
+  "near": [
+   3885,
+   "nyc"
+  ],
+  "score": 15.9
+ },
+ {
+  "q": "Q33264",
+  "wv": "Las Cruces",
+  "ar": "لاس كروسيس",
+  "arw": "لاس كروسيس (نيومكسيكو)",
+  "enw": "Las Cruces, New Mexico",
+  "ll": [
+   32.3197,
+   -106.7653
+  ],
+  "see": 12,
+  "bed": 6,
+  "lang": 73,
+  "lvl": "usable",
+  "near": [
+   2681,
+   "miami"
+  ],
+  "score": 15.9
+ },
+ {
+  "q": "Q23556",
+  "wv": "Atlanta",
+  "ar": "أتلانتا",
+  "arw": "أتلانتا",
+  "enw": "Atlanta",
+  "ll": [
+   33.75,
+   -84.3911
+  ],
+  "see": 7,
+  "bed": 0,
+  "lang": 183,
+  "lvl": "usable",
+  "near": [
+   976,
+   "miami"
+  ],
+  "score": 15.8
+ },
+ {
+  "q": "Q871285",
+  "wv": "Jackson (Wyoming)",
+  "ar": "جاكسون",
+  "arw": "جاكسون (وايومنغ)",
+  "enw": "Jackson, Wyoming",
+  "ll": [
+   43.4745,
+   -110.7757
+  ],
+  "see": 14,
+  "bed": 30,
+  "lang": 46,
+  "lvl": "usable",
+  "near": [
+   3024,
+   "nyc"
+  ],
+  "score": 15.8
+ },
+ {
+  "q": "Q16555",
+  "wv": "Houston",
+  "ar": "هيوستن",
+  "arw": "هيوستن",
+  "enw": "Houston",
+  "ll": [
+   29.7623,
+   -95.3697
+  ],
+  "see": 7,
+  "bed": 0,
+  "lang": 167,
+  "lvl": "usable",
+  "near": [
+   1561,
+   "miami"
+  ],
+  "score": 15.8
+ },
+ {
+  "q": "Q694550",
+  "wv": "Gettysburg",
+  "ar": "جيتيسبيرغ",
+  "arw": "جيتيسبيرغ (بنسلفانيا)",
+  "enw": "Gettysburg, Pennsylvania",
+  "ll": [
+   39.8283,
+   -77.2322
+  ],
+  "see": 11,
+  "bed": 10,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   290,
+   "nyc"
+  ],
+  "score": 15.4
+ },
+ {
+  "q": "Q488004",
+  "wv": "Palm Springs",
+  "ar": "بالم سبرينغس",
+  "arw": "بالم سبرينغس",
+  "enw": "Palm Springs, California",
+  "ll": [
+   33.824,
+   -116.53
+  ],
+  "see": 7,
+  "bed": 31,
+  "lang": 74,
+  "lvl": "usable",
+  "near": [
+   3604,
+   "miami"
+  ],
+  "score": 15.3
+ },
+ {
+  "q": "Q1163799",
+  "wv": "North Cascades National Park",
+  "ar": "منتزه شمال كاسكيدز الوطني",
+  "arw": "متنزه شمال كاسكيدز الوطني",
+  "enw": "North Cascades National Park",
+  "ll": [
+   48.4831,
+   -120.9115
+  ],
+  "see": 15,
+  "bed": 11,
+  "lang": 35,
+  "lvl": "usable",
+  "near": [
+   3751,
+   "nyc"
+  ],
+  "score": 15.2
+ },
+ {
+  "q": "Q627970",
+  "wv": "Kailua-Kona",
+  "ar": "كايلوا-كونا",
+  "arw": "كايلوا-كونا",
+  "enw": "Kailua-Kona, Hawaii",
+  "ll": [
+   19.65,
+   -155.9942
+  ],
+  "see": 17,
+  "bed": 8,
+  "lang": 32,
+  "lvl": "usable",
+  "near": [
+   7706,
+   "miami"
+  ],
+  "score": 15.1
+ },
+ {
+  "q": "Q222695",
+  "wv": "Grand Teton National Park",
+  "ar": "متنزه غراند تيتون الوطني",
+  "arw": "متنزه غراند تيتون الوطني",
+  "enw": "Grand Teton National Park",
+  "ll": [
+   43.838,
+   -110.705
+  ],
+  "see": 12,
+  "bed": 11,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   3014,
+   "nyc"
+  ],
+  "score": 15.1
+ },
+ {
+  "q": "Q16868",
+  "wv": "Laredo",
+  "ar": "لاريدو",
+  "arw": "لاريدو",
+  "enw": "Laredo, Texas",
+  "ll": [
+   27.507,
+   -99.5066
+  ],
+  "see": 7,
+  "bed": 9,
+  "lang": 76,
+  "lvl": "usable",
+  "near": [
+   1933,
+   "miami"
+  ],
+  "score": 15.1
+ },
+ {
+  "q": "Q495361",
+  "wv": "Redding",
+  "ar": "ردينغ",
+  "arw": "ردينغ (كاليفورنيا)",
+  "enw": "Redding, California",
+  "ll": [
+   40.5767,
+   -122.3703
+  ],
+  "see": 11,
+  "bed": 8,
+  "lang": 58,
+  "lvl": "usable",
+  "near": [
+   4027,
+   "nyc"
+  ],
+  "score": 14.9
+ },
+ {
+  "q": "Q152820",
+  "wv": "Cuyahoga Valley National Park",
+  "ar": "حديقة وادي كوياهوجا الوطنية",
+  "arw": "حديقة وادي كوياهوجا الوطنية",
+  "enw": "Cuyahoga Valley National Park",
+  "ll": [
+   41.252,
+   -81.568
+  ],
+  "see": 19,
+  "bed": 4,
+  "lang": 33,
+  "lvl": "usable",
+  "near": [
+   637,
+   "nyc"
+  ],
+  "score": 14.7
+ },
+ {
+  "q": "Q488702",
+  "wv": "Eureka",
+  "ar": "يوريكا",
+  "arw": "يوريكا (كاليفورنيا)",
+  "enw": "Eureka, California",
+  "ll": [
+   40.8019,
+   -124.1636
+  ],
+  "see": 12,
+  "bed": 4,
+  "lang": 65,
+  "lvl": "usable",
+  "near": [
+   4165,
+   "nyc"
+  ],
+  "score": 14.6
+ },
+ {
+  "q": "Q499681",
+  "wv": "Coeur d'Alene",
+  "ar": "كويور دي أليني",
+  "arw": "كويور دي أليني (أيداهو)",
+  "enw": "Coeur d'Alene, Idaho",
+  "ll": [
+   47.6928,
+   -116.7799
+  ],
+  "see": 14,
+  "bed": 2,
+  "lang": 63,
+  "lvl": "usable",
+  "near": [
+   3450,
+   "nyc"
+  ],
+  "score": 14.5
+ },
+ {
+  "q": "Q274131",
+  "wv": "Everglades National Park",
+  "ar": "حديقة إيفرغلاديس الوطنية",
+  "arw": "حديقة إيفرجليدس الوطنية",
+  "enw": "Everglades National Park",
+  "ll": [
+   25.39,
+   -80.95
+  ],
+  "see": 13,
+  "bed": 2,
+  "lang": 64,
+  "lvl": "usable",
+  "near": [
+   93,
+   "miami"
+  ],
+  "score": 14.2
+ },
+ {
+  "q": "Q37320",
+  "wv": "Cleveland",
+  "ar": "كليفلاند",
+  "arw": "كليفلاند",
+  "enw": "Cleveland",
+  "ll": [
+   41.5045,
+   -81.6906
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 125,
+  "lvl": "usable",
+  "near": [
+   649,
+   "nyc"
+  ],
+  "score": 14.2
+ },
+ {
+  "q": "Q1427197",
+  "wv": "Big Bend National Park",
+  "ar": "حديقة بيغ بند الوطنية",
+  "arw": "حديقة بيغ بند الوطنية",
+  "enw": "Big Bend National Park",
+  "ll": [
+   29.25,
+   -103.25
+  ],
+  "see": 4,
+  "bed": 5,
+  "lang": 35,
+  "lvl": "star",
+  "near": [
+   2308,
+   "miami"
+  ],
+  "score": 14.2
+ },
+ {
+  "q": "Q163749",
+  "wv": "West Palm Beach",
+  "ar": "ويست بالم بيتش",
+  "arw": "ويست بالم بيتش",
+  "enw": "West Palm Beach, Florida",
+  "ll": [
+   26.7145,
+   -80.0527
+  ],
+  "see": 6,
+  "bed": 9,
+  "lang": 63,
+  "lvl": "usable",
+  "near": [
+   104,
+   "miami"
+  ],
+  "score": 13.7
+ },
+ {
+  "q": "Q223969",
+  "wv": "Arches National Park",
+  "ar": "حديقة الأقواس الوطنية",
+  "arw": "حديقة الأقواس الوطنية",
+  "enw": "Arches National Park",
+  "ll": [
+   38.72,
+   -109.595
+  ],
+  "see": 9,
+  "bed": 1,
+  "lang": 45,
+  "lvl": "guide",
+  "near": [
+   3031,
+   "nyc"
+  ],
+  "score": 13.7
+ },
+ {
+  "q": "Q43981",
+  "wv": "Ketchikan",
+  "ar": "كيتشيكان",
+  "arw": "كيتشيكان",
+  "enw": "Ketchikan, Alaska",
+  "ll": [
+   55.3477,
+   -131.6643
+  ],
+  "see": 11,
+  "bed": 2,
+  "lang": 66,
+  "lvl": "usable",
+  "near": [
+   4437,
+   "nyc"
+  ],
+  "score": 13.6
+ },
+ {
+  "q": "Q4675",
+  "wv": "Mount St. Helens",
+  "ar": "جبل سانت هيلين",
+  "arw": "جبل سانت هيلين",
+  "enw": "Mount St. Helens",
+  "ll": [
+   46.2,
+   -122.2
+  ],
+  "see": 9,
+  "bed": 0,
+  "lang": 79,
+  "lvl": "usable",
+  "near": [
+   3877,
+   "nyc"
+  ],
+  "score": 13.2
+ },
+ {
+  "q": "Q982881",
+  "wv": "South Padre Island",
+  "ar": "جزيرة ساوث بادري",
+  "arw": "جزيرة ساوث بادري (تكساس)",
+  "enw": "South Padre Island, Texas",
+  "ll": [
+   26.1036,
+   -97.1647
+  ],
+  "see": 11,
+  "bed": 11,
+  "lang": 30,
+  "lvl": "usable",
+  "near": [
+   1702,
+   "miami"
+  ],
+  "score": 13.2
+ },
+ {
+  "q": "Q254861",
+  "wv": "Waikiki",
+  "ar": "وايكيكي",
+  "arw": "وايكيكي",
+  "enw": "Waikīkī",
+  "ll": [
+   21.2752,
+   -157.8312
+  ],
+  "see": 8,
+  "bed": 20,
+  "lang": 38,
+  "lvl": "usable",
+  "near": [
+   7820,
+   "miami"
+  ],
+  "score": 12.7
+ },
+ {
+  "q": "Q1137669",
+  "wv": "Theodore Roosevelt National Park",
+  "ar": "حديقة ثيودور روزفلت الوطنية",
+  "arw": "حديقة ثيودور روزفلت الوطنية",
+  "enw": "Theodore Roosevelt National Park",
+  "ll": [
+   46.95,
+   -103.455
+  ],
+  "see": 14,
+  "bed": 3,
+  "lang": 35,
+  "lvl": "usable",
+  "near": [
+   2445,
+   "nyc"
+  ],
+  "score": 12.5
+ },
+ {
+  "q": "Q1001134",
+  "wv": "Hilton Head Island",
+  "ar": "جزيرة هيلتون هيد",
+  "arw": "جزيرة هيلتون هيد (كارولاينا الجنوبية)",
+  "enw": "Hilton Head Island, South Carolina",
+  "ll": [
+   32.1789,
+   -80.7431
+  ],
+  "see": 8,
+  "bed": 9,
+  "lang": 38,
+  "lvl": "usable",
+  "near": [
+   714,
+   "miami"
+  ],
+  "score": 12.4
+ },
+ {
+  "q": "Q79809",
+  "wv": "Utqiagvik",
+  "ar": "بارو",
+  "arw": "بارو (ألاسكا)",
+  "enw": "Utqiagvik, Alaska",
+  "ll": [
+   71.2906,
+   -156.7886
+  ],
+  "see": 6,
+  "bed": 3,
+  "lang": 70,
+  "lvl": "usable",
+  "near": [
+   5514,
+   "nyc"
+  ],
+  "score": 12.2
+ },
+ {
+  "q": "Q205952",
+  "wv": "Hawaii Volcanoes National Park",
+  "ar": "حديقة براكين هاواي الوطنية",
+  "arw": "متنزه براكين هاواي الوطني",
+  "enw": "Hawaiʻi Volcanoes National Park",
+  "ll": [
+   19.397,
+   -155.29
+  ],
+  "see": 8,
+  "bed": 4,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   7647,
+   "miami"
+  ],
+  "score": 11.6
+ },
+ {
+  "q": "Q261577",
+  "wv": "Glacier Bay National Park",
+  "ar": "خليج ومحمية غليسر الوطنية",
+  "arw": "خليج ومحمية غليسر الوطنية",
+  "enw": "Glacier Bay National Park and Preserve",
+  "ll": [
+   58.7,
+   -137
+  ],
+  "see": 15,
+  "bed": 5,
+  "lang": 44,
+  "lvl": "outline",
+  "near": [
+   4736,
+   "nyc"
+  ],
+  "score": 11.3
+ },
+ {
+  "q": "Q239304",
+  "wv": "Crater Lake National Park",
+  "ar": "حديقة بحيرة كريتر الوطنية",
+  "arw": "حديقة بحيرة كريتر الوطنية",
+  "enw": "Crater Lake National Park",
+  "ll": [
+   42.942,
+   -122.106
+  ],
+  "see": 9,
+  "bed": 5,
+  "lang": 37,
+  "lvl": "usable",
+  "near": [
+   3938,
+   "nyc"
+  ],
+  "score": 11.3
+ },
+ {
+  "q": "Q205842",
+  "wv": "Aspen",
+  "ar": "أسبن",
+  "arw": "أسبن (كولورادو)",
+  "enw": "Aspen, Colorado",
+  "ll": [
+   39.1911,
+   -106.8175
+  ],
+  "see": 4,
+  "bed": 0,
+  "lang": 74,
+  "lvl": "usable",
+  "near": [
+   2785,
+   "nyc"
+  ],
+  "score": 10.8
+ },
+ {
+  "q": "Q1050549",
+  "wv": "Thousand Islands",
+  "ar": "ألف جزيرة",
+  "arw": "ألف جزيرة",
+  "enw": "Thousand Islands",
+  "ll": [
+   44.341,
+   -76.001
+  ],
+  "see": 11,
+  "bed": 12,
+  "lang": 33,
+  "lvl": "outline",
+  "near": [
+   435,
+   "nyc"
+  ],
+  "score": 10.5
+ },
+ {
+  "q": "Q79985",
+  "wv": "Kodiak",
+  "ar": "كودياك",
+  "arw": "كودياك",
+  "enw": "Kodiak, Alaska",
+  "ll": [
+   57.7931,
+   -152.3942
+  ],
+  "see": 5,
+  "bed": 1,
+  "lang": 61,
+  "lvl": "usable",
+  "near": [
+   5639,
+   "nyc"
+  ],
+  "score": 10.4
+ },
+ {
+  "q": "Q337396",
+  "wv": "Acadia National Park",
+  "ar": "حديقة أكاديا الوطنية",
+  "arw": "حديقة أكاديا الوطنية",
+  "enw": "Acadia National Park",
+  "ll": [
+   44.222,
+   -68.33
+  ],
+  "see": 7,
+  "bed": 3,
+  "lang": 43,
+  "lvl": "usable",
+  "near": [
+   608,
+   "nyc"
+  ],
+  "score": 10.4
+ },
+ {
+  "q": "Q550498",
+  "wv": "Stowe",
+  "ar": "ستو",
+  "arw": "ستو (فيرمونت)",
+  "enw": "Stowe, Vermont",
+  "ll": [
+   44.4653,
+   -72.6844
+  ],
+  "see": 3,
+  "bed": 10,
+  "lang": 27,
+  "lvl": "usable",
+  "near": [
+   431,
+   "nyc"
+  ],
+  "score": 9.8
+ },
+ {
+  "q": "Q676206",
+  "wv": "Saguaro National Park",
+  "ar": "منتزه ساغوارو الوطني",
+  "arw": "منتزه ساغوارو الوطني",
+  "enw": "Saguaro National Park",
+  "ll": [
+   32.25,
+   -110.5
+  ],
+  "see": 5,
+  "bed": 6,
+  "lang": 34,
+  "lvl": "usable",
+  "near": [
+   3028,
+   "miami"
+  ],
+  "score": 9.8
+ },
+ {
+  "q": "Q6023179",
+  "wv": "Indiana Dunes National Park",
+  "ar": "حديقة كثبان إنديانا الوطنية",
+  "arw": "حديقة كثبان إنديانا الوطنية",
+  "enw": "Indiana Dunes National Park",
+  "ll": [
+   41.6481,
+   -87.1081
+  ],
+  "see": 9,
+  "bed": 2,
+  "lang": 18,
+  "lvl": "usable",
+  "near": [
+   1100,
+   "nyc"
+  ],
+  "score": 8.8
+ },
+ {
+  "q": "Q370501",
+  "wv": "Guadalupe Mountains National Park",
+  "ar": "حديقة جبال غوادالوبي الوطنية",
+  "arw": "حديقة جبال غوادالوبي الوطنية",
+  "enw": "Guadalupe Mountains National Park",
+  "ll": [
+   31.9167,
+   -104.8667
+  ],
+  "see": 4,
+  "bed": 3,
+  "lang": 31,
+  "lvl": "usable",
+  "near": [
+   2497,
+   "miami"
+  ],
+  "score": 8.2
+ },
+ {
+  "q": "Q1137640",
+  "wv": "Haleakalā National Park",
+  "ar": "حديقة هاليكالا الوطنية",
+  "arw": "حديقة هاليكالا الوطنية",
+  "enw": "Haleakalā National Park",
+  "ll": [
+   20.7167,
+   -156.167
+  ],
+  "see": 0,
+  "bed": 7,
+  "lang": 33,
+  "lvl": "usable",
+  "near": [
+   7681,
+   "miami"
+  ],
+  "score": 8.1
+ },
+ {
+  "q": "Q1139053",
+  "wv": "Craters of the Moon National Monument",
+  "ar": "محمية وفوهات نصب القمر الوطني",
+  "arw": "محمية وفوهات نصب القمر الوطني",
+  "enw": "Craters of the Moon National Monument and Preserve",
+  "ll": [
+   43.14,
+   -113.53
+  ],
+  "see": 6,
+  "bed": 2,
+  "lang": 15,
+  "lvl": "usable",
+  "near": [
+   3250,
+   "nyc"
+  ],
+  "score": 7.3
+ },
+ {
+  "q": "Q461578",
+  "wv": "Amelia Island",
+  "ar": "جزيرة إميليا",
+  "arw": "جزيرة إميليا",
+  "enw": "Amelia Island",
+  "ll": [
+   30.6694,
+   -81.4617
+  ],
+  "see": 3,
+  "bed": 5,
+  "lang": 14,
+  "lvl": "usable",
+  "near": [
+   559,
+   "miami"
+  ],
+  "score": 7.0
+ },
+ {
+  "q": "Q386178",
+  "wv": "Jewel Cave National Monument",
+  "ar": "كهف جويل التذكاري الوطني",
+  "arw": "كهف جويل التذكاري الوطني",
+  "enw": "Jewel Cave National Monument",
+  "ll": [
+   43.7294,
+   -103.8294
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 13,
+  "lvl": "usable",
+  "near": [
+   2465,
+   "nyc"
+  ],
+  "score": 6.5
+ },
+ {
+  "q": "Q532459",
+  "wv": "Kailua",
+  "ar": "كايلو",
+  "arw": "كايلو (هاواي)",
+  "enw": "Kailua, Hawaii",
+  "ll": [
+   21.3975,
+   -157.7394
+  ],
+  "see": 9,
+  "bed": 0,
+  "lang": 35,
+  "lvl": "outline",
+  "near": [
+   7806,
+   "miami"
+  ],
+  "score": 6.5
+ },
+ {
+  "q": "Q41507",
+  "wv": "Green Mountains",
+  "ar": "الجبال الخضراء",
+  "arw": "الجبال الخضراء",
+  "enw": "Green Mountains",
+  "ll": [
+   44.7917,
+   -72.5828
+  ],
+  "see": 2,
+  "bed": 9,
+  "lang": 30,
+  "lvl": "outline",
+  "near": [
+   469,
+   "nyc"
+  ],
+  "score": 6.3
+ },
+ {
+  "q": "Q712296",
+  "wv": "Lake Clark National Park and Preserve",
+  "ar": "منتزه ومحمية بحيرة كلارك الوطنية",
+  "arw": "منتزه ومحمية بحيرة كلارك الوطنية",
+  "enw": "Lake Clark National Park and Preserve",
+  "ll": [
+   60.9667,
+   -153.4167
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 34,
+  "lvl": "outline",
+  "near": [
+   5600,
+   "nyc"
+  ],
+  "score": 5.1
+ },
+ {
+  "q": "Q1321468",
+  "wv": "Ozarks",
+  "ar": "الأوزارك",
+  "arw": "الأوزارك",
+  "enw": "Ozarks",
+  "ll": [
+   37.1822,
+   -92.5159
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 44,
+  "lvl": "outline",
+  "near": [
+   1644,
+   "nyc"
+  ],
+  "score": 4.9
+ },
+ {
+  "q": "Q1200164",
+  "wv": "White Sands National Park",
+  "ar": "منتزه الرمال البيضاء الوطني",
+  "arw": "منتزه الرمال البيضاء الوطني",
+  "enw": "White Sands National Park",
+  "ll": [
+   32.76,
+   -106.302
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 30,
+  "lvl": "outline",
+  "near": [
+   2646,
+   "miami"
+  ],
+  "score": 4.9
+ },
+ {
+  "q": "Q841503",
+  "wv": "Kenai Fjords National Park",
+  "ar": "حديقة مضايق كيناي الوطنية",
+  "arw": "حديقة مضايق كيناي الوطنية",
+  "enw": "Kenai Fjords National Park",
+  "ll": [
+   59.9178,
+   -149.9875
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 32,
+  "lvl": "outline",
+  "near": [
+   5445,
+   "nyc"
+  ],
+  "score": 4.5
+ }
+]

@@ -1,0 +1,1002 @@
+[
+ {
+  "q": "Q8692",
+  "wv": "Bilbao",
+  "ar": "بلباو",
+  "arw": "بلباو",
+  "enw": "Bilbao",
+  "ll": [
+   43.257,
+   -2.9234
+  ],
+  "see": 29,
+  "bed": 12,
+  "lang": 128,
+  "lvl": "guide",
+  "near": [
+   467,
+   "barcelona"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q8818",
+  "wv": "Valencia",
+  "ar": "بلنسية",
+  "arw": "بلنسية",
+  "enw": "Valencia",
+  "ll": [
+   39.4667,
+   -0.3833
+  ],
+  "see": 91,
+  "bed": 28,
+  "lang": 145,
+  "lvl": "guide",
+  "near": [
+   304,
+   "barcelona"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q5831",
+  "wv": "Melilla",
+  "ar": "مليلية",
+  "arw": "مليلية",
+  "enw": "Melilla",
+  "ll": [
+   35.3,
+   -2.95
+  ],
+  "see": 55,
+  "bed": 10,
+  "lang": 145,
+  "lvl": "guide",
+  "near": [
+   206,
+   "malaga"
+  ],
+  "score": 29.3
+ },
+ {
+  "q": "Q10305",
+  "wv": "Zaragoza",
+  "ar": "سرقسطة",
+  "arw": "سرقسطة",
+  "enw": "Zaragoza",
+  "ll": [
+   41.65,
+   -0.8833
+  ],
+  "see": 19,
+  "bed": 17,
+  "lang": 136,
+  "lvl": "usable",
+  "near": [
+   256,
+   "barcelona"
+  ],
+  "score": 28.9
+ },
+ {
+  "q": "Q5818",
+  "wv": "Córdoba (city, Spain)",
+  "ar": "قرطبة",
+  "arw": "قرطبة",
+  "enw": "Córdoba, Spain",
+  "ll": [
+   37.8833,
+   -4.7667
+  ],
+  "see": 18,
+  "bed": 9,
+  "lang": 121,
+  "lvl": "usable",
+  "near": [
+   121,
+   "es_sevillecordoba"
+  ],
+  "score": 28.2
+ },
+ {
+  "q": "Q2807",
+  "wv": "Madrid",
+  "ar": "مدريد",
+  "arw": "مدريد",
+  "enw": "Madrid",
+  "ll": [
+   40.4203,
+   -3.7034
+  ],
+  "see": 4,
+  "bed": 0,
+  "lang": 259,
+  "lvl": "guide",
+  "near": [
+   361,
+   "granada"
+  ],
+  "score": 22.6
+ },
+ {
+  "q": "Q14314",
+  "wv": "Santiago de Compostela",
+  "ar": "شنت ياقُب",
+  "arw": "شنت ياقب (إسبانيا)",
+  "enw": "Santiago de Compostela",
+  "ll": [
+   42.8804,
+   -8.5463
+  ],
+  "see": 15,
+  "bed": 12,
+  "lang": 135,
+  "lvl": "usable",
+  "near": [
+   648,
+   "es_sevillecordoba"
+  ],
+  "score": 22.3
+ },
+ {
+  "q": "Q15088",
+  "wv": "Tarragona",
+  "ar": "طركونة",
+  "arw": "طركونة",
+  "enw": "Tarragona",
+  "ll": [
+   41.116,
+   1.25
+  ],
+  "see": 20,
+  "bed": 8,
+  "lang": 96,
+  "lvl": "usable",
+  "near": [
+   83,
+   "barcelona"
+  ],
+  "score": 21.7
+ },
+ {
+  "q": "Q8826",
+  "wv": "Palma de Mallorca",
+  "ar": "ميورقة",
+  "arw": "ميورقة (مدينة)",
+  "enw": "Palma de Mallorca",
+  "ll": [
+   39.567,
+   2.65
+  ],
+  "see": 13,
+  "bed": 21,
+  "lang": 105,
+  "lvl": "usable",
+  "near": [
+   207,
+   "barcelona"
+  ],
+  "score": 20.3
+ },
+ {
+  "q": "Q11959",
+  "wv": "Alicante",
+  "ar": "لقنت",
+  "arw": "لقنت",
+  "enw": "Alicante",
+  "ll": [
+   38.3453,
+   -0.4831
+  ],
+  "see": 14,
+  "bed": 11,
+  "lang": 98,
+  "lvl": "usable",
+  "near": [
+   303,
+   "granada"
+  ],
+  "score": 20.1
+ },
+ {
+  "q": "Q13153",
+  "wv": "Ronda",
+  "ar": "رندة",
+  "arw": "رندة",
+  "enw": "Ronda",
+  "ll": [
+   36.7372,
+   -5.1647
+  ],
+  "see": 19,
+  "bed": 14,
+  "lang": 73,
+  "lvl": "usable",
+  "near": [
+   67,
+   "malaga"
+  ],
+  "score": 20.0
+ },
+ {
+  "q": "Q10313",
+  "wv": "San Sebastián",
+  "ar": "سان سبستيان",
+  "arw": "سان سبستيان",
+  "enw": "San Sebastián",
+  "ll": [
+   43.3207,
+   -1.9845
+  ],
+  "see": 5,
+  "bed": 20,
+  "lang": 99,
+  "lvl": "guide",
+  "near": [
+   403,
+   "barcelona"
+  ],
+  "score": 19.6
+ },
+ {
+  "q": "Q14325",
+  "wv": "Logroño",
+  "ar": "لوغرونيو",
+  "arw": "لوغرونيو",
+  "enw": "Logroño",
+  "ll": [
+   42.465,
+   -2.4456
+  ],
+  "see": 7,
+  "bed": 13,
+  "lang": 85,
+  "lvl": "guide",
+  "near": [
+   400,
+   "barcelona"
+  ],
+  "score": 19.2
+ },
+ {
+  "q": "Q484799",
+  "wv": "Marbella",
+  "ar": "مربلة",
+  "arw": "مربلة",
+  "enw": "Marbella",
+  "ll": [
+   36.5167,
+   -4.8833
+  ],
+  "see": 14,
+  "bed": 13,
+  "lang": 83,
+  "lvl": "usable",
+  "near": [
+   47,
+   "malaga"
+  ],
+  "score": 18.9
+ },
+ {
+  "q": "Q8757",
+  "wv": "A Coruña",
+  "ar": "قرجيطة",
+  "arw": "قرجيطة",
+  "enw": "A Coruña",
+  "ll": [
+   43.3715,
+   -8.396
+  ],
+  "see": 13,
+  "bed": 6,
+  "lang": 101,
+  "lvl": "usable",
+  "near": [
+   696,
+   "es_sevillecordoba"
+  ],
+  "score": 18.6
+ },
+ {
+  "q": "Q15695",
+  "wv": "Salamanca",
+  "ar": "شلمنقة",
+  "arw": "شلمنقة",
+  "enw": "Salamanca",
+  "ll": [
+   40.9616,
+   -5.6676
+  ],
+  "see": 8,
+  "bed": 10,
+  "lang": 107,
+  "lvl": "usable",
+  "near": [
+   398,
+   "es_sevillecordoba"
+  ],
+  "score": 18.5
+ },
+ {
+  "q": "Q6839",
+  "wv": "Figueres",
+  "ar": "فيغيراس",
+  "arw": "فيغيراس",
+  "enw": "Figueres",
+  "ll": [
+   42.2667,
+   2.965
+  ],
+  "see": 8,
+  "bed": 12,
+  "lang": 69,
+  "lvl": "guide",
+  "near": [
+   118,
+   "barcelona"
+  ],
+  "score": 18.3
+ },
+ {
+  "q": "Q12273",
+  "wv": "Gijón",
+  "ar": "خيخون",
+  "arw": "خيخون",
+  "enw": "Gijón",
+  "ll": [
+   43.533,
+   -5.7
+  ],
+  "see": 13,
+  "bed": 7,
+  "lang": 90,
+  "lvl": "usable",
+  "near": [
+   684,
+   "es_sevillecordoba"
+  ],
+  "score": 18.0
+ },
+ {
+  "q": "Q12233",
+  "wv": "Santander",
+  "ar": "شنت أندر",
+  "arw": "شنت أندر",
+  "enw": "Santander, Spain",
+  "ll": [
+   43.467,
+   -3.8
+  ],
+  "see": 10,
+  "bed": 8,
+  "lang": 100,
+  "lvl": "usable",
+  "near": [
+   542,
+   "barcelona"
+  ],
+  "score": 18.0
+ },
+ {
+  "q": "Q40846",
+  "wv": "Tenerife",
+  "ar": "تنريفه",
+  "arw": "تينيريف",
+  "enw": "Tenerife",
+  "ll": [
+   28.2686,
+   -16.6056
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 114,
+  "lvl": "usable",
+  "near": [
+   1417,
+   "es_sevillecordoba"
+  ],
+  "score": 17.5
+ },
+ {
+  "q": "Q7038",
+  "wv": "Girona",
+  "ar": "جرندة",
+  "arw": "جرندة",
+  "enw": "Girona",
+  "ll": [
+   41.9844,
+   2.8211
+  ],
+  "see": 10,
+  "bed": 9,
+  "lang": 90,
+  "lvl": "usable",
+  "near": [
+   85,
+   "barcelona"
+  ],
+  "score": 17.5
+ },
+ {
+  "q": "Q14317",
+  "wv": "Oviedo",
+  "ar": "أبيط",
+  "arw": "أبيط (إسبانيا)",
+  "enw": "Oviedo",
+  "ll": [
+   43.36,
+   -5.845
+  ],
+  "see": 6,
+  "bed": 8,
+  "lang": 112,
+  "lvl": "usable",
+  "near": [
+   664,
+   "es_sevillecordoba"
+  ],
+  "score": 17.4
+ },
+ {
+  "q": "Q5836",
+  "wv": "Toledo",
+  "ar": "طليطلة",
+  "arw": "طليطلة",
+  "enw": "Toledo, Spain",
+  "ll": [
+   39.8567,
+   -4.0244
+  ],
+  "see": 7,
+  "bed": 6,
+  "lang": 113,
+  "lvl": "usable",
+  "near": [
+   301,
+   "granada"
+  ],
+  "score": 17.2
+ },
+ {
+  "q": "Q11125",
+  "wv": "Lugo",
+  "ar": "لك",
+  "arw": "لك (إسبانيا)",
+  "enw": "Lugo",
+  "ll": [
+   43.0167,
+   -7.55
+  ],
+  "see": 5,
+  "bed": 6,
+  "lang": 127,
+  "lvl": "usable",
+  "near": [
+   639,
+   "es_sevillecordoba"
+  ],
+  "score": 17.0
+ },
+ {
+  "q": "Q216884",
+  "wv": "Costa Brava",
+  "ar": "كوستا برافا",
+  "arw": "كوستا برافا",
+  "enw": "Costa Brava",
+  "ll": [
+   42.0228,
+   3.2245
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 38,
+  "lvl": "guide",
+  "near": [
+   112,
+   "barcelona"
+  ],
+  "score": 16.6
+ },
+ {
+  "q": "Q15682",
+  "wv": "Cádiz",
+  "ar": "قادس",
+  "arw": "قادس",
+  "enw": "Cádiz",
+  "ll": [
+   36.533,
+   -6.283
+  ],
+  "see": 6,
+  "bed": 7,
+  "lang": 104,
+  "lvl": "usable",
+  "near": [
+   99,
+   "es_sevillecordoba"
+  ],
+  "score": 16.4
+ },
+ {
+  "q": "Q8828",
+  "wv": "Mallorca",
+  "ar": "ميورقة",
+  "arw": "ميورقة",
+  "enw": "Mallorca",
+  "ll": [
+   39.624,
+   2.966
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 100,
+  "lvl": "usable",
+  "near": [
+   208,
+   "barcelona"
+  ],
+  "score": 16.3
+ },
+ {
+  "q": "Q15699",
+  "wv": "León (Spain)",
+  "ar": "ليون",
+  "arw": "ليون (إسبانيا)",
+  "enw": "León, Spain",
+  "ll": [
+   42.6056,
+   -5.57
+  ],
+  "see": 7,
+  "bed": 8,
+  "lang": 93,
+  "lvl": "usable",
+  "near": [
+   581,
+   "es_sevillecordoba"
+  ],
+  "score": 16.2
+ },
+ {
+  "q": "Q8745",
+  "wv": "Vigo",
+  "ar": "فيغو",
+  "arw": "فيغو",
+  "enw": "Vigo",
+  "ll": [
+   42.233,
+   -8.716
+  ],
+  "see": 6,
+  "bed": 6,
+  "lang": 98,
+  "lvl": "usable",
+  "near": [
+   587,
+   "es_sevillecordoba"
+  ],
+  "score": 15.6
+ },
+ {
+  "q": "Q15696",
+  "wv": "Zamora (Spain)",
+  "ar": "سمورة",
+  "arw": "سمورة",
+  "enw": "Zamora, Spain",
+  "ll": [
+   41.4989,
+   -5.7556
+  ],
+  "see": 8,
+  "bed": 7,
+  "lang": 79,
+  "lvl": "usable",
+  "near": [
+   457,
+   "es_sevillecordoba"
+  ],
+  "score": 15.1
+ },
+ {
+  "q": "Q5823",
+  "wv": "Ceuta",
+  "ar": "سبتة",
+  "arw": "سبتة",
+  "enw": "Ceuta",
+  "ll": [
+   35.8883,
+   -5.3156
+  ],
+  "see": 12,
+  "bed": 0,
+  "lang": 143,
+  "lvl": "outline",
+  "near": [
+   123,
+   "malaga"
+  ],
+  "score": 14.8
+ },
+ {
+  "q": "Q14323",
+  "wv": "Mérida (Spain)",
+  "ar": "ماردة",
+  "arw": "ماردة (إسبانيا)",
+  "enw": "Mérida, Spain",
+  "ll": [
+   38.9,
+   -6.3333
+  ],
+  "see": 14,
+  "bed": 3,
+  "lang": 96,
+  "lvl": "outline",
+  "near": [
+   171,
+   "es_sevillecordoba"
+  ],
+  "score": 14.6
+ },
+ {
+  "q": "Q15092",
+  "wv": "Castellón",
+  "ar": "قسطلونة",
+  "arw": "قسطلونة (بلنسية)",
+  "enw": "Castellón de la Plana",
+  "ll": [
+   39.9831,
+   -0.0331
+  ],
+  "see": 15,
+  "bed": 6,
+  "lang": 78,
+  "lvl": "outline",
+  "near": [
+   243,
+   "barcelona"
+  ],
+  "score": 14.5
+ },
+ {
+  "q": "Q12225",
+  "wv": "Murcia (city)",
+  "ar": "مرسية",
+  "arw": "مرسية",
+  "enw": "Murcia",
+  "ll": [
+   37.986,
+   -1.13
+  ],
+  "see": 4,
+  "bed": 3,
+  "lang": 107,
+  "lvl": "usable",
+  "near": [
+   235,
+   "granada"
+  ],
+  "score": 14.5
+ },
+ {
+  "q": "Q15679",
+  "wv": "Badajoz",
+  "ar": "بطليوس",
+  "arw": "بطليوس",
+  "enw": "Badajoz",
+  "ll": [
+   38.8789,
+   -6.9669
+  ],
+  "see": 5,
+  "bed": 5,
+  "lang": 89,
+  "lvl": "usable",
+  "near": [
+   186,
+   "es_sevillecordoba"
+  ],
+  "score": 14.1
+ },
+ {
+  "q": "Q10282",
+  "wv": "Pamplona",
+  "ar": "بنبلونة",
+  "arw": "بنبلونة",
+  "enw": "Pamplona",
+  "ll": [
+   42.8183,
+   -1.6442
+  ],
+  "see": 1,
+  "bed": 7,
+  "lang": 100,
+  "lvl": "usable",
+  "near": [
+   352,
+   "barcelona"
+  ],
+  "score": 14.1
+ },
+ {
+  "q": "Q178925",
+  "wv": "Gran Canaria",
+  "ar": "كناريا الكبرى",
+  "arw": "كناريا الكبرى",
+  "enw": "Gran Canaria",
+  "ll": [
+   27.9667,
+   -15.6
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 79,
+  "lvl": "outline",
+  "near": [
+   1379,
+   "es_sevillecordoba"
+  ],
+  "score": 14.0
+ },
+ {
+  "q": "Q10400",
+  "wv": "Almería",
+  "ar": "المرية",
+  "arw": "المرية",
+  "enw": "Almería",
+  "ll": [
+   36.8333,
+   -2.45
+  ],
+  "see": 7,
+  "bed": 7,
+  "lang": 97,
+  "lvl": "outline",
+  "near": [
+   108,
+   "granada"
+  ],
+  "score": 13.2
+ },
+ {
+  "q": "Q99151",
+  "wv": "Ourense",
+  "ar": "أورينسي",
+  "arw": "أورينسي",
+  "enw": "Ourense",
+  "ll": [
+   42.33,
+   -7.87
+  ],
+  "see": 4,
+  "bed": 5,
+  "lang": 81,
+  "lvl": "usable",
+  "near": [
+   572,
+   "es_sevillecordoba"
+  ],
+  "score": 13.0
+ },
+ {
+  "q": "Q26955",
+  "wv": "Sierra Nevada (Spain)",
+  "ar": "جبل الثلج",
+  "arw": "جبل الثلج",
+  "enw": "Sierra Nevada (Spain)",
+  "ll": [
+   37.05,
+   -3.3
+  ],
+  "see": 3,
+  "bed": 6,
+  "lang": 56,
+  "lvl": "outline",
+  "near": [
+   30,
+   "granada"
+  ],
+  "score": 12.9
+ },
+ {
+  "q": "Q12246",
+  "wv": "Huelva",
+  "ar": "ولبة",
+  "arw": "ولبة",
+  "enw": "Huelva",
+  "ll": [
+   37.25,
+   -6.95
+  ],
+  "see": 5,
+  "bed": 11,
+  "lang": 86,
+  "lvl": "outline",
+  "near": [
+   86,
+   "es_sevillecordoba"
+  ],
+  "score": 12.5
+ },
+ {
+  "q": "Q52631",
+  "wv": "Ibiza",
+  "ar": "يابسة",
+  "arw": "يابسة (جزيرة)",
+  "enw": "Ibiza",
+  "ll": [
+   38.98,
+   1.43
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 90,
+  "lvl": "outline",
+  "near": [
+   275,
+   "barcelona"
+  ],
+  "score": 12.5
+ },
+ {
+  "q": "Q14318",
+  "wv": "Vitoria-Gasteiz",
+  "ar": "فيتوريا-غاستيز",
+  "arw": "فيتوريا-غاستيز",
+  "enw": "Vitoria-Gasteiz",
+  "ll": [
+   42.85,
+   -2.6833
+  ],
+  "see": 7,
+  "bed": 1,
+  "lang": 106,
+  "lvl": "outline",
+  "near": [
+   432,
+   "barcelona"
+  ],
+  "score": 12.0
+ },
+ {
+  "q": "Q15678",
+  "wv": "Caceres",
+  "ar": "قصرش",
+  "arw": "قصرش",
+  "enw": "Cáceres, Spain",
+  "ll": [
+   39.4833,
+   -6.3667
+  ],
+  "see": 1,
+  "bed": 6,
+  "lang": 87,
+  "lvl": "outline",
+  "near": [
+   235,
+   "es_sevillecordoba"
+  ],
+  "score": 9.7
+ },
+ {
+  "q": "Q15681",
+  "wv": "Jaén (city, Spain)",
+  "ar": "جَيَّان",
+  "arw": "جيان (مدينة)",
+  "enw": "Jaén, Spain",
+  "ll": [
+   37.775,
+   -3.788
+  ],
+  "see": 6,
+  "bed": 0,
+  "lang": 82,
+  "lvl": "outline",
+  "near": [
+   69,
+   "granada"
+  ],
+  "score": 9.2
+ },
+ {
+  "q": "Q329984",
+  "wv": "Ubeda",
+  "ar": "أبدة",
+  "arw": "أبدة",
+  "enw": "Úbeda",
+  "ll": [
+   38.013,
+   -3.372
+  ],
+  "see": 6,
+  "bed": 3,
+  "lang": 68,
+  "lvl": "outline",
+  "near": [
+   95,
+   "granada"
+  ],
+  "score": 9.1
+ },
+ {
+  "q": "Q15090",
+  "wv": "Lleida",
+  "ar": "لاردة",
+  "arw": "لاردة",
+  "enw": "Lleida",
+  "ll": [
+   41.6167,
+   0.6333
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 84,
+  "lvl": "outline",
+  "near": [
+   130,
+   "barcelona"
+  ],
+  "score": 9.0
+ },
+ {
+  "q": "Q463141",
+  "wv": "Doñana National Park",
+  "ar": "منتزه دنيانا الوطني",
+  "arw": "منتزه دنيانا الوطني",
+  "enw": "Doñana National Park",
+  "ll": [
+   37.0135,
+   -6.4119
+  ],
+  "see": 8,
+  "bed": 1,
+  "lang": 51,
+  "lvl": "outline",
+  "near": [
+   56,
+   "es_sevillecordoba"
+  ],
+  "score": 7.8
+ },
+ {
+  "q": "Q189848",
+  "wv": "Guernica",
+  "ar": "غرنيكا",
+  "arw": "غرنيكا",
+  "enw": "Guernica",
+  "ll": [
+   43.3169,
+   -2.6767
+  ],
+  "see": 4,
+  "bed": 1,
+  "lang": 67,
+  "lvl": "outline",
+  "near": [
+   452,
+   "barcelona"
+  ],
+  "score": 7.5
+ },
+ {
+  "q": "Q661868",
+  "wv": "La Alpujarra",
+  "ar": "البشرات",
+  "arw": "البشرات",
+  "enw": "Alpujarras",
+  "ll": [
+   36.9333,
+   -3.3333
+  ],
+  "see": 2,
+  "bed": 5,
+  "lang": 21,
+  "lvl": "outline",
+  "near": [
+   35,
+   "granada"
+  ],
+  "score": 4.2
+ }
+]

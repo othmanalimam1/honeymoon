@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Q289693",
+  "wv": "Sharjah",
+  "ar": "الشارقة",
+  "arw": "الشارقة",
+  "enw": "Sharjah",
+  "ll": [
+   25.3575,
+   55.3919
+  ],
+  "see": 14,
+  "bed": 15,
+  "lang": 80,
+  "lvl": "usable",
+  "near": [
+   21,
+   "dubai"
+  ],
+  "score": 23.6
+ },
+ {
+  "q": "Q175021",
+  "wv": "Umm al Quwain",
+  "ar": "أم القيوين",
+  "arw": "إمارة أم القيوين",
+  "enw": "Emirate of Umm Al Quwain",
+  "ll": [
+   25.5,
+   55.6
+  ],
+  "see": 6,
+  "bed": 3,
+  "lang": 75,
+  "lvl": "usable",
+  "near": [
+   47,
+   "dubai"
+  ],
+  "score": 17.6
+ },
+ {
+  "q": "Q159477",
+  "wv": "Ajman",
+  "ar": "إمارة عجمان",
+  "arw": "إمارة عجمان",
+  "enw": "Emirate of Ajman",
+  "ll": [
+   25.4,
+   55.5
+  ],
+  "see": 1,
+  "bed": 2,
+  "lang": 82,
+  "lvl": "usable",
+  "near": [
+   32,
+   "dubai"
+  ],
+  "score": 15.9
+ },
+ {
+  "q": "Q234600",
+  "wv": "Al Ain",
+  "ar": "العين",
+  "arw": "العين (أبوظبي)",
+  "enw": "Al Ain",
+  "ll": [
+   24.2227,
+   55.7518
+  ],
+  "see": 5,
+  "bed": 5,
+  "lang": 77,
+  "lvl": "outline",
+  "near": [
+   119,
+   "dubai"
+  ],
+  "score": 15.1
+ },
+ {
+  "q": "Q4091",
+  "wv": "Fujairah",
+  "ar": "إمارة الفجيرة",
+  "arw": "إمارة الفجيرة",
+  "enw": "Emirate of Fujairah",
+  "ll": [
+   25.2667,
+   56.3333
+  ],
+  "see": 7,
+  "bed": 0,
+  "lang": 77,
+  "lvl": "outline",
+  "near": [
+   69,
+   "ae_rak"
+  ],
+  "score": 14.2
+ },
+ {
+  "q": "Q770233",
+  "wv": "Hatta",
+  "ar": "حتا، دبي",
+  "arw": "حتا (دبي)",
+  "enw": "Hatta, United Arab Emirates",
+  "ll": [
+   24.8225,
+   56.1042
+  ],
+  "see": 5,
+  "bed": 4,
+  "lang": 31,
+  "lvl": "outline",
+  "near": [
+   94,
+   "dubai"
+  ],
+  "score": 10.9
+ },
+ {
+  "q": "Q615949",
+  "wv": "Liwa Oasis",
+  "ar": "ليوا",
+  "arw": "واحة ليوا",
+  "enw": "Liwa Oasis",
+  "ll": [
+   23.1333,
+   53.7833
+  ],
+  "see": 0,
+  "bed": 4,
+  "lang": 25,
+  "lvl": "outline",
+  "near": [
+   162,
+   "abudhabi"
+  ],
+  "score": 8.4
+ },
+ {
+  "q": "Q1023786",
+  "wv": "Ruwais",
+  "ar": "الرويس",
+  "arw": "الرويس (أبوظبي)",
+  "enw": "Al Dhannah",
+  "ll": [
+   24.1201,
+   52.7313
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 17,
+  "lvl": "outline",
+  "near": [
+   173,
+   "abudhabi"
+  ],
+  "score": 6.4
+ },
+ {
+  "q": "Q1274177",
+  "wv": "Yas Island",
+  "ar": "جزيرة ياس",
+  "arw": "جزيرة ياس",
+  "enw": "Yas Island",
+  "ll": [
+   24.5,
+   54.6
+  ],
+  "see": 5,
+  "bed": 3,
+  "lang": 32,
+  "lvl": "outline",
+  "near": [
+   21,
+   "abudhabi"
+  ],
+  "score": 5.7
+ }
+]

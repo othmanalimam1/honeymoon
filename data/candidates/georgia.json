@@ -1,0 +1,202 @@
+[
+ {
+  "q": "Q172415",
+  "wv": "Kutaisi",
+  "ar": "كوتايسي",
+  "arw": "كوتايسي",
+  "enw": "Kutaisi",
+  "ll": [
+   42.25,
+   42.7
+  ],
+  "see": 23,
+  "bed": 18,
+  "lang": 96,
+  "lvl": "usable",
+  "near": [
+   109,
+   "batumi"
+  ],
+  "score": 28.5
+ },
+ {
+  "q": "Q19583",
+  "wv": "Gori",
+  "ar": "غوري",
+  "arw": "غوري (جورجيا)",
+  "enw": "Gori, Georgia",
+  "ll": [
+   41.978,
+   44.109
+  ],
+  "see": 10,
+  "bed": 5,
+  "lang": 83,
+  "lvl": "usable",
+  "near": [
+   63,
+   "tbilisi"
+  ],
+  "score": 20.6
+ },
+ {
+  "q": "Q208352",
+  "wv": "Borjomi",
+  "ar": "بورجومي",
+  "arw": "بورجومي",
+  "enw": "Borjomi",
+  "ll": [
+   41.8333,
+   43.3833
+  ],
+  "see": 9,
+  "bed": 7,
+  "lang": 53,
+  "lvl": "usable",
+  "near": [
+   117,
+   "tbilisi"
+  ],
+  "score": 18.4
+ },
+ {
+  "q": "Q209009",
+  "wv": "Telavi",
+  "ar": "تلاوي",
+  "arw": "تلاوي",
+  "enw": "Telavi",
+  "ll": [
+   41.917,
+   45.483
+  ],
+  "see": 4,
+  "bed": 6,
+  "lang": 61,
+  "lvl": "usable",
+  "near": [
+   49,
+   "ge_sighnaghi"
+  ],
+  "score": 16.7
+ },
+ {
+  "q": "Q182521",
+  "wv": "Rustavi",
+  "ar": "روستاوي",
+  "arw": "روستاوي",
+  "enw": "Rustavi",
+  "ll": [
+   41.5333,
+   45
+  ],
+  "see": 8,
+  "bed": 4,
+  "lang": 73,
+  "lvl": "usable",
+  "near": [
+   27,
+   "tbilisi"
+  ],
+  "score": 13.6
+ },
+ {
+  "q": "Q317145",
+  "wv": "Ozurgeti",
+  "ar": "أوزورجيتي",
+  "arw": "أوزورجيتي",
+  "enw": "Ozurgeti",
+  "ll": [
+   41.9333,
+   41.9833
+  ],
+  "see": 11,
+  "bed": 6,
+  "lang": 50,
+  "lvl": "usable",
+  "near": [
+   41,
+   "batumi"
+  ],
+  "score": 13.6
+ },
+ {
+  "q": "Q212546",
+  "wv": "Akhaltsikhe",
+  "ar": "آخالتسيخه",
+  "arw": "آخالتسيخه",
+  "enw": "Akhaltsikhe",
+  "ll": [
+   41.6389,
+   42.9861
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 58,
+  "lvl": "outline",
+  "near": [
+   110,
+   "batumi"
+  ],
+  "score": 12.1
+ },
+ {
+  "q": "Q691813",
+  "wv": "Vardzia",
+  "ar": "فاردزيا",
+  "arw": "فاردزيا",
+  "enw": "Vardzia",
+  "ll": [
+   41.38,
+   43.26
+  ],
+  "see": 3,
+  "bed": 5,
+  "lang": 36,
+  "lvl": "outline",
+  "near": [
+   133,
+   "tbilisi"
+  ],
+  "score": 10.9
+ },
+ {
+  "q": "Q185336",
+  "wv": "Zugdidi",
+  "ar": "زوغديدي",
+  "arw": "زوغديدي",
+  "enw": "Zugdidi",
+  "ll": [
+   42.5,
+   41.85
+  ],
+  "see": 8,
+  "bed": 2,
+  "lang": 67,
+  "lvl": "outline",
+  "near": [
+   96,
+   "batumi"
+  ],
+  "score": 9.4
+ },
+ {
+  "q": "Q227156",
+  "wv": "Tskaltubo",
+  "ar": "تسقالتوبو",
+  "arw": "تسقالتوبو",
+  "enw": "Tsqaltubo",
+  "ll": [
+   42.3397,
+   42.5992
+  ],
+  "see": 8,
+  "bed": 0,
+  "lang": 42,
+  "lvl": "outline",
+  "near": [
+   109,
+   "batumi"
+  ],
+  "score": 6.7
+ }
+]
