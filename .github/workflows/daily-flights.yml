@@ -1,0 +1,59 @@
+# تحديث يومي لأسعار التذاكر التقريبية من Travelpayouts (Aviasales)
+# مرة واحدة باليوم فقط: البيانات عندهم مخزنة 2–7 أيام، والتحديث الأكثر لا يفيد ويضغط على المفتاح.
+# يمكن تشغيله يدويًا من تبويب Actions ← Run workflow
+name: تحديث أسعار التذاكر اليومي
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 1:30 فجرًا بتوقيت غرينتش (4:30 صباحًا بتوقيت السعودية)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: weekly-data        # نفس مجموعة التحديث الأسبوعي: لا يعملان معًا أبدًا
+  cancel-in-progress: false
+
+jobs:
+  flights:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: أسعار التذاكر (طلب كل 0.35 ثانية، أقل من ثلث حد Travelpayouts)
+        env:
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+        run: python data/fetch_flights.py
+
+      - name: بناء الصفحة
+        run: |
+          python data/make_country_data.py
+          python build.py
+
+      - name: حفظ التغييرات إن وُجدت
+        id: commit
+        run: |
+          git config user.name "rahhal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $(ls data/flights.json 2>/dev/null) country_data.html index.html
+          if git diff --cached --quiet; then
+            echo "لا تغييرات"; echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "تحديث أسعار التذاكر $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: إعادة نشر الموقع
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "سيُنشر مع أول تحديث قادم"
