@@ -1,0 +1,62 @@
+<style>
+/* ===== لمسة نهائية: راحة العين، تركيز لوحة المفاتيح، حركة سلسة (تجربة UI) ===== */
+:root{--ease:cubic-bezier(.2,.7,.2,1);--t-fast:.15s;--t-med:.25s}
+:focus{outline:none}
+:focus-visible{outline:3px solid #0a3f45;outline-offset:2px;border-radius:8px}
+header :focus-visible,#page .ph2 :focus-visible{outline-color:#fff}
+/* أهداف لمس لا تقل عن 44px */
+#fbtn,#q,.bar select,.tabs button,#page .ph2 button{min-height:44px}
+#page .ph2 button{min-width:44px}
+#nav button{min-height:48px}
+select{min-height:44px;padding-inline:10px}
+.lnk{display:inline-block;padding:12px 6px}
+/* نص أصغر من 11px يصعب قراءته */
+#nav sup{font-size:11px}
+.mc .h,.mc .e{font-size:12px}
+/* انتقالات ناعمة، بخصائص transform/opacity فقط */
+.card{transition:transform var(--t-med) var(--ease),box-shadow var(--t-med) var(--ease)}
+.card:active{transform:scale(.985)}
+#nav button,#fbtn,.tabs button{transition:background var(--t-fast),color var(--t-fast),border-color var(--t-fast)}
+#nav button:active{transform:scale(.94)}
+#page[style*="block"]{animation:pgin .28s var(--ease)}
+@keyframes pgin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.grid .card{animation:pop .35s var(--ease) backwards}
+/* احترام تفضيل تقليل الحركة */
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+ .card:hover{transform:none}
+}
+</style>
+<script>
+/* اسم واضح لقائمة السنة (كان الاسم يبتلع الخيارات) */
+document.querySelectorAll("#when select").forEach(x=>x.setAttribute("aria-label","السنة"));
+/* بطاقات قابلة للتركيز والتفعيل بلوحة المفاتيح */
+(function(){const g=document.getElementById("grid");if(!g)return;
+function mark(){g.querySelectorAll(".card:not([tabindex])").forEach(c=>{c.tabIndex=0;c.setAttribute("role","button");const h=c.querySelector("h3");if(h)c.setAttribute("aria-label",h.textContent.trim())})}
+mark();new MutationObserver(mark).observe(g,{childList:true});
+g.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("card")){e.preventDefault();e.target.click()}});})();
+</script>
+<style>
+/* ثيم لوني لكل دولة: يُطبَّق على بطاقة الدولة وعلى صفحتها (الهيدر والتبويبات والشارات) */
+.card[data-th] .bd{border-bottom:4px solid var(--pri)}
+.card[data-th] h3{color:var(--pri)}
+body{transition:background-color .3s var(--ease)}
+</style>
+<script>
+/* ===== ثيم كل دولة: [أساسي، نهاية التدرّج، لون ناعم، خلفية]؛ كل أساسي يعطي ≥4.5:1 مع الأبيض ===== */
+const TH={"تركيا": ["b3262d", "d0504a", "fbe6e4", "fdf6f5"], "فرنسا": ["2c4a9a", "5a78c4", "e6ebf8", "f6f8fd"], "المملكة المتحدة": ["1f3a6e", "a5303c", "e5eaf4", "f6f7fb"], "سويسرا": ["c0272d", "dd5a5a", "fbe6e6", "fdf6f6"], "إيطاليا": ["2c7a4b", "4d9a6d", "e3f3ea", "f5fbf7"], "إسبانيا": ["b4381f", "cc7320", "fcefdc", "fdf8f1"], "أذربيجان": ["1f6f8b", "379b8a", "e1f1f5", "f4fafb"], "جورجيا": ["a8282f", "cf5a5f", "fae6e7", "fdf6f6"], "الإمارات": ["1e7a45", "469c6c", "e2f3ea", "f5fbf7"], "السعودية": ["1b6b3a", "4a9a66", "e1f2e7", "f4faf6"], "عُمان": ["9d2a31", "3b8a58", "f9e5e6", "fdf6f6"], "الأردن": ["1e6b4a", "b3342d", "e2f1ea", "f5faf7"], "مصر": ["8a6a12", "ab8728", "f8efd6", "fcf9f0"], "المغرب": ["a62b2b", "2f8a5a", "fae6e4", "fdf6f5"], "تنزانيا": ["1d7a5f", "2d8fb8", "e0f2ee", "f4fbf9"], "جنوب أفريقيا": ["1f7a55", "9b8c29", "e2f2ea", "f5fbf7"], "ماليزيا": ["234a99", "c0392b", "e6ebf7", "f6f8fd"], "إندونيسيا": ["b0282c", "d9575a", "fae6e6", "fdf6f6"], "تايلاند": ["2b3f8f", "b5303a", "e7eaf6", "f6f7fc"], "اليابان": ["bc2f45", "d96474", "fbe7ea", "fdf6f7"], "كوريا الجنوبية": ["2d4f9e", "4f78c2", "e6ecf8", "f6f8fd"], "المالديف": ["0e7490", "2799ad", "dff3f6", "f3fafb"], "الولايات المتحدة": ["26407f", "b22234", "e6eaf5", "f6f7fb"], "البرازيل": ["1b7a3c", "9a8f1f", "e3f3e8", "f5fbf7"], "أستراليا": ["1e4f8f", "2a8f9a", "e4edf8", "f5f8fd"], "اليونان": ["1d5fa8", "4a8fd0", "e3eefa", "f5f9fd"], "النمسا": ["b3262d", "d85a5f", "fbe6e6", "fdf6f6"], "التشيك": ["1f3f8f", "b52b3a", "e6eaf6", "f6f7fc"], "المجر": ["3a7a3a", "b5352f", "e5f2e3", "f6fbf5"], "البرتغال": ["1d7040", "b3262d", "e2f2e8", "f5fbf7"], "البوسنة والهرسك": ["24408a", "a98a25", "e6eaf6", "f6f7fc"], "موريشيوس": ["b02a3a", "2a7fb0", "fae6e8", "fdf6f7"], "سيشل": ["1f6fb0", "2a9d8f", "e2eef8", "f5f9fd"], "سريلانكا": ["8a1f2e", "bd7521", "f6e4e7", "fcf5f6"], "قطر": ["7a1f3d", "a6445f", "f5e4ea", "fcf5f8"], "فيتنام": ["b3262d", "c08016", "fbe6e4", "fdf6f5"]};
+(function(){
+const KEYS=["--pri","--grad","--soft"];
+const cOf=n=>TH[n]?n:(window.D&&(D.find(d=>d.n===n)||{}).c);
+function vars(c){const t=TH[c];return t?{"--pri":"#"+t[0],"--grad":`linear-gradient(90deg,#${t[0]},#${t[1]})`,"--soft":"#"+t[2]}:null}
+function paint(el,c){const v=vars(c);if(!v)return;for(const k in v)el.style.setProperty(k,v[k]);el.dataset.th=c}
+window.__themeCards=function(){}; /* بطاقات الرئيسية محايدة بهوية رمل وبحر؛ ثيم الدولة داخل صفحتها فقط */
+function pageCountry(){const t=STK[STK.length-1];if(!t)return null;return t[0]==="city"?D[t[1]].c:t[1]}
+function themeBody(){const c=pageCountry(),b=document.body;
+ if(c&&TH[c]){paint(b,c);let m=document.querySelector('meta[name=theme-color]');if(!m){m=document.createElement("meta");m.name="theme-color";document.head.appendChild(m)}m.content="#"+TH[c][0]}
+ else{KEYS.forEach(k=>b.style.removeProperty(k));delete b.dataset.th}}
+const _st=showTop;showTop=function(){_st();themeBody()};
+const _cp=closePages;closePages=function(){_cp();themeBody()};
+const g=document.getElementById("grid");if(g){new MutationObserver(()=>window.__themeCards()).observe(g,{childList:true});window.__themeCards()}
+})();
+</script>

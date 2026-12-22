@@ -16,13 +16,13 @@
 .costs b{display:block;font-size:18px;color:var(--pri);margin:4px 0}.costs small{color:var(--mute);font-size:11px}
 #cmap{height:380px;border-radius:16px;margin:6px 0;z-index:1}
 .mf{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
-.mf label{display:flex;align-items:center;gap:4px;background:#fff;border:1px solid #ecd3dc;border-radius:16px;padding:5px 10px;font-size:13px;cursor:pointer}
+.mf label{display:flex;align-items:center;gap:4px;background:#fff;border:1px solid #e6dccb;border-radius:16px;padding:5px 10px;font-size:13px;cursor:pointer}
 .mf .sw{width:10px;height:10px;border-radius:50%;display:inline-block}
 .hl{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .hl li{background:#fff;border-radius:12px;padding:10px 12px;box-shadow:0 1px 6px #3a253010;font-size:14px}
 .hl li small{display:block;color:var(--mute);margin-top:2px}.hl li a{margin-inline-end:10px;font-size:12px}
 .hl details summary{cursor:pointer;font-weight:700;margin:10px 0 6px}
-.planbtn{display:block;width:100%;margin:18px 0 8px;padding:16px;border:none;border-radius:16px;background:var(--grad);color:#fff;font:inherit;font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px #c2477a40}
+.planbtn{display:block;width:100%;margin:18px 0 8px;padding:16px;border:none;border-radius:16px;background:var(--grad);color:#fff;font:inherit;font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px #0f5c6340}
 .srcn{font-size:12px;color:var(--mute);margin:4px 0 0}
 
 .costs b{font-size:15px;white-space:nowrap}
@@ -34,14 +34,14 @@
 @media (max-width:600px){.pc{grid-template-columns:1fr}#cmap{height:300px}}
 .wdg{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin:8px 0}
 .wdc{display:block;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 6px #3a253014;text-decoration:none;color:inherit}
-.wdc img,.wdc .noimg{display:block;width:100%;height:92px;object-fit:cover;background:linear-gradient(135deg,#f6dbe5,#fbe9d2)}
+.wdc img,.wdc .noimg{display:block;width:100%;height:92px;object-fit:cover;background:linear-gradient(135deg,#e6dccb,#fbe9d2)}
 .wdc b{display:block;padding:7px 9px;font-size:13px;line-height:1.4}
 </style>
 <script>
 /* ===== صفحة الدولة: الملخص ← الإيجابيات والسلبيات ← أفضل وقت ← التكلفة ← الخريطة ← المناطق ← خطط رحلتك ===== */
 const SAR_DAY={1:[375,750],2:[750,1500],3:[1500,3000]};
 const MC={eco:"#2e9e6a",mid:"#e0b030",lux:"#7a5cc2"};
-const LAY=[["reg","المناطق","#c2477a"],["halal","مطاعم حلال","#2e9e6a"],["sight","معالم","#e07b30"],["hotel","فنادق","#7a5cc2"],["ev","فعاليات","#d0453f"]];
+const LAY=[["reg","المناطق","#0f5c63"],["halal","مطاعم حلال","#2e9e6a"],["sight","معالم","#e07b30"],["hotel","فنادق","#7a5cc2"],["ev","فعاليات","#d0453f"]];
 function cities(c){return D.filter(d=>d.c===c);}
 function cPros(c){const d=cities(c)[0],v=CV[c]||["",""],h=halal(d),P=[],C=[];
  if(v[0]==="free")P.push("بدون تأشيرة للسعوديين"+(v[1]?` (${v[1]})`:""));else if(v[0]==="voa"||v[0]==="eta"||v[0]==="evisa")P.push("تأشيرة سهلة: "+((VS[v[0]]||[""])[0]).replace(/^\S+\s/,""));else if(v[0]==="req")C.push("تحتاج تأشيرة مسبقة"+(v[2]?` (${v[2]})`:""));
@@ -81,7 +81,7 @@ function cMap(c){if(CMAP){CMAP.remove();CMAP=null;}const el=$("#cmap");if(!el||!
  LAY.forEach(([k])=>G[k]=L.layerGroup());const pts=[];
  const dot=(ll,col,r,txt,g)=>{if(!ll||ll.some(v=>typeof v!=="number"))return;L.circleMarker(ll,{radius:r,color:"#fff",weight:2,fillColor:col,fillOpacity:.95}).bindPopup(txt).addTo(G[g]);};
  R.forEach((r,i)=>{const o=OSM[r.k],ce=o&&o.c;const city=r.n.split(" — ")[0];
-  if(ce){pts.push(ce);dot(ce,"#c2477a",10,`<b>${r.n}</b><br><a href="#" onclick="openPage('region','${c}',${i});return false">افتح المنطقة</a>`,"reg");}
+  if(ce){pts.push(ce);dot(ce,"#0f5c63",10,`<b>${r.n}</b><br><a href="#" onclick="openPage('region','${c}',${i});return false">افتح المنطقة</a>`,"reg");}
   (r.s||[]).forEach(s=>dot(s.ll,"#e07b30",6,`<b>${s.n}</b><br><a href="${gmap(s.n+" "+city)}" target="_blank">في خرائط قوقل</a>`,"sight"));
   r.h.forEach(h=>dot(h.ll,"#7a5cc2",6,`<b>${h.n}</b> · ${TIER[h.tier]}${PR.hotel[h.n+"|"+r.k]?`<br>~${PR.hotel[h.n+"|"+r.k]} ريال لليلة`:""}<br><a href="${gmap(h.n+" "+city)}" target="_blank">التقييمات</a>`,"hotel"));
   if(o){o.h.forEach(x=>dot(x.ll,"#2e9e6a",5,`<b>${x.n}</b> · حلال<br><a href="${gmap(x.n+" "+city)}" target="_blank">التقييمات</a>${x.u?` · <a href="${x.u}" target="_blank">الموقع</a>`:""}`,"halal"));}
@@ -94,7 +94,7 @@ function cMap(c){if(CMAP){CMAP.remove();CMAP=null;}const el=$("#cmap");if(!el||!
  setTimeout(()=>CMAP&&CMAP.invalidateSize(),250);}
 function countryPage(c){const R=REG[c],Ls=D.map((d,i)=>[d,i]).filter(([d])=>d.c===c),d=Ls[0][0],[P,C]=cPros(c);
  $("#ptitle").textContent=c;
- const sum=(R&&R.length?`${R.length} مناطق سياحية: ${R.map(r=>r.n.split(" — ")[0]).join("، ")}. `:"")+d.why;
+ const sum=(R&&R.length?`${RG(R.length)}: ${R.map(r=>r.n.split(" — ")[0]).join("، ")}. `:"")+d.why;
  $("#pbody").innerHTML=`<p class="cx-sum">${sum}</p>
  <h3 class="sec">${ic("star")}الإيجابيات والسلبيات</h3>
  <div class="pc"><div class="pro"><h4>👍 الإيجابيات</h4><ul>${P.map(x=>`<li>${x}</li>`).join("")||"<li>—</li>"}</ul></div>

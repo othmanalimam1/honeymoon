@@ -1,6 +1,6 @@
 // رحّال — العمل بدون إنترنت
 // الصفحة نفسها: من الشبكة أولًا ثم المخزّن. باقي الملفات (الخطوط، الخريطة، الصور التي فُتحت): من المخزّن أولًا.
-const V = "rahhal-v1";
+const V = "rahhal-v2";
 const SHELL = ["./", "index.html", "icon.svg", "manifest.json",
   "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css", "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"];
 const RUNTIME = /^(https:\/\/(unpkg\.com|fonts\.googleapis\.com|fonts\.gstatic\.com|upload\.wikimedia\.org|thumb\.wikimedia\.org|[abc]\.tile\.openstreetmap\.org))/;

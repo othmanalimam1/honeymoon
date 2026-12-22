@@ -7,12 +7,12 @@ header{padding:12px 16px}header img{width:48px;height:48px}header h1{font-size:2
 .bar{position:sticky;top:0;z-index:20;background:var(--bg);padding:10px 16px}
 .bar>*:not(#q):not(#fbtn){display:none}
 .bar.open>*{display:flex}.bar.open>select{display:block}
-#fbtn{background:#fff;border:1px solid #ecd3dc;border-radius:10px;padding:0 14px;font:inherit;cursor:pointer;white-space:nowrap}
+#fbtn{background:#fff;border:1px solid #e6dccb;border-radius:10px;padding:0 14px;font:inherit;cursor:pointer;white-space:nowrap}
 #fbtn.on{background:var(--soft);border-color:var(--pri);color:var(--pri)}
 .grid{padding:0 16px 16px}
 .card .bd .tag:nth-of-type(n+3),.card .flag{display:none}
 .cnt{display:inline-block;margin-top:6px;font-size:12px;color:var(--mute)}
-#nav{position:fixed;bottom:0;left:0;right:0;z-index:60;background:#fff;display:flex;justify-content:space-around;box-shadow:0 -2px 12px #c2477a22;padding:6px 0 calc(6px + env(safe-area-inset-bottom))}
+#nav{position:fixed;bottom:0;left:0;right:0;z-index:60;background:#fff;display:flex;justify-content:space-around;box-shadow:0 -2px 12px #5a463222;padding:6px 0 calc(6px + env(safe-area-inset-bottom))}
 #nav button{flex:1;background:none;border:none;font:inherit;font-size:12px;color:var(--mute);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px}
 #nav button i{font-style:normal;font-size:22px}#nav button.on{color:var(--pri);font-weight:700}
 #nav sup{background:var(--pri);color:#fff;border-radius:10px;padding:0 6px;font-size:10px}
@@ -23,14 +23,14 @@ header{padding:12px 16px}header img{width:48px;height:48px}header h1{font-size:2
 #page .ph2 h2{margin:0;font-size:18px;flex:1}
 #page .pb{padding:14px 16px;max-width:960px;margin:auto}
 .tabs{display:flex;gap:6px;overflow-x:auto;position:sticky;top:62px;z-index:4;background:var(--bg);padding:8px 0;scrollbar-width:none}
-.tabs button{flex:none;border:1px solid #ecd3dc;background:#fff;border-radius:20px;padding:8px 16px;font:inherit;cursor:pointer}
+.tabs button{flex:none;border:1px solid #e6dccb;background:#fff;border-radius:20px;padding:8px 16px;font:inherit;cursor:pointer}
 .tabs button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
 .tp{animation:pop .2s ease}
 .months{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 12px;scroll-snap-type:x mandatory}
-.mc{flex:none;width:132px;scroll-snap-align:start;background:#fff;border-radius:14px;padding:12px;text-align:center;box-shadow:0 2px 8px #c2477a14;font-size:13px}
+.mc{flex:none;width:132px;scroll-snap-align:start;background:#fff;border-radius:14px;padding:12px;text-align:center;box-shadow:0 2px 8px #5a463216;font-size:13px}
 .mc b{display:block;font-size:15px}.mc .h{color:var(--mute);font-size:11px;min-height:28px}
 .mc .temp{display:inline-block;margin:6px 0;font-size:16px;padding:4px 10px}
-.mc.cur{outline:2px solid var(--acc)}.mc.bst{background:#fff7f0}
+.mc.cur{outline:2px solid var(--acc)}.mc.bst{background:#fbf3e6}
 .mc .e{font-size:11px;color:var(--pri);margin-top:4px}
 .info{margin-top:8px}.info summary{cursor:pointer;color:var(--mute);font-size:13px}
 .favbtn{position:fixed;bottom:80px;left:16px;z-index:55;width:52px;height:52px;border-radius:50%;border:none;background:#fff;box-shadow:0 3px 12px #0003;font-size:24px;cursor:pointer}
@@ -39,7 +39,7 @@ header{padding:12px 16px}header img{width:48px;height:48px}header h1{font-size:2
 
 /* ===== تحسين التصميم ===== */
 body,button,input,select{font-family:"Tajawal","Segoe UI",Tahoma,sans-serif}
-#nav{border-top:1px solid #f1dde5;box-shadow:0 -4px 20px #c2477a14}
+#nav{border-top:1px solid #e6dccb;box-shadow:0 -4px 20px #5a463216}
 #nav button i{display:grid;place-items:center;width:44px;height:30px;border-radius:15px;transition:background .2s}
 #nav button.on i{background:var(--soft)}
 #nav button i svg{stroke-width:1.8}#nav button.on i svg{stroke-width:2.2}
@@ -75,7 +75,7 @@ function renderCountries(){const cs=[...new Set(D.map(d=>d.c))];
  $("#grid").innerHTML=cs.map(c=>{const L=D.filter(d=>d.c===c),R=REG[c];return`<div class="card" onclick="openPage('country','${c}')">
   <div class="ph" style="background-image:url('${(IMG[L[0].n]||[""])[0]}')"></div><div class="bd">
   <h3>${c}</h3><span class="tag">${(VS[(CV[c]||[])[0]]||["🛂 —"])[0]}</span><br>
-  <span class="cnt">${R?`🗂️ ${R.length} مناطق سياحية`:`📍 ${L.map(d=>d.n).join("، ")}`}</span></div></div>`}).join("");}
+  <span class="cnt">${R?`🗂️ ${RG(R.length)}`:`📍 ${L.map(d=>d.n).join("، ")}`}</span></div></div>`}).join("");}
 // ---- الصفحات ----
 const STK=[];
 function openPage(type,a,b,push=true){STK.push([type,a,b]);if(push)history.pushState({p:STK.length},"");showTop();}
