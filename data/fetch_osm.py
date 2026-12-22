@@ -59,6 +59,6 @@ for c,L in REG.items():
     print(k,len(H),flush=True)
     json.dump(out,open(OUT,"w",encoding="utf-8"),ensure_ascii=False);ok+=1
     time.sleep(4)
-if ok:  # تاريخ آخر جلب ناجح، يظهر في قسم المطاعم الحلال
+if ok and not ONLY_MISSING:  # تاريخ آخر جلب ناجح، يظهر في قسم المطاعم الحلال
   out["_date"]=time.strftime("%Y-%m-%d");json.dump(out,open(OUT,"w",encoding="utf-8"),ensure_ascii=False)
 print(f"done: {ok} updated, {fail} kept old")

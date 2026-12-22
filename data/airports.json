@@ -1591,5 +1591,191 @@ null
 "Phú Quốc International Airport",
 8
 ]
+],
+"turkey_ankara": [
+[
+"ESB",
+"Esenboğa International Airport",
+25
+]
+],
+"turkey_edirne": [
+[
+"IST",
+"İstanbul Airport",
+186
+]
+],
+"turkey_amasya": [
+[
+"MZH",
+"Amasya Merzifon Airport",
+33
+],
+[
+"ASR",
+"Kayseri Erkilet International Airport",
+211
+]
+],
+"turkey_pamukkale": [
+[
+"DNZ",
+"Çardak Airport",
+53
+],
+[
+"DLM",
+"Dalaman International Airport",
+137
+]
+],
+"turkey_marmaris": [
+[
+"DLM",
+"Dalaman International Airport",
+49
+]
+],
+"turkey_kusadas": [
+[
+"ADB",
+"Adnan Menderes International Airport",
+49
+]
+],
+"turkey_yalova": [
+[
+"SAW",
+"Istanbul Sabiha Gökçen International Airport",
+27
+]
+],
+"turkey_rize": [
+[
+"RZV",
+"Rize–Artvin Airport",
+33
+]
+],
+"turkey_safranbolu": [
+[
+"ONQ",
+"Zonguldak Çaycuma Airport",
+58
+],
+[
+"ESB",
+"Esenboğa International Airport",
+127
+]
+],
+"turkey_cesme": [
+[
+"ADB",
+"Adnan Menderes International Airport",
+75
+]
+],
+"turkey_kas": [
+[
+"DLM",
+"Dalaman International Airport",
+94
+]
+],
+"turkey_izmir": [
+[
+"ADB",
+"Adnan Menderes International Airport",
+16
+]
+],
+"turkey_alanya": [
+[
+"GZP",
+"Gazipaşa-Alanya Airport",
+39
+],
+[
+"AYT",
+"Antalya International Airport",
+114
+]
+],
+"switzerland_basel": [
+[
+"BSL",
+"EuroAirport Basel–Mulhouse–Freiburg",
+7
+]
+],
+"switzerland_geneva": [
+[
+"GVA",
+"Geneva International Airport",
+5
+]
+],
+"switzerland_zurich": [
+[
+"ZRH",
+"Zürich Airport",
+10
+]
+],
+"switzerland_lausanne": [
+[
+"GVA",
+"Geneva International Airport",
+50
+]
+],
+"switzerland_bern": [
+[
+"BRN",
+"Bern Airport",
+5
+],
+[
+"ZRH",
+"Zürich Airport",
+100
+]
+],
+"switzerland_lugano": [
+[
+"MXP",
+"Milan Malpensa International Airport",
+45
+]
+],
+"switzerland_stmoritz": [
+[
+"ZRH",
+"Zürich Airport",
+144
+]
+],
+"switzerland_davos": [
+[
+"ZRH",
+"Zürich Airport",
+122
+]
+],
+"switzerland_locarno": [
+[
+"MXP",
+"Milan Malpensa International Airport",
+60
+]
+],
+"switzerland_zermatt": [
+[
+"GVA",
+"Geneva International Airport",
+129
+]
 ]
 }

@@ -380,7 +380,7 @@ function openRegion(c,i){const r=REG[c][i],g=regData(r),y=+$("#year").value,loc=
   <td>${g.best.includes(k+1)?"⭐":""}</td><td>${g.ev.filter(e=>e[0]===k+1).map(e=>e[1]).join("، ")}</td></tr>`).join("");
  const op=r.pro.length?`<div class="cc"><div><b>👍 ما يمدحه الزوار</b><ul>${r.pro.map(x=>`<li>${x}</li>`).join("")}</ul></div>
   <div><b>👎 ما يشتكون منه</b><ul>${r.con.map(x=>`<li>${x}</li>`).join("")}</ul></div></div>
-  <p class="legend">ملخص بأسلوبنا من آراء ومراجعات منشورة: ${r.src.map((u,j)=>`<a href="${u}" target="_blank">مصدر ${j+1}</a>`).join(" · ")}</p>`:`<p class="legend">لم نجمع آراء الزوار لهذه المنطقة بعد.</p>`;
+  <p class="legend">ملخص بأسلوبنا من آراء ومراجعات منشورة: ${r.src.map((u,j)=>`<a href="${u}" target="_blank">مصدر ${j+1}</a>`).join(" · ")}</p>`:`<p class="legend">${r.auto?`${r.tx?`الوصف ملخص بأسلوبنا. اقرأ المزيد في <a href="https://ar.wikipedia.org/wiki/${encodeURIComponent(r.arw)}" target="_blank">ويكيبيديا</a>. `:`الوصف من <a href="https://ar.wikipedia.org/wiki/${encodeURIComponent(r.arw)}" target="_blank">ويكيبيديا العربية</a> (CC BY-SA). `}المنطقة مجمّعة آليًا من مصادر مفتوحة. `:""}لم نجمع آراء الزوار لهذه المنطقة بعد.</p>`;
  $("#dbody").innerHTML=`<p><a href="#" onclick="openCountry('${c}');return false">→ رجوع إلى مناطق ${c}</a></p>
  ${g.img?`<div class="hero" style="background-image:url('${g.img[0]}')"></div><div class="credit">📷 ويكيميديا كومنز — <a href="${g.img[1]}" target="_blank">المصدر والترخيص</a></div>`:""}
  <h3 class="sec">${ic("star")}بماذا تتميز</h3><ul class="ev">${r.f.map(x=>`<li>${x}</li>`).join("")}</ul>

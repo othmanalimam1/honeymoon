@@ -1124,5 +1124,1644 @@
     "q": "Sahra Su Holiday Village Fethiye"
    }
   ]
+ },
+ {
+  "k": "turkey_ankara",
+  "n": "أنقرة",
+  "city": null,
+  "ll": [
+   39.9288,
+   32.852
+  ],
+  "f": [
+   "قلعة أنقرة والأحياء القديمة حولها",
+   "متحف حضارات الأناضول",
+   "مراكز تسوق وحدائق بأسعار معتدلة"
+  ],
+  "v": "عاصمة تركيا، هادئة مقارنة بإسطنبول، تتميز بقلعتها القديمة ومتاحفها وحدائقها، ومحطة مناسبة في الطريق إلى كبادوكيا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Yeni Bahar Oteli",
+    "tier": 2,
+    "p": "",
+    "u": "https://baharotel.com/",
+    "su": "",
+    "ll": [
+     39.9443,
+     32.8544
+    ]
+   },
+   {
+    "n": "Ankara Gold",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     39.9126,
+     32.8559
+    ]
+   },
+   {
+    "n": "Hotel Midas Kavaklıdere",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.hotelmidas.com/",
+    "su": "",
+    "ll": [
+     39.9114,
+     32.8562
+    ]
+   },
+   {
+    "n": "Sheraton Ankara",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.marriott.com/en-us/hotels/esbsi-sheraton-ankara-hotel-and-convention-center/overview/",
+    "su": "",
+    "ll": [
+     39.8997,
+     32.8644
+    ]
+   },
+   {
+    "n": "Crowne Plaza Ankara",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.ihg.com/crowneplaza/hotels/gb/en/ankara/ankcr/hoteldetail",
+    "su": "",
+    "ll": [
+     39.9468,
+     32.7682
+    ]
+   },
+   {
+    "n": "Ankara Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.theankarahotel.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Ankara Castle",
+    "ll": [
+     39.9391,
+     32.8654
+    ]
+   },
+   {
+    "n": "Roman Theatre",
+    "ll": [
+     39.9416,
+     32.8602
+    ]
+   },
+   {
+    "n": "Museum of Anatolian Civilizations",
+    "ll": [
+     39.9383,
+     32.8619
+    ]
+   },
+   {
+    "n": "Chess Museum",
+    "ll": [
+     39.9348,
+     32.8633
+    ]
+   },
+   {
+    "n": "Roman Baths",
+    "ll": [
+     39.9465,
+     32.8532
+    ]
+   },
+   {
+    "n": "Cermodern",
+    "ll": [
+     39.9311,
+     32.84983
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ankara"
+  ],
+  "auto": 1,
+  "q": "Q3640",
+  "arw": "أنقرة",
+  "t": [
+   5,
+   7,
+   12,
+   18,
+   23,
+   27,
+   31,
+   31,
+   27,
+   20,
+   13,
+   7
+  ],
+  "r": [
+   12,
+   11,
+   10,
+   12,
+   12,
+   9,
+   3,
+   4,
+   4,
+   8,
+   8,
+   11
+  ],
+  "st": "Ankara (Turkish State Meteorological Service Compound, Keçiören), 1991–2020, ext — Turkish State Meteorological Service",
+  "u": "https://en.wikipedia.org/wiki/Ankara#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ankara_from_bus_station.jpg/960px-Ankara_from_bus_station.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ankara_from_bus_station.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "turkey_edirne",
+  "n": "أدرنة",
+  "city": null,
+  "ll": [
+   41.6667,
+   26.5667
+  ],
+  "f": [
+   "جسور عثمانية على نهري مريج وتونجا",
+   "أسواق مسقوفة قديمة",
+   "رحلة قصيرة من إسطنبول"
+  ],
+  "v": "العاصمة العثمانية قبل إسطنبول، قرب حدود اليونان وبلغاريا، مدينة هادئة فيها جسور حجرية وأسواق مسقوفة وعمارة عثمانية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Palace Hotel",
+    "tier": 2,
+    "p": "B&B double 300 TL",
+    "u": "http://www.hoteledirnepalace.com/tr/index.html",
+    "su": "",
+    "ll": [
+     41.675,
+     26.557
+    ]
+   },
+   {
+    "n": "Trakya City Hotel",
+    "tier": 2,
+    "p": "B&B double 250 TL",
+    "u": "http://www.trakyacityhotel.com/en/index.html",
+    "su": "",
+    "ll": [
+     41.674,
+     26.557
+    ]
+   },
+   {
+    "n": "Hotel Balta",
+    "tier": 2,
+    "p": "B&B double 700 TL",
+    "u": "http://www.baltahotel.com.tr",
+    "su": "",
+    "ll": [
+     41.671,
+     26.566
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Archaeology and Ethnography Museum",
+    "ll": [
+     41.67893,
+     26.56082
+    ]
+   },
+   {
+    "n": "Şükrü Pasha Memorial",
+    "ll": [
+     41.67526,
+     26.57548
+    ]
+   },
+   {
+    "n": "Tunca bridge",
+    "ll": [
+     41.66792,
+     26.55418
+    ]
+   },
+   {
+    "n": "Meriç bridge",
+    "ll": [
+     41.66342,
+     26.55211
+    ]
+   },
+   {
+    "n": "Rüstempaşa Caravanserai",
+    "ll": [
+     41.67568,
+     26.55539
+    ]
+   },
+   {
+    "n": "Kırkpınar",
+    "ll": [
+     41.68954,
+     26.55815
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Edirne"
+  ],
+  "auto": 1,
+  "q": "Q43387",
+  "arw": "أدرنة",
+  "t": [
+   7,
+   10,
+   14,
+   20,
+   26,
+   30,
+   33,
+   33,
+   28,
+   21,
+   14,
+   8
+  ],
+  "r": [
+   12,
+   9,
+   10,
+   10,
+   10,
+   8,
+   5,
+   4,
+   5,
+   8,
+   10,
+   13
+  ],
+  "st": "Edirne (1991–2020, extremes 1930–2023) — Turkish State Meteorological Service",
+  "u": "https://en.wikipedia.org/wiki/Edirne#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Selimiye_Mosque_and_The_Statue_of_Architect_Sinan_-_panoramio.jpg/960px-Selimiye_Mosque_and_The_Statue_of_Architect_Sinan_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Selimiye_Mosque_and_The_Statue_of_Architect_Sinan_-_panoramio.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "turkey_amasya",
+  "n": "أماسيا",
+  "city": null,
+  "ll": [
+   40.65,
+   35.8333
+  ],
+  "f": [
+   "بيوت خشبية على ضفة النهر",
+   "مقابر ملوك بنطس في الجبل",
+   "جلسات هادئة على الماء"
+  ],
+  "v": "بيوت عثمانية خشبية على ضفة نهر يشيل إرماك بين الجبال، وفوقها مقابر ملكية منحوتة في الصخر. هادئة وقليلة الزحام.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Elit Otelhan",
+    "tier": 2,
+    "p": "B&B double 3000 TL",
+    "u": "https://www.elitotelhan.com/",
+    "su": "",
+    "ll": [
+     40.6683,
+     35.8454
+    ]
+   },
+   {
+    "n": "Büyük Amasya Oteli",
+    "tier": 2,
+    "p": "B&B double 3000 TL",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.6564,
+     35.8341
+    ]
+   },
+   {
+    "n": "Grand Harşena Otel",
+    "tier": 2,
+    "p": "B&B double 3000 TL",
+    "u": "https://www.harsenaotel.com/",
+    "su": "",
+    "ll": [
+     40.6525,
+     35.8306
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Amasya Castle",
+    "ll": [
+     40.6556,
+     35.8269
+    ]
+   },
+   {
+    "n": "Büyük Aga Medrese",
+    "ll": [
+     40.6586,
+     35.8349
+    ]
+   },
+   {
+    "n": "Bimarhane",
+    "ll": [
+     40.6538,
+     35.8355
+    ]
+   },
+   {
+    "n": "Vakif Bedesten Kapali Bazaar",
+    "ll": [
+     40.6512,
+     35.8317
+    ]
+   },
+   {
+    "n": "Amasya Archaeology Museum",
+    "ll": [
+     40.6498,
+     35.8247
+    ]
+   },
+   {
+    "n": "Halifet Gazi Tomb",
+    "ll": [
+     40.6497,
+     35.8233
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Amasya"
+  ],
+  "auto": 1,
+  "q": "Q170532",
+  "arw": "أماسية",
+  "t": [
+   7,
+   10,
+   15,
+   21,
+   26,
+   29,
+   32,
+   32,
+   29,
+   23,
+   15,
+   9
+  ],
+  "r": [
+   12,
+   11,
+   13,
+   13,
+   13,
+   9,
+   3,
+   3,
+   5,
+   8,
+   8,
+   12
+  ],
+  "st": "Amasya (1991–2020, extremes 1961–2022) (Elevation: 409, coordinates: ) — Turkish State Meteorological Service",
+  "u": "https://en.wikipedia.org/wiki/Amasya#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Ye%C5%9Fil%C4%B1rmak2.jpg/960px-Ye%C5%9Fil%C4%B1rmak2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ye%C5%9Fil%C4%B1rmak2.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "تسوق"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "turkey_pamukkale",
+  "n": "باموكالي",
+  "city": null,
+  "ll": [
+   37.9205,
+   29.121
+  ],
+  "f": [
+   "مصاطب بيضاء ومياه دافئة",
+   "آثار هيرابوليس ومسرحها الروماني",
+   "قرية صغيرة تُزار بسهولة مشيًا"
+  ],
+  "v": "مصاطب كلسية بيضاء كونتها مياه الينابيع الحارة، وفوقها آثار مدينة هيرابوليس الرومانية. تكفيها ليلة أو ليلتان.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Melrose House",
+    "tier": 2,
+    "p": "B&B double 1500 TL",
+    "u": "https://www.melrosehousehotel.com",
+    "su": "",
+    "ll": [
+     37.9113,
+     29.1198
+    ]
+   },
+   {
+    "n": "Venus Suite",
+    "tier": 2,
+    "p": "B&B double 1000 TL",
+    "u": "http://www.venussuite.com/",
+    "su": "",
+    "ll": [
+     37.9119,
+     29.1188
+    ]
+   },
+   {
+    "n": "Artemis Yoruk Hotel",
+    "tier": 2,
+    "p": "B&B double 800 TL",
+    "u": "https://www.artemisyorukhotel.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Archaeology Museum",
+    "ll": [
+     37.9251,
+     29.1244
+    ]
+   },
+   {
+    "n": "Cleopatra Pool",
+    "ll": [
+     37.9261,
+     29.1255
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Pamukkale"
+  ],
+  "auto": 1,
+  "q": "Q105893254",
+  "arw": "باموق قلعة",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Pamukkale%2C_Denizli_2026_68.jpg/960px-Pamukkale%2C_Denizli_2026_68.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Pamukkale%2C_Denizli_2026_68.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "turkey_marmaris",
+  "n": "مرمريس",
+  "city": null,
+  "ll": [
+   36.85,
+   28.2667
+  ],
+  "f": [
+   "رحلات بحرية إلى الخلجان",
+   "ممشى المرسى والقلعة",
+   "جبال صنوبر حول المدينة"
+  ],
+  "v": "مدينة ساحلية بين الجبال والبحر، فيها مرسى لليخوت ورحلات بحرية يومية إلى الخلجان، وتزدحم كثيرًا في الصيف.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Paşabey Hotel",
+    "tier": 2,
+    "p": "B&B double 4000 TL",
+    "u": "https://www.pasahotels.com/",
+    "su": "",
+    "ll": [
+     36.8585,
+     28.2686
+    ]
+   },
+   {
+    "n": "Costa Mare Suites",
+    "tier": 2,
+    "p": "B&B double 2000 TL",
+    "u": "https://www.costamaresuites.com/tr/",
+    "su": "",
+    "ll": [
+     36.8581,
+     28.2568
+    ]
+   },
+   {
+    "n": "Julian Club Hotel",
+    "tier": 2,
+    "p": "B&B double 2500 TL",
+    "u": "https://julianhotels.com/",
+    "su": "",
+    "ll": [
+     36.8548,
+     28.2505
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Marmaris Castle",
+    "ll": [
+     36.8506,
+     28.2742
+    ]
+   },
+   {
+    "n": "Nimara Cave",
+    "ll": [
+     36.8131,
+     28.2964
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Marmaris"
+  ],
+  "auto": 1,
+  "q": "Q209908",
+  "arw": "مرمريس",
+  "t": [
+   15,
+   16,
+   18,
+   22,
+   26,
+   32,
+   35,
+   35,
+   31,
+   27,
+   21,
+   17
+  ],
+  "r": [
+   11,
+   10,
+   7,
+   6,
+   4,
+   2,
+   2,
+   1,
+   2,
+   5,
+   7,
+   11
+  ],
+  "st": "Marmaris (1991–2020) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Marmaris#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Mu%C4%9Fla_location_Marmaris.svg/960px-Mu%C4%9Fla_location_Marmaris.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Mu%C4%9Fla_location_Marmaris.svg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "turkey_kusadas",
+  "n": "كوشاداسي",
+  "city": null,
+  "ll": [
+   37.86,
+   27.26
+  ],
+  "f": [
+   "آثار أفسس على مسافة قصيرة",
+   "متنزه ديلك الوطني",
+   "شاطئ السيدات"
+  ],
+  "v": "مدينة ساحلية على بحر إيجة، وأقرب قاعدة لزيارة آثار أفسس ومتنزه ديلك الوطني، فتجمع بين الشاطئ والتاريخ.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Sözer Hotel",
+    "tier": 2,
+    "p": "B&B double 700 TL",
+    "u": "https://www.hotelsozer.com.tr/",
+    "su": "",
+    "ll": [
+     37.8663,
+     27.2636
+    ]
+   },
+   {
+    "n": "Sezgin Hotel",
+    "tier": 2,
+    "p": "B&B double 600 TL",
+    "u": "https://sezginboutique.hotels-kusadasi.com/tr/",
+    "su": "",
+    "ll": [
+     37.8586,
+     27.2562
+    ]
+   },
+   {
+    "n": "Hotel Süer",
+    "tier": 2,
+    "p": "",
+    "u": "https://suer-hotel.business.site/",
+    "su": "",
+    "ll": [
+     37.8376,
+     27.2514
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Olive Oil Museum",
+    "ll": [
+     37.7595,
+     27.286
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kuşadası"
+  ],
+  "auto": 1,
+  "q": "Q211952",
+  "arw": "قوش‌ آطه سي",
+  "t": [
+   14,
+   15,
+   17,
+   21,
+   25,
+   29,
+   32,
+   32,
+   28,
+   24,
+   19,
+   15
+  ],
+  "r": [
+   9,
+   8,
+   7,
+   5,
+   4,
+   1,
+   1,
+   1,
+   2,
+   4,
+   6,
+   10
+  ],
+  "st": "Kuşadası (1991–2020) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Kuşadası#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ku%C5%9Fadas%C4%B1_Overlook.jpg/960px-Ku%C5%9Fadas%C4%B1_Overlook.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ku%C5%9Fadas%C4%B1_Overlook.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "متاحف"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "turkey_yalova",
+  "n": "يالوا",
+  "city": null,
+  "ll": [
+   40.6556,
+   29.275
+  ],
+  "f": [
+   "ينابيع ترمال الحارة",
+   "شلالات سودوشن",
+   "عبّارة مباشرة من إسطنبول"
+  ],
+  "v": "مدينة على بحر مرمرة تصلها العبّارات من إسطنبول، معروفة بينابيع ترمال الحارة وشلالات سودوشن القريبة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Grand Otel Karot",
+    "tier": 2,
+    "p": "B&B double 600 TL",
+    "u": "http://www.karototel.com.tr/",
+    "su": "",
+    "ll": [
+     40.6582,
+     29.2693
+    ]
+   },
+   {
+    "n": "Ramada by Wyndham",
+    "tier": 2,
+    "p": "B&B double 1500 TL",
+    "u": "https://www.wyndhamhotels.com/tr-tr/ramada/yalova-turkey/ramada-by-wyndham-yalova/overview",
+    "su": "",
+    "ll": [
+     40.6562,
+     29.283
+    ]
+   },
+   {
+    "n": "Hilton Garden Inn",
+    "tier": 2,
+    "p": "B&B double 1200 TL",
+    "u": "https://www.hilton.com/en/hotels/sawyvgi-hilton-garden-inn-yalova/",
+    "su": "",
+    "ll": [
+     40.6461,
+     29.2829
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "City Museum",
+    "ll": [
+     40.6588,
+     29.2701
+    ]
+   },
+   {
+    "n": "Ibrahim Muteferrika Kagit Museum",
+    "ll": [
+     40.6516,
+     29.2626
+    ]
+   },
+   {
+    "n": "Yürüyen Köşk",
+    "ll": [
+     40.6647,
+     29.2974
+    ]
+   },
+   {
+    "n": "Karaca Arboretum",
+    "ll": [
+     40.6343,
+     29.2247
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Yalova"
+  ],
+  "auto": 1,
+  "q": "Q205942",
+  "arw": "يالوة",
+  "t": [
+   10,
+   11,
+   14,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   21,
+   16,
+   12
+  ],
+  "r": [
+   16,
+   14,
+   13,
+   11,
+   8,
+   6,
+   4,
+   4,
+   7,
+   11,
+   11,
+   15
+  ],
+  "st": "Yalova (1991–2020, extremes 1931–2023) — Turkish State Meteorological Service",
+  "u": "https://en.wikipedia.org/wiki/Yalova#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Umuttur_Yalova.JPG/960px-Umuttur_Yalova.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Umuttur_Yalova.JPG"
+  ],
+  "tg": [
+   "متاحف"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "turkey_rize",
+  "n": "ريزا",
+  "city": null,
+  "ll": [
+   41.0167,
+   40.5167
+  ],
+  "f": [
+   "مزارع الشاي",
+   "مرتفعات آيدر وشلالاتها",
+   "جو بارد صيفًا"
+  ],
+  "v": "مدينة على البحر الأسود شرق طرابزون، تحيط بها مزارع الشاي والجبال الخضراء، ومنها الطريق إلى مرتفعات آيدر. أمطارها كثيرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Rhisos Otel",
+    "tier": 2,
+    "p": "B&B double 3000 TL",
+    "u": "https://rhisosotel.com.tr/",
+    "su": "",
+    "ll": [
+     41.0249,
+     40.5202
+    ]
+   },
+   {
+    "n": "Grand 464 Otel",
+    "tier": 2,
+    "p": "B&B double 3000 TL",
+    "u": "https://grand464.com/",
+    "su": "",
+    "ll": [
+     41.0229,
+     40.5187
+    ]
+   },
+   {
+    "n": "Otel Keleş",
+    "tier": 2,
+    "p": "B&B double 2500 TL",
+    "u": "http://kelesotel.com.tr/",
+    "su": "",
+    "ll": [
+     41.0251,
+     40.5235
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Ataturk House",
+    "ll": [
+     41.0234,
+     40.5342
+    ]
+   },
+   {
+    "n": "Rize Castle",
+    "ll": [
+     41.0279,
+     40.5101
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Rize"
+  ],
+  "auto": 1,
+  "q": "Q201101",
+  "arw": "ريزة (تركيا)",
+  "t": [
+   11,
+   11,
+   13,
+   16,
+   20,
+   25,
+   27,
+   28,
+   25,
+   21,
+   17,
+   13
+  ],
+  "r": [
+   15,
+   15,
+   17,
+   15,
+   15,
+   15,
+   14,
+   15,
+   15,
+   15,
+   14,
+   16
+  ],
+  "st": "Rize (1991–2020, extremes 1928–2023) — Turkish State Meteorological Service",
+  "u": "https://en.wikipedia.org/wiki/Rize#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Georgian_Laz_people_monument_in_Rize_%28Modern_Day_Turkey%29.jpg/960px-Georgian_Laz_people_monument_in_Rize_%28Modern_Day_Turkey%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Georgian_Laz_people_monument_in_Rize_%28Modern_Day_Turkey%29.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "turkey_safranbolu",
+  "n": "سافرانبولو",
+  "city": null,
+  "ll": [
+   41.25,
+   32.7
+  ],
+  "f": [
+   "بيوت عثمانية على قائمة اليونسكو",
+   "سوق الحرفيين القديم",
+   "إقامة في بيوت تاريخية"
+  ],
+  "v": "بلدة عثمانية محفوظة على قائمة اليونسكو، بيوتها تاريخية وشوارعها مرصوفة بالحجر، وكثير من بيوتها تحوّل إلى نُزل صغيرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Zalifre Hotel",
+    "tier": 2,
+    "p": "B&B double 2500 TL",
+    "u": "http://www.zalifreotel.com/",
+    "su": "",
+    "ll": [
+     41.2478,
+     32.6828
+    ]
+   },
+   {
+    "n": "Saffronia 1900",
+    "tier": 2,
+    "p": "B&B double 2500 TL",
+    "u": "http://www.saffronia1900.com/",
+    "su": "",
+    "ll": [
+     41.2507,
+     32.6858
+    ]
+   },
+   {
+    "n": "Havuzlu Asmazlar Konağı",
+    "tier": 2,
+    "p": "B&B double 3000 TL",
+    "u": "https://havuzluasmazlar.com/",
+    "su": "",
+    "ll": [
+     41.2488,
+     32.6926
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Cinci Han",
+    "ll": [
+     41.2448,
+     32.6933
+    ]
+   },
+   {
+    "n": "Kaymakamlar Gezi Evi",
+    "ll": [
+     41.2441,
+     32.6943
+    ]
+   },
+   {
+    "n": "Bulak Mencilis Cave",
+    "ll": [
+     41.2747,
+     32.6241
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Safranbolu"
+  ],
+  "auto": 1,
+  "q": "Q192501",
+  "arw": "زعفرانبول",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/20180107_Safranbolu_1945_%2839101010504%29.jpg/960px-20180107_Safranbolu_1945_%2839101010504%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:20180107_Safranbolu_1945_%2839101010504%29.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "turkey_cesme",
+  "n": "تششمة",
+  "city": null,
+  "ll": [
+   38.3167,
+   26.3
+  ],
+  "f": [
+   "شواطئ صافية مثل إليجا",
+   "شوارع ألاتشاتي الحجرية",
+   "قلعة تششمة"
+  ],
+  "v": "بلدة ساحلية غرب إزمير على بحر إيجة، معروفة بشواطئها الصافية ورياضة ركوب الرياح وقلعتها، وقربها قرية ألاتشاتي الحجرية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Ilıca Hotel",
+    "tier": 2,
+    "p": "B&B double 2500 TL",
+    "u": "https://www.ilicahotel.com/",
+    "su": "",
+    "ll": [
+     38.3155,
+     26.3478
+    ]
+   },
+   {
+    "n": "Nill's Stone House",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.instagram.com/nillsstonehouse/",
+    "su": "",
+    "ll": [
+     38.2936,
+     26.2811
+    ]
+   },
+   {
+    "n": "Ertan Hotel",
+    "tier": 2,
+    "p": "B&B double 2000 TL",
+    "u": "https://ertanhotel.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Çeşme Castle",
+    "ll": [
+     38.3235,
+     26.3033
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Çeşme"
+  ],
+  "auto": 1,
+  "q": "Q217720",
+  "arw": "جشمة",
+  "t": [
+   14,
+   14,
+   17,
+   20,
+   25,
+   29,
+   31,
+   31,
+   28,
+   24,
+   19,
+   15
+  ],
+  "r": [
+   9,
+   8,
+   6,
+   5,
+   3,
+   2,
+   1,
+   1,
+   2,
+   3,
+   6,
+   9
+  ],
+  "st": "Çeşme (1991–2020) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Çeşme#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Cesme_Marina.jpg/960px-Cesme_Marina.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Cesme_Marina.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "turkey_kas",
+  "n": "كاش",
+  "city": null,
+  "ll": [
+   36.2,
+   29.6333
+  ],
+  "f": [
+   "غوص ومياه صافية",
+   "رحلات قوارب إلى كيكوفا",
+   "شاطئ كابوتاش القريب"
+  ],
+  "v": "بلدة صغيرة هادئة على الساحل بين فتحية وأنطاليا، مياهها صافية للغوص والسباحة، ومنها رحلات القوارب إلى كيكوفا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Aphrodite Pansiyon",
+    "tier": 2,
+    "p": "B&B double 2000 TL",
+    "u": "",
+    "su": "",
+    "ll": [
+     36.2039,
+     29.6397
+    ]
+   },
+   {
+    "n": "Livia Hotel",
+    "tier": 2,
+    "p": "B&B double 2000 TL",
+    "u": "https://www.liviahotelkas.com/",
+    "su": "",
+    "ll": [
+     36.1983,
+     29.6439
+    ]
+   },
+   {
+    "n": "Gardenia Hotel",
+    "tier": 2,
+    "p": "B&B double 5000 TL",
+    "u": "https://gardeniahotelkas.com/",
+    "su": "",
+    "ll": [
+     36.1973,
+     29.6447
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kaş"
+  ],
+  "auto": 1,
+  "q": "Q1004438",
+  "arw": "قاش (تركيا)",
+  "t": [
+   16,
+   16,
+   18,
+   21,
+   25,
+   30,
+   33,
+   33,
+   30,
+   26,
+   22,
+   18
+  ],
+  "r": [
+   11,
+   9,
+   6,
+   5,
+   2,
+   1,
+   1,
+   2,
+   2,
+   4,
+   6,
+   11
+  ],
+  "st": "Kaş (1991–2020) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Kaş#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/View_Kas.jpg/960px-View_Kas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:View_Kas.jpg"
+  ],
+  "tg": [
+   "بحر"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "turkey_izmir",
+  "n": "إزمير",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   38.4333,
+   27.15
+  ],
+  "f": [
+   "كورنيش كوردون للمشي عند الغروب",
+   "سوق كمرالتي التاريخي",
+   "قاعدة لزيارة أفسس وتششمة"
+  ],
+  "v": "مدينة ساحلية كبيرة على خليج بحر إيجة، فيها كورنيش طويل للمشي وسوق كمرالتي التاريخي، ومنها تنطلق الرحلات إلى تششمة وأفسس.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Mithras Hotel",
+    "tier": 1,
+    "p": "B&B double 2000 TL",
+    "u": "https://www.mithras.com.tr/",
+    "su": "",
+    "ll": [
+     38.4398,
+     27.1451
+    ]
+   },
+   {
+    "n": "Piano Hotel Izmir",
+    "tier": 1,
+    "p": "B&B double 3000 TL",
+    "u": "https://pianohotel.com.tr/",
+    "su": "",
+    "ll": [
+     38.4234,
+     27.1402
+    ]
+   },
+   {
+    "n": "Hotel Baylan",
+    "tier": 1,
+    "p": "B&B double 1500 TL",
+    "u": "http://www.hotelbaylan.com/basmane/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Doubletree by Hilton",
+    "tier": 2,
+    "p": "B&B double 4000 TL",
+    "u": "https://www.hilton.com/en/hotels/izmiadi-doubletree-izmir-alsancak/",
+    "su": "",
+    "ll": [
+     38.4272,
+     27.1396
+    ]
+   },
+   {
+    "n": "Renaissance Izmir Hotel",
+    "tier": 2,
+    "p": "B&B double 6000 TL",
+    "u": "https://www.marriott.com/hotels/travel/adbbr-renaissance-izmir-hotel/",
+    "su": "",
+    "ll": [
+     38.4268,
+     27.1356
+    ]
+   },
+   {
+    "n": "Lagora Old Town Hotel",
+    "tier": 2,
+    "p": "B&B double 2500 TL",
+    "u": "https://www.lagoraoldtown.com/",
+    "su": "",
+    "ll": [
+     38.4198,
+     27.1354
+    ]
+   },
+   {
+    "n": "Key Hotel",
+    "tier": 3,
+    "p": "B&B double 6000 TL",
+    "u": "http://www.keyhotel.com",
+    "su": "",
+    "ll": [
+     38.4238,
+     27.1313
+    ]
+   },
+   {
+    "n": "Swissotel Buyuk Efes Izmir",
+    "tier": 3,
+    "p": "B&B double 4000 TL",
+    "u": "https://www.swissotel.com/hotels/izmir/",
+    "su": "",
+    "ll": [
+     38.4282,
+     27.1358
+    ]
+   },
+   {
+    "n": "Movenpick",
+    "tier": 3,
+    "p": "B&B double 3500 TL",
+    "u": "https://movenpick.accor.com/en/europe/turkey/izmir/hotel-izmir.html",
+    "su": "",
+    "ll": [
+     38.4281,
+     27.1341
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Izmir Archaeological Museum",
+    "ll": [
+     38.4139,
+     27.1286
+    ]
+   },
+   {
+    "n": "Asansör",
+    "ll": [
+     38.4088,
+     27.1175
+    ]
+   },
+   {
+    "n": "Smyrna Agora",
+    "ll": [
+     38.4189,
+     27.1386
+    ]
+   },
+   {
+    "n": "Atatürk Museum",
+    "ll": [
+     38.4356,
+     27.1405
+    ]
+   },
+   {
+    "n": "History and Art Museum",
+    "ll": [
+     38.4363,
+     27.1482
+    ]
+   },
+   {
+    "n": "Radio and Democracy Museum",
+    "ll": [
+     38.4201,
+     27.1439
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Izmir"
+  ],
+  "auto": 1,
+  "q": "Q35997",
+  "arw": "إزمير",
+  "t": [
+   13,
+   14,
+   17,
+   21,
+   27,
+   31,
+   34,
+   34,
+   30,
+   25,
+   19,
+   14
+  ],
+  "r": [
+   12,
+   12,
+   10,
+   9,
+   7,
+   4,
+   1,
+   1,
+   3,
+   7,
+   9,
+   13
+  ],
+  "st": "İzmir (1991–2020, extremes 1938–present) — Turkish State Meteorological Service",
+  "u": "https://en.wikipedia.org/wiki/İzmir#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Cumhuriyet_Square.jpg/960px-Cumhuriyet_Square.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Cumhuriyet_Square.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "turkey_alanya",
+  "n": "ألانيا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   36.55,
+   32
+  ],
+  "f": [
+   "شاطئ كليوباترا",
+   "قلعة ألانيا وإطلالتها",
+   "تلفريك وكهف داملاتاش"
+  ],
+  "v": "مدينة شاطئية شرق أنطاليا، شواطئها رملية طويلة وتطل عليها قلعة سلجوقية فوق الجبل، وفيها كهوف وتلفريك.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Sunpark Garden",
+    "tier": 2,
+    "p": "B&B double 2000 TL",
+    "u": "https://sunparkhotels.com/sunpark-garden-hotel/",
+    "su": "",
+    "ll": [
+     36.5506,
+     31.9958
+    ]
+   },
+   {
+    "n": "Mayflower Hotel",
+    "tier": 2,
+    "p": "B&B double 1000 TL",
+    "u": "http://www.hotelmayflower.com/",
+    "su": "",
+    "ll": [
+     36.5476,
+     31.9949
+    ]
+   },
+   {
+    "n": "Cook's Club",
+    "tier": 2,
+    "p": "B&B double 3500 TL",
+    "u": "https://sunparkhotels.com/tr/cook-s-club-alanya/",
+    "su": "",
+    "ll": [
+     36.5493,
+     31.9814
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Inner Castle",
+    "ll": [
+     36.5334,
+     31.9904
+    ]
+   },
+   {
+    "n": "Red Tower",
+    "ll": [
+     36.5364,
+     31.9983
+    ]
+   },
+   {
+    "n": "Old Shipyard",
+    "ll": [
+     36.5342,
+     31.9988
+    ]
+   },
+   {
+    "n": "Alanya Archaeological Museum",
+    "ll": [
+     36.5441,
+     31.9886
+    ]
+   },
+   {
+    "n": "Damlataş Cave",
+    "ll": [
+     36.5423,
+     31.9882
+    ]
+   },
+   {
+    "n": "Atatürk House Museum",
+    "ll": [
+     36.5492,
+     31.9996
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Alanya"
+  ],
+  "auto": 1,
+  "q": "Q171810",
+  "arw": "علانية",
+  "t": [
+   17,
+   17,
+   19,
+   22,
+   26,
+   30,
+   33,
+   33,
+   31,
+   27,
+   22,
+   18
+  ],
+  "r": [
+   12,
+   9,
+   7,
+   6,
+   3,
+   2,
+   2,
+   1,
+   3,
+   5,
+   7,
+   11
+  ],
+  "st": "Alanya (1991-2020, extremes 1970-present) — NOAA, Turkish State Meteorological Service (extremes-sun)",
+  "u": "https://en.wikipedia.org/wiki/Alanya#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Alanyafromcastle.JPG/960px-Alanyafromcastle.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Alanyafromcastle.JPG"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ]
  }
 ]

@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Q78",
+  "wv": "Basel",
+  "ar": "بازل",
+  "arw": "بازل",
+  "enw": "Basel",
+  "ll": [
+   47.5667,
+   7.6
+  ],
+  "see": 27,
+  "bed": 18,
+  "lang": 128,
+  "lvl": "guide",
+  "near": [
+   78,
+   "lucerne"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q71",
+  "wv": "Geneva",
+  "ar": "جنيف",
+  "arw": "جنيف",
+  "enw": "Geneva",
+  "ll": [
+   46.2,
+   6.15
+  ],
+  "see": 38,
+  "bed": 26,
+  "lang": 170,
+  "lvl": "guide",
+  "near": [
+   142,
+   "interlaken"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q72",
+  "wv": "Zurich",
+  "ar": "زيورخ",
+  "arw": "زيورخ",
+  "enw": "Zurich",
+  "ll": [
+   47.3684,
+   8.5404
+  ],
+  "see": 37,
+  "bed": 29,
+  "lang": 168,
+  "lvl": "guide",
+  "near": [
+   39,
+   "lucerne"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q807",
+  "wv": "Lausanne",
+  "ar": "لوزان",
+  "arw": "لوزان",
+  "enw": "Lausanne",
+  "ll": [
+   46.51,
+   6.63
+  ],
+  "see": 25,
+  "bed": 12,
+  "lang": 119,
+  "lvl": "guide",
+  "near": [
+   96,
+   "interlaken"
+  ],
+  "score": 34.2
+ },
+ {
+  "q": "Q70",
+  "wv": "Bern",
+  "ar": "برن",
+  "arw": "برن",
+  "enw": "Bern",
+  "ll": [
+   46.9482,
+   7.4516
+  ],
+  "see": 17,
+  "bed": 10,
+  "lang": 179,
+  "lvl": "usable",
+  "near": [
+   42,
+   "interlaken"
+  ],
+  "score": 28.1
+ },
+ {
+  "q": "Q7024",
+  "wv": "Lugano",
+  "ar": "لوغانو",
+  "arw": "لوغانو",
+  "enw": "Lugano",
+  "ll": [
+   46,
+   8.95
+  ],
+  "see": 20,
+  "bed": 14,
+  "lang": 103,
+  "lvl": "usable",
+  "near": [
+   114,
+   "interlaken"
+  ],
+  "score": 27.9
+ },
+ {
+  "q": "Q68986",
+  "wv": "St. Moritz",
+  "ar": "سان موريتز",
+  "arw": "سان موريتز",
+  "enw": "St. Moritz",
+  "ll": [
+   46.5,
+   9.8333
+  ],
+  "see": 23,
+  "bed": 11,
+  "lang": 75,
+  "lvl": "usable",
+  "near": [
+   131,
+   "lucerne"
+  ],
+  "score": 26.8
+ },
+ {
+  "q": "Q68097",
+  "wv": "Davos",
+  "ar": "دافوس",
+  "arw": "دافوس",
+  "enw": "Davos",
+  "ll": [
+   46.8,
+   9.8333
+  ],
+  "see": 7,
+  "bed": 16,
+  "lang": 88,
+  "lvl": "usable",
+  "near": [
+   119,
+   "lucerne"
+  ],
+  "score": 21.5
+ },
+ {
+  "q": "Q68965",
+  "wv": "Solothurn",
+  "ar": "سولوتورن",
+  "arw": "سولوتورن",
+  "enw": "Solothurn",
+  "ll": [
+   47.2167,
+   7.5333
+  ],
+  "see": 45,
+  "bed": 5,
+  "lang": 82,
+  "lvl": "usable",
+  "near": [
+   62,
+   "lucerne"
+  ],
+  "score": 21.5
+ },
+ {
+  "q": "Q69693",
+  "wv": "Saas-Fee",
+  "ar": "ساس-فيي",
+  "arw": "ساس-فيي",
+  "enw": "Saas-Fee",
+  "ll": [
+   46.1097,
+   7.9292
+  ],
+  "see": 21,
+  "bed": 5,
+  "lang": 43,
+  "lvl": "guide",
+  "near": [
+   65,
+   "interlaken"
+  ],
+  "score": 19.6
+ },
+ {
+  "q": "Q25607",
+  "wv": "Saint Gallen",
+  "ar": "سانت غالن",
+  "arw": "سانت غالن",
+  "enw": "St. Gallen",
+  "ll": [
+   47.4167,
+   9.3667
+  ],
+  "see": 7,
+  "bed": 2,
+  "lang": 89,
+  "lvl": "usable",
+  "near": [
+   89,
+   "lucerne"
+  ],
+  "score": 18.9
+ },
+ {
+  "q": "Q11935",
+  "wv": "Locarno",
+  "ar": "لوكارنو",
+  "arw": "لوكارنو",
+  "enw": "Locarno",
+  "ll": [
+   46.1667,
+   8.8
+  ],
+  "see": 11,
+  "bed": 13,
+  "lang": 70,
+  "lvl": "usable",
+  "near": [
+   93,
+   "interlaken"
+  ],
+  "score": 16.6
+ },
+ {
+  "q": "Q27494",
+  "wv": "Zermatt",
+  "ar": "زيرمات",
+  "arw": "زيرمات",
+  "enw": "Zermatt",
+  "ll": [
+   46.0167,
+   7.75
+  ],
+  "see": 0,
+  "bed": 9,
+  "lang": 62,
+  "lvl": "usable",
+  "near": [
+   75,
+   "interlaken"
+  ],
+  "score": 16.2
+ },
+ {
+  "q": "Q63939",
+  "wv": "Baden (Switzerland)",
+  "ar": "بادن",
+  "arw": "بادن (سويسرا)",
+  "enw": "Baden, Switzerland",
+  "ll": [
+   47.4667,
+   8.3
+  ],
+  "see": 13,
+  "bed": 8,
+  "lang": 50,
+  "lvl": "usable",
+  "near": [
+   46,
+   "lucerne"
+  ],
+  "score": 15.0
+ },
+ {
+  "q": "Q69007",
+  "wv": "Chur",
+  "ar": "خور",
+  "arw": "خور (سويسرا)",
+  "enw": "Chur",
+  "ll": [
+   46.85,
+   9.5333
+  ],
+  "see": 4,
+  "bed": 8,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   95,
+   "lucerne"
+  ],
+  "score": 14.5
+ },
+ {
+  "q": "Q1034",
+  "wv": "Biel",
+  "ar": "بيال/بيان",
+  "arw": "بيال/بيان",
+  "enw": "Biel/Bienne",
+  "ll": [
+   47.1333,
+   7.25
+  ],
+  "see": 10,
+  "bed": 1,
+  "lang": 85,
+  "lvl": "usable",
+  "near": [
+   68,
+   "interlaken"
+  ],
+  "score": 14.4
+ },
+ {
+  "q": "Q68144",
+  "wv": "Zug",
+  "ar": "زوغ",
+  "arw": "زوغ (سويسرا)",
+  "enw": "Zug",
+  "ll": [
+   47.1667,
+   8.5167
+  ],
+  "see": 10,
+  "bed": 1,
+  "lang": 77,
+  "lvl": "usable",
+  "near": [
+   20,
+   "lucerne"
+  ],
+  "score": 13.8
+ },
+ {
+  "q": "Q9125",
+  "wv": "Winterthur",
+  "ar": "فينترتور",
+  "arw": "فينترتور",
+  "enw": "Winterthur",
+  "ll": [
+   47.5,
+   8.75
+  ],
+  "see": 5,
+  "bed": 2,
+  "lang": 95,
+  "lvl": "usable",
+  "near": [
+   60,
+   "lucerne"
+  ],
+  "score": 13.6
+ },
+ {
+  "q": "Q64044",
+  "wv": "Bellinzona",
+  "ar": "بيلينزونا",
+  "arw": "بيلينزونا",
+  "enw": "Bellinzona",
+  "ll": [
+   46.2,
+   9.0167
+  ],
+  "see": 5,
+  "bed": 3,
+  "lang": 80,
+  "lvl": "usable",
+  "near": [
+   104,
+   "interlaken"
+  ],
+  "score": 12.7
+ },
+ {
+  "q": "Q68136",
+  "wv": "Sion",
+  "ar": "سيون",
+  "arw": "سيون (سويسرا)",
+  "enw": "Sion, Switzerland",
+  "ll": [
+   46.2333,
+   7.3667
+  ],
+  "see": 4,
+  "bed": 1,
+  "lang": 90,
+  "lvl": "usable",
+  "near": [
+   63,
+   "interlaken"
+  ],
+  "score": 12.4
+ },
+ {
+  "q": "Q68956",
+  "wv": "Martigny",
+  "ar": "مارتيني",
+  "arw": "مارتيني (سويسرا)",
+  "enw": "Martigny",
+  "ll": [
+   46.102,
+   7.076
+  ],
+  "see": 6,
+  "bed": 1,
+  "lang": 62,
+  "lvl": "usable",
+  "near": [
+   89,
+   "interlaken"
+  ],
+  "score": 10.9
+ },
+ {
+  "q": "Q68972",
+  "wv": "Liestal",
+  "ar": "ليستل",
+  "arw": "ليستل (سويسرا)",
+  "enw": "Liestal",
+  "ll": [
+   47.48,
+   7.7333
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 69,
+  "lvl": "usable",
+  "near": [
+   64,
+   "lucerne"
+  ],
+  "score": 10.6
+ },
+ {
+  "q": "Q63964",
+  "wv": "Sarnen",
+  "ar": "سارنين",
+  "arw": "سارنين (سويسرا)",
+  "enw": "Sarnen",
+  "ll": [
+   46.8833,
+   8.2333
+  ],
+  "see": 3,
+  "bed": 1,
+  "lang": 64,
+  "lvl": "usable",
+  "near": [
+   20,
+   "lucerne"
+  ],
+  "score": 9.9
+ },
+ {
+  "q": "Q64032",
+  "wv": "Uster",
+  "ar": "أوستر",
+  "arw": "أوستر (سويسرا)",
+  "enw": "Uster",
+  "ll": [
+   47.3512,
+   8.7179
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   45,
+   "lucerne"
+  ],
+  "score": 9.5
+ },
+ {
+  "q": "Q15583",
+  "wv": "Brig",
+  "ar": "بريغ غيلس",
+  "arw": "بريغ غيلس (سويسرا)",
+  "enw": "Brig-Glis",
+  "ll": [
+   46.3167,
+   7.9667
+  ],
+  "see": 4,
+  "bed": 1,
+  "lang": 54,
+  "lvl": "usable",
+  "near": [
+   42,
+   "interlaken"
+  ],
+  "score": 9.4
+ },
+ {
+  "q": "Q68297",
+  "wv": "Sierre",
+  "ar": "ساير",
+  "arw": "ساير (سويسرا)",
+  "enw": "Sierre",
+  "ll": [
+   46.2922,
+   7.5336
+  ],
+  "see": 5,
+  "bed": 1,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   51,
+   "interlaken"
+  ],
+  "score": 9.4
+ },
+ {
+  "q": "Q64019",
+  "wv": "Andermatt",
+  "ar": "أندرمات",
+  "arw": "أندرمات",
+  "enw": "Andermatt",
+  "ll": [
+   46.6167,
+   8.5833
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   53,
+   "lucerne"
+  ],
+  "score": 9.3
+ },
+ {
+  "q": "Q68347",
+  "wv": "Disentis",
+  "ar": "ديسينتيس",
+  "arw": "ديسينتيس (سويسرا)",
+  "enw": "Disentis",
+  "ll": [
+   46.7,
+   8.8667
+  ],
+  "see": 3,
+  "bed": 1,
+  "lang": 40,
+  "lvl": "usable",
+  "near": [
+   58,
+   "lucerne"
+  ],
+  "score": 7.9
+ },
+ {
+  "q": "Q69358",
+  "wv": "Samnaun",
+  "ar": "سامنون",
+  "arw": "سامنون",
+  "enw": "Samnaun",
+  "ll": [
+   46.9333,
+   10.35
+  ],
+  "see": 3,
+  "bed": 1,
+  "lang": 36,
+  "lvl": "usable",
+  "near": [
+   155,
+   "lucerne"
+  ],
+  "score": 7.5
+ },
+ {
+  "q": "Q68155",
+  "wv": "Schwyz",
+  "ar": "شويز",
+  "arw": "شويز (سويسرا)",
+  "enw": "Schwyz",
+  "ll": [
+   47.0205,
+   8.6583
+  ],
+  "see": 4,
+  "bed": 0,
+  "lang": 69,
+  "lvl": "outline",
+  "near": [
+   27,
+   "lucerne"
+  ],
+  "score": 7.3
+ }
+]

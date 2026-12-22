@@ -249,5 +249,1737 @@
     "https://community.ricksteves.com/travel-forum/switzerland/switzerland-alpabzug"
    ]
   ]
+ },
+ {
+  "k": "switzerland_basel",
+  "n": "بازل",
+  "city": null,
+  "ll": [
+   47.5667,
+   7.6
+  ],
+  "f": [
+   "متاحف فنية كثيرة",
+   "ممشى نهر الراين",
+   "بلدة قديمة ملونة"
+  ],
+  "v": "مدينة على نهر الراين عند التقاء سويسرا وفرنسا وألمانيا، تناسب محبي المتاحف والفن والمشي في البلدة القديمة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Dorint Hotel An der Messe",
+    "tier": 2,
+    "p": "Fr. 100",
+    "u": "https://hotel-basel.dorint.com/en/",
+    "su": "",
+    "ll": [
+     47.56765,
+     7.59952
+    ]
+   },
+   {
+    "n": "Aparthotel Adagio Basel City",
+    "tier": 2,
+    "p": "From Fr. 100",
+    "u": "http://www.adagio-city.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Au Violon",
+    "tier": 2,
+    "p": "From Fr. 150 double",
+    "u": "http://www.au-violon.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Teufelhof",
+    "tier": 3,
+    "p": "Fr. 350-550",
+    "u": "http://www.teufelhof.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Les Trois Rois",
+    "tier": 3,
+    "p": "Fr. 500",
+    "u": "http://www.lestroisrois.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Euler",
+    "tier": 3,
+    "p": "From Fr. 250 single to Fr. 880 for a suite",
+    "u": "http://www.hoteleuler.ch/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Kunstmuseum Basel",
+    "ll": [
+     47.55417,
+     7.59417
+    ]
+   },
+   {
+    "n": "Kunsthalle Basel",
+    "ll": [
+     47.55389,
+     7.59083
+    ]
+   },
+   {
+    "n": "Museum der Kulturen",
+    "ll": [
+     47.55722,
+     7.59083
+    ]
+   },
+   {
+    "n": "Antikenmuseum Basel",
+    "ll": [
+     47.55438,
+     7.59325
+    ]
+   },
+   {
+    "n": "Spielzeug Welten Museum",
+    "ll": [
+     47.55389,
+     7.58889
+    ]
+   },
+   {
+    "n": "Museum Jean Tinguely",
+    "ll": [
+     47.55917,
+     7.61222
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Basel"
+  ],
+  "auto": 1,
+  "q": "Q78",
+  "arw": "بازل",
+  "t": [
+   5,
+   8,
+   12,
+   16,
+   20,
+   24,
+   26,
+   25,
+   21,
+   16,
+   9,
+   6
+  ],
+  "r": [
+   9,
+   8,
+   9,
+   9,
+   12,
+   11,
+   10,
+   10,
+   9,
+   10,
+   10,
+   11
+  ],
+  "st": "Basle (Binningen), elevation: , 1991–2020 normals, extremes 1901–present — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Basel#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Basel_-_M%C3%BCnsterpfalz1.jpg/960px-Basel_-_M%C3%BCnsterpfalz1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Basel_-_M%C3%BCnsterpfalz1.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "switzerland_geneva",
+  "n": "جنيف",
+  "city": null,
+  "ll": [
+   46.2,
+   6.15
+  ],
+  "f": [
+   "نافورة جنيف وممشى البحيرة",
+   "البلدة القديمة",
+   "قصر الأمم المتحدة"
+  ],
+  "v": "مدينة أنيقة على بحيرة جنيف، أشهر معالمها نافورة المياه والبلدة القديمة، وقريبة من جبال الألب الفرنسية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel de Geneve",
+    "tier": 1,
+    "p": "€84-133",
+    "u": "http://www.hotel-de-geneve.ch/",
+    "su": "",
+    "ll": [
+     46.20648,
+     6.14002
+    ]
+   },
+   {
+    "n": "Hotel Residence St.James",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.st-james.ch/",
+    "su": "",
+    "ll": [
+     46.20271,
+     6.15551
+    ]
+   },
+   {
+    "n": "Eastwest",
+    "tier": 2,
+    "p": "Doubles from Fr. 200",
+    "u": "http://www.eastwesthotel.ch/en/",
+    "su": "",
+    "ll": [
+     46.2098,
+     6.14823
+    ]
+   },
+   {
+    "n": "Hotel Lido",
+    "tier": 2,
+    "p": "Doubles from Fr. 100",
+    "u": "http://www.hotel-lido.ch",
+    "su": "",
+    "ll": [
+     46.20837,
+     6.14367
+    ]
+   },
+   {
+    "n": "Les Armures",
+    "tier": 3,
+    "p": "From Fr. 450",
+    "u": "http://www.hotel-les-armures.ch",
+    "su": "",
+    "ll": [
+     46.20134,
+     6.14709
+    ]
+   },
+   {
+    "n": "Beau Rivage",
+    "tier": 3,
+    "p": "From Fr. 600",
+    "u": "http://www.beau-rivage.ch/",
+    "su": "",
+    "ll": [
+     46.20914,
+     6.14993
+    ]
+   },
+   {
+    "n": "Four Seasons Hotel Des Bergues",
+    "tier": 3,
+    "p": "From Fr. 500",
+    "u": "http://www.hoteldesbergues.com",
+    "su": "",
+    "ll": [
+     46.20689,
+     6.14687
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Jet d'Eau",
+    "ll": [
+     46.20741,
+     6.15592
+    ]
+   },
+   {
+    "n": "Old Town",
+    "ll": [
+     46.2019,
+     6.14535
+    ]
+   },
+   {
+    "n": "Palais des Nations",
+    "ll": [
+     46.22655,
+     6.14069
+    ]
+   },
+   {
+    "n": "Quartier des Grottes",
+    "ll": [
+     46.21224,
+     6.13718
+    ]
+   },
+   {
+    "n": "Monument Brunswick",
+    "ll": [
+     46.20847,
+     6.149
+    ]
+   },
+   {
+    "n": "Île Rousseau",
+    "ll": [
+     46.206,
+     6.14779
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Geneva"
+  ],
+  "auto": 1,
+  "q": "Q71",
+  "arw": "جنيف",
+  "t": [
+   5,
+   7,
+   12,
+   16,
+   20,
+   24,
+   27,
+   26,
+   21,
+   16,
+   9,
+   6
+  ],
+  "r": [
+   10,
+   8,
+   8,
+   9,
+   10,
+   9,
+   8,
+   8,
+   8,
+   10,
+   10,
+   10
+  ],
+  "st": "Geneva (GVA), elevation: , 1991–2020 normals, extremes 1901–present — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Geneva#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Geneve_2005_001_Ork.ch.jpg/960px-Geneve_2005_001_Ork.ch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Geneve_2005_001_Ork.ch.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "switzerland_zurich",
+  "n": "زيورخ",
+  "city": null,
+  "ll": [
+   47.3684,
+   8.5404
+  ],
+  "f": [
+   "بلدة قديمة وبحيرة",
+   "تسوق في بانهوف شتراسه",
+   "جبل أوتليبرغ القريب"
+  ],
+  "v": "أكبر مدن سويسرا وبوابتها الجوية، بلدة قديمة على النهر وبحيرة للمشي والقوارب، وشارع بانهوف شتراسه للتسوق.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Otter",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.wueste.ch/",
+    "su": "",
+    "ll": [
+     47.36855,
+     8.54556
+    ]
+   },
+   {
+    "n": "Hotel Splendid",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.hotel-splendid-zuerich.ch",
+    "su": "",
+    "ll": [
+     47.37327,
+     8.5433
+    ]
+   },
+   {
+    "n": "Etap Hotel",
+    "tier": 1,
+    "p": "90 Fr (low season) to Fr. 115 (high season) for a single roo",
+    "u": "https://all.accor.com/hotel/3184/index.en.shtml",
+    "su": "",
+    "ll": [
+     47.38895,
+     8.51621
+    ]
+   },
+   {
+    "n": "Hotel Adler",
+    "tier": 2,
+    "p": "Fr. 110-230 single room; Fr. 180-310 double",
+    "u": "http://www.hotel-adler.ch/",
+    "su": "",
+    "ll": [
+     47.37332,
+     8.54361
+    ]
+   },
+   {
+    "n": "Ambassador à l'Opéra",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.ambassadorhotel.ch",
+    "su": "",
+    "ll": [
+     47.3644,
+     8.547
+    ]
+   },
+   {
+    "n": "Helmhaus",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.helmhaus.ch",
+    "su": "",
+    "ll": [
+     47.36987,
+     8.54321
+    ]
+   },
+   {
+    "n": "Hotel Widder",
+    "tier": 3,
+    "p": "From Fr. 600 single room to Fr. 1500 for 1-bedroom suite",
+    "u": "http://www.widderhotel.ch/",
+    "su": "",
+    "ll": [
+     47.37315,
+     8.54355
+    ]
+   },
+   {
+    "n": "Movenpick Zurich Airport Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.moevenpick-hotels.com/en/pub/your_hotels/worldmap/zuerich_airport/overview.cfm",
+    "su": "",
+    "ll": [
+     47.43946,
+     8.56886
+    ]
+   },
+   {
+    "n": "Hotel zum Storchen",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.storchen.ch",
+    "su": "",
+    "ll": [
+     47.37114,
+     8.54183
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Bahnhofstrasse",
+    "ll": [
+     47.37179,
+     8.53852
+    ]
+   },
+   {
+    "n": "Lindenhof",
+    "ll": [
+     47.37297,
+     8.54087
+    ]
+   },
+   {
+    "n": "Lake Promenade",
+    "ll": [
+     47.3603,
+     8.5474
+    ]
+   },
+   {
+    "n": "Schanzengraben",
+    "ll": [
+     47.37009,
+     8.53466
+    ]
+   },
+   {
+    "n": "Zoo",
+    "ll": [
+     47.38571,
+     8.57352
+    ]
+   },
+   {
+    "n": "China Garden",
+    "ll": [
+     47.35484,
+     8.5518
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Zurich"
+  ],
+  "auto": 1,
+  "q": "Q72",
+  "arw": "زيورخ",
+  "t": [
+   4,
+   5,
+   10,
+   15,
+   19,
+   22,
+   24,
+   24,
+   19,
+   14,
+   8,
+   4
+  ],
+  "r": [
+   10,
+   9,
+   11,
+   11,
+   12,
+   12,
+   12,
+   12,
+   10,
+   10,
+   10,
+   12
+  ],
+  "st": "Zurich (Fluntern), elevation: , 1991–2020 normals, extremes 1901–present — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Zurich#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Altstadt_Z%C3%BCrich_2015.jpg/960px-Altstadt_Z%C3%BCrich_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Altstadt_Z%C3%BCrich_2015.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "متاحف",
+   "ترفيه وحدائق"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "switzerland_lausanne",
+  "n": "لوزان",
+  "city": null,
+  "ll": [
+   46.51,
+   6.63
+  ],
+  "f": [
+   "المتحف الأولمبي",
+   "ممشى أوشي على البحيرة",
+   "إطلالات على الألب"
+  ],
+  "v": "مدينة على تلال تطل على بحيرة جنيف والألب، فيها المتحف الأولمبي وممشى أوشي على البحيرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "ADA-Logements",
+    "tier": 1,
+    "p": "Fr.&nbsp;50/100",
+    "u": "http://www.kobo.ch/ada-logements/",
+    "su": "",
+    "ll": [
+     46.52122,
+     6.61751
+    ]
+   },
+   {
+    "n": "Lausanne GuestHouse",
+    "tier": 1,
+    "p": "Place in a four-bed room starting at Fr.&nbsp;36, Fr.&nbsp;8",
+    "u": "http://www.lausanne-guesthouse.ch/",
+    "su": "",
+    "ll": [
+     46.51723,
+     6.6253
+    ]
+   },
+   {
+    "n": "Hotel Regina",
+    "tier": 2,
+    "p": "Fr.&nbsp;84-135",
+    "u": "http://www.hotel-regina.ch",
+    "su": "",
+    "ll": [
+     46.52163,
+     6.6312
+    ]
+   },
+   {
+    "n": "Raisin",
+    "tier": 2,
+    "p": "Fr.&nbsp;110/220",
+    "u": "http://www.leraisin-lausanne.ch/",
+    "su": "",
+    "ll": [
+     46.52199,
+     6.6331
+    ]
+   },
+   {
+    "n": "Hôtel City",
+    "tier": 2,
+    "p": "Fr.&nbsp;125-160/160-195",
+    "u": "http://fhotels.ch",
+    "su": "",
+    "ll": [
+     46.5206,
+     6.6369
+    ]
+   },
+   {
+    "n": "Chateau d'Ouchy",
+    "tier": 3,
+    "p": "Fr.&nbsp;270-440",
+    "u": "http://www.chateaudouchy.ch",
+    "su": "",
+    "ll": [
+     46.50663,
+     6.62747
+    ]
+   },
+   {
+    "n": "Lausanne Palace",
+    "tier": 3,
+    "p": "Starting at Fr.&nbsp;350/450. Fr.&nbsp;2,600 for the preside",
+    "u": "http://www.lausanne-palace.com",
+    "su": "",
+    "ll": [
+     46.51953,
+     6.63108
+    ]
+   },
+   {
+    "n": "Beau-Rivage Palace",
+    "tier": 3,
+    "p": "Fr.&nbsp;410-680/470-780 singles/doubles.",
+    "u": "http://www.brp.ch",
+    "su": "",
+    "ll": [
+     46.50793,
+     6.63021
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Collection de l'Art Brut",
+    "ll": [
+     46.52728,
+     6.62486
+    ]
+   },
+   {
+    "n": "Palais de Rumine",
+    "ll": [
+     46.52348,
+     6.63379
+    ]
+   },
+   {
+    "n": "Musée d'archéologie et d'histoire",
+    "ll": [
+     46.5232,
+     6.63351
+    ]
+   },
+   {
+    "n": "Musée des Beaux-Arts",
+    "ll": [
+     46.52382,
+     6.63403
+    ]
+   },
+   {
+    "n": "Musée Historique de Lausanne",
+    "ll": [
+     46.52228,
+     6.63478
+    ]
+   },
+   {
+    "n": "Mudac",
+    "ll": [
+     46.52208,
+     6.6353
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lausanne"
+  ],
+  "auto": 1,
+  "q": "Q807",
+  "arw": "لوزان",
+  "t": [
+   5,
+   6,
+   11,
+   15,
+   19,
+   23,
+   25,
+   25,
+   20,
+   15,
+   9,
+   5
+  ],
+  "r": [
+   10,
+   9,
+   9,
+   9,
+   12,
+   10,
+   10,
+   10,
+   9,
+   10,
+   10,
+   11
+  ],
+  "st": "Pully (Lausanne), elevation , (1991–2020 normals, extremes 1981–2010) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Lausanne#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Lausanne_Wiki.jpg/960px-Lausanne_Wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Lausanne_Wiki.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "switzerland_bern",
+  "n": "برن",
+  "city": null,
+  "ll": [
+   46.9482,
+   7.4516
+  ],
+  "f": [
+   "بلدة قديمة على قائمة اليونسكو",
+   "برج الساعة",
+   "حديقة الورود وإطلالتها"
+  ],
+  "v": "عاصمة سويسرا، بلدتها القديمة على قائمة اليونسكو ويلتف حولها نهر آره، وتُمشى أروقتها المسقوفة حتى في المطر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Landhaus",
+    "tier": 1,
+    "p": "Fr. 90-160",
+    "u": "http://www.landhausbern.ch",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Astoria Swiss Quality Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.swissqualityhotels.com/Hotels/switzerland/Bern/Astoria/index.asp?_lang=en",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Bern Swiss Quality Hotel",
+    "tier": 2,
+    "p": "Single room from Fr. 245, double room from Fr. 280",
+    "u": "http://www.hotelbern.ch",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Kreuz",
+    "tier": 2,
+    "p": "Double from Fr. 225",
+    "u": "http://www.kreuzbern.ch",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Schweizerhof & The Spa",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.schweizerhof-bern.ch/en",
+    "su": "",
+    "ll": [
+     46.9487,
+     7.4409
+    ]
+   },
+   {
+    "n": "Bellevue Palace",
+    "tier": 3,
+    "p": "Doubles from Fr. 350 per night, presidential suite from Fr. ",
+    "u": "https://www.bellevue-palace.ch/en",
+    "su": "",
+    "ll": [
+     46.94672,
+     7.44664
+    ]
+   },
+   {
+    "n": "Hotel Bern",
+    "tier": 3,
+    "p": "Doubles start at Fr. 180",
+    "u": "https://hotelbern.ch",
+    "su": "",
+    "ll": [
+     46.94862,
+     7.44626
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Bern Historical Museum",
+    "ll": [
+     46.943,
+     7.44914
+    ]
+   },
+   {
+    "n": "Bundeshaus",
+    "ll": [
+     46.94615,
+     7.44435
+    ]
+   },
+   {
+    "n": "Zytglogge",
+    "ll": [
+     46.948,
+     7.448
+    ]
+   },
+   {
+    "n": "Einsteinhaus",
+    "ll": [
+     46.94786,
+     7.44989
+    ]
+   },
+   {
+    "n": "Kunstmuseum",
+    "ll": [
+     46.95114,
+     7.44304
+    ]
+   },
+   {
+    "n": "Swiss Alpine Museum",
+    "ll": [
+     46.94417,
+     7.44806
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bern"
+  ],
+  "auto": 1,
+  "q": "Q70",
+  "arw": "برن",
+  "t": [
+   3,
+   5,
+   10,
+   15,
+   19,
+   23,
+   25,
+   24,
+   19,
+   14,
+   8,
+   4
+  ],
+  "r": [
+   10,
+   9,
+   10,
+   10,
+   12,
+   11,
+   11,
+   11,
+   9,
+   10,
+   10,
+   11
+  ],
+  "st": "Bern (Zollikofen), elevation: , 1991–2020 normals, extremes 1901–present — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Bern#Climate",
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ],
+  "tx": 1,
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/7/75/Bern_luftaufnahme.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Bern_luftaufnahme.png"
+  ]
+ },
+ {
+  "k": "switzerland_lugano",
+  "n": "لوغانو",
+  "city": null,
+  "ll": [
+   46,
+   8.95
+  ],
+  "f": [
+   "بحيرة بين الجبال",
+   "قمتا بري وسان سلفاتوري",
+   "حديقة تشاني على الماء"
+  ],
+  "v": "سويسرا بطابع إيطالي: بحيرة بين الجبال وحدائق ونخيل، وقطارات جبلية إلى قمتي بري وسان سلفاتوري.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Pestalozzi",
+    "tier": 1,
+    "p": "Prices start at Fr.&nbsp;64 for a single room without shower",
+    "u": "http://www.pestalozzi-lugano.ch",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "San Carlo Garni",
+    "tier": 1,
+    "p": "Fr.&nbsp;65-190",
+    "u": "http://www.hotelsancarlolugano.ch/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel International au Lac",
+    "tier": 2,
+    "p": "Fr.&nbsp;115-310",
+    "u": "http://www.hotel-international.ch/eng/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Villa Marita",
+    "tier": 2,
+    "p": "Fr.&nbsp;80-190",
+    "u": "http://www.villamarita.ch/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Lugano Dante Center",
+    "tier": 2,
+    "p": "Fr.&nbsp;139 to 425 per night per room",
+    "u": "http://www.hotel-luganodante.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Grand Hotel Eden",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.edenlugano.ch/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Grand Hotel Villa Castagnola",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.villacastagnola.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Splendide Royal",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.splendide.ch",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Centro Storico",
+    "ll": [
+     46.00407,
+     8.95017
+    ]
+   },
+   {
+    "n": "Palazzo Civico",
+    "ll": [
+     46.00342,
+     8.95135
+    ]
+   },
+   {
+    "n": "Parco Civico",
+    "ll": [
+     46.00453,
+     8.95687
+    ]
+   },
+   {
+    "n": "Museo Cantonale d’Arte",
+    "ll": [
+     46.0043,
+     8.95327
+    ]
+   },
+   {
+    "n": "Museo d'Arte Moderna",
+    "ll": [
+     45.99584,
+     8.94636
+    ]
+   },
+   {
+    "n": "Hermann Hesse museum",
+    "ll": [
+     45.98308,
+     8.91898
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lugano"
+  ],
+  "auto": 1,
+  "q": "Q7024",
+  "arw": "لوغانو",
+  "t": [
+   7,
+   9,
+   14,
+   17,
+   21,
+   25,
+   27,
+   27,
+   22,
+   17,
+   12,
+   8
+  ],
+  "r": [
+   5,
+   5,
+   6,
+   10,
+   12,
+   10,
+   8,
+   10,
+   9,
+   9,
+   9,
+   6
+  ],
+  "st": "Lugano (coast of Lake Lugano), elevation: , 1991–2020 normals, extremes 1901–pre — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Lugano#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Lago_di_Lugano_at_Sunset_%28cropped_2%29.jpg/960px-Lago_di_Lugano_at_Sunset_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Lago_di_Lugano_at_Sunset_%28cropped_2%29.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "متاحف"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "switzerland_stmoritz",
+  "n": "سان موريتز",
+  "city": null,
+  "ll": [
+   46.5,
+   9.8333
+  ],
+  "f": [
+   "قطار برنينا",
+   "تزلج شتاءً ومشي صيفًا",
+   "بحيرات وادي إنغادين"
+  ],
+  "v": "منتجع جبلي فاخر في وادي إنغادين، للتزلج شتاءً والبحيرات والمشي صيفًا، ويمر به قطار برنينا الأحمر. أسعاره مرتفعة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Casa Franco",
+    "tier": 1,
+    "p": "Double room Fr.&nbsp;120, triple room Fr.&nbsp;165",
+    "u": "",
+    "su": "",
+    "ll": [
+     46.4877,
+     9.8411
+    ]
+   },
+   {
+    "n": "Chesa Rosatsch",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     46.51394,
+     9.86287
+    ]
+   },
+   {
+    "n": "Hauser",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotelhauser.ch",
+    "su": "",
+    "ll": [
+     46.49755,
+     9.83785
+    ]
+   },
+   {
+    "n": "Maloja Palace",
+    "tier": 2,
+    "p": "€110-150/night",
+    "u": "http://www.malojapalace.com",
+    "su": "",
+    "ll": [
+     46.40607,
+     9.69966
+    ]
+   },
+   {
+    "n": "Badrutt's Palace",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.badruttspalace.com/en/",
+    "su": "",
+    "ll": [
+     46.49725,
+     9.84003
+    ]
+   },
+   {
+    "n": "Kempinski Grand Hotel des Bains",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.kempinski.com/stmoritz",
+    "su": "",
+    "ll": [
+     46.4826,
+     9.8333
+    ]
+   },
+   {
+    "n": "Kulm Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.kulm.com",
+    "su": "",
+    "ll": [
+     46.49922,
+     9.84213
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Berry Museum",
+    "ll": [
+     46.49641,
+     9.83786
+    ]
+   },
+   {
+    "n": "Chesa Futura",
+    "ll": [
+     46.4992,
+     9.83756
+    ]
+   },
+   {
+    "n": "Chesa Veglia",
+    "ll": [
+     46.49803,
+     9.83984
+    ]
+   },
+   {
+    "n": "Cresta Run",
+    "ll": [
+     46.50075,
+     9.84223
+    ]
+   },
+   {
+    "n": "Heidi hut",
+    "ll": [
+     46.49911,
+     9.8295
+    ]
+   },
+   {
+    "n": "Leaning tower",
+    "ll": [
+     46.49975,
+     9.84131
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/St._Moritz"
+  ],
+  "auto": 1,
+  "q": "Q68986",
+  "arw": "سان موريتز",
+  "t": [
+   -1,
+   1,
+   4,
+   8,
+   13,
+   17,
+   19,
+   19,
+   15,
+   11,
+   4,
+   -1
+  ],
+  "r": [
+   5,
+   4,
+   4,
+   6,
+   9,
+   11,
+   11,
+   11,
+   8,
+   8,
+   8,
+   6
+  ],
+  "st": "St. Moritz (Samedan Airport), elevation , (1991–2020 normals, extremes 1901–pres — NOAA",
+  "u": "https://en.wikipedia.org/wiki/St._Moritz#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Exterior_Winter_2016_17_Fotograf_Romano_Salis_%2821%29.jpg/960px-Exterior_Winter_2016_17_Fotograf_Romano_Salis_%2821%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Exterior_Winter_2016_17_Fotograf_Romano_Salis_%2821%29.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "switzerland_davos",
+  "n": "دافوس",
+  "city": null,
+  "ll": [
+   46.8,
+   9.8333
+  ],
+  "f": [
+   "منحدرات تزلج واسعة",
+   "بحيرة دافوس",
+   "مسارات مشي جبلية"
+  ],
+  "v": "مدينة جبلية مرتفعة في شرق سويسرا، منحدرات تزلج واسعة شتاءً ومسارات مشي وبحيرة صيفًا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Edelweiss",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.hotel-edelweiss-davos.ch/en/",
+    "su": "",
+    "ll": [
+     46.8033,
+     9.83408
+    ]
+   },
+   {
+    "n": "Club Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.davosklostersmountains.ch/en/hotels/overview/Club-Hotel_a_1301919",
+    "su": "",
+    "ll": [
+     46.79103,
+     9.81774
+    ]
+   },
+   {
+    "n": "Hotel Grischa",
+    "tier": 2,
+    "p": "",
+    "u": "https://hotelgrischa.ch/en/home/",
+    "su": "",
+    "ll": [
+     46.79141,
+     9.82913
+    ]
+   },
+   {
+    "n": "Hotel Casanna",
+    "tier": 2,
+    "p": "",
+    "u": "https://casanna.ch/en/",
+    "su": "",
+    "ll": [
+     46.80089,
+     9.83406
+    ]
+   },
+   {
+    "n": "Flüela",
+    "tier": 3,
+    "p": "",
+    "u": "https://flueladavos.ch/",
+    "su": "",
+    "ll": [
+     46.80997,
+     9.8411
+    ]
+   },
+   {
+    "n": "Steigenberger Belevedere",
+    "tier": 3,
+    "p": "",
+    "u": "https://hrewards.com/en/steigenberger-icon-grandhotel-belvedere-davos",
+    "su": "",
+    "ll": [
+     46.80055,
+     9.82624
+    ]
+   },
+   {
+    "n": "Waldhotel Davos",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.waldhotel-davos.ch/en/",
+    "su": "",
+    "ll": [
+     46.80229,
+     9.82768
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Kirchner Museum Davos",
+    "ll": [
+     46.80013,
+     9.82675
+    ]
+   },
+   {
+    "n": "Winter Sports Museum",
+    "ll": [
+     46.79363,
+     9.8204
+    ]
+   },
+   {
+    "n": "Zügenschlucht",
+    "ll": [
+     46.6998,
+     9.7244
+    ]
+   },
+   {
+    "n": "Sertigtal",
+    "ll": [
+     46.7262,
+     9.8478
+    ]
+   },
+   {
+    "n": "Vaillant Arena",
+    "ll": [
+     46.79871,
+     9.82675
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Davos"
+  ],
+  "auto": 1,
+  "q": "Q68097",
+  "arw": "دافوس",
+  "t": [
+   0,
+   1,
+   5,
+   8,
+   13,
+   17,
+   19,
+   18,
+   14,
+   11,
+   5,
+   1
+  ],
+  "r": [
+   9,
+   8,
+   9,
+   9,
+   12,
+   14,
+   14,
+   14,
+   10,
+   9,
+   9,
+   10
+  ],
+  "st": "Davos, elevation , (1991–2020 normals, extremes 1876–present) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Davos#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/City_of_Davos.jpg/960px-City_of_Davos.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:City_of_Davos.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "متاحف"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "switzerland_locarno",
+  "n": "لوكارنو",
+  "city": null,
+  "ll": [
+   46.1667,
+   8.8
+  ],
+  "f": [
+   "بحيرة ماجوري",
+   "وادي فرزاسكا",
+   "جزر بريساغو وحدائقها"
+  ],
+  "v": "مدينة دافئة على بحيرة ماجوري، فيها ممشى وحدائق على الماء، وقربها وادي فرزاسكا بمياهه الخضراء.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Pensione Olanda",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.pensione-olanda.ch",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Kon Tiki B&B",
+    "tier": 1,
+    "p": "Fr.&nbsp;49 per person",
+    "u": "http://www.kon-tiki.ch",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Casa DaVinci",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.casa-davinci.ch",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Piazza Grande",
+    "ll": [
+     46.16957,
+     8.79546
+    ]
+   },
+   {
+    "n": "Città Vecchia",
+    "ll": [
+     46.16913,
+     8.79301
+    ]
+   },
+   {
+    "n": "Castello Visconteo",
+    "ll": [
+     46.16791,
+     8.79325
+    ]
+   },
+   {
+    "n": "Pinacoteca Casa Rusca",
+    "ll": [
+     46.16954,
+     8.79136
+    ]
+   },
+   {
+    "n": "Ride a funicular",
+    "ll": [
+     46.17121,
+     8.79966
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Locarno"
+  ],
+  "auto": 1,
+  "q": "Q11935",
+  "arw": "لوكارنو",
+  "t": [
+   7,
+   9,
+   14,
+   18,
+   21,
+   25,
+   28,
+   27,
+   22,
+   17,
+   11,
+   8
+  ],
+  "r": [
+   5,
+   5,
+   6,
+   10,
+   11,
+   10,
+   9,
+   10,
+   9,
+   9,
+   10,
+   6
+  ],
+  "st": "Locarno/Monti, elevation , (1991–2020 normals, extremes since 1935) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Locarno#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Locarno_porto_-_panoramio.jpg/960px-Locarno_porto_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Locarno_porto_-_panoramio.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "ترفيه وحدائق"
+  ],
+  "tx": 1
+ },
+ {
+  "k": "switzerland_zermatt",
+  "n": "زيرمات",
+  "city": null,
+  "ll": [
+   46.0167,
+   7.75
+  ],
+  "f": [
+   "جبل ماترهورن",
+   "قطار غورنرغرات",
+   "قرية بلا سيارات وقود"
+  ],
+  "v": "قرية جبلية بلا سيارات وقود عند سفح جبل ماترهورن، وقطار غورنرغرات يصعد إلى إطلالة على القمم والأنهار الجليدية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Bahnhof",
+    "tier": 1,
+    "p": "Dorm Fr.&nbsp;36, rooms from Fr.&nbsp;55/95",
+    "u": "https://hotelbahnhofzermatt.com/",
+    "su": "",
+    "ll": [
+     46.0245,
+     7.7488
+    ]
+   },
+   {
+    "n": "Hotel Allalin",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     46.01904,
+     7.74756
+    ]
+   },
+   {
+    "n": "Walliserhof",
+    "tier": 2,
+    "p": "Double from Fr.&nbsp;350",
+    "u": "http://www.walliserhof-zermatt.ch/",
+    "su": "",
+    "ll": [
+     46.02201,
+     7.747
+    ]
+   },
+   {
+    "n": "Alpenroyal",
+    "tier": 2,
+    "p": "Single room from Fr.&nbsp;180, two-person room from Fr.&nbsp",
+    "u": "http://www.alpenroyal.ch",
+    "su": "",
+    "ll": [
+     46.02146,
+     7.75276
+    ]
+   },
+   {
+    "n": "Mont Cervin",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     46.02106,
+     7.74728
+    ]
+   },
+   {
+    "n": "The Omnia",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.the-omnia.com",
+    "su": "",
+    "ll": [
+     46.02045,
+     7.74532
+    ]
+   },
+   {
+    "n": "Zermatterhof",
+    "tier": 3,
+    "p": "",
+    "u": "http://zermatterhof.ch",
+    "su": "",
+    "ll": [
+     46.02013,
+     7.74692
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Zermatt"
+  ],
+  "auto": 1,
+  "q": "Q27494",
+  "arw": "زيرمات",
+  "t": [
+   1,
+   2,
+   6,
+   10,
+   14,
+   18,
+   20,
+   20,
+   15,
+   11,
+   5,
+   2
+  ],
+  "r": [
+   6,
+   6,
+   5,
+   6,
+   10,
+   10,
+   9,
+   10,
+   7,
+   7,
+   7,
+   7
+  ],
+  "st": "Zermatt, elevation , (1991–2020 normals, extremes 1991–present) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Zermatt#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/1_zermatt_evening_2022.jpg/960px-1_zermatt_evening_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:1_zermatt_evening_2022.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ],
+  "tx": 1
  }
 ]

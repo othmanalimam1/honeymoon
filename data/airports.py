@@ -1,7 +1,13 @@
 """أقرب مطار (رمز IATA) لكل منطقة ومدينة، من قائمة OurAirports المفتوحة (ملكية عامة).
-الاستخدام: python -X utf8 data/airports.py path/to/airports.csv"""
-import csv,json,math,re,sys
-A=[r for r in csv.DictReader(open(sys.argv[1],encoding="utf-8")) if r["iata_code"] and r["scheduled_service"]=="yes" and r["type"] in("large_airport","medium_airport") and r["iso_country"]!="IL"]
+الاستخدام: python -X utf8 data/airports.py path/to/airports.csv   كل المناطق
+           python -X utf8 data/airports.py --missing             الجديدة فقط، والقائمة تُقرأ من الموقع مباشرة"""
+try:
+  import truststore;truststore.inject_into_ssl()
+except ImportError:pass
+import csv,io,json,math,re,sys,urllib.request
+MISSING="--missing" in sys.argv
+CSV=io.StringIO(urllib.request.urlopen("https://davidmegginson.github.io/ourairports-data/airports.csv",timeout=50).read().decode("utf-8")) if MISSING else open(sys.argv[1],encoding="utf-8")
+A=[r for r in csv.DictReader(CSV) if r["iata_code"] and r["scheduled_service"]=="yes" and r["type"] in("large_airport","medium_airport") and r["iso_country"]!="IL"]
 for r in A:r["la"],r["lo"]=float(r["latitude_deg"]),float(r["longitude_deg"])
 def km(a,b,c,d):
   p=math.pi/180;h=math.sin((c-a)*p/2)**2+math.cos(a*p)*math.cos(c*p)*math.sin((d-b)*p/2)**2;return 6371*2*math.asin(math.sqrt(h))
@@ -28,18 +34,29 @@ FIX={"tz_serengeti":[["JRO","Kilimanjaro International Airport",None],["ARK","Ar
  "cz_bohemian":[["PRG","Václav Havel Airport Prague",None]],"cz_krumlov":[["PRG","Václav Havel Airport Prague",None]],
  "hu_heviz":[["BUD","Budapest Liszt Ferenc International Airport",None]],"trabzon":[["TZX","Trabzon Airport",None]],
  "id_bandung":[["CGK","Soekarno–Hatta International Airport",None]],"cameron":[["KUL","Kuala Lumpur International Airport",None],["IPH","Sultan Azlan Shah Airport",None]],
+ "switzerland_basel":[["BSL","EuroAirport Basel–Mulhouse–Freiburg",7]],"switzerland_lugano":[["MXP","Milan Malpensa International Airport",45],["ZRH","Zürich Airport",None]],
+ "switzerland_locarno":[["MXP","Milan Malpensa International Airport",60],["ZRH","Zürich Airport",None]],
  "istanbul":[["IST","İstanbul Airport",None],["SAW","Istanbul Sabiha Gökçen International Airport",None]],
  "tr_bursa":[["IST","İstanbul Airport",None],["SAW","Istanbul Sabiha Gökçen International Airport",None]],
  "cappadocia":[["NAV","Nevşehir Kapadokya Airport",None],["ASR","Kayseri Erkilet Airport",None]]}
+def home(ll,iso):
+  """للمناطق الآلية: من مطارات الدولة نفسها فقط (لا عبور حدود): الأقرب خلال 60 كم ثم أقرب مطار كبير خلال 250 كم"""
+  d=sorted(((km(ll[0],ll[1],r["la"],r["lo"]),r) for r in A if r["iso_country"]==iso),key=lambda x:x[0])
+  pick=[x for x in d[:1] if x[0]<=60]+[x for x in d if x[1]["type"]=="large_airport" and x[0]<=250][:1];seen=set()
+  return [[r["iata_code"],r["name"],round(k)] for k,r in pick if not(r["iata_code"] in seen or seen.add(r["iata_code"]))]
+ISO={r["iata_code"]:r["iso_country"] for r in A}
 out={}
 for n,ll in LL.items():
   if ll:out[n]=near(ll)
 if "إسطنبول" in out:out["إسطنبول"]=[["IST","İstanbul Airport",None],["SAW","Istanbul Sabiha Gökçen International Airport",None]]
 for L in R.values():
+  own=None
   for r in L:
     ll=r.get("ll") or (r.get("city") and LL.get(r["city"])) or LLX.get(r["k"])
     if r["k"] in FIX:out[r["k"]]=FIX[r["k"]]
+    elif r.get("auto") and ll and own:out[r["k"]]=home(ll,own)
     elif ll:out[r["k"]]=near(ll,sa=r["k"].startswith("sa_") or r["k"] in("alula","abha"))
+    if not own and out.get(r["k"]):own=ISO.get(out[r["k"]][0][0])
 # المطار الدولي الرئيسي بدل المطارات الداخلية الصغيرة، وحذف مطار ثانٍ في دولة أخرى
 HUB={"SZB":["KUL","Kuala Lumpur International Airport"],"GMP":["ICN","Incheon International Airport"],"SDU":["GIG","Rio de Janeiro–Galeão International Airport"],
  "RML":["CMB","Bandaranaike International Airport"],"CIA":["FCO","Rome–Fiumicino Leonardo da Vinci International Airport"],"ITM":["KIX","Kansai International Airport"],
@@ -55,6 +72,9 @@ for k,v in out.items():
     if a[0] in seen or (w and CC.get(a[0])!=CC.get(w[0][0])):continue
     seen.add(a[0]);w.append(a)
   out[k]=w[:2]
+if MISSING:
+  old=json.load(open("data/airports.json",encoding="utf-8"));new={k:v for k,v in out.items() if k not in old};out={**old,**new}
+  for k,v in new.items():print(k,v)
 json.dump(out,open("data/airports.json","w",encoding="utf-8"),ensure_ascii=False,indent=0)
 print(len(out),"targets")
 for k in ["إسطنبول","cappadocia","jo_wadirum","mv_baa","sc_ladigue","jp_hokkaido","at_zellamsee","eg_luxoraswan","sa_redsea","om_jebelakhdar","tz_serengeti","it_como"]:print(k,out.get(k))

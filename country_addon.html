@@ -35,6 +35,7 @@
 .wdg{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin:8px 0}
 .wdc{display:block;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 6px #3a253014;text-decoration:none;color:inherit}
 .wdc img,.wdc .noimg{display:block;width:100%;height:92px;object-fit:cover;background:linear-gradient(135deg,#e6dccb,#fbe9d2)}
+.rgrid .why{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .wdc b{display:block;padding:7px 9px;font-size:13px;line-height:1.4}
 </style>
 <script>
@@ -94,7 +95,7 @@ function cMap(c){if(CMAP){CMAP.remove();CMAP=null;}const el=$("#cmap");if(!el||!
  setTimeout(()=>CMAP&&CMAP.invalidateSize(),250);}
 function countryPage(c){const R=REG[c],Ls=D.map((d,i)=>[d,i]).filter(([d])=>d.c===c),d=Ls[0][0],[P,C]=cPros(c);
  $("#ptitle").textContent=c;
- const sum=(R&&R.length?`${RG(R.length)}: ${R.map(r=>r.n.split(" — ")[0]).join("، ")}. `:"")+d.why;
+ const sum=(R&&R.length?`${RG(R.length)}: ${R.slice(0,8).map(r=>r.n.split(" — ")[0]).join("، ")}${R.length>8?` و${R.length-8} غيرها`:""}. `:"")+d.why;
  $("#pbody").innerHTML=`<p class="cx-sum">${sum}</p>
  <h3 class="sec">${ic("star")}الإيجابيات والسلبيات</h3>
  <div class="pc"><div class="pro"><h4>👍 الإيجابيات</h4><ul>${P.map(x=>`<li>${x}</li>`).join("")||"<li>—</li>"}</ul></div>

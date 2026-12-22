@@ -45,7 +45,7 @@ const TRAIN=new Set(["فرنسا","المملكة المتحدة","سويسرا"
 const PK=c=>"rahhal_plan_"+c;
 function units(c){const R=REG[c];
  if(R)return R.map(r=>{const d=r.city&&D.find(x=>x.n===r.city),o=OSM[r.k];
-  return{id:r.k,n:r.n.split(" — ")[0],full:r.n,ll:(o&&o.c)||(d&&(LL[d.n]||d.ll)),s:r.s||[],f:r.f||[],act:d?d.act:[],res:RES[r.k]||[],h:r.h||[],ev:(r.ev||[]).concat(d?d.ev:[])}});
+  return{id:r.k,n:r.n.split(" — ")[0],full:r.n,ll:(o&&o.c)||(d&&(LL[d.n]||d.ll))||r.ll,s:r.s||[],f:r.f||[],act:d?d.act:[],res:RES[r.k]||[],h:r.h||[],ev:(r.ev||[]).concat(d?d.ev:[])}});
  return D.filter(d=>d.c===c).map(d=>({id:d.n,n:d.n,full:d.n,ll:LL[d.n]||d.ll,s:[],f:[],act:d.act||[],res:[],h:[],ev:d.ev||[]}));}
 function km(a,b){if(!a||!b)return 0;const r=x=>x*Math.PI/180;return 2*6371*Math.asin(Math.sqrt(Math.sin(r(b[0]-a[0])/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(r(b[1]-a[1])/2)**2));}
 const hm=h=>{const t=Math.max(15,Math.round(h*4)*15),H=Math.floor(t/60),M=t%60;return H?`${H} س${M?` ${M} د`:""}`:`${M} د`;};
@@ -90,13 +90,13 @@ function planPage(c){PL=loadPlan(c);const U=units(c);
  PL.stops=PL.stops.filter(s=>U.find(u=>u.id===s.id));
  if(!PL.days)PL.days=PL.mode==="auto"?gen(PL):[];savePlan(PL);
  $("#ptitle").textContent="خطة رحلتكم: "+c;drawPlan();}
-function drawPlan(){const p=PL,c=p.c,U=units(c),act=p.stops.filter(s=>s.days>0),nights=act.reduce((s,x)=>s+x.days,0);
+function drawPlan(){PL.stops=[...PL.stops.filter(s=>s.days>0),...PL.stops.filter(s=>!(s.days>0))];const p=PL,c=p.c,U=units(c),act=p.stops.filter(s=>s.days>0),nights=act.reduce((s,x)=>s+x.days,0);
  const u0=act.length&&U.find(u=>u.id===act[0].id),fh=u0?flightH({n:"",ll:u0.ll},p.from):0;
  let h=`<div class="pl-box"><h4>الإقلاع من</h4><div class="seg">${["جدة","المدينة المنورة"].map(o=>`<button class="${p.from===o?"on":""}" onclick="setP('from','${o}')">${o}</button>`).join("")}</div>
   ${u0?`<p class="note">الطيران إلى ${u0.n}: حوالي ${hm(flightH({n:"",ll:u0.ll},p.from))} (تقدير حسب المسافة، بدون توقف). <a href="https://www.google.com/travel/flights?q=${encodeURIComponent("flights from "+(p.from==="جدة"?"JED":"MED")+" to "+u0.full)}" target="_blank">ابحث عن الرحلات وأسعارها</a></p>`:""}</div>
  <div class="pl-box"><h4>المدن وعدد الليالي <small style="color:var(--mute);font-weight:400">(رتّبها بالأسهم)</small></h4>
-  ${p.stops.map((s,i)=>{const u=U.find(x=>x.id===s.id);return`<div class="stop${s.days?"":" off"}"><div class="mv"><button onclick="mvStop(${i},-1)" aria-label="أعلى">↑</button><button onclick="mvStop(${i},1)" aria-label="أسفل">↓</button></div>
-   <span class="nm">${u.n}</span><div class="stp"><button onclick="setDays(${i},-1)">−</button><b>${s.days?s.days+" ليالٍ":"—"}</b><button onclick="setDays(${i},1)">+</button></div></div>`}).join("")}
+  ${(rows=>{const a=act.length||2,rest=rows.slice(a);return rows.slice(0,a).join("")+(rest.length>5?`<details class="info"><summary>أضف مدينة ثانية (${rest.length})</summary>${rest.join("")}</details>`:rest.join(""));})(p.stops.map((s,i)=>{const u=U.find(x=>x.id===s.id);return`<div class="stop${s.days?"":" off"}"><div class="mv"><button onclick="mvStop(${i},-1)" aria-label="أعلى">↑</button><button onclick="mvStop(${i},1)" aria-label="أسفل">↓</button></div>
+   <span class="nm">${u.n}</span><div class="stp"><button onclick="setDays(${i},-1)">−</button><b>${s.days?s.days+" ليالٍ":"—"}</b><button onclick="setDays(${i},1)">+</button></div></div>`}))}
   <div class="tot">المجموع: <b>${nights} ليلة</b> في ${act.length} ${act.length===1?"مدينة":"مدن"}</div></div>`;
  // التنقل بين المحطات
  for(let i=1;i<act.length;i++){const a=U.find(u=>u.id===act[i-1].id),b=U.find(u=>u.id===act[i].id),M=legs(c,a.ll,b.ll);if(!M.length)continue;

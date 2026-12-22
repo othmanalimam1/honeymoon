@@ -1,0 +1,1102 @@
+[
+ {
+  "q": "Q3640",
+  "wv": "Ankara",
+  "ar": "أنقرة",
+  "arw": "أنقرة",
+  "enw": "Ankara",
+  "ll": [
+   39.9288,
+   32.852
+  ],
+  "see": 33,
+  "bed": 17,
+  "lang": 218,
+  "lvl": "guide",
+  "near": [
+   222,
+   "cappadocia"
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q43387",
+  "wv": "Edirne",
+  "ar": "أدرنة",
+  "arw": "أدرنة",
+  "enw": "Edirne",
+  "ll": [
+   41.6667,
+   26.5667
+  ],
+  "see": 20,
+  "bed": 5,
+  "lang": 269,
+  "lvl": "usable",
+  "near": [
+   215,
+   "istanbul"
+  ],
+  "score": 27.7
+ },
+ {
+  "q": "Q35997",
+  "wv": "Izmir",
+  "ar": "إزمير",
+  "arw": "إزمير",
+  "enw": "İzmir",
+  "ll": [
+   38.4333,
+   27.15
+  ],
+  "see": 12,
+  "bed": 16,
+  "lang": 144,
+  "lvl": "usable",
+  "near": [
+   156,
+   "bodrum"
+  ],
+  "score": 26.1
+ },
+ {
+  "q": "Q79857",
+  "wv": "Konya",
+  "ar": "قونية",
+  "arw": "قونية",
+  "enw": "Konya",
+  "ll": [
+   37.8667,
+   32.4833
+  ],
+  "see": 7,
+  "bed": 11,
+  "lang": 104,
+  "lvl": "usable",
+  "near": [
+   190,
+   "antalya"
+  ],
+  "score": 22.8
+ },
+ {
+  "q": "Q47611",
+  "wv": "Ephesus",
+  "ar": "أفسس",
+  "arw": "أفسس",
+  "enw": "Ephesus",
+  "ll": [
+   37.9411,
+   27.3419
+  ],
+  "see": 12,
+  "bed": 1,
+  "lang": 92,
+  "lvl": "usable",
+  "near": [
+   100,
+   "bodrum"
+  ],
+  "score": 20.8
+ },
+ {
+  "q": "Q170532",
+  "wv": "Amasya",
+  "ar": "أماسية",
+  "arw": "أماسية",
+  "enw": "Amasya",
+  "ll": [
+   40.65,
+   35.8333
+  ],
+  "see": 18,
+  "bed": 6,
+  "lang": 88,
+  "lvl": "usable",
+  "near": [
+   239,
+   "cappadocia"
+  ],
+  "score": 19.5
+ },
+ {
+  "q": "Q133118",
+  "wv": "Urfa",
+  "ar": "أورفة",
+  "arw": "أورفة",
+  "enw": "Urfa",
+  "ll": [
+   37.167,
+   38.8
+  ],
+  "see": 3,
+  "bed": 7,
+  "lang": 89,
+  "lvl": "usable",
+  "near": [
+   385,
+   "cappadocia"
+  ],
+  "score": 19.0
+ },
+ {
+  "q": "Q168866",
+  "wv": "Eskişehir",
+  "ar": "إسكي شهر",
+  "arw": "إسكي شهر",
+  "enw": "Eskişehir",
+  "ll": [
+   39.7833,
+   30.5167
+  ],
+  "see": 13,
+  "bed": 11,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   132,
+   "tr_bursa"
+  ],
+  "score": 18.8
+ },
+ {
+  "q": "Q93338",
+  "wv": "Gaziantep",
+  "ar": "عين تاب",
+  "arw": "عنتاب",
+  "enw": "Gaziantep",
+  "ll": [
+   37.0667,
+   37.3833
+  ],
+  "see": 9,
+  "bed": 7,
+  "lang": 109,
+  "lvl": "usable",
+  "near": [
+   284,
+   "cappadocia"
+  ],
+  "score": 18.0
+ },
+ {
+  "q": "Q38545",
+  "wv": "Adana",
+  "ar": "أضنة",
+  "arw": "أضنة",
+  "enw": "Adana",
+  "ll": [
+   37,
+   35.3213
+  ],
+  "see": 5,
+  "bed": 9,
+  "lang": 116,
+  "lvl": "usable",
+  "near": [
+   188,
+   "cappadocia"
+  ],
+  "score": 17.7
+ },
+ {
+  "q": "Q105893254",
+  "wv": "Pamukkale",
+  "ar": "باموق قلعة",
+  "arw": "باموق قلعة",
+  "enw": "Pamukkale",
+  "ll": [
+   37.9205,
+   29.121
+  ],
+  "see": 2,
+  "bed": 8,
+  "lang": 61,
+  "lvl": "usable",
+  "near": [
+   152,
+   "tr_fethiye"
+  ],
+  "score": 16.5
+ },
+ {
+  "q": "Q171810",
+  "wv": "Alanya",
+  "ar": "علانية",
+  "arw": "علانية",
+  "enw": "Alanya",
+  "ll": [
+   36.55,
+   32
+  ],
+  "see": 8,
+  "bed": 11,
+  "lang": 80,
+  "lvl": "usable",
+  "near": [
+   120,
+   "antalya"
+  ],
+  "score": 16.2
+ },
+ {
+  "q": "Q48338",
+  "wv": "Kayseri",
+  "ar": "قيصرية",
+  "arw": "قيصرية (تركيا)",
+  "enw": "Kayseri",
+  "ll": [
+   38.7333,
+   35.4833
+  ],
+  "see": 5,
+  "bed": 7,
+  "lang": 107,
+  "lvl": "usable",
+  "near": [
+   57,
+   "cappadocia"
+  ],
+  "score": 16.2
+ },
+ {
+  "q": "Q107401",
+  "wv": "Sivas",
+  "ar": "سيواس",
+  "arw": "سيواس",
+  "enw": "Sivas",
+  "ll": [
+   39.75,
+   37.0167
+  ],
+  "see": 9,
+  "bed": 7,
+  "lang": 83,
+  "lvl": "usable",
+  "near": [
+   225,
+   "cappadocia"
+  ],
+  "score": 15.9
+ },
+ {
+  "q": "Q83387",
+  "wv": "Diyarbakır",
+  "ar": "ديار بكر",
+  "arw": "ديار بكر",
+  "enw": "Diyarbakır",
+  "ll": [
+   37.917,
+   40.217
+  ],
+  "see": 4,
+  "bed": 12,
+  "lang": 92,
+  "lvl": "usable",
+  "near": [
+   345,
+   "trabzon"
+  ],
+  "score": 15.6
+ },
+ {
+  "q": "Q160450",
+  "wv": "Samsun",
+  "ar": "سمسون",
+  "arw": "سامسون",
+  "enw": "Samsun",
+  "ll": [
+   41.287,
+   36.33
+  ],
+  "see": 9,
+  "bed": 5,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   288,
+   "trabzon"
+  ],
+  "score": 15.5
+ },
+ {
+  "q": "Q199712",
+  "wv": "Çanakkale",
+  "ar": "جناق قلعة",
+  "arw": "جنق قلعة",
+  "enw": "Çanakkale",
+  "ll": [
+   40.15,
+   26.4
+  ],
+  "see": 4,
+  "bed": 10,
+  "lang": 82,
+  "lvl": "usable",
+  "near": [
+   226,
+   "tr_bursa"
+  ],
+  "score": 14.8
+ },
+ {
+  "q": "Q83061",
+  "wv": "Van",
+  "ar": "وان",
+  "arw": "وان (مدينة)",
+  "enw": "Van, Turkey",
+  "ll": [
+   38.494,
+   43.38
+  ],
+  "see": 5,
+  "bed": 6,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   417,
+   "trabzon"
+  ],
+  "score": 14.2
+ },
+ {
+  "q": "Q122803",
+  "wv": "Erzurum",
+  "ar": "أرضروم",
+  "arw": "أرضروم",
+  "enw": "Erzurum",
+  "ll": [
+   39.9,
+   41.27
+  ],
+  "see": 5,
+  "bed": 6,
+  "lang": 85,
+  "lvl": "usable",
+  "near": [
+   178,
+   "trabzon"
+  ],
+  "score": 14.1
+ },
+ {
+  "q": "Q129649",
+  "wv": "Izmit",
+  "ar": "إزميد",
+  "arw": "إزميد",
+  "enw": "İzmit",
+  "ll": [
+   40.7667,
+   29.9167
+  ],
+  "see": 5,
+  "bed": 5,
+  "lang": 85,
+  "lvl": "usable",
+  "near": [
+   83,
+   "istanbul"
+  ],
+  "score": 13.7
+ },
+ {
+  "q": "Q170967",
+  "wv": "Denizli",
+  "ar": "دنيزلي",
+  "arw": "دنزلة",
+  "enw": "Denizli",
+  "ll": [
+   37.7667,
+   29.0833
+  ],
+  "see": 6,
+  "bed": 3,
+  "lang": 84,
+  "lvl": "usable",
+  "near": [
+   135,
+   "tr_fethiye"
+  ],
+  "score": 13.4
+ },
+ {
+  "q": "Q182009",
+  "wv": "Tekirdağ",
+  "ar": "تكرطاغ",
+  "arw": "تكرطاغ",
+  "enw": "Tekirdağ",
+  "ll": [
+   40.9833,
+   27.5167
+  ],
+  "see": 5,
+  "bed": 6,
+  "lang": 74,
+  "lvl": "usable",
+  "near": [
+   123,
+   "istanbul"
+  ],
+  "score": 13.2
+ },
+ {
+  "q": "Q188894",
+  "wv": "Kütahya",
+  "ar": "كوتاهية",
+  "arw": "كوتاهية",
+  "enw": "Kütahya",
+  "ll": [
+   39.4167,
+   29.9833
+  ],
+  "see": 5,
+  "bed": 4,
+  "lang": 80,
+  "lvl": "usable",
+  "near": [
+   117,
+   "tr_bursa"
+  ],
+  "score": 13.0
+ },
+ {
+  "q": "Q599416",
+  "wv": "Sinop",
+  "ar": "سينوب",
+  "arw": "سينوب",
+  "enw": "Sinop, Turkey",
+  "ll": [
+   42.0333,
+   35.15
+  ],
+  "see": 3,
+  "bed": 7,
+  "lang": 78,
+  "lvl": "usable",
+  "near": [
+   378,
+   "cappadocia"
+  ],
+  "score": 13.0
+ },
+ {
+  "q": "Q127063",
+  "wv": "Kars",
+  "ar": "قارص",
+  "arw": "قرص (تركيا)",
+  "enw": "Kars",
+  "ll": [
+   40.607,
+   43.093
+  ],
+  "see": 3,
+  "bed": 5,
+  "lang": 84,
+  "lvl": "usable",
+  "near": [
+   285,
+   "trabzon"
+  ],
+  "score": 12.9
+ },
+ {
+  "q": "Q546010",
+  "wv": "Ani",
+  "ar": "آني",
+  "arw": "آني (مدينة)",
+  "enw": "Ani",
+  "ll": [
+   40.507,
+   43.573
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 57,
+  "lvl": "usable",
+  "near": [
+   327,
+   "trabzon"
+  ],
+  "score": 12.8
+ },
+ {
+  "q": "Q188022",
+  "wv": "Mardin",
+  "ar": "ماردين",
+  "arw": "ماردين",
+  "enw": "Mardin",
+  "ll": [
+   37.317,
+   40.738
+  ],
+  "see": 4,
+  "bed": 6,
+  "lang": 73,
+  "lvl": "usable",
+  "near": [
+   418,
+   "trabzon"
+  ],
+  "score": 12.7
+ },
+ {
+  "q": "Q166824",
+  "wv": "Afyonkarahisar",
+  "ar": "أفيون قره حصار",
+  "arw": "أفيون قره حصار",
+  "enw": "Afyonkarahisar",
+  "ll": [
+   38.758,
+   30.5387
+  ],
+  "see": 3,
+  "bed": 6,
+  "lang": 77,
+  "lvl": "usable",
+  "near": [
+   204,
+   "tr_bursa"
+  ],
+  "score": 12.6
+ },
+ {
+  "q": "Q209908",
+  "wv": "Marmaris",
+  "ar": "مرمريس",
+  "arw": "مرمريس",
+  "enw": "Marmaris",
+  "ll": [
+   36.85,
+   28.2667
+  ],
+  "see": 2,
+  "bed": 24,
+  "lang": 65,
+  "lvl": "usable",
+  "near": [
+   77,
+   "bodrum"
+  ],
+  "score": 12.6
+ },
+ {
+  "q": "Q134703",
+  "wv": "Kahramanmaras",
+  "ar": "مرعش",
+  "arw": "مرعش",
+  "enw": "Kahramanmaraş",
+  "ll": [
+   37.583,
+   36.933
+  ],
+  "see": 2,
+  "bed": 5,
+  "lang": 84,
+  "lvl": "usable",
+  "near": [
+   218,
+   "cappadocia"
+  ],
+  "score": 12.5
+ },
+ {
+  "q": "Q159835",
+  "wv": "Batman",
+  "ar": "بطمان",
+  "arw": "بطمان",
+  "enw": "Batman, Turkey",
+  "ll": [
+   37.883,
+   41.133
+  ],
+  "see": 1,
+  "bed": 6,
+  "lang": 84,
+  "lvl": "usable",
+  "near": [
+   366,
+   "trabzon"
+  ],
+  "score": 12.4
+ },
+ {
+  "q": "Q211952",
+  "wv": "Kuşadası",
+  "ar": "قوش أطاسة",
+  "arw": "قوش‌ آطه سي",
+  "enw": "Kuşadası",
+  "ll": [
+   37.86,
+   27.26
+  ],
+  "see": 5,
+  "bed": 7,
+  "lang": 59,
+  "lvl": "usable",
+  "near": [
+   92,
+   "bodrum"
+  ],
+  "score": 12.2
+ },
+ {
+  "q": "Q217125",
+  "wv": "Iznik",
+  "ar": "إزنيق",
+  "arw": "إزنيق",
+  "enw": "İznik",
+  "ll": [
+   40.4289,
+   29.7194
+  ],
+  "see": 2,
+  "bed": 7,
+  "lang": 73,
+  "lvl": "usable",
+  "near": [
+   62,
+   "tr_bursa"
+  ],
+  "score": 12.2
+ },
+ {
+  "q": "Q205942",
+  "wv": "Yalova",
+  "ar": "يالوة",
+  "arw": "يالوة",
+  "enw": "Yalova",
+  "ll": [
+   40.6556,
+   29.275
+  ],
+  "see": 4,
+  "bed": 5,
+  "lang": 71,
+  "lvl": "usable",
+  "near": [
+   46,
+   "istanbul"
+  ],
+  "score": 12.2
+ },
+ {
+  "q": "Q165995",
+  "wv": "Malatya",
+  "ar": "ملطية",
+  "arw": "ملطية",
+  "enw": "Malatya",
+  "ll": [
+   38.35,
+   38.31
+  ],
+  "see": 3,
+  "bed": 4,
+  "lang": 78,
+  "lvl": "usable",
+  "near": [
+   304,
+   "cappadocia"
+  ],
+  "score": 12.0
+ },
+ {
+  "q": "Q136217",
+  "wv": "Erzincan",
+  "ar": "أرزنجان",
+  "arw": "أرزنجان",
+  "enw": "Erzincan",
+  "ll": [
+   39.7464,
+   39.4914
+  ],
+  "see": 1,
+  "bed": 6,
+  "lang": 78,
+  "lvl": "usable",
+  "near": [
+   141,
+   "trabzon"
+  ],
+  "score": 11.9
+ },
+ {
+  "q": "Q201101",
+  "wv": "Rize",
+  "ar": "ريزة",
+  "arw": "ريزة (تركيا)",
+  "enw": "Rize",
+  "ll": [
+   41.0167,
+   40.5167
+  ],
+  "see": 3,
+  "bed": 5,
+  "lang": 70,
+  "lvl": "usable",
+  "near": [
+   65,
+   "trabzon"
+  ],
+  "score": 11.7
+ },
+ {
+  "q": "Q201095",
+  "wv": "Giresun",
+  "ar": "غيرسون",
+  "arw": "غيرسون (مدينة)",
+  "enw": "Giresun",
+  "ll": [
+   40.916,
+   38.392
+  ],
+  "see": 2,
+  "bed": 6,
+  "lang": 69,
+  "lvl": "usable",
+  "near": [
+   114,
+   "trabzon"
+  ],
+  "score": 11.6
+ },
+ {
+  "q": "Q118995",
+  "wv": "Muş",
+  "ar": "موش",
+  "arw": "موش",
+  "enw": "Muş",
+  "ll": [
+   38.733,
+   41.491
+  ],
+  "see": 3,
+  "bed": 3,
+  "lang": 74,
+  "lvl": "usable",
+  "near": [
+   293,
+   "trabzon"
+  ],
+  "score": 11.4
+ },
+ {
+  "q": "Q192501",
+  "wv": "Safranbolu",
+  "ar": "مدينة الزعفران",
+  "arw": "زعفرانبول",
+  "enw": "Safranbolu",
+  "ll": [
+   41.25,
+   32.7
+  ],
+  "see": 3,
+  "bed": 6,
+  "lang": 61,
+  "lvl": "usable",
+  "near": [
+   313,
+   "istanbul"
+  ],
+  "score": 11.3
+ },
+ {
+  "q": "Q199723",
+  "wv": "Balıkesir",
+  "ar": "بالي قصر",
+  "arw": "بالي قصر",
+  "enw": "Balıkesir",
+  "ll": [
+   39.65,
+   27.8833
+  ],
+  "see": 3,
+  "bed": 4,
+  "lang": 69,
+  "lvl": "usable",
+  "near": [
+   117,
+   "tr_bursa"
+  ],
+  "score": 11.3
+ },
+ {
+  "q": "Q174060",
+  "wv": "Elazığ",
+  "ar": "معمورة العزيز",
+  "arw": "معمورة العزيز",
+  "enw": "Elazığ",
+  "ll": [
+   38.674,
+   39.223
+  ],
+  "see": 1,
+  "bed": 5,
+  "lang": 75,
+  "lvl": "usable",
+  "near": [
+   262,
+   "trabzon"
+  ],
+  "score": 11.3
+ },
+ {
+  "q": "Q187895",
+  "wv": "Zonguldak",
+  "ar": "زنغلداق",
+  "arw": "زنلداق",
+  "enw": "Zonguldak",
+  "ll": [
+   41.45,
+   31.7833
+  ],
+  "see": 3,
+  "bed": 3,
+  "lang": 67,
+  "lvl": "usable",
+  "near": [
+   240,
+   "istanbul"
+  ],
+  "score": 10.8
+ },
+ {
+  "q": "Q134291",
+  "wv": "Mersin",
+  "ar": "مرسين",
+  "arw": "مرسين",
+  "enw": "Mersin",
+  "ll": [
+   36.8,
+   34.6333
+  ],
+  "see": 4,
+  "bed": 5,
+  "lang": 88,
+  "lvl": "outline",
+  "near": [
+   206,
+   "cappadocia"
+  ],
+  "score": 10.6
+ },
+ {
+  "q": "Q793383",
+  "wv": "Ayvalık",
+  "ar": "أيفاليك",
+  "arw": "آيوالق",
+  "enw": "Ayvalık",
+  "ll": [
+   39.3194,
+   26.6944
+  ],
+  "see": 1,
+  "bed": 8,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   224,
+   "tr_bursa"
+  ],
+  "score": 10.2
+ },
+ {
+  "q": "Q211817",
+  "wv": "Bozcaada",
+  "ar": "بوزجه آضه",
+  "arw": "بوزجه آضه",
+  "enw": "Tenedos",
+  "ll": [
+   39.8167,
+   26.05
+  ],
+  "see": 2,
+  "bed": 7,
+  "lang": 47,
+  "lvl": "usable",
+  "near": [
+   260,
+   "tr_bursa"
+  ],
+  "score": 10.1
+ },
+ {
+  "q": "Q737822",
+  "wv": "Bergama",
+  "ar": "برغمة",
+  "arw": "برغمة",
+  "enw": "Bergama",
+  "ll": [
+   39.1167,
+   27.1833
+  ],
+  "see": 3,
+  "bed": 6,
+  "lang": 46,
+  "lvl": "usable",
+  "near": [
+   200,
+   "tr_bursa"
+  ],
+  "score": 10.0
+ },
+ {
+  "q": "Q958144",
+  "wv": "Didim",
+  "ar": "ديدم",
+  "arw": "ديدم",
+  "enw": "Didim",
+  "ll": [
+   37.496,
+   27.252
+  ],
+  "see": 3,
+  "bed": 8,
+  "lang": 37,
+  "lvl": "usable",
+  "near": [
+   52,
+   "bodrum"
+  ],
+  "score": 9.9
+ },
+ {
+  "q": "Q849535",
+  "wv": "Doğubayazıt",
+  "ar": "شرق بايزيد",
+  "arw": "دوغبايزيد",
+  "enw": "Doğubayazıt",
+  "ll": [
+   39.55,
+   44.083
+  ],
+  "see": 1,
+  "bed": 7,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   401,
+   "trabzon"
+  ],
+  "score": 9.8
+ },
+ {
+  "q": "Q217720",
+  "wv": "Çeşme",
+  "ar": "جشمة",
+  "arw": "جشمة",
+  "enw": "Çeşme",
+  "ll": [
+   38.3167,
+   26.3
+  ],
+  "see": 1,
+  "bed": 6,
+  "lang": 50,
+  "lvl": "usable",
+  "near": [
+   173,
+   "bodrum"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q1004438",
+  "wv": "Kaş",
+  "ar": "قاش",
+  "arw": "قاش (تركيا)",
+  "enw": "Kaş",
+  "ll": [
+   36.2,
+   29.6333
+  ],
+  "see": 0,
+  "bed": 10,
+  "lang": 39,
+  "lvl": "usable",
+  "near": [
+   60,
+   "tr_fethiye"
+  ],
+  "score": 9.6
+ },
+ {
+  "q": "Q1553052",
+  "wv": "Nusaybin",
+  "ar": "نصيبين",
+  "arw": "نصيبين",
+  "enw": "Nusaybin",
+  "ll": [
+   37.075,
+   41.216
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   454,
+   "trabzon"
+  ],
+  "score": 9.5
+ },
+ {
+  "q": "Q216907",
+  "wv": "Gelibolu",
+  "ar": "كليبولة",
+  "arw": "كليبولي",
+  "enw": "Gelibolu",
+  "ll": [
+   40.4167,
+   26.6667
+  ],
+  "see": 3,
+  "bed": 2,
+  "lang": 54,
+  "lvl": "usable",
+  "near": [
+   205,
+   "istanbul"
+  ],
+  "score": 9.4
+ },
+ {
+  "q": "Q485575",
+  "wv": "Anamur",
+  "ar": "أنامور",
+  "arw": "أنامور",
+  "enw": "Anamur",
+  "ll": [
+   36.0167,
+   32.8
+  ],
+  "see": 3,
+  "bed": 4,
+  "lang": 41,
+  "lvl": "usable",
+  "near": [
+   210,
+   "antalya"
+  ],
+  "score": 8.9
+ },
+ {
+  "q": "Q848800",
+  "wv": "Boğazkale",
+  "ar": "بوغاز كوي",
+  "arw": "بوغاز كوي",
+  "enw": "Boğazkale",
+  "ll": [
+   40.021,
+   34.61
+  ],
+  "see": 3,
+  "bed": 3,
+  "lang": 32,
+  "lvl": "usable",
+  "near": [
+   155,
+   "cappadocia"
+  ],
+  "score": 7.9
+ }
+]

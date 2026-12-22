@@ -7,7 +7,7 @@ try{
   new vm.Script(scripts().join("\n;\n"),{filename:"index.js"});
   new vm.Script(fs.readFileSync(path.join(ROOT,"sw.js"),"utf8"),{filename:"sw.js"});
   const {REG,LIGHT,DV,OSM,FLP}=load(), all=Object.values(REG).flat(), seen=new Set();
-  for(const r of all){ if(seen.has(r.k))bad.push("مفتاح مكرر "+r.k); seen.add(r.k); if(!r.n)bad.push("بلا اسم "+r.k); if(!OSM[r.k])bad.push("بلا بيانات خريطة "+r.k) }
+  for(const r of all){ if(seen.has(r.k))bad.push("مفتاح مكرر "+r.k); seen.add(r.k); if(!r.n)bad.push("بلا اسم "+r.k); if(!OSM[r.k]){if(r.auto)console.log("تنبيه: بلا مطاعم بعد (يكملها التحديث الأسبوعي) "+r.k);else bad.push("بلا بيانات خريطة "+r.k)} }
   const hash=f=>createHash("sha256").update(fs.readFileSync(path.join(ROOT,"d",f))).digest("hex").slice(0,10);
   for(const [c,[s,a,b]] of Object.entries(DV)){ if(hash(s+".json")!==a||hash(s+".fl.json")!==b)bad.push("بصمة لا تطابق ملف "+s);
     if(LIGHT[c].map(r=>r.k).join()!==REG[c].map(r=>r.k).join())bad.push("الفهرس لا يطابق "+s); }
