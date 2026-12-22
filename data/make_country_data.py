@@ -14,7 +14,12 @@ O=rd("osm.json");P=rd("prices.json");A=rd("airports.json");F=rd("flights.json");
 import re
 AUTO={r["k"] for L in REG.values() for r in L if r.get("auto")}  # المناطق الآلية: بلا دور عبادة ولا أحداث
 HIDE=re.compile(r"mosque|church|cathedral|monaster|temple|shrine|synagogue|bah[aá]|earthquake|reformation|mahalle|administrative|neighbou?rhood|directorate|archive|former municipality|quarter (of|in)|village|settlement|iron-steel|observatory|greece|greek",re.I)
-W={k:[{kk:x[kk] for kk in("id","ar","en","ll","img","arw") if x.get(kk)} for x in v if not(k in AUTO and HIDE.search(x.get("d","")+" "+x.get("en","")))] for k,v in rd("wikidata.json").items() if k!="_date"}
+# لا مساجد ضمن المعالم في أي منطقة (ساحة جامع الفنا ليست مسجدًا)
+MOSQ=re.compile(r"mosque|masjid|minaret|mezquita|hagia sophia|آيا صوفيا|\bcamii?\b|مسجد|جامع(?!ة| الفنا)|مئذنة",re.I)
+for L in REG.values():
+  for r in L:
+    if r.get("s"):r["s"]=[x for x in r["s"] if not MOSQ.search(x["n"])]
+W={k:[{kk:x[kk] for kk in("id","ar","en","ll","img","arw") if x.get(kk)} for x in v if not MOSQ.search(" ".join(x.get(q) or "" for q in("ar","en","d"))) and not(k in AUTO and HIDE.search(x.get("d","")+" "+x.get("en","")))] for k,v in rd("wikidata.json").items() if k!="_date"}
 # صور بديلة لمعالم صورتها في ويكيبيديا خريطة وليست صورة (تبقى بعد كل تحديث أسبوعي)
 IMGFIX={"Q129296":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Oia%2C_Santorini_HDR_sunset.jpg/500px-Oia%2C_Santorini_HDR_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"}
 for v in W.values():

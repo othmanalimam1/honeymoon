@@ -1,7 +1,7 @@
 # أشهر المعالم حول كل منطقة من ويكيبيديا وWikidata (مفتوح، بلا مفتاح)
 # 1) مقالات ويكيبيديا الإنجليزية ذات الإحداثيات في دائرة 10 كم حول مركز المنطقة
 # 2) Wikidata: الاسم العربي، الوصف، وعدد لغات ويكيبيديا (مقياس الشهرة)، ورابط ويكيبيديا العربية
-# 3) نُبقي المعالم السياحية (متاحف، قلاع، شواطئ، حدائق، جبال، مساجد...) ونستبعد المدن والمحطات والمدارس والكنائس...
+# 3) نُبقي المعالم السياحية (متاحف، قلاع، شواطئ، حدائق، جبال...) ونستبعد المساجد والمدن والمحطات والمدارس والكنائس...
 # يكتب data/wikidata.json — التشغيل من جذر المستودع: python data/fetch_wikidata.py [--missing] [--only=k1,k2]
 try:
   import truststore;truststore.inject_into_ssl()
@@ -16,7 +16,7 @@ old=json.load(open(OUT,encoding="utf-8")) if os.path.exists(OUT) else {}
 ONLY_MISSING="--missing" in sys.argv
 ONLY=[a.split("=",1)[1].split(",") for a in sys.argv if a.startswith("--only=")];ONLY=ONLY[0] if ONLY else None
 KEEP=re.compile(r"\b(?:museum|castle|palace|fort|citadel|park|garden|beach|bay|lagoon|waterfall|falls|mountain|peak|hill|volcano|crater|island|atoll|reef|lake|river|gorge|canyon|valley|cave|desert|dune|national|reserve|sanctuary|nature|zoo|aquarium|tower|bridge|square|plaza|market|bazaar|souk|mosque|mausoleum|tomb|monument|memorial|landmark|archaeolog|ancient|ruin|historic|heritage|old town|quarter|promenade|corniche|pier|harbou?r|marina|lighthouse|spring|spa|thermal|bath|hammam|gallery|theatre|opera|observatory|amusement|cable car|viewpoint|temple|shrine|pagoda|statue|fountain|gate|waterfront)",re.I)
-DROP=re.compile(r"church|cathedral|chapel|basilica|synagogue|abbey|monastery|convent|parish|diocese|station|airport|school|university|college|hospital|company|stadium|arena|hotel|cemetery|embassy|consulate|ministry|municipality|commune|village|district|neighbou?rhood|suburb|borough|\bward\b|human settlement|town in|city in|capital of|province|county|constituency|electoral|street in|road in|highway|motorway|railway|metro|tram|football|club|team|album|film|novel|politician|footballer|\bship\b|battle|company|brand|restaurant|shopping (centre|center|mall)|office|bank|prison|military|barracks|factory|power station|\bdam\b|skyscraper|apartment|residential|flight|attack|bombing|olymp|games|siege|kingdom|empire|dynasty|caliphate|riot|massacre|war\b|confederation|federation|organi[sz]ation|corporation|conglomerate|institute|academy|library|parliament|assembly|legislat|agency|authority|statistic|exchange|association|union|championship|tournament|season|journal|newspaper|television|radio|software|game\b|ancient city|historical (state|region|country)|polity|sculpture|painting|artwork|tablet|palette|stele|manuscript|governing|\bstate\b(?! park)|ancient [a-z ]*city|tower block|baseball|ballpark|venue|seaport|thoroughfare",re.I)
+DROP=re.compile(r"mosque|hagia sophia|masjid|minaret|\bcamii?\b|church|cathedral|chapel|basilica|synagogue|abbey|monastery|convent|parish|diocese|station|airport|school|university|college|hospital|company|stadium|arena|hotel|cemetery|embassy|consulate|ministry|municipality|commune|village|district|neighbou?rhood|suburb|borough|\bward\b|human settlement|town in|city in|capital of|province|county|constituency|electoral|street in|road in|highway|motorway|railway|metro|tram|football|club|team|album|film|novel|politician|footballer|\bship\b|battle|company|brand|restaurant|shopping (centre|center|mall)|office|bank|prison|military|barracks|factory|power station|\bdam\b|skyscraper|apartment|residential|flight|attack|bombing|olymp|games|siege|kingdom|empire|dynasty|caliphate|riot|massacre|war\b|confederation|federation|organi[sz]ation|corporation|conglomerate|institute|academy|library|parliament|assembly|legislat|agency|authority|statistic|exchange|association|union|championship|tournament|season|journal|newspaper|television|radio|software|game\b|ancient city|historical (state|region|country)|polity|sculpture|painting|artwork|tablet|palette|stele|manuscript|governing|\bstate\b(?! park)|ancient [a-z ]*city|tower block|baseball|ballpark|venue|seaport|thoroughfare",re.I)
 def api(host,params):
   params.update({"format":"json"})
   u=f"https://{host}/w/api.php?"+urllib.parse.urlencode(params)
@@ -64,6 +64,8 @@ for c,L in REG.items():
     if not ll:print("no center",k);continue
     top=landmarks(ll)
     if top is None:print("FAIL keep old",k,flush=True);continue
+    was={x["id"] for x in old.get(k,[])}  # المعابد: لا نضيف جديدًا مكان ما استُبعد
+    top=[x for x in top if x["id"] in was or not re.search(r"temple|shrine",x["d"]+x["en"],re.I)]
     out[k]=top;n+=1
     print(f"{c} | {k}: {len(top)} — "+"، ".join((x['ar'] or x['en']) for x in top[:5]),flush=True)
     if n%10==0:json.dump(out,open(OUT,"w",encoding="utf-8"),ensure_ascii=False)
