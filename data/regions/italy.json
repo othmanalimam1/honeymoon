@@ -1,0 +1,584 @@
+[
+ {
+  "k": "rome",
+  "n": "روما — المركز التاريخي",
+  "city": "روما",
+  "f": null,
+  "v": null,
+  "pro": [
+   "تاريخ في كل شارع",
+   "مثالية ضمن جولة روما–فلورنسا–البندقية"
+  ],
+  "con": [
+   "مزدحمة وغالية",
+   "النشالون منتشرون",
+   "احجز الفاتيكان مبكرًا لأنه ينفد"
+  ],
+  "src": [
+   "https://theknot.com/content/rome-honeymoon-weather-travel-guide",
+   "https://www.roughguides.com/italy/travel-advice/"
+  ],
+  "h": [
+   {
+    "n": "Maison Giulia",
+    "tier": 2,
+    "p": "Double room starting from €90",
+    "u": "http://www.maisongiulia.it/",
+    "ll": [
+     41.8935844374687,
+     12.470625042915344
+    ]
+   },
+   {
+    "n": "Passepartout",
+    "tier": 2,
+    "p": "170-205 euro/night",
+    "u": "https://www.passepartoutrome.it/?utm_source=gbp&utm_medium=organic",
+    "ll": [
+     41.898407,
+     12.470181
+    ]
+   },
+   {
+    "n": "B&B Campo de'Fiori",
+    "tier": 2,
+    "p": "Twin: €100-180",
+    "u": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "The Pantheon",
+    "ll": [
+     41.898561,
+     12.47685
+    ]
+   },
+   {
+    "n": "Largo di Torre Argentina",
+    "ll": [
+     41.89528,
+     12.47694
+    ]
+   },
+   {
+    "n": "Temple of Hadrian",
+    "ll": [
+     41.9,
+     12.479444
+    ]
+   },
+   {
+    "n": "Sant'Andrea della Valle",
+    "ll": [
+     41.896464,
+     12.474339
+    ]
+   },
+   {
+    "n": "Santa Maria sopra Minerva",
+    "ll": [
+     41.898056,
+     12.478333
+    ]
+   },
+   {
+    "n": "San Luigi dei Francesi",
+    "ll": [
+     41.899583,
+     12.474667
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Rome/Old_Rome",
+   "https://en.wikivoyage.org/wiki/Rome/Centro_storico"
+  ],
+  "res": [
+   {
+    "n": "Hotel Checkin Villa Angelina",
+    "p": "",
+    "u": "https://www.checkinvillaangelina.com/es",
+    "a": "",
+    "q": "Hotel Checkin Villa Angelina Rome/Old Rome"
+   }
+  ]
+ },
+ {
+  "k": "florence",
+  "n": "فلورنسا وتوسكانا",
+  "city": null,
+  "f": [
+   "كاتدرائية الدومو وجسر بونتي فيكيو",
+   "متاحف عصر النهضة",
+   "الريف التوسكاني القريب"
+  ],
+  "v": "مدينة فنية رومانسية صغيرة يمكن استكشافها مشيًا.",
+  "pro": [
+   "قطار سريع وجميل إلى البندقية وروما",
+   "المعالم متقاربة"
+  ],
+  "con": [
+   "حارة ومزدحمة في يوليو وأغسطس",
+   "منطقة مرور مقيدة بالكاميرات وغرامات للسيارات المستأجرة",
+   "احجز الدومو مسبقًا"
+  ],
+  "src": [
+   "https://www.theknot.com/content/italy-honeymoon-guide",
+   "https://www.audleytravel.com/us/italy/travel-guides/honeymoons-in-italy"
+  ],
+  "h": [
+   {
+    "n": "Hostel Florence Experience",
+    "tier": 1,
+    "p": "from €18 (dorm) and €22 (private double room/per person)",
+    "u": "http://www.hostelflorence.net/",
+    "ll": [
+     43.76731,
+     11.24931
+    ]
+   },
+   {
+    "n": "Arizona Hotel",
+    "tier": 2,
+    "p": "Doubles from €100",
+    "u": "http://www.arizonahotel.it/",
+    "ll": [
+     43.772651,
+     11.265353
+    ]
+   },
+   {
+    "n": "Hotel Dali",
+    "tier": 2,
+    "p": "Doubles from €50",
+    "u": "http://www.hoteldali.com/en/home-page.html",
+    "ll": [
+     43.772061,
+     11.260683
+    ]
+   },
+   {
+    "n": "Grand Hotel Adriatico",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hoteladriatico.it/",
+    "ll": [
+     43.77402,
+     11.24522
+    ]
+   },
+   {
+    "n": "Orto de' Medici",
+    "tier": 3,
+    "p": "Doubles from €150",
+    "u": "http://www.ortodeimedici.it/",
+    "ll": [
+     43.778786,
+     11.25754
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Santa Maria del Fiore",
+    "ll": [
+     43.773232,
+     11.255992
+    ]
+   },
+   {
+    "n": "Galleria degli Uffizi",
+    "ll": [
+     43.768439,
+     11.2559
+    ]
+   },
+   {
+    "n": "Bargello",
+    "ll": [
+     43.7704,
+     11.25801
+    ]
+   },
+   {
+    "n": "Galleria dell'Accademia",
+    "ll": [
+     43.77691,
+     11.25848
+    ]
+   },
+   {
+    "n": "Palazzo Pitti",
+    "ll": [
+     43.765,
+     11.25
+    ]
+   },
+   {
+    "n": "Museo Galileo",
+    "ll": [
+     43.767756,
+     11.255956
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Florence"
+  ],
+  "t": [
+   11,
+   13,
+   16,
+   20,
+   24,
+   29,
+   32,
+   32,
+   27,
+   22,
+   16,
+   11
+  ],
+  "r": [
+   8,
+   7,
+   7,
+   9,
+   8,
+   5,
+   3,
+   4,
+   6,
+   9,
+   10,
+   10
+  ],
+  "st": "Florence (Florence Airport) (1991–2020 normals) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Florence#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Firenze_-_Piazzale_Michelangelo%2C_Firenze%2C_Italy_-_April_6%2C_2015_02.jpg/960px-Firenze_-_Piazzale_Michelangelo%2C_Firenze%2C_Italy_-_April_6%2C_2015_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Firenze_-_Piazzale_Michelangelo%2C_Firenze%2C_Italy_-_April_6%2C_2015_02.jpg"
+  ],
+  "res": [
+   {
+    "n": "Relais Villa Antea",
+    "p": "Doubles from €120",
+    "u": "http://www.villaantea.com/",
+    "a": "",
+    "q": "Relais Villa Antea Florence"
+   },
+   {
+    "n": "Villa il Mosaico",
+    "p": "Doubles from €80",
+    "u": "http://www.villailmosaico.it/",
+    "a": "",
+    "q": "Villa il Mosaico Florence"
+   },
+   {
+    "n": "Villa Poggio ai Merli",
+    "p": "Doubles from €200",
+    "u": "",
+    "a": "",
+    "q": "Villa Poggio ai Merli Florence"
+   },
+   {
+    "n": "Villa la Vedetta",
+    "p": "Doubles from €200",
+    "u": "",
+    "a": "",
+    "q": "Villa la Vedetta Florence"
+   },
+   {
+    "n": "Palazzo Firenze by Baglioni Hotels & Resorts",
+    "p": "",
+    "u": "https://florence.baglionihotels.com/",
+    "a": "",
+    "q": "Palazzo Firenze by Baglioni Hotels & Resorts Florence"
+   }
+  ]
+ },
+ {
+  "k": "venice",
+  "n": "البندقية",
+  "city": null,
+  "f": [
+   "القنوات والجندول",
+   "ساحة سان ماركو",
+   "جزر مورانو وبورانو الملونة"
+  ],
+  "v": "مدينة على الماء لا تشبه غيرها، وأجمل ما تكون في المساء بعد رحيل الزوار.",
+  "pro": [
+   "رومانسية فريدة، وجولة قارب خاصة تبعدك عن الزحام",
+   "الشتاء ضبابي وهادئ"
+  ],
+  "con": [
+   "مزدحمة جدًا صيفًا",
+   "غالية",
+   "غرامات على الجلوس أو الأكل في بعض الأماكن العامة"
+  ],
+  "src": [
+   "https://theknot.com/content/venice-honeymoon-weather-travel-guide",
+   "https://www.theknot.com/content/italy-honeymoon-guide"
+  ],
+  "h": [
+   {
+    "n": "Domus Ciliota",
+    "tier": 2,
+    "p": "",
+    "u": "http://ciliota.it/",
+    "ll": null
+   },
+   {
+    "n": "Hotel Ala",
+    "tier": 2,
+    "p": "Double rooms from €110",
+    "u": "http://hotelala.it/",
+    "ll": null
+   },
+   {
+    "n": "Hotel All'Angelo Venice",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Venice"
+  ],
+  "t": [
+   8,
+   9,
+   13,
+   17,
+   22,
+   26,
+   29,
+   28,
+   24,
+   19,
+   13,
+   8
+  ],
+  "r": [
+   6,
+   5,
+   6,
+   8,
+   8,
+   9,
+   6,
+   6,
+   6,
+   7,
+   6,
+   6
+  ],
+  "st": "Venice, elevation: , (1991–2020 normals, extremes 1836–present) — Istituto Superiore per la Protezione e la Ricerca Ambientale",
+  "u": "https://en.wikipedia.org/wiki/Venice#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Venezia_aerial_view.jpg/960px-Venezia_aerial_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg"
+  ],
+  "ev": [
+   [
+    1,
+    "كرنفال البندقية",
+    "البندقية: أقنعة وأزياء ومسيرات مائية حتى 9 فبراير 2027؛ ازدحام شديد وأصله موسم ما قبل الصوم",
+    "https://europeforvisitors.com/venice/articles/venice-carnival-dates.htm"
+   ],
+   [
+    9,
+    "سباق القوارب التاريخي",
+    "البندقية، القناة الكبرى: موكب غندولات تاريخي وسباقات تجديف؛ أول أحد من سبتمبر",
+    "https://italia.it/en/veneto/venice/things-to-do/event-regata-venezia"
+   ]
+  ]
+ },
+ {
+  "k": "it_como",
+  "n": "بحيرة كومو — بيلاجيو وفارينا",
+  "city": null,
+  "ll": [
+   45.99,
+   9.26
+  ],
+  "f": [
+   "فيلات وحدائق على البحيرة مثل ديل بالبيانيلو وميلزي",
+   "التنقل بالعبّارات بين القرى",
+   "قوارب خاصة وإطلالات جبلية"
+  ],
+  "v": "بحيرة ألبية راقية تتناولها الصحافة السعودية وجهةً صيفية فاخرة، وفارينا أهدأ وأرخص من بيلاجيو.",
+  "pro": [
+   "قريبة من ميلانو بالقطار",
+   "مناظر رومانسية هادئة",
+   "خيارات من بيوت ضيافة إلى فنادق فاخرة جدًا"
+  ],
+  "con": [
+   "لا بيانات حلال موثقة في المصادر",
+   "أسعار الفنادق الفاخرة مرتفعة جدًا",
+   "زحام في الصيف"
+  ],
+  "src": [
+   "https://ajel.sa/tourism/lake-como-the-kiss-of-the-stars-and-the-rich",
+   "https://www.sayidaty.net/node/1232676",
+   "https://www.excursionmania.com/ar/lake-como-villa-del-balbianello-villa-melzi-bellagio-full-day-tour-e4311",
+   "https://theknot.com/content/lake-como-honeymoon",
+   "https://timeout.com/milan/travel/milan-to-lake-como-guide",
+   "https://www.thehotelguru.com/en-gb/best-hotels-in/italy/varenna"
+  ],
+  "h": [
+   {
+    "n": "Casa Contrada Bella",
+    "tier": 1,
+    "p": "USD 139 · The Hotel Guru ديسمبر 2026",
+    "u": "",
+    "su": "https://www.thehotelguru.com/en-gb/best-hotels-in/italy/varenna",
+    "ll": null
+   },
+   {
+    "n": "Albergo Milano",
+    "tier": 2,
+    "p": "USD 161 · The Hotel Guru ديسمبر 2026",
+    "u": "",
+    "su": "https://www.thehotelguru.com/en-gb/best-hotels-in/italy/varenna",
+    "ll": null
+   },
+   {
+    "n": "Albergo Olivedo",
+    "tier": 2,
+    "p": "USD 408 · The Hotel Guru ديسمبر 2026",
+    "u": "",
+    "su": "https://www.thehotelguru.com/en-gb/best-hotels-in/italy/varenna",
+    "ll": null
+   },
+   {
+    "n": "Casa du Lac R Collection",
+    "tier": 3,
+    "p": "USD 1,028 · The Hotel Guru ديسمبر 2026",
+    "u": "",
+    "su": "https://www.thehotelguru.com/en-gb/best-hotels-in/italy/varenna",
+    "ll": null
+   },
+   {
+    "n": "Royal Victoria Hotel",
+    "tier": 3,
+    "p": "USD 1,241 · The Hotel Guru ديسمبر 2026",
+    "u": "",
+    "su": "https://www.thehotelguru.com/en-gb/best-hotels-in/italy/varenna",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Cablecar Argegno - Pigra",
+    "ll": [
+     45.94658,
+     9.13002
+    ]
+   },
+   {
+    "n": "Villa Melzi",
+    "ll": [
+     45.97908,
+     9.25312
+    ]
+   },
+   {
+    "n": "Villa Serbelloni",
+    "ll": [
+     45.98775,
+     9.26232
+    ]
+   },
+   {
+    "n": "Villa Monastero",
+    "ll": [
+     46.0076,
+     9.288
+    ]
+   },
+   {
+    "n": "Villa Cipressi gardens",
+    "ll": [
+     46.009,
+     9.2844
+    ]
+   },
+   {
+    "n": "Church of San Giorgio",
+    "ll": [
+     46.01008,
+     9.28415
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lake_Como",
+   "https://en.wikivoyage.org/wiki/Bellagio",
+   "https://en.wikivoyage.org/wiki/Varenna"
+  ],
+  "hl": "لم نجد في مصادرنا مطاعم حلال موثقة حول البحيرة؛ اعتمد على المأكولات البحرية والنباتية أو اسأل الفندق.",
+  "tr": "القطار من ميلانو إلى فارينا نحو ساعة بنحو 7.5 يورو (Time Out)، والعبّارة بين فارينا وبيلاجيو نحو 15 دقيقة.",
+  "bm": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "t": [
+   6,
+   8,
+   13,
+   17,
+   23,
+   27,
+   30,
+   29,
+   23,
+   19,
+   12,
+   9
+  ],
+  "r": [
+   9,
+   8,
+   10,
+   12,
+   13,
+   11,
+   8,
+   9,
+   8,
+   10,
+   11,
+   9
+  ],
+  "st": "Como — ",
+  "u": "https://en.wikipedia.org/wiki/Como#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Sentiero_del_Viandante_DSC_6340_%2814020554463%29.jpg/960px-Sentiero_del_Viandante_DSC_6340_%2814020554463%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Sentiero_del_Viandante_DSC_6340_%2814020554463%29.jpg"
+  ],
+  "res": [
+   {
+    "n": "Grand Hotel Villa Serbelloni",
+    "p": "Double from €550",
+    "u": "https://www.villaserbelloni.com",
+    "a": "",
+    "q": "Grand Hotel Villa Serbelloni Lake Como"
+   },
+   {
+    "n": "Hotel Villa Cipressi",
+    "p": "€110-220",
+    "u": "http://www.hotelvillacipressi.it/en/",
+    "a": "",
+    "q": "Hotel Villa Cipressi Lake Como"
+   }
+  ]
+ }
+]

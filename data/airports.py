@@ -16,7 +16,7 @@ S=open("core.html",encoding="utf-8").read()
 LL=json.loads(re.search(r"const LL=(\{.*?\});",S,re.S).group(1))
 i=S.find("const NEW=")+10;NEW=json.JSONDecoder().raw_decode(S[i:])[0]
 for d in NEW:LL.setdefault(d["n"],d.get("ll"))
-i=S.find("const REG=")+10;R=json.JSONDecoder().raw_decode(S[i:])[0]
+import regions;R=regions.load()
 # إحداثيات تقريبية لمناطق بلا ll، وتصحيحات يدوية لمطارات أنسب للمسافر الدولي
 LLX={"cappadocia":[38.64,34.83],"kazbegi":[42.66,44.64],"cameron":[4.47,101.38],"nice":[43.70,7.27],"edinburgh":[55.95,-3.19],"lucerne":[47.05,8.31],
  "florence":[43.77,11.25],"venice":[45.44,12.33],"malaga":[36.72,-4.42],"granada":[37.18,-3.60],"abudhabi":[24.45,54.38],"aqaba":[29.53,35.0],"fes":[34.03,-5.0],

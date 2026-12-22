@@ -1,0 +1,291 @@
+[
+ {
+  "k": "nyc",
+  "n": "نيويورك — مانهاتن",
+  "city": "نيويورك",
+  "f": null,
+  "v": null,
+  "pro": [
+   "متاحف ومسارح ومعالم شهيرة"
+  ],
+  "con": [
+   "غالية ومزدحمة وقد تكون مرهقة"
+  ],
+  "src": [
+   "https://theknot.com/content/nyc-honeymoon-guide",
+   "https://www.budgetyourtrip.com/compare/miami-vs-new-york-city-4164138-5128581"
+  ],
+  "h": [
+   {
+    "n": "Soldiers', Sailors', Marines', Coast Guard and Airmen's Club",
+    "tier": 1,
+    "p": "Rates are based on rank; $25+",
+    "u": "http://ssmaclub.org",
+    "ll": [
+     40.74793,
+     -73.97824
+    ]
+   },
+   {
+    "n": "Roosevelt Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://theroosevelthotel.com",
+    "ll": [
+     40.75491,
+     -73.97719
+    ]
+   },
+   {
+    "n": "Hyatt Place New York/Midtown-South",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.hyatt.com/en-US/hotel/new-york/hyatt-place-new-york-midtown-south/nyczm",
+    "ll": [
+     40.7504,
+     -73.9858
+    ]
+   },
+   {
+    "n": "70 Park Avenue Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://70parkave.com",
+    "ll": [
+     40.74989,
+     -73.97969
+    ]
+   },
+   {
+    "n": "Dylan Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://dylanhotel.com/",
+    "ll": [
+     40.7516,
+     -73.97912
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Greenacre Park",
+    "ll": [
+     40.75624,
+     -73.9693
+    ]
+   },
+   {
+    "n": "Paley Park",
+    "ll": [
+     40.7603,
+     -73.9751
+    ]
+   },
+   {
+    "n": "Chrysler Building",
+    "ll": [
+     40.751431,
+     -73.975719
+    ]
+   },
+   {
+    "n": "Citigroup Center",
+    "ll": [
+     40.758,
+     -73.9706
+    ]
+   },
+   {
+    "n": "Daily News Building",
+    "ll": [
+     40.7495,
+     -73.9735
+    ]
+   },
+   {
+    "n": "Empire State Building",
+    "ll": [
+     40.748333,
+     -73.985278
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Manhattan/Midtown_West",
+   "https://en.wikivoyage.org/wiki/Manhattan/Midtown_East"
+  ]
+ },
+ {
+  "k": "miami",
+  "n": "ميامي — ساوث بيتش",
+  "city": null,
+  "f": [
+   "شاطئ ساوث بيتش وفن الآرت ديكو",
+   "مطاعم ووجهات بحرية",
+   "طقس دافئ شتاءً"
+  ],
+  "v": "شاطئية مشمسة وحيوية، من أشهر وجهات شهر العسل في أمريكا.",
+  "pro": [
+   "غروب وشواطئ رائعة",
+   "رحلات مباشرة من نيويورك"
+  ],
+  "con": [
+   "الفنادق الفاخرة غالية",
+   "حياة ليلية صاخبة في بعض المناطق"
+  ],
+  "src": [
+   "https://www.theknot.com/content/miami-honeymoon-weather-travel-guide",
+   "https://www.sheknows.com/love-and-sex/articles/986193/honeymoon-travel-guide-to-miami-florida"
+  ],
+  "h": [
+   {
+    "n": "The Clay Hotel",
+    "tier": 1,
+    "p": "$74-133 per night (off-season), $150-240 per night (winter)",
+    "u": "http://www.clayhotel.com",
+    "ll": [
+     25.78679,
+     -80.131942
+    ]
+   },
+   {
+    "n": "Beacon Hotel",
+    "tier": 2,
+    "p": "$140-$460",
+    "u": "http://www.beacon-hotel.com",
+    "ll": [
+     25.77714,
+     -80.13166
+    ]
+   },
+   {
+    "n": "The Hotel of South Beach",
+    "tier": 2,
+    "p": "$245-285 (winter rates), $144-245 (off-season rates)",
+    "u": "http://www.thehotelofsouthbeach.com/",
+    "ll": [
+     25.77833,
+     -80.1319
+    ]
+   },
+   {
+    "n": "The Bentley Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.thebentleyhotel.com",
+    "ll": [
+     25.77487,
+     -80.13212
+    ]
+   },
+   {
+    "n": "Delano",
+    "tier": 3,
+    "p": "$315-925 (standard room), $1,000-2,100 (suite), $1,500-3,000",
+    "u": "http://www.delano-hotel.com",
+    "ll": [
+     25.7921012,
+     -80.1295124
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Art Deco District",
+    "ll": [
+     25.7802921,
+     -80.1304382
+    ]
+   },
+   {
+    "n": "Casa Casuarina",
+    "ll": [
+     25.78205,
+     -80.13062
+    ]
+   },
+   {
+    "n": "Espanola Way",
+    "ll": [
+     25.78697,
+     -80.13359
+    ]
+   },
+   {
+    "n": "Star Island",
+    "ll": [
+     25.7774,
+     -80.15105
+    ]
+   },
+   {
+    "n": "Colony Theater",
+    "ll": [
+     25.7902177,
+     -80.1397648
+    ]
+   },
+   {
+    "n": "Jackie Gleason Theater",
+    "ll": [
+     25.7925,
+     -80.1336111
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Miami/South_Beach"
+  ],
+  "t": [
+   24,
+   26,
+   27,
+   29,
+   31,
+   32,
+   33,
+   33,
+   32,
+   30,
+   27,
+   26
+  ],
+  "r": [
+   8,
+   7,
+   6,
+   7,
+   11,
+   18,
+   17,
+   19,
+   18,
+   14,
+   9,
+   8
+  ],
+  "st": "Miami International Airport, 1991−2020 normals, extremes 1895−present — NOAA (relative humidity, dew point and sun 1961&ndash;1990)",
+  "u": "https://en.wikipedia.org/wiki/Miami#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Little_Havana%2C_Miami%2C_Florida_2021_-_Welcome.jpg/960px-Little_Havana%2C_Miami%2C_Florida_2021_-_Welcome.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Little_Havana%2C_Miami%2C_Florida_2021_-_Welcome.jpg"
+  ],
+  "res": [
+   {
+    "n": "Villa Paradiso",
+    "p": "$99+",
+    "u": "",
+    "a": "",
+    "q": "Villa Paradiso Miami/South Beach"
+   },
+   {
+    "n": "The Villa Casa Casuarina",
+    "p": "",
+    "u": "http://www.vmmiamibeach.com",
+    "a": "",
+    "q": "The Villa Casa Casuarina Miami/South Beach"
+   }
+  ]
+ }
+]

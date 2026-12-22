@@ -1,0 +1,455 @@
+[
+ {
+  "k": "dubai",
+  "n": "دبي",
+  "city": "دبي",
+  "f": null,
+  "v": null,
+  "pro": [
+   "أسعار الفنادق تنخفض كثيرًا في الصيف",
+   "أنشطة داخلية كثيرة"
+  ],
+  "con": [
+   "حر ورطوبة شديدان من يونيو إلى سبتمبر",
+   "المنتجعات الفاخرة غالية"
+  ],
+  "src": [
+   "https://www.theknot.com/content/dubai-honeymoon-guide",
+   "https://all.accor.com/a/en/limitless/thematics/romantic/honeymoon-in-dubai.html"
+  ],
+  "h": [
+   {
+    "n": "The Address Downtown Dubai",
+    "tier": 2,
+    "p": "2000 dirham/night",
+    "u": "https://www.addresshotels.com/en/hotels/address-downtown",
+    "ll": [
+     25.19432,
+     55.27924
+    ]
+   },
+   {
+    "n": "Atlantis, the Palm",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.atlantis.com/dubai",
+    "ll": [
+     25.130443,
+     55.11715
+    ]
+   },
+   {
+    "n": "Fairmont Dubai",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.fairmont.com/Dubai",
+    "ll": [
+     25.22642,
+     55.28423
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Burj al-Arab",
+    "ll": [
+     25.14145,
+     55.18547
+    ]
+   },
+   {
+    "n": "Burj Khalifa",
+    "ll": [
+     25.197222,
+     55.274167
+    ]
+   },
+   {
+    "n": "Dubai Fountain",
+    "ll": [
+     25.195186,
+     55.275061
+    ]
+   },
+   {
+    "n": "Dubai Marina",
+    "ll": [
+     25.08135,
+     55.144075
+    ]
+   },
+   {
+    "n": "Jumeirah Beach",
+    "ll": [
+     25.1647,
+     55.2072
+    ]
+   },
+   {
+    "n": "Jumeirah Mosque",
+    "ll": [
+     25.233972,
+     55.265503
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Dubai/Downtown_Dubai",
+   "https://en.wikivoyage.org/wiki/Dubai/Jumeirah"
+  ],
+  "ev": [
+   [
+    12,
+    "مهرجان دبي للتسوق",
+    "دبي: عروض تسوق وألعاب نارية وعروض؛ 4 ديسمبر 2026–17 يناير 2027",
+    "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17/TTN"
+   ],
+   [
+    10,
+    "القرية العالمية",
+    "دبي: أجنحة دول وأطعمة وعروض؛ من منتصف أكتوبر إلى مايو",
+    "https://www.khaleejtimes.com/uae/dubai-global-village-open-october-14-season-31"
+   ],
+   [
+    7,
+    "مفاجآت صيف دبي",
+    "دبي: عروض تسوق وسحوبات وفعاليات داخلية؛ يوليو–أغسطس",
+    "https://www.albayan.ae/economy/business/uae-economy/1346087"
+   ],
+   [
+    12,
+    "حتا الشتوي",
+    "حتا (ساعة من دبي): عروض ضوء ومسيّرات ومهرجان العسل؛ 2 ديسمبر 2026–3 يناير 2027",
+    "https://www.khaleejtimes.com/uae/hatta-winter-dubai-festivals-fourth-edition-2026-to-2027"
+   ],
+   [
+    2,
+    "موسم الولفة (رمضان والعيد)",
+    "دبي: برنامج رمضان والعيد في الأسواق (8 فبراير–14 مارس 2027)؛ يتغير موعده مع التقويم الهجري",
+    "https://gulfnews.com/business/retail/dubai-unveils-2027-retail-calendar-with-19-festivals-and-events-1.500771435"
+   ],
+   [
+    10,
+    "مهرجان دبي للمنزل",
+    "دبي: مهرجان تسوق للأثاث والمنزل يناسب العرسان؛ 7–24 أكتوبر 2027",
+    "https://gulfnews.com/business/retail/dubai-unveils-2027-retail-calendar-with-19-festivals-and-events-1.500771435"
+   ]
+  ],
+  "res": [
+   {
+    "n": "Anantara The Palm Dubai Resort",
+    "p": "Starting from US$291",
+    "u": "http://dubai-palm.anantara.com/",
+    "a": "",
+    "q": "Anantara The Palm Dubai Resort Dubai/Downtown Dubai"
+   },
+   {
+    "n": "Th8 Palm Dubai Beach Resort",
+    "p": "AED500",
+    "u": "https://th8palmdubai.com/",
+    "a": "",
+    "q": "Th8 Palm Dubai Beach Resort Dubai/Downtown Dubai"
+   }
+  ]
+ },
+ {
+  "k": "abudhabi",
+  "n": "أبوظبي",
+  "city": null,
+  "f": [
+   "جامع الشيخ زايد واللوفر أبوظبي",
+   "منتجعات بشواطئ خاصة في السعديات وياس",
+   "رحلات صحراوية إلى ليوا"
+  ],
+  "v": "أهدأ وأرقى من دبي، بمنتجعات شاطئية فاخرة.",
+  "pro": [
+   "منتجعات راقية بخصوصية",
+   "ثقافة ومتاحف عالمية"
+  ],
+  "con": [
+   "الصيف لا يُحتمل — أفضل وقت أكتوبر إلى أبريل",
+   "أغلى من وجهات مشابهة"
+  ],
+  "src": [
+   "https://www.etihad.com/en-de/abu-dhabi/holidays/honeymoons",
+   "https://www.destination2.co.uk/honeymoon-destinations/middle-east/abu-dhabi"
+  ],
+  "h": [
+   {
+    "n": "Grand Continental Flamingo",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.topgrandcontinentalflamingo.com/",
+    "ll": [
+     24.4939063,
+     54.3651358
+    ]
+   },
+   {
+    "n": "Aloft Abu Dhabi",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.marriott.com/hotels/travel/auhnl-aloft-abu-dhabi/",
+    "ll": [
+     24.4201319,
+     54.4391508
+    ]
+   },
+   {
+    "n": "Beach Rotana Hotel and Towers",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.rotana.com/property-4.htm",
+    "ll": [
+     24.494862,
+     54.38469
+    ]
+   },
+   {
+    "n": "Eastern Mangroves Hotel & Spa",
+    "tier": 3,
+    "p": "Prices from US$136",
+    "u": "http://abu-dhabi.anantara.com/",
+    "ll": [
+     24.446757,
+     54.437109
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Qasr Al Watan",
+    "ll": [
+     24.462251,
+     54.305509
+    ]
+   },
+   {
+    "n": "Qasr al-Hosn",
+    "ll": [
+     24.482389,
+     54.354819
+    ]
+   },
+   {
+    "n": "Corniche Road",
+    "ll": [
+     24.47324,
+     54.34087
+    ]
+   },
+   {
+    "n": "Yas Island",
+    "ll": [
+     24.5,
+     54.6
+    ]
+   },
+   {
+    "n": "UAE flag pole",
+    "ll": [
+     24.477693,
+     54.332135
+    ]
+   },
+   {
+    "n": "Louvre Abu Dhabi",
+    "ll": [
+     24.5332,
+     54.4001
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Abu_Dhabi"
+  ],
+  "t": [
+   25,
+   27,
+   30,
+   35,
+   40,
+   41,
+   43,
+   43,
+   41,
+   37,
+   31,
+   27
+  ],
+  "r": [
+   3,
+   2,
+   3,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   2,
+   2
+  ],
+  "st": "Abu Dhabi (Zayed International Airport), 1991–2020 normals — NOAA (humidity 1981-2010)",
+  "u": "https://en.wikipedia.org/wiki/Abu_Dhabi#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Abu_dhabi_skylines_2014.jpg/960px-Abu_dhabi_skylines_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg"
+  ],
+  "ev": [
+   [
+    12,
+    "مهرجان ليوا الدولي",
+    "تل مرعب بالظفرة (نحو 3 ساعات من أبوظبي): سباقات كثبان وتخييم وألعاب نارية؛ ديسمبر–يناير",
+    "https://visitabudhabi.ae/en/campaign/liwa-international-festival-2026"
+   ],
+   [
+    1,
+    "مهرجان الحصن",
+    "أبوظبي، موقع الحصن الثقافي: تراث وثقافة إماراتية؛ 15–30 يناير 2027 (يحتاج تأكيدًا)",
+    "https://www.emirates247.com/uae-guide/abu-dhabis-winter-events-calendar-every-major-event-from-october-to-early-2027-and-whats-new-this-season/6660"
+   ]
+  ]
+ },
+ {
+  "k": "ae_rak",
+  "n": "رأس الخيمة — جبل جيس ومنتجعات الصحراء والبحر",
+  "city": null,
+  "ll": [
+   25.8,
+   55.98
+  ],
+  "f": [
+   "جبل جيس أعلى قمة في الإمارات (نحو 1,934 م) وأبرد بنحو 10 درجات",
+   "أطول خط انزلاق (زيب لاين) في العالم",
+   "منتجعات صحراوية وشاطئية للأزواج"
+  ],
+  "v": "وجهة إماراتية قريبة تجمع الجبل والصحراء والبحر، وهي الأسرع نموًا لدى العرسان الإماراتيين بحسب Expedia.",
+  "pro": [
+   "قريبة من دبي (نحو ساعة)",
+   "تنوع بين الجبل والصحراء والشاطئ",
+   "بلد مسلم والحلال هو الأصل"
+  ],
+  "con": [
+   "الطابع مغامرات أكثر منه رومانسي",
+   "الفنادق الدولية تقدّم الكحول",
+   "الصيف حار جدًا"
+  ],
+  "src": [
+   "https://visitrasalkhaimah.com/ar/location/place/jebel-jais/",
+   "https://www.albayan.ae/economy/tourism/2023-01-08-1.4594067",
+   "https://www.expedia.com/newsroom/your-forever-fairytale-starts-here-expedia-reveals-top-uae-honeymoon-trends",
+   "https://visitrasalkhaimah.com/blog/most-romantic-hotels-in-ras-al-khaimah"
+  ],
+  "h": [
+   {
+    "n": "Anantara Mina Al Arab Ras Al Khaimah Resort",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://visitrasalkhaimah.com/blog/most-romantic-hotels-in-ras-al-khaimah",
+    "ll": null
+   },
+   {
+    "n": "The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://www.emea.marriott.com/en/travel-tips/a-guide-to-ras-al-khaimah-what-to-do-and-where-to-stay",
+    "ll": null
+   },
+   {
+    "n": "Waldorf Astoria Ras Al Khaimah",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://visitrasalkhaimah.com/blog/most-romantic-hotels-in-ras-al-khaimah",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Ras al Khaimah National Museum",
+    "ll": [
+     25.79451,
+     55.94503
+    ]
+   },
+   {
+    "n": "Jebel Jais",
+    "ll": [
+     25.95306,
+     56.18417
+    ]
+   },
+   {
+    "n": "Al Jazirah al Hamra Heritage Village",
+    "ll": [
+     25.71112,
+     55.79776
+    ]
+   },
+   {
+    "n": "Queen of Sheeba’s Palace",
+    "ll": [
+     25.81961,
+     56.03375
+    ]
+   },
+   {
+    "n": "Dhayah Fort",
+    "ll": [
+     25.8844,
+     56.06052
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ras_al_Khaimah"
+  ],
+  "hl": "الإمارات بلد مسلم والطعام حلال عمومًا والمساجد متوفرة. الفنادق الدولية تقدّم الكحول في بعض مطاعمها.",
+  "tr": "من مطار دبي إلى رأس الخيمة نحو 96 كم وقرابة ساعة بالسيارة (Shuttle Direct). فندقا ريتز كارلتون يوفران نقلًا من المطار.",
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "t": [
+   25,
+   27,
+   30,
+   36,
+   41,
+   42,
+   43,
+   43,
+   41,
+   38,
+   32,
+   27
+  ],
+  "r": [
+   3,
+   3,
+   4,
+   2,
+   1,
+   0,
+   2,
+   2,
+   1,
+   1,
+   2,
+   3
+  ],
+  "st": "Ras Al Khaimah International Airport (1991–2020) — NOAA (humidity 1981-2010)",
+  "u": "https://en.wikipedia.org/wiki/Ras_Al_Khaimah#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/View_from_Jebel_Jais_-_panoramio.jpg/960px-View_from_Jebel_Jais_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:View_from_Jebel_Jais_-_panoramio.jpg"
+  ]
+ }
+]

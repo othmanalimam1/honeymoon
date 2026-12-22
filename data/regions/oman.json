@@ -1,0 +1,556 @@
+[
+ {
+  "k": "muscat",
+  "n": "مسقط",
+  "city": "مسقط",
+  "f": null,
+  "v": null,
+  "pro": [
+   "محطة جميلة قبل صلالة",
+   "رحلة قصيرة بالطائرة إلى صلالة (نحو ساعة و40 دقيقة)"
+  ],
+  "con": [
+   "حارة جدًا صيفًا"
+  ],
+  "src": [
+   "https://myskhotels.com/en/our-hotels/mysk-al-mouj/blog/travelling-to-salalah-for-khareef-2026-heres-why-many-gcc-travelers-are-adding-a-muscat-stopover-to-their-itinerary/",
+   "https://blog.wego.com/salalah-khareef/"
+  ],
+  "h": [
+   {
+    "n": "Aywa Guesthouse",
+    "tier": 1,
+    "p": "RO 19 double room",
+    "u": "http://muscat-guesthouse.aywaholidays.com/",
+    "ll": [
+     23.59545,
+     58.398915
+    ]
+   },
+   {
+    "n": "Crown Plaza Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.ihg.com/crowneplaza/hotels/us/en/muscat/mschc/hoteldetail",
+    "ll": [
+     23.628641,
+     58.483053
+    ]
+   },
+   {
+    "n": "Haffa House Hotel",
+    "tier": 2,
+    "p": "From RO 40, including breakfast",
+    "u": "http://shanfarihotels.com/hotel/haffa-house-hotel-muscat.php",
+    "ll": [
+     23.59579,
+     58.5402
+    ]
+   },
+   {
+    "n": "Al Bustan Palace Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.ritzcarlton.com/en/Properties/AlBustan/Default.htm",
+    "ll": [
+     23.567114,
+     58.615696
+    ]
+   },
+   {
+    "n": "Al Falaj Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://omanhotels.com/alfalaj/",
+    "ll": [
+     23.606336,
+     58.538867
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Al Jalali Fort",
+    "ll": [
+     23.616531,
+     58.597961
+    ]
+   },
+   {
+    "n": "Qasr Al Alam Royal Palace",
+    "ll": [
+     23.615911,
+     58.594689
+    ]
+   },
+   {
+    "n": "Bait Al Zubair Museum",
+    "ll": [
+     23.614383,
+     58.589567
+    ]
+   },
+   {
+    "n": "Omani French Museum",
+    "ll": [
+     23.615292,
+     58.592169
+    ]
+   },
+   {
+    "n": "Muscat Gate Museum",
+    "ll": [
+     23.618674,
+     58.585828
+    ]
+   },
+   {
+    "n": "Bait Muzna Gallery",
+    "ll": [
+     23.614958,
+     58.589615
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Muscat"
+  ],
+  "ev": [
+   [
+    1,
+    "ليالي مسقط",
+    "مسقط (العامرات والقرم وغيرها): مهرجان شتوي عائلي بأضواء وألعاب نارية؛ يناير",
+    "https://www.omandaily.om/ampArticle/1193577"
+   ],
+   [
+    3,
+    "معرض مسقط الدولي للكتاب",
+    "مسقط: معرض ثقافي سنوي؛ يبدأ 24 مارس 2027",
+    "https://timesofoman.com/a/178259"
+   ]
+  ],
+  "res": [
+   {
+    "n": "Shangri-La Barr Al Jissah Resort and Spa",
+    "p": "",
+    "u": "http://www.shangri-la.com/muscat/barraljissahresort/",
+    "a": "",
+    "q": "Shangri-La Barr Al Jissah Resort and Spa Muscat"
+   }
+  ]
+ },
+ {
+  "k": "salalah",
+  "n": "صلالة",
+  "city": "صلالة",
+  "f": null,
+  "v": null,
+  "pro": [
+   "موسم الخريف بارد وأخضر وضبابي (يونيو–سبتمبر)",
+   "أنشطة طبيعية وجبلية"
+  ],
+  "con": [
+   "زحام كبير في الخريف فاحجز مبكرًا",
+   "بعوض كثير والطرق زلقة",
+   "لا مواصلات عامة — تحتاج سيارة"
+  ],
+  "src": [
+   "https://thenationalnews.com/travel/2023/07/20/everything-you-need-to-know-about-travelling-to-salalah-during-khareef-season",
+   "https://blog.wego.com/salalah-khareef/"
+  ],
+  "h": [
+   {
+    "n": "Al Hanaa Hotel",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "ll": [
+     17.019656,
+     54.11017
+    ]
+   },
+   {
+    "n": "Haffah House",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.shanfarihotels.com/hotel/haffa-house-salalah.php",
+    "ll": [
+     17.02397,
+     54.112009
+    ]
+   },
+   {
+    "n": "Hamdan Plaza Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hamdanplazahotel.com/",
+    "ll": [
+     17.018871,
+     54.059683
+    ]
+   },
+   {
+    "n": "Hilton Salalah",
+    "tier": 3,
+    "p": "RO 59+/night",
+    "u": "https://www3.hilton.com/en/hotels/oman/hilton-salalah-resort-SLLHIHI/index.html",
+    "ll": [
+     16.981361,
+     54.015384
+    ]
+   },
+   {
+    "n": "Juweira Boutique Hotel",
+    "tier": 3,
+    "p": "RO 65+/night",
+    "u": "http://www.juweirahotel.com/",
+    "ll": [
+     17.031464,
+     54.299717
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Al Baleed Archeological Park",
+    "ll": [
+     17.006929,
+     54.132433
+    ]
+   },
+   {
+    "n": "Museum of Frankincense Land",
+    "ll": [
+     17.009433,
+     54.136085
+    ]
+   },
+   {
+    "n": "Salalah Museum",
+    "ll": [
+     17.022544,
+     54.086593
+    ]
+   },
+   {
+    "n": "Burj an-Nadha",
+    "ll": [
+     17.025098,
+     54.111784
+    ]
+   },
+   {
+    "n": "Tomb of Nabi Umran",
+    "ll": [
+     17.021682,
+     54.111376
+    ]
+   },
+   {
+    "n": "Sultan Qaboos Grand Mosque",
+    "ll": [
+     17.017219,
+     54.093803
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Salalah"
+  ],
+  "ev": [
+   [
+    7,
+    "موسم خريف ظفار",
+    "صلالة: رذاذ وجبال خضراء وأكثر من 100 فعالية؛ يوليو–سبتمبر",
+    "https://www.omandaily.om/ampArticle/1207138"
+   ],
+   [
+    8,
+    "مهرجان ظفار الدولي للنحت",
+    "صلالة: ضمن موسم الخريف؛ منتصف أغسطس–أوائل سبتمبر",
+    "https://rahhal.wego.com/blog/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%B8%D9%81%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D9%84%D9%86%D8%AD%D8%AA-2026/"
+   ],
+   [
+    9,
+    "مهرجان ظفار الدولي للمسرح",
+    "صلالة: مهرجان مسرحي؛ منتصف سبتمبر",
+    "https://gate.ahram.org.eg/News/5669291.aspx"
+   ]
+  ],
+  "res": [
+   {
+    "n": "Arabian Sea Villas",
+    "p": "RO 30-40/night",
+    "u": "",
+    "a": "",
+    "q": "Arabian Sea Villas Salalah"
+   },
+   {
+    "n": "Crowne Plaza Resort Salalah",
+    "p": "RO 72+/night",
+    "u": "http://www.ihg.com/crowneplaza/hotels/us/en/salalah/sllss/hoteldetail",
+    "a": "",
+    "q": "Crowne Plaza Resort Salalah Salalah"
+   },
+   {
+    "n": "Al Baleed Resort Salalah by Anantara",
+    "p": "Doubles OR 132+",
+    "u": "http://salalah.anantara.com/",
+    "a": "",
+    "q": "Al Baleed Resort Salalah by Anantara Salalah"
+   }
+  ]
+ },
+ {
+  "k": "om_jebelakhdar",
+  "n": "الجبل الأخضر — منتجعات الجبل فوق الأخاديد",
+  "city": null,
+  "ll": [
+   23.07,
+   57.65
+  ],
+  "f": [
+   "عزلة جبلية هادئة وجو أبرد من مسقط",
+   "منتجعان فاخران على حافة الأخدود",
+   "جزء من برامج «جبل وبحر» لشهر العسل"
+  ],
+  "v": "هضبة جبلية هادئة بإطلالات على الأخاديد، تكمّل رحلة مسقط بالبرودة والخصوصية.",
+  "pro": [
+   "قريب من مسقط (نحو ساعتين)",
+   "منتجعات راقية بخصوصية عالية",
+   "بلد مسلم والحلال هو الأصل"
+  ],
+  "con": [
+   "الطريق إلى الجبل يتطلب سيارة دفع رباعي بحسب Lonely Planet",
+   "الخيارات قليلة ومعظمها مرتفع السعر",
+   "برد شديد ليلًا في الشتاء"
+  ],
+  "src": [
+   "https://www.lnkoman.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D8%B3%D9%84-%D9%81%D9%8A-%D8%B9%D9%8F%D9%85%D8%A7%D9%86/",
+   "https://www.originaltravel.co.uk/collections/oman-honeymoon",
+   "https://www.originaltravel.co.uk/travel-blog/luxury-hotels-in-nizwa-the-mountains-the-wahiba-sands",
+   "https://www.lonelyplanet.com/articles/arabian-sights-road-tripping-in-oman"
+  ],
+  "h": [
+   {
+    "n": "Hotel Indigo Jabal Akhdar",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://www.audleytravel.com/us/oman/places-to-go/jebel-akhdar",
+    "ll": null
+   },
+   {
+    "n": "Al Diyar Hotel",
+    "tier": 2,
+    "p": "OMR 35-55/night",
+    "u": "http://www.aldiyarhotel.com/",
+    "ll": [
+     22.90619,
+     57.53295
+    ]
+   },
+   {
+    "n": "Alila Jabal Akhdar",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://audleytravel.com/oman/accommodation/alila-jabal-akhdar",
+    "ll": null
+   },
+   {
+    "n": "Anantara Al Jabal Al Akhdar Resort",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://www.originaltravel.co.uk/travel-blog/luxury-hotels-in-nizwa-the-mountains-the-wahiba-sands",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Nizwa Fort",
+    "ll": [
+     22.93326,
+     57.53025
+    ]
+   },
+   {
+    "n": "Al Aqr Wall",
+    "ll": [
+     22.93043,
+     57.53185
+    ]
+   },
+   {
+    "n": "Oman Across Ages Museum",
+    "ll": [
+     22.7756,
+     57.55466
+    ]
+   },
+   {
+    "n": "Falaj Daris",
+    "ll": [
+     22.97144,
+     57.54895
+    ]
+   },
+   {
+    "n": "Nizwa Souq",
+    "ll": [
+     22.9328,
+     57.53171
+    ]
+   },
+   {
+    "n": "Goat Souq",
+    "ll": [
+     22.93142,
+     57.53259
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Nizwa"
+  ],
+  "hl": "عُمان بلد مسلم والطعام حلال عمومًا والمساجد في قرى الجبل.",
+  "tr": "منتجع أنانتارا على بعد نحو ساعتين بالسيارة من مطار مسقط الدولي. الصعود إلى الجبل بسيارة دفع رباعي.",
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "t": [
+   12,
+   14,
+   17,
+   21,
+   25,
+   28,
+   27,
+   26,
+   24,
+   21,
+   16,
+   13
+  ],
+  "r": [
+   1,
+   1,
+   2,
+   2,
+   2,
+   1,
+   3,
+   5,
+   2,
+   2,
+   1,
+   1
+  ],
+  "st": "Saiq — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Saiq#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Jebel_Akhdar_view.jpg/960px-Jebel_Akhdar_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Jebel_Akhdar_view.jpg"
+  ]
+ },
+ {
+  "k": "om_wahiba",
+  "n": "رمال الشرقية (وهيبة) — مخيمات الصحراء الفاخرة",
+  "city": null,
+  "ll": [
+   22.35,
+   58.7
+  ],
+  "f": [
+   "مخيمات صحراوية فاخرة وليالي النجوم",
+   "خصوصية تامة بعيدًا عن المدن",
+   "«لا يكتمل برنامج شهر العسل دون ليلة في الصحراء»"
+  ],
+  "v": "كثبان ذهبية جنوب مسقط، تُقضى فيها ليلة أو ليلتان في خيمة مكيفة على الطراز البدوي.",
+  "pro": [
+   "تجربة صحراوية أصيلة",
+   "مخيمات بخيام مكيفة",
+   "نزل بيئي على بعد ساعتين فقط من مسقط"
+  ],
+  "con": [
+   "القيادة في الرمال بالدفع الرباعي فقط",
+   "المخيمات تختلف كثيرًا في الجودة",
+   "الصيف شديد الحرارة"
+  ],
+  "src": [
+   "https://www.lnkoman.com/ar/%D8%A3%D9%81%D8%B6%D9%84-%D9%88%D8%AC%D9%87%D8%A7%D8%AA-%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D8%B3%D9%84-%D9%81%D9%8A-%D8%B9%D9%8F%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84/",
+   "https://www.sayidaty.net/node/1220931",
+   "https://scottdunn.com/us/oman/hotels",
+   "https://www.lonelyplanet.com/articles/arabian-sights-road-tripping-in-oman"
+  ],
+  "h": [
+   {
+    "n": "Thousand Nights Camp",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://www.audleytravel.com/ca/oman/accommodation",
+    "ll": null
+   },
+   {
+    "n": "Sama Al Wasil Desert Camp",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://theculturetrip.com/asia/oman/articles/heres-why-oman-is-perfect-for-going-off-the-grid",
+    "ll": null
+   },
+   {
+    "n": "Desert Nights Camp",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://scottdunn.com/us/oman/hotels",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Wahiba_Sands"
+  ],
+  "hl": "الطعام في المخيمات عُماني وحلال عمومًا (بلد مسلم)، والصلاة في المخيم.",
+  "tr": "مخيم ليالي الصحراء على بعد نحو 3 ساعات من مسقط، ونزل سما الواصل نحو ساعتين. القيادة داخل الرمال تتطلب دفعًا رباعيًا، ومن لا يملكه يطلب من المخيم أن يقلّه من البلدات القريبة (Lonely Planet).",
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "t": [
+   26,
+   29,
+   33,
+   38,
+   41,
+   43,
+   43,
+   42,
+   40,
+   37,
+   31,
+   28
+  ],
+  "r": null,
+  "st": "Ibra, elevation , (1991–2020 normals, extremes 2002–2023) — World Meteorological Organization (precipitation 1998–2009)",
+  "u": "https://en.wikipedia.org/wiki/Ibra#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Wadi_Bani_Khalid%2C_Om%C3%A1n%2C_2024-08-17%2C_DD_51.jpg/960px-Wadi_Bani_Khalid%2C_Om%C3%A1n%2C_2024-08-17%2C_DD_51.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Wadi_Bani_Khalid%2C_Om%C3%A1n%2C_2024-08-17%2C_DD_51.jpg"
+  ]
+ }
+]

@@ -1,0 +1,409 @@
+[
+ {
+  "k": "vienna",
+  "n": "فيينا",
+  "city": "فيينا",
+  "f": null,
+  "v": null,
+  "pro": [
+   "قطارات ممتازة لرحلة متعددة المدن",
+   "أسواق عيد الميلاد شتاءً"
+  ],
+  "con": [
+   "غالية",
+   "المعالم متباعدة",
+   "كثير من المحلات مغلقة يوم الأحد"
+  ],
+  "src": [
+   "https://theknot.com/content/vienna-honeymoon-weather-travel-guide",
+   "https://www.zicasso.com/a/austria/de/couples/ms"
+  ],
+  "h": [
+   {
+    "n": "Pension Dr. Geissler",
+    "tier": 1,
+    "p": "€50",
+    "u": "http://www.hotelpension.at/dr-geissler/en/pension-wien/index.php",
+    "ll": [
+     48.210851,
+     16.379305
+    ]
+   },
+   {
+    "n": "Best Western Hotel Pension Arenberg",
+    "tier": 2,
+    "p": "€83.50+",
+    "u": "http://www.bestwestern-ce.com/bwc/hotel.ct?hotelId=89058#.UoBo4I2Dvsw",
+    "ll": [
+     48.210715,
+     16.382297
+    ]
+   },
+   {
+    "n": "Pension Aviano",
+    "tier": 2,
+    "p": "Doubles €124-169 depending on season",
+    "u": "http://www.secrethomes.at",
+    "ll": [
+     48.205327,
+     16.370766
+    ]
+   },
+   {
+    "n": "Hollmann Beletage",
+    "tier": 3,
+    "p": "€150+",
+    "u": "http://www.hollmann-beletage.at",
+    "ll": [
+     48.210601,
+     16.376038
+    ]
+   },
+   {
+    "n": "Hotel Imperial",
+    "tier": 3,
+    "p": "€300+",
+    "u": "http://www.imperialvienna.com/en",
+    "ll": [
+     48.201309,
+     16.373142
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Stephansdom",
+    "ll": [
+     48.208534,
+     16.373206
+    ]
+   },
+   {
+    "n": "Kaisergruft",
+    "ll": [
+     48.205581,
+     16.369886
+    ]
+   },
+   {
+    "n": "Jesuitenkirche",
+    "ll": [
+     48.208759,
+     16.377691
+    ]
+   },
+   {
+    "n": "Ruprechtskirche",
+    "ll": [
+     48.212045,
+     16.374381
+    ]
+   },
+   {
+    "n": "Peterskirche",
+    "ll": [
+     48.209467,
+     16.369928
+    ]
+   },
+   {
+    "n": "Maria am Gestade",
+    "ll": [
+     48.212971,
+     16.370159
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Vienna/Innere_Stadt"
+  ],
+  "ev": [
+   [
+    1,
+    "حلبة التزلج أمام بلدية فيينا",
+    "فيينا، ساحة البلدية: حلبة تزلج ومسارات جليدية؛ 22 يناير–7 مارس 2027",
+    "https://www.wien.info/de/aktuell/veranstaltungen/wiener-eistraum-2025-1046672"
+   ]
+  ]
+ },
+ {
+  "k": "salzburg",
+  "n": "سالزبورغ",
+  "city": null,
+  "f": [
+   "مدينة قديمة (يونسكو) وقلعة هوهنسالزبورغ",
+   "طبيعة جبال الألب وبحيرات قريبة",
+   "رحلة يومية إلى هالشتات"
+  ],
+  "v": "هادئة وطبيعية، عكس صخب فيينا.",
+  "pro": [
+   "طبيعة وهدوء",
+   "قطار من فيينا خلال نحو ساعتين ونصف"
+  ],
+  "con": [
+   "باردة شتاءً",
+   "تزدحم في الصيف"
+  ],
+  "src": [
+   "https://www.arabiaweddings.com/tips/best-things-to-do-salzburg-your-honeymoon",
+   "https://www.zicasso.com/a/austria/de/couples/ms"
+  ],
+  "h": [
+   {
+    "n": "YoHo (International Youth Hotel Salzburg)",
+    "tier": 1,
+    "p": "€19-29",
+    "u": "https://www.yoho.at/",
+    "ll": null
+   },
+   {
+    "n": "NH Salzburg City",
+    "tier": 2,
+    "p": "Rooms from €65",
+    "u": "http://www.nh-hotels.com/nh/en/hotels/austria/salzburg/nh-salzburg-city.html",
+    "ll": [
+     47.80538,
+     13.04858
+    ]
+   },
+   {
+    "n": "Hotel Weisse Taube",
+    "tier": 2,
+    "p": "€68-82 (low season), €85-98 (high season)",
+    "u": "http://www.weissetaube.at",
+    "ll": [
+     47.7981,
+     13.0487
+    ]
+   },
+   {
+    "n": "Hotel Goldener Hirsch",
+    "tier": 3,
+    "p": "€200 per night",
+    "u": "https://www.marriott.com/hotels/travel/szglc-hotel-goldener-hirsch-a-luxury-collection-hotel-salzburg/",
+    "ll": [
+     47.7999,
+     13.041
+    ]
+   },
+   {
+    "n": "Schwärzler Hotel Neutor",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.neutor.com/",
+    "ll": [
+     47.79772,
+     13.03722
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Schloss Hellbrunn",
+    "ll": [
+     47.762222,
+     13.060833
+    ]
+   },
+   {
+    "n": "Hohensalzburg Fortress",
+    "ll": [
+     47.795,
+     13.0473
+    ]
+   },
+   {
+    "n": "Alter Markt Square",
+    "ll": [
+     47.7996,
+     13.045
+    ]
+   },
+   {
+    "n": "Schloss Mirabell",
+    "ll": [
+     47.8055,
+     13.042
+    ]
+   },
+   {
+    "n": "Salzburg Cathedral",
+    "ll": [
+     47.797872,
+     13.046639
+    ]
+   },
+   {
+    "n": "Getreidegasse",
+    "ll": [
+     47.8,
+     13.04278
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Salzburg"
+  ],
+  "t": [
+   3,
+   6,
+   10,
+   16,
+   19,
+   23,
+   24,
+   24,
+   20,
+   14,
+   9,
+   4
+  ],
+  "r": null,
+  "st": "Salzburg-Flughafen (LOWS) 1991–2020, extremes 1874–present — Central Institute for Meteorology and Geodynamics (precipitation 1981–2010, sun 1971–2000)",
+  "u": "https://en.wikipedia.org/wiki/Salzburg#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Salzburg_%2848489551981%29.jpg/960px-Salzburg_%2848489551981%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Salzburg_%2848489551981%29.jpg"
+  ],
+  "ev": [
+   [
+    1,
+    "أسبوع موزارت",
+    "سالزبورغ: حفلات موسيقية أواخر يناير؛ الموعد ضعيف التوثيق فتحقّق من موقع موتسارتيوم",
+    "https://www.salzburg.info/en/events/events-calendar/easter-festival-salzburg-2027-the-valkyrie_event_42880746?date=20270320160000"
+   ],
+   [
+    7,
+    "مهرجان سالزبورغ",
+    "سالزبورغ: أشهر مهرجان أوبرا وموسيقى؛ منتصف يوليو–أواخر أغسطس (موعد 2027 تقديري)",
+    "https://www.salzburg24.at/news/salzburg/tickets-ab-5-euro-das-bieten-die-salzburger-festspiele-2027-art-346573"
+   ],
+   [
+    5,
+    "مهرجان النرجس",
+    "باد أوسي وبحيرة غروندلزي (ساعة ونصف من سالزبورغ): مجسمات نرجس وموكب قوارب؛ أواخر مايو",
+    "https://www.narzissenfest.at/index.php/en/narzissenfestival/highlights-schedule"
+   ]
+  ]
+ },
+ {
+  "k": "at_zellamsee",
+  "n": "زيلامسي وكابرون — بحيرة الألب ونهر الجليد",
+  "city": null,
+  "ll": [
+   47.32,
+   12.8
+  ],
+  "f": [
+   "بحيرة ألبية صافية برحلات قوارب وممشى",
+   "تلفريك إلى ثلج دائم على جليد كيتسشتاينهورن",
+   "أكثر وجهات النمسا تهيئة للزوار الخليجيين"
+  ],
+  "v": "وجهة الصيف الخليجية الأشهر في النمسا: نحو 350 ألف زائر خليجي كل يوليو وأغسطس قبل الجائحة.",
+  "pro": [
+   "مطاعم وسوبرماركت حلال",
+   "فنادق تُخلي الغرف من الكحول وموظفون يتحدثون العربية",
+   "خريطة سياحية رسمية بالعربية"
+  ],
+  "con": [
+   "حظر النقاب في النمسا يُطبَّق على السائحات هنا (غرامة)",
+   "زحام شديد في يوليو وأغسطس",
+   "تقارير محلية عن تراجع أعداد الزوار العرب"
+  ],
+  "src": [
+   "https://www.thenationalnews.com/news/uae/2025/07/26/lake-zell-destination-gulf-tourists-arabs/",
+   "https://gulfnews.com/amp/story/world%2Fgulf%2Farabs-face-another-kind-of-heat-in-alpine-idyll-1.1896524",
+   "https://webview.zellamsee-kaprun.com/dokumente/sommerkarte/2025/ZASK-Sommerkarte_Handout-A4_2025_arab.pdf",
+   "https://www.arabnews.com/node/1382291",
+   "https://www.zellamsee-kaprun.com/en/service/arrival"
+  ],
+  "h": [
+   {
+    "n": "Romantik Hotel Zell am See",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://www.travelocity.com/Zell-Am-See-Kaprun-Hotels.d6157744.Travel-Guide-Hotels",
+    "ll": null
+   },
+   {
+    "n": "Alpin – Das Sporthotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://www.travelocity.com/Zell-Am-See-Kaprun-Hotels.d6157744.Travel-Guide-Hotels",
+    "ll": null
+   },
+   {
+    "n": "Tauern Spa Zell am See-Kaprun",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://www.orbitz.com/Zell-Am-See-Kaprun-Hotels.d6157744.Travel-Guide-Hotels",
+    "ll": null
+   },
+   {
+    "n": "Grand Hotel Zell am See",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://www.expedia.com/Zell-Am-See-Kaprun-Hotels-Hotels-With-Free-Airport-Shuttle.0-0-d6157744-tHotelswithFreeAirportShuttle.Travel-Guide-Filter-Hotels",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Kaprun Castle",
+    "ll": [
+     47.2744,
+     12.771
+    ]
+   },
+   {
+    "n": "Vötter's Oldtimer Museum",
+    "ll": [
+     47.27244,
+     12.76623
+    ]
+   },
+   {
+    "n": "Kitzsteinhorn",
+    "ll": [
+     47.188,
+     12.6875
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Zell_am_See",
+   "https://en.wikivoyage.org/wiki/Kaprun"
+  ],
+  "hl": "مطاعم حلال: علي بابا وشيراز والخليج، وسوبرماركت أيدين الحلال (The National 2025). بعض الفنادق تُخلي الغرف من الكحول. تحقّق من استمرار المطاعم قبل السفر.",
+  "tr": "على بعد نحو 80 كم من مطار سالزبورغ، والحافلة رقم 260 تصل من المطار. ونزلاء الفنادق يحصلون على تذكرة نقل عام مجانية في ولاية سالزبورغ (الموقع الرسمي).",
+  "bm": [
+   7,
+   8
+  ],
+  "t": [
+   3,
+   6,
+   10,
+   16,
+   19,
+   23,
+   24,
+   24,
+   20,
+   14,
+   9,
+   4
+  ],
+  "r": null,
+  "st": "أقرب جدول مناخ موثق: Salzburg-Flughafen (LOWS) 1991–2020, extremes 1874–present — Central Institute for Meteorology and Geodynamics (precipitation 1981–2010, sun 1971–2000) (زيلامسي أبرد بقليل لارتفاعها)",
+  "u": "https://en.wikipedia.org/wiki/Salzburg#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Zell_am_See.Wiki.jpeg/960px-Zell_am_See.Wiki.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Zell_am_See.Wiki.jpeg"
+  ]
+ }
+]

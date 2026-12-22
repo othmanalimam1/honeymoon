@@ -1,0 +1,305 @@
+[
+ {
+  "k": "london",
+  "n": "لندن — وستمنستر",
+  "city": "لندن",
+  "f": null,
+  "v": null,
+  "pro": [
+   "تنوع هائل في المتاحف والمسارح والمطاعم",
+   "كثير من المتاحف مجانية"
+  ],
+  "con": [
+   "من أغلى مدن العالم في الفنادق والأكل",
+   "طقس رمادي متقلب"
+  ],
+  "src": [
+   "https://viatravelers.com/compare/london-vs-edinburgh/",
+   "https://www.budgetyourtrip.com/compare/london-vs-edinburgh-2643743-2650225"
+  ],
+  "h": [
+   {
+    "n": "The Wellington",
+    "tier": 1,
+    "p": "From £115",
+    "u": "https://www.blueorchid.com/en/hotels/gb/london/wellington-hotel-by-blue-orchid",
+    "ll": [
+     51.4944,
+     -0.1362
+    ]
+   },
+   {
+    "n": "DoubleTree by Hilton Hotel London—Westminster",
+    "tier": 2,
+    "p": "From £150",
+    "u": "https://doubletree3.hilton.com/en/hotels/united-kingdom/doubletree-by-hilton-hotel-london-westminster-LONWMDI/index.html",
+    "ll": [
+     51.4932,
+     -0.127
+    ]
+   },
+   {
+    "n": "Corinthia Hotel London",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.corinthiahotellondon.moonfruit.com",
+    "ll": [
+     51.5062,
+     -0.124233
+    ]
+   },
+   {
+    "n": "The Ritz Hotel",
+    "tier": 3,
+    "p": "£569-£6344/night",
+    "u": "http://www.theritzlondon.com/",
+    "ll": [
+     51.5071,
+     -0.1416
+    ]
+   },
+   {
+    "n": "Artist Residence London",
+    "tier": 3,
+    "p": "B&B double £300",
+    "u": "https://www.artistresidence.co.uk/our-hotels/london/",
+    "ll": [
+     51.491,
+     -0.145
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Palace of Westminster",
+    "ll": [
+     51.499444,
+     -0.124167
+    ]
+   },
+   {
+    "n": "Elizabeth Tower",
+    "ll": [
+     51.50066,
+     -0.12459
+    ]
+   },
+   {
+    "n": "The Jewel Tower",
+    "ll": [
+     51.4986,
+     -0.12654
+    ]
+   },
+   {
+    "n": "Buckingham Palace",
+    "ll": [
+     51.501,
+     -0.142
+    ]
+   },
+   {
+    "n": "St James's Palace",
+    "ll": [
+     51.5047,
+     -0.1379
+    ]
+   },
+   {
+    "n": "The Guards Museum",
+    "ll": [
+     51.5003,
+     -0.1382
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/London/Westminster"
+  ],
+  "ev": [
+   [
+    5,
+    "معرض تشيلسي للزهور",
+    "لندن: أشهر معرض زهور وحدائق في العالم؛ 18–22 مايو 2027",
+    "https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show"
+   ],
+   [
+    6,
+    "بطولة ويمبلدون للتنس",
+    "لندن: البطولة الأعرق في التنس؛ 28 يونيو–11 يوليو 2027",
+    "https://www.visitlondon.com/things-to-do/event/9001260-wimbledon-lawn-tennis-championships"
+   ],
+   [
+    6,
+    "استعراض عيد ميلاد الملك",
+    "لندن (هورس غاردز والمول): استعراض عسكري ملكي وعرض جوي؛ منتصف يونيو",
+    "https://www.guidelondon.org.uk/events/trooping-the-colour"
+   ]
+  ]
+ },
+ {
+  "k": "edinburgh",
+  "n": "إدنبرة — المدينة القديمة",
+  "city": null,
+  "f": [
+   "قلعة إدنبرة والشارع الملكي التاريخي",
+   "أجواء قوطية ساحرة ومدينة صغيرة سهلة المشي",
+   "رحلات يومية إلى المرتفعات الاسكتلندية"
+  ],
+  "v": "تاريخية وأجواؤها أكثر سحرًا وأقل تكلفة من لندن.",
+  "pro": [
+   "أرخص من لندن في الفنادق",
+   "المعالم متقاربة والمتاحف مجانية"
+  ],
+  "con": [
+   "أبرد وأكثر رياحًا وأمطارًا",
+   "الأسعار تتضاعف في مهرجان أغسطس ورأس السنة",
+   "التلال متعبة في المشي"
+  ],
+  "src": [
+   "https://viatravelers.com/compare/london-vs-edinburgh/",
+   "https://www.travelarbitrage.net/en/blog/london-vs-edinburgh-2026"
+  ],
+  "h": [
+   {
+    "n": "Motel One Edinburgh Royal",
+    "tier": 1,
+    "p": "B&B double £80",
+    "u": "https://www.motel-one.com/en/hotels/edinburgh/hotel-edinburgh-royal/",
+    "ll": [
+     55.9506,
+     -3.1916
+    ]
+   },
+   {
+    "n": "ibis Edinburgh Centre South Bridge",
+    "tier": 2,
+    "p": "B&B double £150",
+    "u": "https://all.accor.com/hotel/8484/index.en.shtml",
+    "ll": [
+     55.9484,
+     -3.187
+    ]
+   },
+   {
+    "n": "ibis Edinburgh Centre Royal Mile - Hunter Square",
+    "tier": 2,
+    "p": "B&B double £95",
+    "u": "https://all.accor.com/hotel/2039/index.en.shtml",
+    "ll": [
+     55.9496,
+     -3.1882
+    ]
+   },
+   {
+    "n": "The Scotsman",
+    "tier": 3,
+    "p": "B&B double £230",
+    "u": "https://scotsmanhotel.co.uk",
+    "ll": [
+     55.9509,
+     -3.1887
+    ]
+   },
+   {
+    "n": "Hilton Edinburgh Carlton",
+    "tier": 3,
+    "p": "B&B double £330",
+    "u": "https://www.hilton.com/en/hotels/edicahi-hilton-edinburgh-carlton/",
+    "ll": [
+     55.9508,
+     -3.1874
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Edinburgh Castle",
+    "ll": [
+     55.9485,
+     -3.2004
+    ]
+   },
+   {
+    "n": "Camera Obscura",
+    "ll": [
+     55.9489,
+     -3.1956
+    ]
+   },
+   {
+    "n": "Gladstone's Land",
+    "ll": [
+     55.9495,
+     -3.1934
+    ]
+   },
+   {
+    "n": "St Giles",
+    "ll": [
+     55.9494,
+     -3.1909
+    ]
+   },
+   {
+    "n": "Mary King's Close",
+    "ll": [
+     55.95011,
+     -3.19069
+    ]
+   },
+   {
+    "n": "The Peoples' Story Museum",
+    "ll": [
+     55.9515,
+     -3.1799
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Edinburgh/Old_Town"
+  ],
+  "t": [
+   7,
+   8,
+   10,
+   12,
+   15,
+   17,
+   19,
+   19,
+   17,
+   13,
+   10,
+   7
+  ],
+  "r": [
+   12,
+   10,
+   10,
+   9,
+   10,
+   10,
+   12,
+   10,
+   10,
+   12,
+   12,
+   12
+  ],
+  "st": "Edinburgh (RBGE), from the Edinburgh city centre elevation: , 1991–2020 normals, extrem — Met Office",
+  "u": "https://en.wikipedia.org/wiki/Edinburgh#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Skyline_of_Edinburgh.jpg/960px-Skyline_of_Edinburgh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Skyline_of_Edinburgh.jpg"
+  ],
+  "ev": [
+   [
+    8,
+    "استعراض إدنبرة العسكري (التاتو)",
+    "قلعة إدنبرة: فرق عسكرية ومزامير وألعاب نارية كل ليلة؛ 6–28 أغسطس 2027",
+    "https://www.visitscotland.com/see-do/events/edinburgh-festivals-fringe/edinburgh-tattoo/"
+   ]
+  ]
+ }
+]

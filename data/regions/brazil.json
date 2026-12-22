@@ -1,0 +1,344 @@
+[
+ {
+  "k": "rio",
+  "n": "ريو دي جانيرو — كوباكابانا وإيبانيما",
+  "city": "ريو دي جانيرو",
+  "f": null,
+  "v": null,
+  "pro": [
+   "كوباكابانا وإيبانيما من أكثر المناطق أمانًا للسياح",
+   "حضور أمني في المناطق السياحية"
+  ],
+  "con": [
+   "السرقات البسيطة منتشرة — لا تُظهر الجوال والمجوهرات",
+   "تجنب الأحياء العشوائية والمشي ليلًا"
+  ],
+  "src": [
+   "https://www.worldnomads.com/travel-safety/south-america/brazil/staying-safe-in-rio",
+   "https://saily.com/blog/is-rio-de-janeiro-safe/"
+  ],
+  "h": [
+   {
+    "n": "Ace Hostel",
+    "tier": 1,
+    "p": "From R$25",
+    "u": "http://ace-suites.negocio.site/",
+    "ll": [
+     -22.9494,
+     -43.1829
+    ]
+   },
+   {
+    "n": "Rio Design Hotel",
+    "tier": 2,
+    "p": "From US$160 (2014)",
+    "u": "http://www.riodesignhotel.com",
+    "ll": [
+     -22.98311,
+     -43.19071
+    ]
+   },
+   {
+    "n": "Rio Guesthouse",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.rioguesthouse.com",
+    "ll": [
+     -22.98294,
+     -43.19024
+    ]
+   },
+   {
+    "n": "Astoria Palace Hotel",
+    "tier": 3,
+    "p": "From US$180 (2014)",
+    "u": "http://www.astoriapalace.com.br/",
+    "ll": [
+     -22.96835,
+     -43.18022
+    ]
+   },
+   {
+    "n": "Belmond Copacabana Palace",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.copacabanapalace.com.br",
+    "ll": [
+     -22.966979,
+     -43.178998
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Sugar Loaf Mountain",
+    "ll": [
+     -22.9496,
+     -43.1566
+    ]
+   },
+   {
+    "n": "Christ the Redeemer Statue (Corcovado peak)",
+    "ll": [
+     -22.952272,
+     -43.210583
+    ]
+   },
+   {
+    "n": "Arpoador",
+    "ll": [
+     -22.990556,
+     -43.191667
+    ]
+   },
+   {
+    "n": "Guanabara Palace",
+    "ll": [
+     -22.9376,
+     -43.184
+    ]
+   },
+   {
+    "n": "Largo do Boticário",
+    "ll": [
+     -22.93954,
+     -43.20132
+    ]
+   },
+   {
+    "n": "Laranjeiras Palace",
+    "ll": [
+     -22.9316,
+     -43.1834
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Rio_de_Janeiro/Zona_Sul"
+  ],
+  "res": [
+   {
+    "n": "Sheraton Rio Hotel & Resort",
+    "p": "US$330-530 (2014)",
+    "u": "http://www.sheraton-rio.com",
+    "a": "",
+    "q": "Sheraton Rio Hotel & Resort Rio de Janeiro/Zona Sul"
+   }
+  ]
+ },
+ {
+  "k": "br_foz",
+  "n": "البرازيل — فوز دو إيغواسو",
+  "city": null,
+  "ll": [
+   -25.54,
+   -54.58
+  ],
+  "f": [
+   "شلالات إيغواسو، من أعظم شلالات العالم",
+   "نحو 20 ألف عربي ومسجد عمر بن الخطاب",
+   "برنامج رسمي «Muslim Friendly» ودليل للسياحة الحلال"
+  ],
+  "v": "مدينة طبيعة على حدود ثلاث دول، فيها حضور عربي إسلامي ملموس.",
+  "pro": [
+   "مسجد ومطاعم عربية",
+   "برنامج حلال رسمي",
+   "عجيبة طبيعية"
+  ],
+  "con": [
+   "لا أسعار فنادق اقتصادية أو متوسطة موثّقة",
+   "تحذيرات أمن عامة في البرازيل",
+   "تأشيرة البرازيل للسعوديين غير محسومة — تحقق من السفارة"
+  ],
+  "src": [
+   "https://www.arabnews.com/node/1961561",
+   "https://anba.com.br/en/foz-do-iguacu-launches-muslim-friendly-program/",
+   "https://www.budgetyourtrip.com/brazil/foz-do-iguacu"
+  ],
+  "h": [
+   {
+    "n": "Belmond Hotel das Cataratas",
+    "tier": 3,
+    "p": "USD 544–1,111 · يونيو–أغسطس 2026",
+    "u": "",
+    "su": "https://www.kayak.com/Foz-do-Iguacu-Hotels-Belmond-Hotel-das-Cataratas.184916.ksp",
+    "ll": null
+   },
+   {
+    "n": "Hotel Das Cataratas",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hoteldascataratas.com",
+    "ll": [
+     -25.6843,
+     -54.4387
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Iguaçu Falls",
+    "ll": [
+     -25.69528,
+     -54.43667
+    ]
+   },
+   {
+    "n": "Parque das Aves",
+    "ll": [
+     -25.614,
+     -54.4826
+    ]
+   },
+   {
+    "n": "Itaipu Dam",
+    "ll": [
+     -25.40743,
+     -54.59081
+    ]
+   },
+   {
+    "n": "Three Borders Landmark",
+    "ll": [
+     -25.5925,
+     -54.59306
+    ]
+   },
+   {
+    "n": "Paraguay Border Market",
+    "ll": [
+     -25.5102,
+     -54.6116
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Foz_do_Iguaçu"
+  ],
+  "hl": "Castelo Libanês (لبناني، ملّاكه مسلمون، حلال مؤكد) ومسجد عمر بن الخطاب. الدليل الرسمي «Muslim Friendly» يدرج فنادق ومطاعم.",
+  "tr": "من ريو: طيران داخلي ذهابًا وإيابًا 400–900 ريال برازيلي (≈ 80–180 دولارًا) عند الحجز المبكر.",
+  "t": [
+   33,
+   33,
+   31,
+   28,
+   25,
+   23,
+   24,
+   25,
+   27,
+   29,
+   31,
+   33
+  ],
+  "r": [
+   9,
+   9,
+   8,
+   8,
+   6,
+   8,
+   6,
+   8,
+   8,
+   9,
+   7,
+   9
+  ],
+  "st": "Foz do Iguaçu — INMET",
+  "u": "https://en.wikipedia.org/wiki/Foz_do_Iguaçu#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg/960px-Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg"
+  ],
+  "res": [
+   {
+    "n": "Vivaz Cataratas Hotel Resort",
+    "p": "",
+    "u": "https://vivazcataratas.com.br",
+    "a": "",
+    "q": "Vivaz Cataratas Hotel Resort Foz do Iguaçu"
+   }
+  ]
+ },
+ {
+  "k": "br_noronha",
+  "n": "البرازيل — فرناندو دي نورونيا",
+  "city": null,
+  "ll": [
+   -3.85,
+   -32.42
+  ],
+  "f": [
+   "جزيرة محمية في المحيط الأطلسي",
+   "شواطئ داخل حديقة وطنية مثل شاطئ سانشو",
+   "حصرية بسبب الرسوم وقيود عدد الزوار"
+  ],
+  "v": "جزيرة رومانسية طبيعية هادئة، وكلفتها مرتفعة.",
+  "pro": [
+   "طبيعة بكر",
+   "خصوصية",
+   "مناسبة للميزانية العالية"
+  ],
+  "con": [
+   "رسم بيئي 105.79 ريال برازيلي يوميًا (740.53 لأسبوع) + دخول الحديقة 384 للأجنبي",
+   "لا حلال مؤكد",
+   "أسعار بيوت الضيافة تتفاوت كثيرًا حسب الموسم"
+  ],
+  "src": [
+   "https://brasilturis.com.br/2026/01/02/taxa-de-preservacao-ambiental-em-fernando-de-noronha-tem-reajuste-de-44-em-2026/",
+   "https://travel.com.br/novidades/taxa-preservacao-ambiental-noronha-2026/",
+   "https://meutudo.com.br/blog/quanto-custa-uma-viagem-para-fernando-de-noronha/"
+  ],
+  "h": [],
+  "s": [
+   {
+    "n": "Sancho Bay",
+    "ll": [
+     -3.85462,
+     -32.44335
+    ]
+   },
+   {
+    "n": "Two Brothers",
+    "ll": [
+     -3.84875,
+     -32.44228
+    ]
+   },
+   {
+    "n": "Pig Bay",
+    "ll": [
+     -3.85145,
+     -32.44133
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Fernando_de_Noronha"
+  ],
+  "hl": "لا حلال مؤكد؛ المأكولات البحرية والنباتي هي الخيار الأقرب.",
+  "tr": "بالطيران من ريسيفي أو ناتال؛ البطاقات الأجنبية تدفع الرسم البيئي في كاونتر مطار الجزيرة.",
+  "t": [
+   30,
+   30,
+   30,
+   30,
+   29,
+   29,
+   28,
+   28,
+   29,
+   29,
+   30,
+   30
+  ],
+  "r": null,
+  "st": "Fernando de Noronha (1961–1990) — Climate Charts/NOAA",
+  "u": "https://en.wikipedia.org/wiki/Fernando_de_Noronha#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/EDUARDO_MURUCI_-_BAIA_DOS_PORCOS-%28recorte%29.jpg/960px-EDUARDO_MURUCI_-_BAIA_DOS_PORCOS-%28recorte%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:EDUARDO_MURUCI_-_BAIA_DOS_PORCOS-%28recorte%29.jpg"
+  ]
+ }
+]

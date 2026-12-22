@@ -1,0 +1,750 @@
+[
+ {
+  "k": "cairo",
+  "n": "القاهرة",
+  "city": "القاهرة",
+  "f": null,
+  "v": null,
+  "pro": [
+   "تاريخ لا مثيل له"
+  ],
+  "con": [
+   "كثرة الباعة والمحتالين عند الأهرامات وخان الخليلي",
+   "سائقو التاكسي يرفضون العداد — استخدم Uber"
+  ],
+  "src": [
+   "https://www.inyourpocket.com/egypt/cairo/articles/common-egypt-travel-scams-and-how-to-avoid-them",
+   "https://www.roughguides.com/egypt/culture-etiquette"
+  ],
+  "h": [
+   {
+    "n": "Dahab Hostel",
+    "tier": 1,
+    "p": "Beds starting at ca.",
+    "u": "http://www.DahabHostel.com/",
+    "ll": [
+     30.04813,
+     31.23698
+    ]
+   },
+   {
+    "n": "Arabesque Hotel",
+    "tier": 2,
+    "p": "Private bathroom/shared bathroom: single US$23/16.75, twin U",
+    "u": "",
+    "ll": [
+     30.0501,
+     31.2357
+    ]
+   },
+   {
+    "n": "Hotel Osiris",
+    "tier": 2,
+    "p": "US$20-40",
+    "u": "",
+    "ll": [
+     30.0426,
+     31.2415
+    ]
+   },
+   {
+    "n": "The Nile Ritz-Carlton",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.ritzcarlton.com/en/hotels/middle-east/cairo",
+    "ll": [
+     30.04592,
+     31.232227
+    ]
+   },
+   {
+    "n": "Semiramis InterContinental Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.ihg.com/intercontinental/hotels/us/en/cairo/croha/hoteldetail",
+    "ll": [
+     30.043017,
+     31.232356
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Egyptian Museum",
+    "ll": [
+     30.0472,
+     31.2344
+    ]
+   },
+   {
+    "n": "Abdeen Palace Museum",
+    "ll": [
+     30.0423,
+     31.246743
+    ]
+   },
+   {
+    "n": "Karim Francis Gallery",
+    "ll": [
+     30.04663,
+     31.2411
+    ]
+   },
+   {
+    "n": "Museum of Islamic Art",
+    "ll": [
+     30.0445,
+     31.2528
+    ]
+   },
+   {
+    "n": "Yacoubian Building",
+    "ll": [
+     30.05096,
+     31.24043
+    ]
+   },
+   {
+    "n": "Prince Said Halim's Palace",
+    "ll": [
+     30.04873,
+     31.23702
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Cairo/Downtown"
+  ],
+  "ev": [
+   [
+    11,
+    "مهرجان القاهرة السينمائي الدولي",
+    "القاهرة، دار الأوبرا: منتصف نوفمبر؛ محتوى الأفلام متفاوت",
+    "https://traveltriangle.com/blog/festivals-in-egypt/"
+   ],
+   [
+    1,
+    "معرض القاهرة الدولي للكتاب",
+    "القاهرة: أكبر معرض كتاب عربي؛ يناير عادةً",
+    "https://cairo.gov.eg/en/Tourism/Pages/Festivals_Conferences_text.aspx?ID=1"
+   ]
+  ]
+ },
+ {
+  "k": "sharm",
+  "n": "شرم الشيخ",
+  "city": "شرم الشيخ",
+  "f": null,
+  "v": null,
+  "pro": [
+   "شعاب مرجانية ممتازة للغطس",
+   "منطقة سياحية آمنة"
+  ],
+  "con": [
+   "إلحاح بائعي الرحلات — احجز عن طريق الفندق"
+  ],
+  "src": [
+   "https://www.smartertravel.com/tips-egypt-warnings-dangers/",
+   "https://theworldpursuit.com/egypt-travel-tips/"
+  ],
+  "h": [
+   {
+    "n": "Egyptian Youth Hostel Assosiation",
+    "tier": 1,
+    "p": "Foreigners: LE105 dorm, private room LE135",
+    "u": "",
+    "ll": [
+     27.863162,
+     34.302676
+    ]
+   },
+   {
+    "n": "Oonas Dive Club",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.oonasdiveclub.com",
+    "ll": null
+   },
+   {
+    "n": "Savoy",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "ll": null
+   },
+   {
+    "n": "Jaz Mirabel Beach",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.jazhotels.com/hoteldetail/5-egypt-sharm-el-sheikh-jaz-mirabel-beach",
+    "ll": [
+     28.057524,
+     34.435658
+    ]
+   },
+   {
+    "n": "Hilton Sharks Bay Sharm El Sheikh",
+    "tier": 3,
+    "p": "",
+    "u": "https://www3.hilton.com/en/hotels/egypt/hilton-sharks-bay-resort-SSHSBHI/index.html",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Al-Mostafa Mosque",
+    "ll": [
+     27.8925,
+     34.299577
+    ]
+   },
+   {
+    "n": "Al Sahaba Mosque",
+    "ll": [
+     27.866521,
+     34.295233
+    ]
+   },
+   {
+    "n": "El-Samaeyeen Cathedral",
+    "ll": [
+     27.88798,
+     34.295383
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sharm_el-Sheikh"
+  ],
+  "res": [
+   {
+    "n": "Maritim Jolie Ville Golf & Resort",
+    "p": "",
+    "u": "http://www.maritimjolieville.website/",
+    "a": "",
+    "q": "Maritim Jolie Ville Golf & Resort Sharm el-Sheikh"
+   },
+   {
+    "n": "Domina Oasis Hotel & Resort",
+    "p": "",
+    "u": "",
+    "a": "",
+    "q": "Domina Oasis Hotel & Resort Sharm el-Sheikh"
+   },
+   {
+    "n": "Grand Rotana Resort & Spa",
+    "p": "",
+    "u": "http://www.rotanahotels.com",
+    "a": "",
+    "q": "Grand Rotana Resort & Spa Sharm el-Sheikh"
+   },
+   {
+    "n": "Hilton Sharm Dreams Resort",
+    "p": "",
+    "u": "",
+    "a": "",
+    "q": "Hilton Sharm Dreams Resort Sharm el-Sheikh"
+   },
+   {
+    "n": "Hilton Fayrouz Resort Sharm El Sheikh",
+    "p": "",
+    "u": "",
+    "a": "",
+    "q": "Hilton Fayrouz Resort Sharm El Sheikh Sharm el-Sheikh"
+   }
+  ]
+ },
+ {
+  "k": "hurghada",
+  "n": "الغردقة",
+  "city": "الغردقة",
+  "f": null,
+  "v": null,
+  "pro": [
+   "منتجعات شاطئية مريحة بأسعار جيدة"
+  ],
+  "con": [
+   "إلحاح بائعي الرحلات",
+   "انتبه لأكشاك التأشيرة الأغلى في المطار"
+  ],
+  "src": [
+   "https://www.smartertravel.com/tips-egypt-warnings-dangers/",
+   "https://theworldpursuit.com/egypt-travel-tips/"
+  ],
+  "h": [
+   {
+    "n": "Golden Rose Hotel",
+    "tier": 1,
+    "p": "Single from LE177",
+    "u": "http://www.goldenrosehotel.com/",
+    "ll": [
+     27.220932,
+     33.84014
+    ]
+   },
+   {
+    "n": "Sea Star Beau Rivage",
+    "tier": 2,
+    "p": "",
+    "u": "http://seastarbeaurivage.com/",
+    "ll": [
+     27.26572,
+     33.80439
+    ]
+   },
+   {
+    "n": "Oberoi Sahl Hasheesh",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.oberoihotels.com/hotels-in-sahl-hasheesh/",
+    "ll": [
+     27.07631,
+     33.88203
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "El Sakia Beach",
+    "ll": [
+     27.221206,
+     33.842636
+    ]
+   },
+   {
+    "n": "Orange Beach",
+    "ll": [
+     27.212997,
+     33.842632
+    ]
+   },
+   {
+    "n": "El Sawaky Beach",
+    "ll": [
+     27.259237,
+     33.824132
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Hurghada"
+  ],
+  "res": [
+   {
+    "n": "Sunrise Holidays Resort",
+    "p": "",
+    "u": "https://www.sunrise-resorts.com/Home/HURGHADA/SUNRISE_Select_Holidays_Resort_Adults_Only",
+    "a": "",
+    "q": "Sunrise Holidays Resort Hurghada"
+   },
+   {
+    "n": "Sunrise Crystal Bay Resort",
+    "p": "",
+    "u": "https://www.sunrise-resorts.com/Home/HURGHADA/SUNRISE_Grand_Select_Crystal_Bay_Resort",
+    "a": "",
+    "q": "Sunrise Crystal Bay Resort Hurghada"
+   },
+   {
+    "n": "Giftun Azur Beach Resort",
+    "p": "",
+    "u": "https://www.giftunazurresort.com/en/",
+    "a": "",
+    "q": "Giftun Azur Beach Resort Hurghada"
+   },
+   {
+    "n": "Marriott Beach Resort",
+    "p": "",
+    "u": "https://www.marriott.com/en-us/hotels/hrgeg-hurghada-marriott-beach-resort/overview/",
+    "a": "",
+    "q": "Marriott Beach Resort Hurghada"
+   }
+  ]
+ },
+ {
+  "k": "eg_luxoraswan",
+  "n": "الأقصر وأسوان — رحلة نيلية بين المعابد",
+  "city": null,
+  "ll": [
+   25.69,
+   32.64
+  ],
+  "f": [
+   "رحلة نيلية فاخرة بين المدينتين",
+   "وادي الملوك ومعابد الكرنك والأقصر وفيلة",
+   "فنادق تاريخية مثل أولد كتراكت وونتر بالاس"
+  ],
+  "v": "شتاء دافئ ومعابد فرعونية على ضفاف النيل، مع ظاهرتي تعامد الشمس في أبو سمبل والكرنك.",
+  "pro": [
+   "أجمل ما يكون في الشتاء",
+   "مزيج من التاريخ والرحلة النهرية الهادئة",
+   "بلد مسلم والحلال هو الأصل"
+  ],
+  "con": [
+   "الصيف شديد الحرارة",
+   "قد تُقدَّم المشروبات الكحولية على البواخر والفنادق الكبرى",
+   "بعض المصادر العربية قديمة (2019)"
+  ],
+  "src": [
+   "https://al-ain.com/article/best-honeymoon-places-egypt",
+   "https://front-desk.theculturetrip.com/africa/egypt/articles/the-best-honeymoon-destinations-in-egypt",
+   "https://www.originaltravel.co.uk/travel-blog/luxury-hotels-in-luxor-aswan-and-on-the-nile",
+   "https://www.audleytravel.com/us/egypt/country-guides/honeymoons-in-egypt"
+  ],
+  "h": [
+   {
+    "n": "Tiba Hotel",
+    "tier": 1,
+    "p": "Single from LE199 (incl. breakfast)",
+    "u": "",
+    "ll": [
+     24.10473,
+     32.90337
+    ]
+   },
+   {
+    "n": "Pavillon Winter Luxor",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://www.travelmyth.ie/Egypt/Hotels/luxury-honeymoon-historic",
+    "ll": null
+   },
+   {
+    "n": "Basma hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.basmahotel.com/",
+    "ll": [
+     24.07798,
+     32.88748
+    ]
+   },
+   {
+    "n": "Sofitel Winter Palace Luxor",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://www.originaltravel.co.uk/travel-blog/luxury-hotels-in-luxor-aswan-and-on-the-nile",
+    "ll": null
+   },
+   {
+    "n": "Sofitel Legend Old Cataract Aswan",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://www.originaltravel.co.uk/travel-blog/luxury-hotels-in-luxor-aswan-and-on-the-nile",
+    "ll": null
+   },
+   {
+    "n": "Oberoi Philae (باخرة نيلية)",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://www.audleytravel.com/us/egypt/country-guides/honeymoons-in-egypt",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Nubian Museum",
+    "ll": [
+     24.0791,
+     32.8885
+    ]
+   },
+   {
+    "n": "Unfinished Obelisk",
+    "ll": [
+     24.0769,
+     32.8954
+    ]
+   },
+   {
+    "n": "Archangel Michael’s Coptic Orthodox Cathedral",
+    "ll": [
+     24.08291,
+     32.89059
+    ]
+   },
+   {
+    "n": "Fatimid Cemetery",
+    "ll": [
+     24.08054,
+     32.89197
+    ]
+   },
+   {
+    "n": "Ferial Gardens",
+    "ll": [
+     24.08354,
+     32.88904
+    ]
+   },
+   {
+    "n": "Elephantine Island: Nubian Villages & Aswan Museum",
+    "ll": [
+     24.091,
+     32.89
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Luxor",
+   "https://en.wikivoyage.org/wiki/Aswan"
+  ],
+  "hl": "مصر بلد مسلم والطعام حلال عمومًا والمساجد في كل مكان. على البواخر النيلية اسأل عن الطعام إن رغبت التأكد.",
+  "tr": "البواخر النيلية تبحر بين الأقصر وأسوان، ومنها باخرتا أوبروي فيلة وزهرة (رحلات تصل إلى سبعة أيام بحسب Audley).",
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "ev": [
+   [
+    2,
+    "تعامد الشمس على رمسيس الثاني (فبراير)",
+    "أبو سمبل بأسوان: الشمس تضيء قدس الأقداس نحو 20 دقيقة؛ 22 فبراير تقريبًا",
+    "https://www.egypttelegraph.com/article/84020/الشمس-تتعامد-على-معبد-أبوسمبل-ظاهرة-تتكرر"
+   ],
+   [
+    10,
+    "تعامد الشمس على رمسيس الثاني (أكتوبر)",
+    "أبو سمبل بأسوان: ظاهرة 22 أكتوبر مع احتفالات شعبية؛ ازدحام كبير",
+    "https://www.masrawy.com/news/news_regions/details/2026/10/22/3066813"
+   ],
+   [
+    12,
+    "تعامد الشمس على معبد الكرنك",
+    "الأقصر: شمس الانقلاب الشتوي تتعامد على محور المعبد؛ 21 ديسمبر",
+    "https://www.myegypttravel.com/events/category/historical-festivals-cultural-events/"
+   ]
+  ],
+  "t": [
+   23,
+   25,
+   30,
+   35,
+   39,
+   41,
+   41,
+   41,
+   39,
+   36,
+   29,
+   24
+  ],
+  "r": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "st": "Luxor (1991–2020) — NOAA (humidity 1961–1990)",
+  "u": "https://en.wikipedia.org/wiki/Luxor#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/1977_bis_1980_wurde_die_Tempel_auf_der_Insel_Philae_auf_die_h%C3%B6her_gelegene_Insel_Agilka_versetzt._01.jpg/960px-1977_bis_1980_wurde_die_Tempel_auf_der_Insel_Philae_auf_die_h%C3%B6her_gelegene_Insel_Agilka_versetzt._01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:1977_bis_1980_wurde_die_Tempel_auf_der_Insel_Philae_auf_die_h%C3%B6her_gelegene_Insel_Agilka_versetzt._01.jpg"
+  ]
+ },
+ {
+  "k": "eg_dahab",
+  "n": "دهب — جنوب سيناء الهادئ",
+  "city": null,
+  "ll": [
+   28.5,
+   34.51
+  ],
+  "f": [
+   "غوص وغطس على شعاب البحر الأحمر",
+   "هدوء وميزانية متوسطة",
+   "نزهات صحراوية بين الجبل والبحر"
+  ],
+  "v": "بلدة ساحلية بسيطة أهدأ من شرم الشيخ، رشحتها هيئة تنشيط السياحة المصرية للعرسان في 2019.",
+  "pro": [
+   "أسعار أقل من المنتجعات الكبرى",
+   "طبيعة بحرية وجبلية معًا",
+   "بلد مسلم والحلال هو الأصل"
+  ],
+  "con": [
+   "فخامة أقل من شرم الشيخ والغردقة",
+   "لا مطار في دهب (أقرب مطار شرم الشيخ)",
+   "فيها حياة ليلية قرب بعض الفنادق",
+   "بعض المصادر من 2019"
+  ],
+  "src": [
+   "https://www.nawy.com/blog/ar/118437-اماكن-شهر-العسل-في-مصر",
+   "https://www.youm7.com/story/2019/12/7/رشحتها-تنشيط-السياحة-لمتابعيها-دهب-وسهل-حشيش-أفضل-وجهات-شهر/4535330",
+   "https://www.thehotelguru.com/beste-hotels-in/agypten/dahab",
+   "https://kiwitaxi.com/en/egypt/taxi-from-sharm-el-sheikh-airport-to-dahab"
+  ],
+  "h": [
+   {
+    "n": "Dive Urge",
+    "tier": 1,
+    "p": "USD 40 · The Hotel Guru ديسمبر 2026",
+    "u": "",
+    "su": "https://www.thehotelguru.com/beste-hotels-in/agypten/dahab",
+    "ll": null
+   },
+   {
+    "n": "Acacia Dahab Hotel",
+    "tier": 1,
+    "p": "USD 53 · The Hotel Guru ديسمبر 2026",
+    "u": "",
+    "su": "https://www.thehotelguru.com/beste-hotels-in/agypten/dahab",
+    "ll": null
+   },
+   {
+    "n": "Dahab Paradise",
+    "tier": 2,
+    "p": "USD 109 · The Hotel Guru ديسمبر 2026",
+    "u": "",
+    "su": "https://www.thehotelguru.com/beste-hotels-in/agypten/dahab",
+    "ll": null
+   },
+   {
+    "n": "Retac Qunay Dahab Resort & Spa",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://www.expedia.com/Dahab-Hotels-Romantic-Hotel.0-0-d11942-tRomanticHotel.Travel-Guide-Filter-Hotels",
+    "ll": null
+   },
+   {
+    "n": "Jaz Dahabeya",
+    "tier": 3,
+    "p": "USD 200 · The Hotel Guru ديسمبر 2026",
+    "u": "",
+    "su": "https://www.thehotelguru.com/beste-hotels-in/agypten/dahab",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "The Nabataean Port",
+    "ll": [
+     28.49411,
+     34.51719
+    ]
+   },
+   {
+    "n": "Ain Khudra",
+    "ll": [
+     28.89556,
+     34.42211
+    ]
+   },
+   {
+    "n": "White Canyon",
+    "ll": [
+     28.88621,
+     34.42657
+    ]
+   },
+   {
+    "n": "Coloured Canyon",
+    "ll": [
+     29.14889,
+     34.5929
+    ]
+   },
+   {
+    "n": "Abu Galoum",
+    "ll": [
+     28.61479,
+     34.55961
+    ]
+   },
+   {
+    "n": "The Blue Hole",
+    "ll": [
+     28.572,
+     34.537
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Dahab"
+  ],
+  "hl": "مصر بلد مسلم والطعام حلال عمومًا والمساجد متوفرة.",
+  "tr": "من مطار شرم الشيخ نحو 90 كم، قرابة ساعة بسيارة الأجرة. لا تسعيرة رسمية؛ النقل الخاص المحجوز مسبقًا من نحو 55 دولارًا (Kiwitaxi). لا حافلة مباشرة من المطار.",
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "t": [
+   21,
+   22,
+   25,
+   29,
+   32,
+   35,
+   36,
+   36,
+   34,
+   31,
+   27,
+   22
+  ],
+  "r": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "st": "Dahab — Climate-Data.org",
+  "u": "https://en.wikipedia.org/wiki/Dahab#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Dahab_-_Egypte_07-2012_%287614814042%29.jpg/960px-Dahab_-_Egypte_07-2012_%287614814042%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Dahab_-_Egypte_07-2012_%287614814042%29.jpg"
+  ],
+  "res": [
+   {
+    "n": "Penguin Village",
+    "p": "Dorm LE100, double (room only) from LE150",
+    "u": "https://penguinvillagedahab.com/",
+    "a": "",
+    "q": "Penguin Village Dahab"
+   },
+   {
+    "n": "Red Sea Relax Resort",
+    "p": "B&B double LE900",
+    "u": "http://www.red-sea-relax.com/",
+    "a": "",
+    "q": "Red Sea Relax Resort Dahab"
+   },
+   {
+    "n": "Sheikh Ali Resort",
+    "p": "B&B double from LE1,450",
+    "u": "http://www.sheikhali-dahab.com",
+    "a": "",
+    "q": "Sheikh Ali Resort Dahab"
+   }
+  ]
+ }
+]

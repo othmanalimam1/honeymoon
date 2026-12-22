@@ -1,0 +1,647 @@
+[
+ {
+  "k": "colombo",
+  "n": "كولومبو",
+  "city": "كولومبو",
+  "f": null,
+  "v": null,
+  "pro": [
+   "بوابة الدخول للجزيرة"
+  ],
+  "con": [
+   "زحام وطرق بطيئة بين المدن"
+  ],
+  "src": [
+   "https://www.audleytravel.com/sri-lanka/country-guides/honeymoons-in-sri-lanka",
+   "https://www.tripoto.com/sri-lanka/trips/sri-lanka-honeymoon-itinerary"
+  ],
+  "h": [
+   {
+    "n": "Miracle City Inn Hostel",
+    "tier": 1,
+    "p": "Rs 1110",
+    "u": "https://miraclecityinn.com/",
+    "ll": [
+     6.9143,
+     79.85086
+    ]
+   },
+   {
+    "n": "Pegasus Reef Hotel",
+    "tier": 2,
+    "p": "US$50–125",
+    "u": "https://www.pegasusreefhotel.com/",
+    "ll": [
+     6.9897,
+     79.8694
+    ]
+   },
+   {
+    "n": "Fairway Colombo Hotel",
+    "tier": 2,
+    "p": "LKR16500- 43200",
+    "u": "https://www.fairwaycolombo.com/",
+    "ll": [
+     6.9328,
+     79.8437
+    ]
+   },
+   {
+    "n": "Galle Face Hotel",
+    "tier": 3,
+    "p": "Rs 15536",
+    "u": "http://www.gallefacehotel.com/",
+    "ll": [
+     6.920008,
+     79.846208
+    ]
+   },
+   {
+    "n": "Hotel Nippon",
+    "tier": 3,
+    "p": "Rs 13131",
+    "u": "https://www.hotelnippon.lk/",
+    "ll": [
+     6.92387,
+     79.85227
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Basilica of Our Lady of Lanka",
+    "ll": [
+     7.03586,
+     79.93554
+    ]
+   },
+   {
+    "n": "St Luke's Anglican Church",
+    "ll": [
+     6.918056,
+     79.874838
+    ]
+   },
+   {
+    "n": "St Michael and All Angels Anglican Church",
+    "ll": [
+     6.91347,
+     79.85194
+    ]
+   },
+   {
+    "n": "St Andrew's Scots Kirk church",
+    "ll": [
+     6.91893,
+     79.84768
+    ]
+   },
+   {
+    "n": "St Lucia's Cathedral",
+    "ll": [
+     6.94824,
+     79.86406
+    ]
+   },
+   {
+    "n": "St Paul's Church (1853)",
+    "ll": [
+     6.88593,
+     79.8584
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Colombo"
+  ],
+  "res": [
+   {
+    "n": "Palm Village Hotel",
+    "p": "",
+    "u": "http://www.palmvillagehotel.com/",
+    "a": "",
+    "q": "Palm Village Hotel Colombo"
+   }
+  ]
+ },
+ {
+  "k": "nuwara",
+  "n": "نوارا إليا",
+  "city": "نوارا إليا",
+  "f": null,
+  "v": null,
+  "pro": [
+   "«إنجلترا الصغيرة» بمزارع الشاي وجو بارد",
+   "قطار جبلي من كاندي من أجمل رحلات القطار"
+  ],
+  "con": [
+   "جودة الفنادق متفاوتة — راجع التقييمات",
+   "باردة ليلًا فخذ ملابس دافئة"
+  ],
+  "src": [
+   "https://traveltriangle.com/honeymoon-packages/nuwara-eliya",
+   "https://www.audleytravel.com/sri-lanka/country-guides/honeymoons-in-sri-lanka"
+  ],
+  "h": [
+   {
+    "n": "Fernbank",
+    "tier": 2,
+    "p": "",
+    "u": "https://fernbank.lk/",
+    "ll": [
+     6.9772,
+     80.76581
+    ]
+   },
+   {
+    "n": "Mount View Cottage",
+    "tier": 2,
+    "p": "From US$50/57",
+    "u": "https://www.facebook.com/Mount-view-cottage-Black-Pool-164825890631311/?hc_ref=SEARCH",
+    "ll": null
+   },
+   {
+    "n": "The Bellwood Manor",
+    "tier": 3,
+    "p": "starting at US$359 including taxes & surcharges",
+    "u": "http://www.thebellwoodmanor.com",
+    "ll": [
+     6.961,
+     80.7666
+    ]
+   },
+   {
+    "n": "Scottish Planter Glendevon Bungalow",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.theme-resorts.com/scottishplanter/",
+    "ll": [
+     7.030227,
+     80.848368
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Victoria Park",
+    "ll": [
+     6.969167,
+     80.768056
+    ]
+   },
+   {
+    "n": "Nuwara Eliya Post Office",
+    "ll": [
+     6.971593,
+     80.766386
+    ]
+   },
+   {
+    "n": "Lake Gregory",
+    "ll": [
+     6.9575,
+     80.7794
+    ]
+   },
+   {
+    "n": "Hill Club",
+    "ll": [
+     6.967222,
+     80.750278
+    ]
+   },
+   {
+    "n": "Lover's Leap waterfall",
+    "ll": [
+     6.978484,
+     80.78672
+    ]
+   },
+   {
+    "n": "Pedro Tea Factory",
+    "ll": [
+     6.9700015,
+     80.7938433
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Nuwara_Eliya"
+  ]
+ },
+ {
+  "k": "lk_kandyella",
+  "n": "كاندي وإيلا — العاصمة الثقافية ومرتفعات الشاي",
+  "city": null,
+  "ll": [
+   7.29,
+   80.63
+  ],
+  "f": [
+   "رحلة القطار من كاندي إلى إيلا من أجمل رحلات القطار",
+   "كاندي العاصمة الثقافية",
+   "إيلا قرية جبلية هادئة للعرسان"
+  ],
+  "v": "مسار جبلي أخضر بين مزارع الشاي، يكمل نوارا إليا ويناسب من يحب الطبيعة الهادئة.",
+  "pro": [
+   "طبيعة خضراء وجو معتدل",
+   "رحلة قطار شهيرة",
+   "منتجعات بإطلالات جبلية في إيلا"
+  ],
+  "con": [
+   "لا بيانات حلال موثقة في مصادرنا لهذه المنطقة",
+   "لم نجد فنادق موثقة داخل كاندي",
+   "لم نجد مصدرًا لأفضل الأشهر للمرتفعات (المذكورة تقدير من المناخ)"
+  ],
+  "src": [
+   "https://www.timbuktutravel.com/blog/?p=11013",
+   "https://traveltriangle.com/blog/?p=286569",
+   "https://traveltriangle.com/blog/honeymoon-places-in-sri-lanka/",
+   "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka",
+   "https://www.theknot.com/content/sri-lanka-honeymoon-guide"
+  ],
+  "h": [
+   {
+    "n": "Kandy City House",
+    "tier": 1,
+    "p": "From Rs 2000",
+    "u": "",
+    "ll": [
+     7.2892,
+     80.6307
+    ]
+   },
+   {
+    "n": "Jetwing Kaduruketha",
+    "tier": 2,
+    "p": "USD 155–350 · Destinationless Travel ديسمبر 2026",
+    "u": "",
+    "su": "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka",
+    "ll": null
+   },
+   {
+    "n": "Queen's Hotel",
+    "tier": 2,
+    "p": "Non-air-con: single US$40-60, double $45-80; Air-con: single",
+    "u": "http://www.queenshotel.lk",
+    "ll": [
+     7.29327,
+     80.6384
+    ]
+   },
+   {
+    "n": "98 Acres Resort and Spa",
+    "tier": 3,
+    "p": "USD 200–519 · Destinationless Travel ديسمبر 2026",
+    "u": "",
+    "su": "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka",
+    "ll": null
+   },
+   {
+    "n": "Suisse Hotel",
+    "tier": 3,
+    "p": "US$110-160",
+    "u": "http://www.hotelsuisse.lk/",
+    "ll": [
+     7.2886,
+     80.64287
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Temple of the Tooth",
+    "ll": [
+     7.29365,
+     80.64126
+    ]
+   },
+   {
+    "n": "Royal Palace of Kandy",
+    "ll": [
+     7.29474,
+     80.64114
+    ]
+   },
+   {
+    "n": "World Buddhist Museum",
+    "ll": [
+     7.29472,
+     80.6408
+    ]
+   },
+   {
+    "n": "Raja Museum",
+    "ll": [
+     7.29448,
+     80.64175
+    ]
+   },
+   {
+    "n": "St. Paul Church",
+    "ll": [
+     7.29452,
+     80.63976
+    ]
+   },
+   {
+    "n": "National Museum of Kandy",
+    "ll": [
+     7.29326,
+     80.64214
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kandy",
+   "https://en.wikivoyage.org/wiki/Ella"
+  ],
+  "hl": "لم نجد في مصادرنا مطاعم حلال مسمّاة هنا؛ اسأل الفندق عن مصدر اللحوم أو اختر المأكولات النباتية والبحرية.",
+  "tr": "قطار جبلي سياحي من كاندي إلى إيلا.",
+  "bm": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "t": [
+   27,
+   28,
+   30,
+   30,
+   29,
+   28,
+   27,
+   28,
+   28,
+   28,
+   27,
+   27
+  ],
+  "r": [
+   6,
+   5,
+   8,
+   14,
+   11,
+   15,
+   14,
+   13,
+   13,
+   17,
+   16,
+   14
+  ],
+  "st": "Kandy — Weather2Travel for highs, lows and sunshine, Climate-Data.org for daily mean temperatures ",
+  "u": "https://en.wikipedia.org/wiki/Kandy#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/The_Nine_Arches_Bridge.jpg/960px-The_Nine_Arches_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:The_Nine_Arches_Bridge.jpg"
+  ],
+  "res": [
+   {
+    "n": "Rosendale Villa",
+    "p": "Room from Rs 4,500",
+    "u": "",
+    "a": "",
+    "q": "Rosendale Villa Kandy"
+   },
+   {
+    "n": "Heavens Holiday Resort",
+    "p": "Non-air-con: single US$15-20, double $15-20; Air-c",
+    "u": "http://www.heavensholidayresort.com",
+    "a": "",
+    "q": "Heavens Holiday Resort Kandy"
+   },
+   {
+    "n": "Forest Villa",
+    "p": "",
+    "u": "http://www.forestvilla.lk/",
+    "a": "",
+    "q": "Forest Villa Kandy"
+   },
+   {
+    "n": "Randholee Resort",
+    "p": "Sinhle US$170-240, double US$170-300",
+    "u": "http://www.randholeeresorts.com",
+    "a": "",
+    "q": "Randholee Resort Kandy"
+   }
+  ]
+ },
+ {
+  "k": "lk_southcoast",
+  "n": "الساحل الجنوبي — بنتوتا وغالي وميريسا",
+  "city": null,
+  "ll": [
+   6.03,
+   80.22
+  ],
+  "f": [
+   "بحيرات هادئة ورياضات مائية في بنتوتا",
+   "فنادق بوتيك داخل أسوار قلعة غالي",
+   "موسم الحيتان الزرقاء في ميريسا"
+  ],
+  "v": "شواطئ الجنوب والغرب في أفضل حالها من ديسمبر إلى أبريل، مع قلعة غالي التاريخية.",
+  "pro": [
+   "قريب من كولومبو بالسيارة",
+   "شواطئ وحيتان وتاريخ في مكان واحد",
+   "تأشيرة إلكترونية مجانية لمواطني الخليج بحسب رحّال/ويجو (يونيو 2026)"
+  ],
+  "con": [
+   "الساحل الشرقي هو الأنسب من مايو إلى أكتوبر لا الجنوبي",
+   "لا بيانات حلال موثقة في مصادرنا لهذه المنطقة",
+   "معلومة التأشيرة من مصدر واحد: تحقق من الموقع الرسمي"
+  ],
+  "src": [
+   "https://www.resplendentceylon.com/our-journal/five-reasons-why-you-should-choose-sri-lanka-for-your-honeymoon/",
+   "https://traveltriangle.com/blog/?p=286569",
+   "https://rahhal.wego.com/blog/%D8%A7%D8%B1%D8%AE%D8%B5-%D9%88%D8%AC%D9%87%D8%A7%D8%AA-%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D8%B3%D9%84-2026/",
+   "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka"
+  ],
+  "h": [
+   {
+    "n": "Sergeant House (أوناواتونا)",
+    "tier": 1,
+    "p": "USD 100–200 · Destinationless Travel ديسمبر 2026",
+    "u": "",
+    "su": "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka",
+    "ll": null
+   },
+   {
+    "n": "Rampart View Guest House",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.facebook.com/Rampart-View-Guest-House-749324351781248/",
+    "ll": [
+     6.02587,
+     80.21562
+    ]
+   },
+   {
+    "n": "Sri Sharavi Beach Villas (ميريسا)",
+    "tier": 2,
+    "p": "USD 144–317 · Destinationless Travel ديسمبر 2026",
+    "u": "",
+    "su": "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka",
+    "ll": null
+   },
+   {
+    "n": "Sielen Diva (أوناواتونا)",
+    "tier": 2,
+    "p": "USD 290–420 · Destinationless Travel ديسمبر 2026",
+    "u": "",
+    "su": "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka",
+    "ll": null
+   },
+   {
+    "n": "Cape Weligama",
+    "tier": 3,
+    "p": "USD 500–830 · Destinationless Travel ديسمبر 2026",
+    "u": "",
+    "su": "https://destinationlesstravel.com/honeymoon-hotels-sri-lanka",
+    "ll": null
+   },
+   {
+    "n": "Cinnamon Bentota Beach",
+    "tier": 3,
+    "p": "Starting from USD 212",
+    "u": "https://www.cinnamonhotels.com/cinnamonbentotabeach",
+    "ll": [
+     6.42489,
+     79.99702
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "All Saint's Church",
+    "ll": [
+     6.02745,
+     80.21747
+    ]
+   },
+   {
+    "n": "Fort's walls",
+    "ll": [
+     6.02404,
+     80.21776
+    ]
+   },
+   {
+    "n": "Galle Port",
+    "ll": [
+     6.0358,
+     80.2286
+    ]
+   },
+   {
+    "n": "Meeran Masjid",
+    "ll": [
+     6.02455,
+     80.21873
+    ]
+   },
+   {
+    "n": "National Sea Museum",
+    "ll": [
+     6.02801,
+     80.21766
+    ]
+   },
+   {
+    "n": "Dutch Reformed church",
+    "ll": [
+     6.02826,
+     80.21719
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bentota",
+   "https://en.wikivoyage.org/wiki/Galle",
+   "https://en.wikivoyage.org/wiki/Mirissa"
+  ],
+  "hl": "لم نجد في مصادرنا مطاعم حلال مسمّاة على الساحل الجنوبي؛ اسأل الفندق عن مصدر اللحوم أو اختر المأكولات البحرية والنباتية.",
+  "tr": "بنتوتا على مسافة قصيرة بالسيارة من كولومبو وغالي، وكيب ويليغاما نحو 30 دقيقة من قلعة غالي.",
+  "bm": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "ev": [
+   [
+    11,
+    "موسم الحيتان الزرقاء في ميريسا",
+    "ميريسا (الساحل الجنوبي): نوفمبر–أبريل والذروة ديسمبر–مارس",
+    "https://www.lakpura.com/pages/whale-watching"
+   ]
+  ],
+  "t": [
+   30,
+   31,
+   32,
+   31,
+   30,
+   29,
+   29,
+   29,
+   29,
+   29,
+   30,
+   30
+  ],
+  "r": [
+   7,
+   6,
+   7,
+   12,
+   17,
+   17,
+   15,
+   14,
+   17,
+   18,
+   15,
+   11
+  ],
+  "st": "Galle (1991–2020 normals) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Galle#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Galle_Fort.jpg/960px-Galle_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Galle_Fort.jpg"
+  ],
+  "res": [
+   {
+    "n": "Cocoon Resort and Villas",
+    "p": "from US$260",
+    "u": "http://www.cocoonresortandvillas.lk/",
+    "a": "",
+    "q": "Cocoon Resort and Villas Bentota"
+   },
+   {
+    "n": "Temple Tree Resort & Spa",
+    "p": "Rates on official website start at US$135",
+    "u": "http://www.templetreeresortandspa.com",
+    "a": "",
+    "q": "Temple Tree Resort & Spa Bentota"
+   },
+   {
+    "n": "Dalmanuta Gardens - Ayurvedic Resort & Restaurant",
+    "p": "From US$150",
+    "u": "https://www.facebook.com/Dalmanuta-Gardens-Bentota-Sri-Lanka-217560548326969/",
+    "a": "",
+    "q": "Dalmanuta Gardens - Ayurvedic Resort & Restaurant Bentota"
+   },
+   {
+    "n": "Villa 700",
+    "p": "Starting from USD 200",
+    "u": "https://www.revealthecollection.com/villa-700/",
+    "a": "",
+    "q": "Villa 700 Bentota"
+   }
+  ]
+ }
+]

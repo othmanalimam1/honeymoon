@@ -1,0 +1,563 @@
+[
+ {
+  "k": "tokyo",
+  "n": "طوكيو — شينجوكو",
+  "city": "طوكيو",
+  "f": null,
+  "v": null,
+  "pro": [
+   "قاعدة ممتازة للرحلات اليومية",
+   "الخريف أقل ازدحامًا وألطف"
+  ],
+  "con": [
+   "موسم الساكورا مزدحم جدًا",
+   "الأكل الحلال يحتاج تخطيطًا"
+  ],
+  "src": [
+   "https://www.theknot.com/content/japan-honeymoon-guide",
+   "https://www.rexby.com/Maya_japantips/t/the-ultimate-insiders-guide-to-a-japan-honeymoon"
+  ],
+  "h": [
+   {
+    "n": "Sakura Hotel Hatagaya",
+    "tier": 1,
+    "p": "Single rooms ¥6930, double rooms ¥9000, twin & triple room w",
+    "u": "https://www.sakura-hotel.co.jp/jp/hatagaya/",
+    "ll": null
+   },
+   {
+    "n": "Hotel Sunroute Plaza Shinjuku",
+    "tier": 2,
+    "p": "Prices range ¥14,000 and up",
+    "u": "https://sotetsu-hotels.com/sunroute/plazashinjuku/",
+    "ll": null
+   },
+   {
+    "n": "Shinjuku Prince Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.princehotels.co.jp/shinjuku/index.html",
+    "ll": null
+   },
+   {
+    "n": "Hyatt Regency Tokyo",
+    "tier": 3,
+    "p": "",
+    "u": "https://tokyo.regency.hyatt.com/",
+    "ll": [
+     35.6908,
+     139.691
+    ]
+   },
+   {
+    "n": "Keio Plaza Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.keioplaza.com/",
+    "ll": [
+     35.689583,
+     139.694466
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Fire Museum",
+    "ll": [
+     35.68836,
+     139.7202
+    ]
+   },
+   {
+    "n": "Hanazono Shrine",
+    "ll": [
+     35.693553,
+     139.705184
+    ]
+   },
+   {
+    "n": "Shinjuku Gyoen National Garden",
+    "ll": [
+     35.687258,
+     139.713791
+    ]
+   },
+   {
+    "n": "Shinjuku-sanchōme and related red-light districts to the east of the station",
+    "ll": [
+     35.69102,
+     139.70594
+    ]
+   },
+   {
+    "n": "Shinjuku Southern Terrace",
+    "ll": [
+     35.686778,
+     139.700694
+    ]
+   },
+   {
+    "n": "Tokyo Opera City",
+    "ll": [
+     35.68309,
+     139.68707
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+  ],
+  "ev": [
+   [
+    3,
+    "موسم أزهار الساكورا في طوكيو",
+    "طوكيو: التفتح أواخر مارس والذروة نحو نهايته وأوائل أبريل؛ تابع توقعات JNTO",
+    "https://www.japan.travel/en/see-and-do/cherry-blossom-forecast/"
+   ],
+   [
+    10,
+    "أوراق الخريف في هاكوني",
+    "هاكوني (ساعة ونصف من طوكيو): أكتوبر–ديسمبر والذروة منتصف وأواخر نوفمبر",
+    "https://www.hakonenavi.jp/international/en/article/2734"
+   ]
+  ]
+ },
+ {
+  "k": "kyoto",
+  "n": "كيوتو",
+  "city": "كيوتو",
+  "f": null,
+  "v": null,
+  "pro": [
+   "العاصمة الثقافية بمعابدها وحدائقها",
+   "قاعدة لزيارة نارا وأوساكا"
+  ],
+  "con": [
+   "مزدحمة في الربيع"
+  ],
+  "src": [
+   "https://www.rexby.com/Maya_japantips/t/the-ultimate-insiders-guide-to-a-japan-honeymoon",
+   "https://www.theknot.com/content/japan-honeymoon-guide"
+  ],
+  "h": [
+   {
+    "n": "JAM Hostel",
+    "tier": 1,
+    "p": "Dorms from ¥2,100, laundry, fast and free Wi-Fi, common area",
+    "u": "https://www.facebook.com/jamhostel/?ref=br_rs",
+    "ll": [
+     35.00489,
+     135.77245
+    ]
+   },
+   {
+    "n": "Topscafé",
+    "tier": 2,
+    "p": "Night starts at ¥1620 + member card. Internet hour starts at",
+    "u": "http://www.topsnet.co.jp",
+    "ll": [
+     34.98385,
+     135.75948
+    ]
+   },
+   {
+    "n": "Popeye media cafe",
+    "tier": 2,
+    "p": "No member card. Night starts at ¥880/1100. Internet hour sta",
+    "u": "http://www.mediacafe.jp/company/shop/shijoukawaramachi.html",
+    "ll": [
+     35.00415,
+     135.7685
+    ]
+   },
+   {
+    "n": "Marufukuro",
+    "tier": 3,
+    "p": "&yen;25,000 - 235,000",
+    "u": "https://marufukuro.com/en/",
+    "ll": [
+     34.99173,
+     135.76627
+    ]
+   },
+   {
+    "n": "Hiiragiya",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.hiiragiya.co.jp/en/",
+    "ll": [
+     35.010335,
+     135.765666
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Shinsen-en Garden",
+    "ll": [
+     35.011382,
+     135.748369
+    ]
+   },
+   {
+    "n": "Nijō Castle",
+    "ll": [
+     35.014167,
+     135.7475
+    ]
+   },
+   {
+    "n": "Nijō-Jinya",
+    "ll": [
+     35.010282,
+     135.748658
+    ]
+   },
+   {
+    "n": "The Museum of Kyoto",
+    "ll": [
+     35.009389,
+     135.762333
+    ]
+   },
+   {
+    "n": "Kyoto International Manga Museum",
+    "ll": [
+     35.010807,
+     135.760009
+    ]
+   },
+   {
+    "n": "Nishi Honganji",
+    "ll": [
+     34.991778,
+     135.751694
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kyoto/Central",
+   "https://en.wikivoyage.org/wiki/Kyoto/Downtown_Kyoto"
+  ],
+  "ev": [
+   [
+    3,
+    "موسم أزهار الساكورا في كيوتو وأوساكا",
+    "كيوتو وأوساكا: التفتح أواخر مارس وأوائل أبريل؛ ازدحام شديد",
+    "https://www.japan.travel/en/see-and-do/cherry-blossom-forecast/"
+   ]
+  ]
+ },
+ {
+  "k": "osaka",
+  "n": "أوساكا",
+  "city": null,
+  "f": [
+   "عاصمة الأكل في اليابان",
+   "حي دوتونبوري الليلي وقلعة أوساكا",
+   "نصف ساعة بالقطار من كيوتو"
+  ],
+  "v": "حيوية ومرحة ومناسبة للعرسان الباحثين عن الحماس.",
+  "pro": [
+   "مدينة طعام بامتياز وخيارات حلال أكثر من غيرها"
+  ],
+  "con": [
+   "حارة ورطبة صيفًا"
+  ],
+  "src": [
+   "https://www.rexby.com/Maya_japantips/t/the-ultimate-insiders-guide-to-a-japan-honeymoon",
+   "https://www.theknot.com/content/japan-honeymoon-guide"
+  ],
+  "h": [
+   {
+    "n": "J-Hoppers Osaka Central",
+    "tier": 1,
+    "p": "8 or 6 bed dorm &yen;2500, private rooms &yen;3000 per perso",
+    "u": "http://osaka.j-hoppers.com",
+    "ll": null
+   },
+   {
+    "n": "Hilton Osaka",
+    "tier": 3,
+    "p": "",
+    "u": "https://www3.hilton.com/en/hotels/japan/hilton-osaka-OSAHITW/index.html",
+    "ll": null
+   },
+   {
+    "n": "Hotel Granvia Osaka",
+    "tier": 3,
+    "p": "",
+    "u": "http://hotelgranviaosaka.jp/",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Osaka Science Museum",
+    "ll": [
+     34.69124,
+     135.49152
+    ]
+   },
+   {
+    "n": "Umeda Sky Building",
+    "ll": [
+     34.705278,
+     135.489722
+    ]
+   },
+   {
+    "n": "Japan Mint and Mint Museum",
+    "ll": [
+     34.696833,
+     135.521194
+    ]
+   },
+   {
+    "n": "Osaka Tenmangū Shrine",
+    "ll": [
+     34.697423,
+     135.51301
+    ]
+   },
+   {
+    "n": "Osaka Shiki Musical Theater",
+    "ll": [
+     34.6997,
+     135.49452
+    ]
+   },
+   {
+    "n": "Zepp Namba",
+    "ll": [
+     34.65742,
+     135.50134
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Osaka/Kita"
+  ],
+  "t": [
+   10,
+   11,
+   14,
+   20,
+   25,
+   28,
+   32,
+   34,
+   30,
+   24,
+   18,
+   12
+  ],
+  "r": [
+   6,
+   7,
+   10,
+   10,
+   10,
+   12,
+   11,
+   8,
+   11,
+   9,
+   7,
+   7
+  ],
+  "st": "Osaka (1991–2020 normals, extremes 1883–present) — Japan Meteorological Agency",
+  "u": "https://en.wikipedia.org/wiki/Osaka#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Osaka_Castle_03bs3200.jpg/960px-Osaka_Castle_03bs3200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg"
+  ]
+ },
+ {
+  "k": "jp_hokkaido",
+  "n": "هوكايدو — سابورو وفورانو",
+  "city": null,
+  "ll": [
+   43.06,
+   141.35
+  ],
+  "f": [
+   "مهرجان الثلج في سابورو كل فبراير",
+   "حقول اللافندر في فورانو في يوليو",
+   "صفحة حلال رسمية من سياحة سابورو"
+  ],
+  "v": "جزيرة الشمال الباردة: ثلج ومنحوتات جليدية شتاءً وحقول لافندر صيفًا.",
+  "pro": [
+   "موسمان مميزان صيفًا وشتاءً",
+   "مطاعم حلال مدرجة رسميًا (رامن حلال وكاري الحساء)",
+   "مصلى في مزرعة توميتا للافندر"
+  ],
+  "con": [
+   "برد قارس في الشتاء",
+   "المسافات بين المدن طويلة",
+   "الحلال خارج سابورو محدود"
+  ],
+  "src": [
+   "https://www.sapporo.travel/en/info/useful_information/halal_restaurants_in_sapporo/",
+   "https://halalmedia.jp/en/archives/27239/prayer-room-established-lavender-field-farm-tomita-hokkaido/",
+   "https://halalmedia.jp/archives/35493/sapporo-hotelmystayspremiersapporo-prayer/"
+  ],
+  "h": [
+   {
+    "n": "Hotel Nets Sapporo",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en-us/hotel-nets-sapporo/p/81460",
+    "ll": null
+   },
+   {
+    "n": "Auto Resort Takino",
+    "tier": 1,
+    "p": "¥1000 per site, plus ¥800 per person",
+    "u": "https://www.takinopark.com/autoresorttakino/",
+    "ll": [
+     42.91296,
+     141.38975
+    ]
+   },
+   {
+    "n": "KEIO PRELIA HOTEL SAPPORO",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/keio-prelia-hotel-sapporo/p/83371",
+    "ll": null
+   },
+   {
+    "n": "HOTEL MYSTAYS PREMIER Sapporo Park",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://halalmedia.jp/archives/35493/sapporo-hotelmystayspremiersapporo-prayer/",
+    "ll": null
+   },
+   {
+    "n": "Sapporo Grand Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://grand1934.com/en/",
+    "ll": [
+     43.06268,
+     141.35095
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Clock Tower",
+    "ll": [
+     43.0626,
+     141.35368
+    ]
+   },
+   {
+    "n": "Shiroi Koibito Park",
+    "ll": [
+     43.08883,
+     141.27132
+    ]
+   },
+   {
+    "n": "Ōdōri Park",
+    "ll": [
+     43.05972,
+     141.34639
+    ]
+   },
+   {
+    "n": "Sapporo TV Tower",
+    "ll": [
+     43.06111,
+     141.35639
+    ]
+   },
+   {
+    "n": "Sapporo Beer Museum",
+    "ll": [
+     43.07167,
+     141.36884
+    ]
+   },
+   {
+    "n": "Hokkaido Pioneer Village",
+    "ll": [
+     43.04828,
+     141.49706
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sapporo",
+   "https://en.wikivoyage.org/wiki/Furano"
+  ],
+  "hl": "موقع سياحة سابورو الرسمي يدرج مطاعم حلال. مزرعة توميتا في فورانو فيها مصلى (2017). فندق MYSTAYS PREMIER Sapporo Park فيه مصلى وميضأة وقائمة طعام بلحم حلال.",
+  "tr": "لا تفاصيل نقل موثقة في مصادرنا.",
+  "bm": [
+   2,
+   7
+  ],
+  "ev": [
+   [
+    2,
+    "مهرجان سابورو للثلج",
+    "سابورو (هوكايدو): منحوتات ثلج وجليد عملاقة؛ 4–11 فبراير 2027",
+    "https://www.sapporo.travel/en/event/event-list/?cssn%5B%5D=s-winter"
+   ],
+   [
+    7,
+    "موسم اللافندر في فورانو",
+    "فورانو (هوكايدو): حقول لافندر يوليو حتى منتصف أغسطس؛ مزرعة توميتا فيها مصلى",
+    "https://halalmedia.jp/en/archives/27239/prayer-room-established-lavender-field-farm-tomita-hokkaido/"
+   ]
+  ],
+  "t": [
+   0,
+   0,
+   5,
+   12,
+   18,
+   22,
+   25,
+   26,
+   23,
+   16,
+   9,
+   2
+  ],
+  "r": [
+   22,
+   19,
+   18,
+   12,
+   10,
+   9,
+   9,
+   11,
+   12,
+   14,
+   18,
+   20
+  ],
+  "st": "Sapporo (elevation 17.4 m, 1991–2020 normals, extremes 1876–present) — Japan Meteorological Agency (1991–2020 normals, extremes 1876–present)",
+  "u": "https://en.wikipedia.org/wiki/Sapporo#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Furano_Snow_Resort_view2.JPG/960px-Furano_Snow_Resort_view2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Furano_Snow_Resort_view2.JPG"
+  ],
+  "res": [
+   {
+    "n": "Auto Resort Takino",
+    "p": "¥1000 per site, plus ¥800 per person",
+    "u": "https://www.takinopark.com/autoresorttakino/",
+    "a": "",
+    "q": "Auto Resort Takino Sapporo"
+   }
+  ]
+ }
+]

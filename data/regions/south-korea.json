@@ -1,0 +1,348 @@
+[
+ {
+  "k": "seoul",
+  "n": "سيول",
+  "city": "سيول",
+  "f": null,
+  "v": null,
+  "pro": [
+   "مطاعم حلال كثيرة حول مسجد سيول المركزي في إيتايون",
+   "فنادق كثيرة توفر مصليات"
+  ],
+  "con": [
+   "الكحول منتشر في المطاعم"
+  ],
+  "src": [
+   "https://www.halaltrip.com/trip-planning/travel-guides/blog/muslim-family-travel-seoul-jeju",
+   "https://my.trip.com/guide/muslim-travel/muslim-friendly-destinations-in-korea.html"
+  ],
+  "h": [
+   {
+    "n": "Namsan Guesthouse",
+    "tier": 1,
+    "p": "₩45,000 and up",
+    "u": "http://www.namsanguesthouse.com/way_e.htm",
+    "ll": [
+     37.55773713333334,
+     126.98468586666667
+    ]
+   },
+   {
+    "n": "Ibis Hotel Myeongdong",
+    "tier": 2,
+    "p": "",
+    "u": "https://all.accor.com/hotel/6317/index.en.shtml",
+    "ll": [
+     37.56427,
+     126.982576
+    ]
+   },
+   {
+    "n": "Shilla Seoul",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.shilla.net",
+    "ll": [
+     37.556501,
+     127.006077
+    ]
+   },
+   {
+    "n": "Lotte Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.lottehotel.com",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Cheonggye Stream",
+    "ll": [
+     37.56902,
+     126.97771
+    ]
+   },
+   {
+    "n": "Deoksugung",
+    "ll": [
+     37.566181,
+     126.97485
+    ]
+   },
+   {
+    "n": "Namdaemun Gate",
+    "ll": [
+     37.559972,
+     126.975308
+    ]
+   },
+   {
+    "n": "Myeong-Dong Cathedral",
+    "ll": [
+     37.563333,
+     126.987222
+    ]
+   },
+   {
+    "n": "T.um",
+    "ll": [
+     37.566398,
+     126.985049
+    ]
+   },
+   {
+    "n": "Seoul Museum of Art",
+    "ll": [
+     37.564122,
+     126.973808
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Seoul/Jung"
+  ],
+  "ev": [
+   [
+    9,
+    "أوراق الخريف",
+    "سوراكسان تبدأ أواخر سبتمبر ثم سيول (منتصف–أواخر أكتوبر) وغيونغجو؛ سبتمبر–نوفمبر",
+    "https://www.koreatimes.co.kr/southkorea/environment-animals/20260928/mount-seorak-welcomes-first-fall-foliage"
+   ],
+   [
+    12,
+    "مهرجان فوانيس سيول",
+    "سيول، جدول تشونغيه: فوانيس ضوئية ديسمبر–يناير (مصدر غير رسمي)",
+    "https://seoulstart.com/ru/festivals"
+   ]
+  ]
+ },
+ {
+  "k": "jeju",
+  "n": "جزيرة جيجو",
+  "city": "جيجو",
+  "f": null,
+  "v": null,
+  "pro": [
+   "تُسمّى «هاواي كوريا» ووجهة شهر عسل شهيرة"
+  ],
+  "con": [
+   "المطاعم الحلال نادرة جدًا",
+   "التنقل أسهل بسيارة خاصة"
+  ],
+  "src": [
+   "https://www.klook.com/en-MY/blog/muslim-friendly-jeju-itinerary/",
+   "https://www.traveloka.com/en-sg/explore/tips/halal-food-in-jeju-acc/564715"
+  ],
+  "h": [
+   {
+    "n": "Hani Guesthouse",
+    "tier": 1,
+    "p": "Dorm: from ₩18,000, private standard/deluxe room available",
+    "u": "http://www.facebook.com/pages/Jeju-Hani-Hotel-Guest-House/185765068135547",
+    "ll": [
+     33.41998,
+     126.514435
+    ]
+   },
+   {
+    "n": "Maison Glad Jeju",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.glad-hotels.com/maisongladjeju/index.do",
+    "ll": [
+     33.485094,
+     126.48864
+    ]
+   },
+   {
+    "n": "Ramada Plaza Jeju",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.ramadajeju.co.kr/",
+    "ll": [
+     33.518835,
+     126.518095
+    ]
+   },
+   {
+    "n": "The Shila Jeju",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.shilla.net/jeju",
+    "ll": [
+     33.247523,
+     126.40816
+    ]
+   },
+   {
+    "n": "Kalhotel",
+    "tier": 3,
+    "p": "₩200,000 p/n",
+    "u": "https://www.kalhotel.co.kr/en/",
+    "ll": [
+     33.246444,
+     126.581877
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Yongduam Rock and Yongyeon Pond",
+    "ll": [
+     33.5163,
+     126.5121
+    ]
+   },
+   {
+    "n": "Iho Tewoo Beach",
+    "ll": [
+     33.497477,
+     126.452379
+    ]
+   },
+   {
+    "n": "Hangpaduri Hangmong (Anti-Mongolian) Historical Site",
+    "ll": [
+     33.452043,
+     126.407141
+    ]
+   },
+   {
+    "n": "Bijarim Forest",
+    "ll": [
+     33.48134,
+     126.80593
+    ]
+   },
+   {
+    "n": "Haenyeo Museum",
+    "ll": [
+     33.52357,
+     126.86336
+    ]
+   },
+   {
+    "n": "Nexon Computer Museum",
+    "ll": [
+     33.4721,
+     126.486
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Jeju_City",
+   "https://en.wikivoyage.org/wiki/Seogwipo"
+  ]
+ },
+ {
+  "k": "kr_busan",
+  "n": "بوسان — هيونداي وشاطئ غوانغالي",
+  "city": null,
+  "ll": [
+   35.16,
+   129.16
+  ],
+  "f": [
+   "كبسولات السماء في حديقة هيونداي بلولاين، يصفها Klook بالمكان الرومانسي للأزواج",
+   "عرض الألعاب النارية فوق غوانغالي في نوفمبر",
+   "مطاعم حلال قرب هيونداي"
+  ],
+  "v": "مدينة ساحلية حيوية تكمّل رحلة سيول، وفيها مسجد ومطاعم حلال.",
+  "pro": [
+   "مسجد الفتح قرب محطة دوسيل",
+   "مطاعم حلال تركية وهندية في هيونداي",
+   "فنادق يُخلي بعضها الغرف من الكحول"
+  ],
+  "con": [
+   "بعض المطاعم الحلال تقدّم الكحول",
+   "المسجد مصلى متواضع",
+   "الصيف رطب ومزدحم"
+  ],
+  "src": [
+   "https://klook.com/en-MY/blog/muslim-friendly-busan-itinerary",
+   "https://my.trip.com/guide/muslim-travel/muslim-friendly-destinations-in-korea.html",
+   "https://www.pelago.com/en/articles/halal-food-in-busan/",
+   "https://www.gulf-times.com/article/697176/international/korea/halal-travel-in-korea-a-guide-to-muslim-friendly-destinations/amp"
+  ],
+  "h": [
+   {
+    "n": "Shilla Stay Haeundae Beach BEXCO",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/shilla-stay-busan-haeundae/p/81299",
+    "ll": null
+   },
+   {
+    "n": "Sunset Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/sunset-hotel/p/80408",
+    "ll": null
+   },
+   {
+    "n": "Ananti Hotel Busan",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://klook.com/en-MY/blog/muslim-friendly-busan-itinerary",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Busan"
+  ],
+  "hl": "مسجد الفتح قرب محطة دوسيل (مصلى متواضع مع ميضأة). مطاعم حلال تركية وهندية قربه وفي هيونداي، وبعضها يقدّم الكحول. تصدر هيئة سياحة بوسان دليلًا فيه مطاعم ومصليات للمسلمين.",
+  "tr": "فندق Shilla Stay Haeundae على بعد نحو 20 كم من مطار غيمهاي (HalalBooking).",
+  "bm": [
+   9,
+   10,
+   11
+  ],
+  "ev": [
+   [
+    11,
+    "مهرجان بوسان للألعاب النارية",
+    "بوسان، شاطئ غوانغالي: عرض ألعاب نارية؛ أوائل نوفمبر؛ مقاعد مدفوعة",
+    "https://www.busan.go.kr/eng/bsevents/1752782"
+   ]
+  ],
+  "t": [
+   8,
+   10,
+   14,
+   18,
+   22,
+   25,
+   28,
+   30,
+   26,
+   23,
+   17,
+   10
+  ],
+  "r": [
+   5,
+   6,
+   8,
+   9,
+   9,
+   10,
+   14,
+   12,
+   9,
+   5,
+   6,
+   5
+  ],
+  "st": "Busan (1991–2020 normals, extremes 1904–present) — Korea Meteorological Administration (percent sunshine 1981–2010)",
+  "u": "https://en.wikipedia.org/wiki/Busan#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Busan_City_Haeundae_District_%2801%29.jpg/960px-Busan_City_Haeundae_District_%2801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Busan_City_Haeundae_District_%2801%29.jpg"
+  ]
+ }
+]

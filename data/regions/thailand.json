@@ -1,0 +1,788 @@
+[
+ {
+  "k": "bangkok",
+  "n": "بانكوك",
+  "city": "بانكوك",
+  "f": null,
+  "v": null,
+  "pro": [
+   "مناسبة كبداية أو نهاية للرحلة"
+  ],
+  "con": [
+   "زحام وحرارة"
+  ],
+  "src": [
+   "https://www.audleytravel.com/us/thailand/country-guides/honeymoons-in-thailand",
+   "https://www.theknot.com/content/thailand-honeymoon-inspiration"
+  ],
+  "h": [
+   {
+    "n": "Pridi Hostel",
+    "tier": 1,
+    "p": "500 baht per person",
+    "u": "http://www.pridihostel.hostel.com/",
+    "ll": null
+   },
+   {
+    "n": "Maitria Hotel Sukhumvit 18 Bangkok - A Chatrium Collection",
+    "tier": 2,
+    "p": "THB 2,500",
+    "u": "https://www.maitriahotels.com/sukhumvitbangkok",
+    "ll": [
+     13.73296,
+     100.562598
+    ]
+   },
+   {
+    "n": "Maitria Mode Sukhumvit 15 Bangkok – A Chatrium Collection",
+    "tier": 2,
+    "p": "THB 2,200",
+    "u": "https://www.maitriahotels.com/modesukhumvitbangkok/",
+    "ll": [
+     13.745555,
+     100.558602
+    ]
+   },
+   {
+    "n": "The Continent Hotel",
+    "tier": 3,
+    "p": "3,000 baht",
+    "u": "http://www.thecontinenthotel.com/en/",
+    "ll": [
+     13.736482,
+     100.562034
+    ]
+   },
+   {
+    "n": "The Westin Grande Sukhumvit",
+    "tier": 3,
+    "p": "4,600-9,800 baht",
+    "u": "https://www.marriott.com/hotels/travel/bkkwi-the-westin-grande-sukhumvit-bangkok/",
+    "ll": [
+     13.738048,
+     100.557319
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Benjakiti Park",
+    "ll": [
+     13.7294,
+     100.5586
+    ]
+   },
+   {
+    "n": "Kamavijitra: The Art of Lovemaking",
+    "ll": [
+     13.718361,
+     100.577775
+    ]
+   },
+   {
+    "n": "Soi Arab",
+    "ll": [
+     13.7425,
+     100.553556
+    ]
+   },
+   {
+    "n": "Health Land Asoke",
+    "ll": [
+     13.7408,
+     100.5608
+    ]
+   },
+   {
+    "n": "Chandee Head Spa & Massage - Sukhumvit 39",
+    "ll": [
+     13.737071,
+     100.575566
+    ]
+   },
+   {
+    "n": "Kopi-O Board Game Cafe",
+    "ll": [
+     13.739677,
+     100.570342
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bangkok/Sukhumvit"
+  ]
+ },
+ {
+  "k": "phuket",
+  "n": "بوكيت",
+  "city": "بوكيت",
+  "f": null,
+  "v": null,
+  "pro": [
+   "شواطئ ومنتجعات كثيرة"
+  ],
+  "con": [
+   "موسم أمطار من مايو إلى أكتوبر",
+   "مزدحمة في الموسم"
+  ],
+  "src": [
+   "https://www.audleytravel.com/us/thailand/country-guides/honeymoons-in-thailand",
+   "https://theculturetrip.com/asia/thailand/articles/how-to-plan-your-honeymoon-to-thailand"
+  ],
+  "h": [
+   {
+    "n": "Arimana Hotel",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "ll": [
+     7.89098,
+     98.30413
+    ]
+   },
+   {
+    "n": "Citrus Heights Patong Hotel",
+    "tier": 2,
+    "p": "From 1,528 baht",
+    "u": "http://www.citrusheightspatong.com",
+    "ll": [
+     7.884754,
+     98.295779
+    ]
+   },
+   {
+    "n": "Mirage Express Patong Phuket Hotel",
+    "tier": 2,
+    "p": "999-3,000 baht",
+    "u": "http://www.miragepatong.com/",
+    "ll": [
+     7.891947,
+     98.301576
+    ]
+   },
+   {
+    "n": "Citin Plaza Patong Hotel",
+    "tier": 3,
+    "p": "Rates start from 1,144 baht per night",
+    "u": "http://www.citinplazapatong.com",
+    "ll": [
+     7.88169,
+     98.292701
+    ]
+   },
+   {
+    "n": "Andaman Beach Suites",
+    "tier": 3,
+    "p": "2,000-4,500 baht",
+    "u": "http://www.beachsuites.com",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Freedom Beach",
+    "ll": [
+     7.87458,
+     98.275435
+    ]
+   },
+   {
+    "n": "All4Diving",
+    "ll": [
+     7.89304,
+     98.29878
+    ]
+   },
+   {
+    "n": "Thailand Divers",
+    "ll": [
+     7.895339,
+     98.30025
+    ]
+   },
+   {
+    "n": "Visit Similan Islands",
+    "ll": [
+     7.895339,
+     98.30025
+    ]
+   },
+   {
+    "n": "Rumble Fish Adventure",
+    "ll": [
+     7.82312116571483,
+     98.300621509552
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Patong",
+   "https://en.wikivoyage.org/wiki/Kata_Beach"
+  ],
+  "res": [
+   {
+    "n": "Patong Palmview Resort",
+    "p": "790-1,680 baht",
+    "u": "http://www.palmview-resort.com",
+    "a": "",
+    "q": "Patong Palmview Resort Patong"
+   },
+   {
+    "n": "Aloha Villa",
+    "p": "1,100-2,500 baht",
+    "u": "http://phuket-aloha.com",
+    "a": "",
+    "q": "Aloha Villa Patong"
+   },
+   {
+    "n": "The Belle Resort",
+    "p": "From 1,500 baht",
+    "u": "http://www.thebelleresort.com",
+    "a": "",
+    "q": "The Belle Resort Patong"
+   },
+   {
+    "n": "Club Bamboo Boutique Resort",
+    "p": "",
+    "u": "http://www.clubbamboo.com",
+    "a": "",
+    "q": "Club Bamboo Boutique Resort Patong"
+   },
+   {
+    "n": "Patong Paragon Resort & Spa",
+    "p": "",
+    "u": "http://www.patongparagon.com/",
+    "a": "",
+    "q": "Patong Paragon Resort & Spa Patong"
+   }
+  ]
+ },
+ {
+  "k": "krabi",
+  "n": "كرابي وآو نانغ",
+  "city": null,
+  "f": [
+   "منحدرات صخرية فوق البحر وغروب مذهل",
+   "جولات الجزر بالقوارب (جزر في في وهونغ)",
+   "أهدأ من بوكيت"
+  ],
+  "v": "طبيعة بحرية خلابة وأجواء أهدأ من بوكيت.",
+  "pro": [
+   "مناظر طبيعية فريدة"
+  ],
+  "con": [
+   "أمطار من مايو إلى أكتوبر على ساحل أندامان",
+   "الأسعار ترتفع 30–50% في الموسم"
+  ],
+  "src": [
+   "https://www.audleytravel.com/us/thailand/country-guides/honeymoons-in-thailand",
+   "https://theculturetrip.com/asia/thailand/articles/how-to-plan-your-honeymoon-to-thailand"
+  ],
+  "h": [
+   {
+    "n": "A Mansion Hotel",
+    "tier": 1,
+    "p": "450-840 baht",
+    "u": "",
+    "ll": [
+     8.058848,
+     98.916882
+    ]
+   },
+   {
+    "n": "J Hotel",
+    "tier": 2,
+    "p": "800+ baht (500 baht in Sept. 18)",
+    "u": "http://www.jhotelaonang.com",
+    "ll": [
+     8.032828,
+     98.823648
+    ]
+   },
+   {
+    "n": "City Hotel",
+    "tier": 2,
+    "p": "From 450 baht",
+    "u": "http://www.citykrabi.com/city_hotel.html",
+    "ll": null
+   },
+   {
+    "n": "Beach Terrace Hotel",
+    "tier": 3,
+    "p": "2,300-9,700 baht",
+    "u": "http://www.krabibeachterrace.com",
+    "ll": null
+   },
+   {
+    "n": "Krabi Loma Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Khao Kanab Nam",
+    "ll": [
+     8.07951,
+     98.92063
+    ]
+   },
+   {
+    "n": "Tiger Cave Temple",
+    "ll": [
+     8.123965,
+     98.925157
+    ]
+   },
+   {
+    "n": "Wat Kaew Korawaram",
+    "ll": [
+     8.063141,
+     98.914407
+    ]
+   },
+   {
+    "n": "Dhara Massage and Spa",
+    "ll": [
+     8.061528,
+     98.915482
+    ]
+   },
+   {
+    "n": "Fossil Shell Beach",
+    "ll": [
+     8.02206,
+     98.88297
+    ]
+   },
+   {
+    "n": "Rai Leh",
+    "ll": [
+     8.01056,
+     98.83944
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Krabi_Town",
+   "https://en.wikivoyage.org/wiki/Ao_Nang"
+  ],
+  "t": [
+   33,
+   34,
+   34,
+   34,
+   33,
+   32,
+   32,
+   31,
+   31,
+   31,
+   31,
+   31
+  ],
+  "r": [
+   5,
+   5,
+   9,
+   12,
+   16,
+   16,
+   18,
+   18,
+   19,
+   22,
+   18,
+   10
+  ],
+  "st": "Krabi (1981–2010, extremes 1994–2002, 2007–present) — Thai Meteorological Department",
+  "u": "https://en.wikipedia.org/wiki/Krabi#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Wat_Tham_Sua_18.jpg/960px-Wat_Tham_Sua_18.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Wat_Tham_Sua_18.jpg"
+  ],
+  "res": [
+   {
+    "n": "Phanom Bencha Mountain Resort",
+    "p": "Low/high season prices are: double bungalows for 4",
+    "u": "http://www.phanombenchamountainresort.com",
+    "a": "",
+    "q": "Phanom Bencha Mountain Resort Krabi Town"
+   },
+   {
+    "n": "Ananta Burin Resort",
+    "p": "3,000-12,000 baht",
+    "u": "http://www.anantaburinresort.com",
+    "a": "",
+    "q": "Ananta Burin Resort Krabi Town"
+   },
+   {
+    "n": "Ao Nang All Seasons Beach Resort",
+    "p": "From 1,827 baht",
+    "u": "http://aonangallseasonsbeachresort.com/",
+    "a": "",
+    "q": "Ao Nang All Seasons Beach Resort Krabi Town"
+   },
+   {
+    "n": "Duang Jai Resort",
+    "p": "2,200+ baht",
+    "u": "http://www.duangjairesort.com",
+    "a": "",
+    "q": "Duang Jai Resort Krabi Town"
+   },
+   {
+    "n": "Krabi Riviera Villas",
+    "p": "5,000-19,000+ baht",
+    "u": "http://www.krabivillas.com",
+    "a": "",
+    "q": "Krabi Riviera Villas Krabi Town"
+   }
+  ]
+ },
+ {
+  "k": "chiangmai",
+  "n": "شيانغ ماي",
+  "city": null,
+  "f": [
+   "معابد وأسواق ليلية",
+   "جبال وغابات وتجارب ريفية",
+   "مدينة ثقافية هادئة"
+  ],
+  "v": "شمالية ثقافية وأهدأ وأبرد قليلًا من الجنوب.",
+  "pro": [
+   "خضراء وهادئة حتى في موسم الأمطار"
+  ],
+  "con": [
+   "قد تزدحم في الموسم"
+  ],
+  "src": [
+   "https://kuoni.co.uk/honeymoons/honeymoons-in-thailand",
+   "https://www.audleytravel.com/us/thailand/country-guides/honeymoons-in-thailand"
+  ],
+  "h": [
+   {
+    "n": "Bed and Terrace Guest House",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.bedandterrace.com/",
+    "ll": [
+     18.782108,
+     98.994412
+    ]
+   },
+   {
+    "n": "BP Chiang Mai City Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.bpchiangmaicityhotel.com",
+    "ll": [
+     18.78594,
+     98.98306
+    ]
+   },
+   {
+    "n": "Centre of the Universe",
+    "tier": 2,
+    "p": "baht",
+    "u": "http://www.therealcentreoftheuniverse.com",
+    "ll": [
+     18.8201,
+     98.9584
+    ]
+   },
+   {
+    "n": "Baan Orapin",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.baanorapin.com",
+    "ll": [
+     18.792847,
+     99.001986
+    ]
+   },
+   {
+    "n": "Duangtawan Hotel",
+    "tier": 3,
+    "p": "1,450-2,950 baht",
+    "u": "http://www.duangtawanhotelchiangmai.com/",
+    "ll": [
+     18.783887,
+     98.999091
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Chiang Mai Foreign Cemetery",
+    "ll": [
+     18.77346,
+     99.00735
+    ]
+   },
+   {
+    "n": "Chiang Mai Zoo & Aquarium",
+    "ll": [
+     18.8088,
+     98.9467
+    ]
+   },
+   {
+    "n": "Bhubing Palace",
+    "ll": [
+     18.80592,
+     98.8977
+    ]
+   },
+   {
+    "n": "Chiang Mai Historical Centre",
+    "ll": [
+     18.7902,
+     98.9869
+    ]
+   },
+   {
+    "n": "Chiang Mai National Museum",
+    "ll": [
+     18.8116,
+     98.9766
+    ]
+   },
+   {
+    "n": "Chiang Mai University Art Museum",
+    "ll": [
+     18.7914,
+     98.96325
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Chiang_Mai"
+  ],
+  "t": [
+   30,
+   33,
+   35,
+   37,
+   35,
+   33,
+   32,
+   32,
+   32,
+   32,
+   31,
+   29
+  ],
+  "r": [
+   1,
+   1,
+   2,
+   5,
+   12,
+   12,
+   14,
+   17,
+   15,
+   9,
+   3,
+   1
+  ],
+  "st": "Chiang Mai (1991–2020, extremes 1951–present) — World Meteorological Organization",
+  "u": "https://en.wikipedia.org/wiki/Chiang_Mai#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg/960px-0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg"
+  ],
+  "res": [
+   {
+    "n": "Royal Train Garden Resort",
+    "p": "around 1500 baht",
+    "u": "",
+    "a": "",
+    "q": "Royal Train Garden Resort Chiang Mai"
+   },
+   {
+    "n": "Anantara Chiang Mai Resort",
+    "p": "From 6,400 baht in low season, but can go up to 30",
+    "u": "http://chiang-mai.anantara.com/",
+    "a": "",
+    "q": "Anantara Chiang Mai Resort Chiang Mai"
+   },
+   {
+    "n": "Ban Shewe Wana Suite Resort",
+    "p": "",
+    "u": "http://www.shewewanasuite.com",
+    "a": "",
+    "q": "Ban Shewe Wana Suite Resort Chiang Mai"
+   },
+   {
+    "n": "Horizon Village & Resort",
+    "p": "",
+    "u": "https://www.horizonvillage.net/",
+    "a": "",
+    "q": "Horizon Village & Resort Chiang Mai"
+   },
+   {
+    "n": "RatiLanna Riverside Spa Resort",
+    "p": "",
+    "u": "http://www.ratilannachiangmai.com/",
+    "a": "",
+    "q": "RatiLanna Riverside Spa Resort Chiang Mai"
+   }
+  ]
+ },
+ {
+  "k": "th_samui",
+  "n": "كوه ساموي — جزيرة بقرى مسلمة",
+  "city": null,
+  "ll": [
+   9.51,
+   100.01
+  ],
+  "f": [
+   "قريتان مسلمتان بمسجدين: هوا ثانون وبانغ راك",
+   "منتجعات فاخرة يقدّم بعضها الحلال",
+   "شواطئ ماي نام الهادئة"
+  ],
+  "v": "جزيرة استوائية فيها مجتمع مسلم قديم، فيسهل على الزوجين إيجاد الطعام والمسجد.",
+  "pro": [
+   "مطاعم حلال معروفة في القرى المسلمة",
+   "منتجعات تُخلي الغرف من الكحول عند الحجز عبر HalalBooking",
+   "خيارات واسعة من المنتجعات"
+  ],
+  "con": [
+   "تشاوينغ فيها حياة ليلية صاخبة",
+   "حساء توم يام قد يحتوي مرق الخنزير: اطلبه من مطاعم مسلمة فقط",
+   "لم نجد مصدرًا لأفضل الأشهر (المذكورة تقدير من المناخ)"
+  ],
+  "src": [
+   "https://salaamthailand.com/ar/wiki/city/koh-samui/",
+   "https://halalspy.com/halal-food-guide/asia/koh-samui/",
+   "https://halalbooking.com/en/halal-friendly-holidays-ko-samui/l/946"
+  ],
+  "h": [
+   {
+    "n": "Samui Paradise Chaweng Beach Resort & Spa",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/samui-paradise-chaweng-beach-resort-spa/p/24905",
+    "ll": null
+   },
+   {
+    "n": "Santiburi Koh Samui",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/santiburi-koh-samui/p/32000",
+    "ll": null
+   },
+   {
+    "n": "Banyan Tree Samui",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/banyan-tree-samui/p/32372",
+    "ll": null
+   },
+   {
+    "n": "Conrad Koh Samui",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/conrad-koh-samui/p/24391",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Ban Lipa Yai",
+    "ll": [
+     9.52092,
+     99.94241
+    ]
+   },
+   {
+    "n": "Grandmother and Grandfather Rocks",
+    "ll": [
+     9.452,
+     100.03972
+    ]
+   },
+   {
+    "n": "Hin Lat Waterfall",
+    "ll": [
+     9.52118,
+     99.96704
+    ]
+   },
+   {
+    "n": "Na Mueang Waterfall",
+    "ll": [
+     9.4665,
+     99.98407
+    ]
+   },
+   {
+    "n": "Samui Aquarium and Tiger Zoo",
+    "ll": [
+     9.43149,
+     100.01634
+    ]
+   },
+   {
+    "n": "Laem Sor Pagoda Ko Samui",
+    "ll": [
+     9.4117,
+     99.96891
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ko_Samui"
+  ],
+  "hl": "قرية هوا ثانون (الساحل الشرقي) وبانغ راك (الشمال) فيهما مسجدان. مطاعم حلال: Ihsan في هوا ثانون وFaria Halal. ابحث عن شعار الحلال التايلندي CICOT.",
+  "tr": "منتجع كونراد على بعد نحو 51 دقيقة (32 كم) من مطار ساموي (HalalBooking).",
+  "bm": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "t": [
+   29,
+   29,
+   30,
+   32,
+   33,
+   33,
+   32,
+   32,
+   32,
+   31,
+   30,
+   29
+  ],
+  "r": [
+   9,
+   4,
+   5,
+   6,
+   11,
+   10,
+   11,
+   11,
+   11,
+   16,
+   17,
+   12
+  ],
+  "st": "Ko Samui (1991–2020, extremes 1968-present) — World Meteorological Organization,",
+  "u": "https://en.wikipedia.org/wiki/Ko_Samui#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Koh_Samui_Lipa_Noi2.jpg/960px-Koh_Samui_Lipa_Noi2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Koh_Samui_Lipa_Noi2.jpg"
+  ]
+ }
+]

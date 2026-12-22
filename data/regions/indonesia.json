@@ -1,0 +1,518 @@
+[
+ {
+  "k": "bali",
+  "n": "بالي — أوبود وسيمنياك",
+  "city": "بالي",
+  "f": null,
+  "v": null,
+  "pro": [
+   "أوبود: غابات ومدرجات أرز وهدوء",
+   "سيمنياك: شاطئ ومطاعم وسبا"
+  ],
+  "con": [
+   "زحمة مرور شديدة — ضاعف الوقت الذي يقوله قوقل",
+   "سيمنياك مزدحمة في العطلات",
+   "أوبود بلا شاطئ"
+  ],
+  "src": [
+   "https://www.indietraveller.co/is-bali-worth-visiting",
+   "https://jetsetter-magazine.com/stays/best-areas-to-stay-in-bali-for-couples/"
+  ],
+  "h": [
+   {
+    "n": "Dewi Antara Homestay",
+    "tier": 1,
+    "p": "From Rp250,000",
+    "u": "http://www.dewiantarahomestay.balihotels.site/",
+    "ll": [
+     -8.5147,
+     115.2647
+    ]
+   },
+   {
+    "n": "Dewa Bungalows",
+    "tier": 2,
+    "p": "From Rp350,000",
+    "u": "http://www.dewabungalowsubud.com/",
+    "ll": [
+     -8.5151,
+     115.2645
+    ]
+   },
+   {
+    "n": "Dewa Bharata Bungalows",
+    "tier": 2,
+    "p": "Rp270,000-450,000",
+    "u": "https://dewabharatabungalow.com/",
+    "ll": [
+     -8.506103,
+     115.251873
+    ]
+   },
+   {
+    "n": "Taman Rahasia",
+    "tier": 3,
+    "p": "From US$95",
+    "u": "http://www.balisecretgarden.com/",
+    "ll": [
+     -8.5019,
+     115.2475
+    ]
+   },
+   {
+    "n": "Bismarkia Suite",
+    "tier": 3,
+    "p": "From US$129",
+    "u": "http://www.hotelseminyakbali.com/bismarkia-suite/",
+    "ll": [
+     -8.692593,
+     115.1664
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Goa Gajah",
+    "ll": [
+     -8.523389,
+     115.286333
+    ]
+   },
+   {
+    "n": "Gunung Kawi",
+    "ll": [
+     -8.423361,
+     115.312333
+    ]
+   },
+   {
+    "n": "Pura Kehen",
+    "ll": [
+     -8.441827,
+     115.359902
+    ]
+   },
+   {
+    "n": "Puri Saren Agung",
+    "ll": [
+     -8.50673,
+     115.262622
+    ]
+   },
+   {
+    "n": "Tirta Empul",
+    "ll": [
+     -8.41639,
+     115.315
+    ]
+   },
+   {
+    "n": "Yeh Pulu",
+    "ll": [
+     -8.530064,
+     115.293128
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ubud",
+   "https://en.wikivoyage.org/wiki/Seminyak"
+  ],
+  "ev": [
+   [
+    6,
+    "مهرجان بالي للفنون",
+    "دنباسار في بالي: رقص وحِرف ومسيرات يونيو–يوليو مجانًا؛ كثير من العروض بطابع هندوسي",
+    "https://www.indonesia.travel/sa-ar/events/event-detail/pesta-kesenian-bali-pkb-2026"
+   ]
+  ],
+  "res": [
+   {
+    "n": "Bucu View Resort",
+    "p": "From Rp400,000",
+    "u": "https://www.bucuviewresort.com/",
+    "a": "",
+    "q": "Bucu View Resort Ubud"
+   },
+   {
+    "n": "De Munut Resort",
+    "p": "",
+    "u": "http://demunutresort.com/",
+    "a": "",
+    "q": "De Munut Resort Ubud"
+   },
+   {
+    "n": "Munari Resort and Spa Ubud",
+    "p": "Rp550,000-1,200,000, including breakfast.",
+    "u": "http://www.munaribali.com/",
+    "a": "",
+    "q": "Munari Resort and Spa Ubud Ubud"
+   },
+   {
+    "n": "Puri Asri Villa & Spa",
+    "p": "Rp500,000 including breakfast",
+    "u": "http://puriasrivilla.com/",
+    "a": "",
+    "q": "Puri Asri Villa & Spa Ubud"
+   },
+   {
+    "n": "Sri Aksata Ubud Resort",
+    "p": "From Rp450,000",
+    "u": "https://sriaksataubudresort.com/",
+    "a": "",
+    "q": "Sri Aksata Ubud Resort Ubud"
+   }
+  ]
+ },
+ {
+  "k": "id_lombok",
+  "n": "لومبوك — جزيرة الألف مسجد",
+  "city": null,
+  "ll": [
+   -8.49,
+   116.04
+  ],
+  "f": [
+   "شواطئ هادئة منعزلة",
+   "فازت بجائزة «أفضل وجهة شهر عسل حلال في العالم»",
+   "مطاعم بشهادة حلال ومساجد في كل مكان"
+  ],
+  "v": "بديل أهدأ من بالي بأغلبية مسلمة، وتُعرف بـ«أرض الألف مسجد».",
+  "pro": [
+   "بيئة مسلمة والحلال هو الأصل",
+   "منتجع بلا كحول مثل كاتامران",
+   "شواطئ أقل ازدحامًا"
+  ],
+  "con": [
+   "تجنّب جيلي تراوانغان (جزيرة حفلات)، واختر جيلي مينو أو جيلي إير",
+   "الخدمات أقل تطورًا من بالي",
+   "لم نجد مصدرًا لأفضل الأشهر (المذكورة تقدير من المناخ)"
+  ],
+  "src": [
+   "https://www.thejakartapost.com/news/2015/10/22/lombok-named-best-halal-tourism-destination",
+   "https://www.thejakartapost.com/news/2019/04/09/lombok-dubbed-indonesias-best-halal-destination.html",
+   "https://www.arabnews.com/travel/lombok-aims-to-be-the-new-bali-2619700",
+   "https://www.sayidaty.net/node/1830237",
+   "https://halalbooking.com/en/blog/explore-the-magnificent-island-of-lombok-in-indonesia-2"
+  ],
+  "h": [
+   {
+    "n": "la casa home stay",
+    "tier": 1,
+    "p": "€8",
+    "u": "",
+    "ll": [
+     -8.5264,
+     116.0699
+    ]
+   },
+   {
+    "n": "Qunci Villas Resort",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://www.expedia.com/lp/theme-vacations/honeymoon-vacations/11999/Lombok",
+    "ll": [
+     -8.4778,
+     116.0386
+    ]
+   },
+   {
+    "n": "Novotel Lombok Resort & Villas",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://au.trip.com/hotels/luxury/city/id/lombok.html",
+    "ll": null
+   },
+   {
+    "n": "Katamaran Resort",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/blog/explore-the-magnificent-island-of-lombok-in-indonesia-2",
+    "ll": null
+   },
+   {
+    "n": "Pullman Lombok Merujani Mandalika Beach Resort",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://au.trip.com/hotels/luxury/city/id/lombok.html",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lombok",
+   "https://en.wikivoyage.org/wiki/Senggigi"
+  ],
+  "hl": "أغلبية مسلمة ومطاعم بشهادة حلال. منتجع Katamaran قرب سنغيغي خالٍ من الكحول ويقدّم الحلال فقط (HalalBooking). جزر جيلي أقل جاهزية للحلال من سنغيغي.",
+  "tr": "منتجع بولمان في كوتا ماندليكا على بعد نحو 20 دقيقة من مطار لومبوك الدولي، وسنغيغي نحو ساعة بالسيارة.",
+  "bm": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "t": [
+   31,
+   31,
+   31,
+   31,
+   31,
+   30,
+   30,
+   30,
+   31,
+   31,
+   31,
+   31
+  ],
+  "r": null,
+  "st": "Mataram — ",
+  "u": "https://en.wikipedia.org/wiki/Mataram_(city)#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Camping_above_the_clouds_at_Rinjani.jpg/960px-Camping_above_the_clouds_at_Rinjani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Camping_above_the_clouds_at_Rinjani.jpg"
+  ],
+  "res": [
+   {
+    "n": "Holiday Resort Lombok",
+    "p": "US$67-102",
+    "u": "https://www.holidayresort-lombok.com",
+    "a": "",
+    "q": "Holiday Resort Lombok Lombok"
+   },
+   {
+    "n": "Kebun Villas",
+    "p": "Angsana US$250, Balsa US$300, Cendana (hotel villa",
+    "u": "https://www.kebunresort.com",
+    "a": "",
+    "q": "Kebun Villas Lombok"
+   },
+   {
+    "n": "Puri Mas Beach Resort",
+    "p": "US$75",
+    "u": "http://www.purimas-lombok.com",
+    "a": "",
+    "q": "Puri Mas Beach Resort Lombok"
+   },
+   {
+    "n": "Qunci Villas Resort",
+    "p": "US$80-275",
+    "u": "http://www.quncivillas.com",
+    "a": "",
+    "q": "Qunci Villas Resort Lombok"
+   }
+  ]
+ },
+ {
+  "k": "id_bandung",
+  "n": "باندونق وبونشاك — مرتفعات جاوة الباردة",
+  "city": null,
+  "ll": [
+   -6.91,
+   107.61
+  ],
+  "f": [
+   "جو معتدل على ارتفاع نحو 768 م",
+   "تل موكو وغابة صنوبر بونشاك بينتانغ بإطلالات الغروب",
+   "بحيرة كاوه بوتيه البركانية ومنتجعات الغابة في ليمبانغ"
+  ],
+  "v": "«مدينة الزهور» الباردة، وكتبت عنها وزارة السياحة الإندونيسية صفحة بالعربية موجّهة للسعوديين.",
+  "pro": [
+   "بيئة مسلمة والحلال هو الأصل",
+   "قريبة من جاكرتا بالقطار السريع",
+   "أسعار معتدلة"
+  ],
+  "con": [
+   "البقاء عند كاوه بوتيه لا يتجاوز 15 دقيقة بسبب الكبريت",
+   "لا محطة للقطار السريع داخل باندونق نفسها",
+   "لم نجد مصدرًا لأفضل الأشهر (المذكورة تقدير من المناخ)"
+  ],
+  "src": [
+   "https://www.indonesia.travel/sa-ar/travel-ideas/adventure/honeymoon-destinations-in-bandung/",
+   "https://www.okaz.com.sa/local/na/2225952",
+   "https://sg.trip.com/guide/transport/whoosh-train.html",
+   "https://en.antaranews.com/amp/news/298830/whoosh-fast-train-covers-jakarta-bandung-distance-in-40-minutes-vp"
+  ],
+  "h": [
+   {
+    "n": "Grafika Cikole",
+    "tier": 1,
+    "p": "IDR 850,000 · Indonesia.travel (تاريخ السعر غير مذكور)",
+    "u": "",
+    "su": "https://www.indonesia.travel/sa-ar/travel-ideas/adventure/honeymoon-destinations-in-bandung/",
+    "ll": null
+   },
+   {
+    "n": "Hotel Matahari",
+    "tier": 1,
+    "p": "Double rooms from Rp375,000 per night",
+    "u": "http://www.tamanwisatamatahari.net/hotel-matahari.html",
+    "ll": [
+     -6.65719,
+     106.91942
+    ]
+   },
+   {
+    "n": "Dulang Resort and Resto",
+    "tier": 2,
+    "p": "IDR 900,000–1,500,000 · Indonesia.travel (تاريخ السعر غير مذكور)",
+    "u": "",
+    "su": "https://www.indonesia.travel/sa-ar/travel-ideas/adventure/honeymoon-destinations-in-bandung/",
+    "ll": null
+   },
+   {
+    "n": "Alfa Resort Hotel",
+    "tier": 2,
+    "p": "Double rooms from Rp565,000",
+    "u": "http://alfa-resort-puncak.com",
+    "ll": [
+     -6.6755,
+     106.95828
+    ]
+   },
+   {
+    "n": "InterContinental Bandung Dago Pakar",
+    "tier": 3,
+    "p": "IDR 1,000,000–4,000,000 · Indonesia.travel (تاريخ السعر غير مذكور)",
+    "u": "",
+    "su": "https://www.indonesia.travel/sa-ar/travel-ideas/adventure/honeymoon-destinations-in-bandung/",
+    "ll": null
+   },
+   {
+    "n": "Novus Giri Resort & Spa",
+    "tier": 3,
+    "p": "Double rooms from Rp1,450,000 per night",
+    "u": "http://novushotels.com/",
+    "ll": [
+     -6.72371,
+     107.03667
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Taman Bunga Nusantara",
+    "ll": [
+     -6.72719,
+     107.08205
+    ]
+   },
+   {
+    "n": "Cipanas Palace",
+    "ll": [
+     -6.73355,
+     107.04116
+    ]
+   },
+   {
+    "n": "Telaga Warna",
+    "ll": [
+     -6.70292,
+     106.99653
+    ]
+   },
+   {
+    "n": "Taman Safari Indonesia",
+    "ll": [
+     -6.7212,
+     106.9551
+    ]
+   },
+   {
+    "n": "Wisata Agro Gunung Mas",
+    "ll": [
+     -6.70337,
+     106.96907
+    ]
+   },
+   {
+    "n": "Kebun Raya Cibodas",
+    "ll": [
+     -6.74127,
+     107.00541
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bandung",
+   "https://en.wikivoyage.org/wiki/Puncak"
+  ],
+  "hl": "منطقة أغلبيتها مسلمة والطعام حلال عمومًا والمساجد في كل مكان.",
+  "tr": "قطار Whoosh السريع من محطة حليم في جاكرتا نحو 40–46 دقيقة، ثم قطار مكوكي من بادالارانغ إلى باندونق؛ تذكرة الدرجة الاقتصادية المميزة نحو 150,000 روبية (تسعير متغير). بالطريق أو القطار العادي نحو 3 ساعات.",
+  "bm": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "t": [
+   28,
+   28,
+   29,
+   29,
+   29,
+   29,
+   29,
+   29,
+   30,
+   30,
+   29,
+   29
+  ],
+  "r": [
+   14,
+   15,
+   19,
+   18,
+   14,
+   9,
+   7,
+   6,
+   7,
+   13,
+   9,
+   18
+  ],
+  "st": "Bandung (Husein Sastranegara International Airport) (elevation , 2013–2023) — Meteomanz",
+  "u": "https://en.wikipedia.org/wiki/Bandung#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bandung_View_dari_Gedung_Wisma_HSBC_Asia_Afrika_4.jpg/960px-Bandung_View_dari_Gedung_Wisma_HSBC_Asia_Afrika_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Bandung_View_dari_Gedung_Wisma_HSBC_Asia_Afrika_4.jpg"
+  ],
+  "res": [
+   {
+    "n": "Alfa Resort Hotel",
+    "p": "Double rooms from Rp565,000",
+    "u": "http://alfa-resort-puncak.com",
+    "a": "",
+    "q": "Alfa Resort Hotel Bandung"
+   },
+   {
+    "n": "Novus Giri Resort & Spa",
+    "p": "Double rooms from Rp1,450,000 per night",
+    "u": "http://novushotels.com/",
+    "a": "",
+    "q": "Novus Giri Resort & Spa Bandung"
+   },
+   {
+    "n": "Puncak Pass Resort",
+    "p": "Double rooms from Rp1,561,600",
+    "u": "http://puncakpassresort.com/",
+    "a": "",
+    "q": "Puncak Pass Resort Bandung"
+   },
+   {
+    "n": "Villa Hijau",
+    "p": "Weekdays Rp700,000 per night, weekends Rp800,000 p",
+    "u": "https://www.facebook.com/Hotel-Cianjur-Puncak-Bali-Villa-Hijau-Cisarua--27706656589/",
+    "a": "",
+    "q": "Villa Hijau Bandung"
+   }
+  ]
+ }
+]

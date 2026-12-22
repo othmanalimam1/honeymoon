@@ -1,22 +1,46 @@
-# يولّد country_data.html من بيانات OpenStreetMap وأسعار الفنادق
-import json,sys,datetime
-import os
-ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-osm=sys.argv[1] if len(sys.argv)>2 else os.path.join(ROOT,"data","osm.json")
-pr=sys.argv[2] if len(sys.argv)>2 else os.path.join(ROOT,"data","prices.json")
-O=json.load(open(osm,encoding="utf-8"));O["_date"]=datetime.date.today().isoformat()
-P=json.load(open(pr,encoding="utf-8"));P.pop("tiers",None)
-wp=os.path.join(ROOT,"data","wikidata.json")
-W=json.load(open(wp,encoding="utf-8")) if os.path.exists(wp) else {}
-ap=os.path.join(ROOT,"data","airports.json")
-AIR=json.load(open(ap,encoding="utf-8")) if os.path.exists(ap) else {}
-fp=os.path.join(ROOT,"data","flights.json")
-FLP=json.load(open(fp,encoding="utf-8")) if os.path.exists(fp) else {}
-W={k:[{kk:x[kk] for kk in("id","ar","en","ll","img","arw") if x.get(kk)} for x in v] for k,v in W.items() if k!="_date"}
+"""يولّد من data/: ملفًا لكل دولة d/<slug>.json (المناطق والحلال والمعالم وأسعار الفنادق والمطارات)،
+وملف أسعار تذاكرها d/<slug>.fl.json، وفهرسًا خفيفًا في country_data.html يدخل في index.html.
+DV = {الدولة:[slug, بصمة ملف الدولة, بصمة ملف التذاكر]}؛ البصمة في الرابط ?v= فلا يُستعمل ملف مخزّن قديم بعد التحديث."""
+import json,os,hashlib,glob
+import regions
+ROOT=regions.ROOT
+def rd(n):
+  p=os.path.join(ROOT,"data",n)
+  if not os.path.exists(p):return {}
+  with open(p,encoding="utf-8") as f:return json.load(f)
+dump=lambda o:json.dumps(o,ensure_ascii=False,separators=(",",":"))
+REG=regions.load();SLUG={c:s for s,c in regions.index()}
+O=rd("osm.json");P=rd("prices.json");A=rd("airports.json");F=rd("flights.json");CL=rd("climate.json")
+W={k:[{kk:x[kk] for kk in("id","ar","en","ll","img","arw") if x.get(kk)} for x in v] for k,v in rd("wikidata.json").items() if k!="_date"}
 # صور بديلة لمعالم صورتها في ويكيبيديا خريطة وليست صورة (تبقى بعد كل تحديث أسبوعي)
 IMGFIX={"Q129296":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Oia%2C_Santorini_HDR_sunset.jpg/500px-Oia%2C_Santorini_HDR_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"}
 for v in W.values():
   for x in v:
     if x.get("id") in IMGFIX:x["img"]=IMGFIX[x["id"]]
-open(os.path.join(ROOT,"country_data.html"),"w",encoding="utf-8").write("<script>const OSM="+json.dumps(O,ensure_ascii=False,separators=(",",":"))+";const WD="+json.dumps(W,ensure_ascii=False,separators=(",",":"))+";const PR="+json.dumps(P,ensure_ascii=False,separators=(",",":"))+";const AIR="+json.dumps(AIR,ensure_ascii=False,separators=(",",":"))+";const FLP="+json.dumps(FLP,ensure_ascii=False,separators=(",",":"))+";</script>\n")
-print("ok",len(O)-1)
+def climate(r):
+  """يكمل الناقص فقط من Open-Meteo: المناخ كاملًا لمنطقة بلا جدول، أو أيام المطر وحدها"""
+  c=CL.get(r["k"])
+  if not c or r.get("city"):return
+  if not r.get("t"):r.update(t=c["t"],r=c["r"],st=c["st"],u=c["u"])
+  elif not r.get("r"):r["r"]=c["r"];r["rs"]=c["st"]
+OUT=os.path.join(ROOT,"d");os.makedirs(OUT,exist_ok=True);keep=set()
+def out(name,o):
+  t=dump(o);keep.add(name)
+  with open(os.path.join(OUT,name),"w",encoding="utf-8",newline="\n") as f:f.write(t)
+  return hashlib.sha256(t.encode()).hexdigest()[:10]
+LIGHT={};DV={}
+for c,L in REG.items():
+  s=SLUG[c];ks=[r["k"] for r in L]
+  for r in L:climate(r)
+  pick=lambda S:{k:S[k] for k in ks if k in S}
+  hot={h["n"]+"|"+r["k"]:P["hotel"][h["n"]+"|"+r["k"]] for r in L for h in r["h"] if h["n"]+"|"+r["k"] in P.get("hotel",{})}
+  air=pick(A);dst={a[0] for v in air.values() for a in v}
+  DV[c]=[s,out(s+".json",{"r":L,"o":pick(O),"od":O.get("_date",""),"w":pick(W),"p":hot,"a":air}),
+         out(s+".fl.json",{"date":F.get("_date",""),"f":{k:v for k,v in F.items() if k[0]!="_" and k.split("-")[1] in dst}})]
+  # الفهرس: ما تحتاجه الرئيسية والمفضلة قبل فتح الدولة (من الفعاليات: الشهر فقط)
+  LIGHT[c]=[{k:v for k,v in(("k",r["k"]),("n",r["n"]),("city",r.get("city")),("img",r["img"][:1] if r.get("img") else None),("ev",[[e[0]] for e in r.get("ev",[])])) if v} for r in L]
+for p in glob.glob(os.path.join(OUT,"*.json")):
+  if os.path.basename(p) not in keep:os.remove(p)
+with open(os.path.join(ROOT,"country_data.html"),"w",encoding="utf-8",newline="\n") as f:
+  f.write("<script>const REG="+dump(LIGHT)+";const DV="+dump(DV)+";const PR="+dump({"date":P["date"],"src":P["src"],"hotel":{}})+";const RES={},OSM={},WD={},AIR={},FLP={};</script>\n")
+print("ok",len(DV),"countries",sum(map(len,LIGHT.values())),"regions")

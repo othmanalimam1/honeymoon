@@ -1,4 +1,4 @@
-# يضيف مناطق جديدة إلى core.html من ملف مواصفات (JSON) كتبناه من نتائج البحث المعمّق
+# يضيف مناطق جديدة إلى data/regions/ من ملف مواصفات (JSON) كتبناه من نتائج البحث المعمّق
 # الاستخدام: python data/add_regions.py data/new_regions.json
 # لكل منطقة: الفنادق المذكورة في البحث + فنادق ومعالم ويكي فوياج بإحداثياتها + جدول المناخ من ويكيبيديا + صورة حرة
 try:
@@ -94,10 +94,7 @@ def image(title):
     if "thumbnail" in p:return[p["thumbnail"]["source"],"https://commons.wikimedia.org/wiki/File:"+urllib.parse.quote(p["pageimage"])]
   return None
 spec=json.load(open(sys.argv[1],encoding="utf-8"))
-core=os.path.join(ROOT,"core.html");s=open(core,encoding="utf-8").read()
-def span(name):
-  i=s.find(f"const {name}=")+len(name)+7;obj,end=json.JSONDecoder().raw_decode(s[i:]);return obj,i,i+end
-REG,_,_=span("REG");RES,_,_=span("RES")
+import regions;REG=regions.load()
 have={r["k"] for L in REG.values() for r in L}
 for sp in spec:
   k=sp["k"]
@@ -136,10 +133,7 @@ for sp in spec:
   REG.setdefault(sp["c"],[]).append(r)
   res=[{"n":l["name"],"p":l["price"][:50],"u":url_ok(l["url"]),"a":"","q":l["name"]+" "+(pages[0] if pages else sp["n"])} for l in L if l["sec"].lower()=="sleep" and re.search(r"resort|villa",l["name"]+" "+(l["sub"] or ""),re.I)][:4]
   for x in sp.get("resorts",[]):res.insert(0,{"n":x["n"],"p":x.get("p",""),"u":x.get("u",""),"a":"","q":x["n"]+" "+sp["n"].split(" — ")[0]})
-  if res:RES[k]=res[:5]
+  if res:r["res"]=res[:5]
   print(f"{sp['c']} | {k}: hotels {len(H)} sights {len(see)} climate {'own' if r.get('t') else ('city '+str(r.get('city')))} img {'yes' if img else 'no'}",flush=True)
 # إعادة الكتابة
-for name,obj in(("REG",REG),("RES",RES)):
-  i=s.find(f"const {name}=")+len(name)+7;_,end=json.JSONDecoder().raw_decode(s[i:])
-  s=s[:i]+json.dumps(obj,ensure_ascii=False)+s[i+end:]
-open(core,"w",encoding="utf-8").write(s);print("core.html updated")
+regions.save(REG);print("data/regions updated")

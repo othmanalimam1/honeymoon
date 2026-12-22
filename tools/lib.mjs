@@ -1,12 +1,19 @@
-// يقرأ بيانات التطبيق من index.html بدون طباعتها
+// يقرأ بيانات التطبيق من index.html وd/ بدون طباعتها
 import fs from "fs"; import vm from "vm"; import path from "path"; import {fileURLToPath} from "url";
 export const ROOT=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 export const scripts=()=>[...fs.readFileSync(path.join(ROOT,"index.html"),"utf8").matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m=>m[1]);
-export function load(){
-  const js=scripts().join("\n;\n"), out={};
-  for(const n of ["D","REG","IMG","OSM","WD","PR","AIR","FLP"]){
+export function load(){ // الفهرس من index.html + تفاصيل كل دولة من d/
+  const js=scripts().join("\n;\n"), out={RES:{},OSM:{},WD:{},AIR:{},FLP:{}};
+  for(const n of ["D","REG","IMG","DV","PR"]){
     const i=js.search(new RegExp("\\bconst "+n+"=")); if(i<0) throw Error("missing const "+n);
     const s=js.indexOf("=",i)+1; out[n]=evalStub("("+js.slice(s,end(js,s))+")");
+  }
+  out.LIGHT={...out.REG};
+  const rd=f=>JSON.parse(fs.readFileSync(path.join(ROOT,"d",f),"utf8"));
+  for(const [c,[slug]] of Object.entries(out.DV)){
+    const j=rd(slug+".json"), f=rd(slug+".fl.json");
+    out.REG[c]=j.r; for(const [to,from] of [["OSM",j.o],["WD",j.w],["AIR",j.a],["FLP",f.f]]) Object.assign(out[to],from);
+    Object.assign(out.PR.hotel,j.p); for(const r of j.r) if(r.res) out.RES[r.k]=r.res;
   }
   return out;
 }

@@ -1,0 +1,497 @@
+[
+ {
+  "k": "danang",
+  "n": "دانانغ وهوي آن",
+  "city": "دانانغ",
+  "f": null,
+  "v": null,
+  "pro": [
+   "منتجعات شاطئية وهوي آن على بعد 30 دقيقة",
+   "أسعار مناسبة"
+  ],
+  "con": [
+   "موسم أمطار من سبتمبر إلى ديسمبر",
+   "حارة صيفًا"
+  ],
+  "src": [
+   "https://audleytravel.com/vietnam/country-guides/honeymoons-in-vietnam",
+   "https://theknot.com/content/vietnam-honeymoon-guide"
+  ],
+  "h": [
+   {
+    "n": "Danang Backpackers Hostel",
+    "tier": 1,
+    "p": "US$6",
+    "u": "",
+    "ll": [
+     16.0695017,
+     108.2189807
+    ]
+   },
+   {
+    "n": "Dai A Hotel",
+    "tier": 2,
+    "p": "US$17-30",
+    "u": "",
+    "ll": [
+     16.0661,
+     108.2224
+    ]
+   },
+   {
+    "n": "My Khe Beach Hotel 1 and 2",
+    "tier": 2,
+    "p": "From US$18, breakfast included, air-con room with refrigerat",
+    "u": "",
+    "ll": [
+     16.06049,
+     108.2462
+    ]
+   },
+   {
+    "n": "Grand Tourane Hotel",
+    "tier": 3,
+    "p": "From US$100",
+    "u": "",
+    "ll": [
+     16.062516,
+     108.245888
+    ]
+   },
+   {
+    "n": "Hyatt Regency Da Nang",
+    "tier": 3,
+    "p": "From US$200",
+    "u": "",
+    "ll": [
+     16.01139,
+     108.26402
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Ba Na Hill Station",
+    "ll": [
+     16.02577,
+     108.0314
+    ]
+   },
+   {
+    "n": "Golden Bridge",
+    "ll": [
+     15.99486,
+     107.99625
+    ]
+   },
+   {
+    "n": "Dragon Bridge",
+    "ll": [
+     16.061111,
+     108.226667
+    ]
+   },
+   {
+    "n": "Han River Promenade",
+    "ll": [
+     16.06491,
+     108.22464
+    ]
+   },
+   {
+    "n": "Linh Ung Temple",
+    "ll": [
+     16.10032,
+     108.27799
+    ]
+   },
+   {
+    "n": "Marble Mountains",
+    "ll": [
+     16.00333,
+     108.2637
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Da_Nang"
+  ],
+  "ev": [
+   [
+    5,
+    "مهرجان دانانغ الدولي للألعاب النارية",
+    "دانانغ، نهر هان: ست ليالٍ تنافسية من أواخر مايو إلى يوليو",
+    "https://danangfantasticity.com/en/news/diff-2026-is-scheduled-to-take-place-from-may-30-to-july-11-2026"
+   ]
+  ],
+  "res": [
+   {
+    "n": "Red Beach Resort and Spa",
+    "p": "From US$72",
+    "u": "",
+    "a": "",
+    "q": "Red Beach Resort and Spa Da Nang"
+   },
+   {
+    "n": "Furama Resort",
+    "p": "From US$175",
+    "u": "",
+    "a": "",
+    "q": "Furama Resort Da Nang"
+   },
+   {
+    "n": "InterContinental Danang Sun Peninsula Resort",
+    "p": "From US$500",
+    "u": "",
+    "a": "",
+    "q": "InterContinental Danang Sun Peninsula Resort Da Nang"
+   },
+   {
+    "n": "Pullman Danang Beach Resort",
+    "p": "From US$400",
+    "u": "",
+    "a": "",
+    "q": "Pullman Danang Beach Resort Da Nang"
+   },
+   {
+    "n": "TIA Wellness Resort",
+    "p": "$300 and up",
+    "u": "",
+    "a": "",
+    "q": "TIA Wellness Resort Da Nang"
+   }
+  ]
+ },
+ {
+  "k": "hanoi",
+  "n": "هانوي",
+  "city": null,
+  "f": [
+   "الحي القديم وبحيرة هوان كيم",
+   "بوابة إلى خليج ها لونغ",
+   "مطبخ شوارع شهير"
+  ],
+  "v": "عاصمة تاريخية صاخبة ومليئة بالحياة.",
+  "pro": [
+   "فنادق بوتيك في الحي القديم",
+   "قريبة من خليج ها لونغ"
+  ],
+  "con": [
+   "الدراجات النارية في كل مكان والشوارع مزدحمة",
+   "صيف حار ورطب"
+  ],
+  "src": [
+   "https://www.foratravel.com/guides/YWDJKC/incredible-2-week-vietnam-honeymoon-itinerary-hanoi-ha-long-bay-hoi-an-and-phu-quoc-cam-le",
+   "https://audleytravel.com/vietnam/country-guides/honeymoons-in-vietnam"
+  ],
+  "h": [
+   {
+    "n": "Little Charm Hanoi Hostel",
+    "tier": 2,
+    "p": "From USD7",
+    "u": "http://littlecharmhanoihostel.com/",
+    "ll": [
+     21.03398,
+     105.84937
+    ]
+   },
+   {
+    "n": "Especen Hotel",
+    "tier": 2,
+    "p": "Doubles from 300,000 dong",
+    "u": "https://especenhotel.business.site",
+    "ll": [
+     21.029094,
+     105.848511
+    ]
+   },
+   {
+    "n": "Sofitel Legend Metropole Hanoi",
+    "tier": 3,
+    "p": "Rooms from USD 250 to 400; Suites from USD 650 to 3,750",
+    "u": "https://www.sofitel-legend-metropole-hanoi.com/",
+    "ll": [
+     21.025594624296357,
+     105.85553844529719
+    ]
+   },
+   {
+    "n": "Capella Hanoi",
+    "tier": 3,
+    "p": "Standard room USD 350; Suites from USD 500 to 4,000",
+    "u": "https://www.capellahotels.com/en/capella-hanoi",
+    "ll": [
+     21.025839422171895,
+     105.85670742386783
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Fine Arts Museum",
+    "ll": [
+     21.0306,
+     105.837
+    ]
+   },
+   {
+    "n": "Hồ Chí Minh Mausoleum",
+    "ll": [
+     21.036667,
+     105.834722
+    ]
+   },
+   {
+    "n": "Hồ Chí Minh Museum",
+    "ll": [
+     21.035693,
+     105.832624
+    ]
+   },
+   {
+    "n": "Hồ Chí Minh's Vestige in the Presidential Palace Area",
+    "ll": [
+     21.037901,
+     105.833547
+    ]
+   },
+   {
+    "n": "National Museum of Vietnamese History",
+    "ll": [
+     21.0253,
+     105.8589
+    ]
+   },
+   {
+    "n": "Vietnamese Women's Museum",
+    "ll": [
+     21.023463,
+     105.851619
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Hanoi"
+  ],
+  "t": [
+   20,
+   20,
+   23,
+   27,
+   31,
+   33,
+   33,
+   32,
+   31,
+   29,
+   25,
+   22
+  ],
+  "r": [
+   10,
+   12,
+   16,
+   14,
+   14,
+   15,
+   16,
+   17,
+   14,
+   11,
+   8,
+   5
+  ],
+  "st": "downtown Hanoi (Láng) (extremes 1910 - now) located in (Đống Đa district) — Vietnam Institute for Building Science and Technology",
+  "u": "https://en.wikipedia.org/wiki/Hanoi#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Hanoi_skyline_with_Ba_Vi_Mountain.jpg/960px-Hanoi_skyline_with_Ba_Vi_Mountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Hanoi_skyline_with_Ba_Vi_Mountain.jpg"
+  ]
+ },
+ {
+  "k": "vn_phuquoc",
+  "n": "فو كوك — جزيرة المنتجعات",
+  "city": null,
+  "ll": [
+   10.23,
+   103.96
+  ],
+  "f": [
+   "منتجعات شاطئية بأسعار متنوعة",
+   "مطاعم حلال في دونغ دونغ",
+   "منتجعات فينبيرل بزوايا حلال في البوفيه"
+  ],
+  "v": "جزيرة استوائية في جنوب فيتنام تتجه لاستقطاب السياح المسلمين.",
+  "pro": [
+   "مطعم حلال معتمد ومطعم ماليزي",
+   "منتجعات تقدّم الحلال عند الطلب",
+   "منتجعات تُخلي الغرف من الكحول عند الحجز عبر HalalBooking"
+  ],
+  "con": [
+   "لا مساجد كبيرة؛ بعض الفنادق تهيّئ مكانًا للصلاة",
+   "ادعاءات الحلال في المنتجعات منها هي",
+   "لم نجد مصدرًا لأفضل الأشهر (المذكورة تقدير من المناخ)"
+  ],
+  "src": [
+   "https://vinpearl.com/en/halal-food-in-phu-quoc",
+   "https://news.tuoitre.vn/vietnams-phu-quoc-urged-to-welcome-growing-muslim-tourist-market-103250925163451221.htm",
+   "https://halalbooking.com/en/blog/from-emerald-bays-to-golden-sands-vietnam-awaits",
+   "https://muslimtravelvietnam.com/articles/muslim-travel-vietnam-recommended-muslim-friendly-hotels-in-phu-quoc-island/"
+  ],
+  "h": [
+   {
+    "n": "Sea Sense Resort",
+    "tier": 2,
+    "p": "EUR 106 · HalalBooking ديسمبر 2026",
+    "u": "",
+    "su": "https://halalbooking.com/en/sea-sense-resort/p/309388",
+    "ll": null
+   },
+   {
+    "n": "The Shells Resort & Spa",
+    "tier": 2,
+    "p": "EUR 109 · HalalBooking ديسمبر 2026",
+    "u": "",
+    "su": "https://halalbooking.com/en/the-shells-resort-spa-phu-quoc/p/8895",
+    "ll": null
+   },
+   {
+    "n": "Sheraton Phu Quoc Long Beach Resort",
+    "tier": 3,
+    "p": "EUR 152 · HalalBooking ديسمبر 2026",
+    "u": "",
+    "su": "https://halalbooking.com/en/sheraton-phu-quoc-long-beach-resort/p/309606",
+    "ll": null
+   },
+   {
+    "n": "New World Phu Quoc Resort",
+    "tier": 3,
+    "p": "EUR 282 · HalalBooking ديسمبر 2026",
+    "u": "",
+    "su": "https://halalbooking.com/en/new-world-phu-quoc-resort/p/309698",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Chez Carole Resort",
+    "ll": [
+     10.29379,
+     103.90461
+    ]
+   },
+   {
+    "n": "Cua Can River",
+    "ll": [
+     10.28974,
+     103.91502
+    ]
+   },
+   {
+    "n": "An Thoi town",
+    "ll": [
+     10.04229,
+     104.01256
+    ]
+   },
+   {
+    "n": "Sunworld Cable Car",
+    "ll": [
+     10.02708,
+     104.00733
+    ]
+   },
+   {
+    "n": "Sao Beach",
+    "ll": [
+     10.05679,
+     104.03625
+    ]
+   },
+   {
+    "n": "Ong Lang Beach",
+    "ll": [
+     10.25672,
+     103.93871
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Phu_Quoc"
+  ],
+  "hl": "Halal Phu Quoc Restaurant (معتمد) وSri Mutiara الماليزي في دونغ دونغ. فينبيرل تقول إن في بوفيهاتها زوايا حلال (ادعاء المنتجع). لا مساجد كبيرة في الجزيرة.",
+  "tr": "منتجع The Shells يوفر نقلًا مجانيًا من المطار بحسب HalalBooking.",
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "t": [
+   31,
+   31,
+   32,
+   33,
+   32,
+   30,
+   30,
+   30,
+   30,
+   30,
+   31,
+   30
+  ],
+  "r": [
+   5,
+   4,
+   7,
+   12,
+   19,
+   21,
+   23,
+   24,
+   23,
+   22,
+   14,
+   6
+  ],
+  "st": "Phú Quốc — Vietnam Institute for Building Science and Technology",
+  "u": "https://en.wikipedia.org/wiki/Phú_Quốc#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bai-sao-phu-quoc-tuonglamphotos.jpg/960px-Bai-sao-phu-quoc-tuonglamphotos.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Bai-sao-phu-quoc-tuonglamphotos.jpg"
+  ],
+  "res": [
+   {
+    "n": "Eden Resort",
+    "p": "USD150",
+    "u": "http://www.edenresort.com.vn/",
+    "a": "",
+    "q": "Eden Resort Phu Quoc"
+   },
+   {
+    "n": "Mango Bay Resort",
+    "p": "USD90-150",
+    "u": "http://www.mangobayphuquoc.com/",
+    "a": "",
+    "q": "Mango Bay Resort Phu Quoc"
+   },
+   {
+    "n": "Paris Beach Resort",
+    "p": "USD20-40",
+    "u": "http://www.parisbeachresort.vn/",
+    "a": "",
+    "q": "Paris Beach Resort Phu Quoc"
+   },
+   {
+    "n": "Saigon Tourist Phu Quoc Resort",
+    "p": "From USD200",
+    "u": "http://www.sgphuquocresort.com.vn",
+    "a": "",
+    "q": "Saigon Tourist Phu Quoc Resort Phu Quoc"
+   }
+  ]
+ }
+]

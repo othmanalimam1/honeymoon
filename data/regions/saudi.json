@@ -1,0 +1,908 @@
+[
+ {
+  "k": "alula",
+  "n": "العلا",
+  "city": "العلا",
+  "f": null,
+  "v": null,
+  "pro": [
+   "مقابر الحجر محفوظة وأقل ازدحامًا من البتراء",
+   "محمية طبيعية للحياة البرية"
+  ],
+  "con": [
+   "جولات الباص الجماعية أقل خصوصية",
+   "الجولات اليومية غالية نسبيًا"
+  ],
+  "src": [
+   "https://www.lonelyplanet.com/articles/guide-to-alula-saudi-arabia",
+   "https://www.experiencealula.com/en/induction"
+  ],
+  "h": [
+   {
+    "n": "Golden SAYF AlUla",
+    "tier": 1,
+    "p": "USD 70+",
+    "u": "",
+    "su": "https://thesaudiatlas.com/budget-hotels-in-alula/",
+    "ll": null
+   },
+   {
+    "n": "Queen Hotel AlUla",
+    "tier": 1,
+    "p": "USD 70+",
+    "u": "",
+    "su": "https://thesaudiatlas.com/budget-hotels-in-alula/",
+    "ll": null
+   },
+   {
+    "n": "Cloud7 Residence AlUla",
+    "tier": 2,
+    "p": "USD 191+",
+    "u": "",
+    "su": "https://us.trip.com/hotels/star5/city/sa/al-ula.html",
+    "ll": null
+   },
+   {
+    "n": "Banyan Tree AlUla",
+    "tier": 2,
+    "p": "2000 SAR",
+    "u": "https://www.banyantree.com/saudi-arabia/alula",
+    "ll": [
+     26.7436,
+     37.849
+    ]
+   },
+   {
+    "n": "Our Habitas AlUla",
+    "tier": 3,
+    "p": "USD 870+ · نوفمبر 2026",
+    "u": "",
+    "su": "https://us.trip.com/hotels/star5/city/sa/al-ula.html",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Old City of Dadan",
+    "ll": [
+     26.646835961433368,
+     37.913874463571844
+    ]
+   },
+   {
+    "n": "Rock Carvings of Jabal Ikhmal",
+    "ll": [
+     26.685764400687518,
+     37.90689495363592
+    ]
+   },
+   {
+    "n": "Dadan Heritage Trail",
+    "ll": [
+     26.644158825724077,
+     37.91042417087227
+    ]
+   },
+   {
+    "n": "Old Town of Al-Ula",
+    "ll": [
+     26.625572,
+     37.914944
+    ]
+   },
+   {
+    "n": "Restored Hejaz Railway Station",
+    "ll": [
+     26.603097564651353,
+     37.94020186138489
+    ]
+   },
+   {
+    "n": "Harrat Viewpoint",
+    "ll": [
+     26.632339618085272,
+     37.896732026788655
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Al-Ula",
+   "https://en.wikivoyage.org/wiki/Al_Ula",
+   "https://en.wikivoyage.org/wiki/AlUla_(city)"
+  ],
+  "ev": [
+   [
+    12,
+    "شتاء طنطورة",
+    "العلا، البلدة القديمة: تراث وموسيقى وأضواء؛ ديسمبر–يناير (موعد 2026/27 لم يُعلن)",
+    "https://www.experiencealula.com/en/media/winter-at-tantora-2026"
+   ],
+   [
+    9,
+    "موسم تمور العلا",
+    "العلا: احتفاء بتراث النخيل والتمور؛ أواخر سبتمبر",
+    "https://www.experiencealula.com/en/media/alula-arts-festival-2026"
+   ],
+   [
+    11,
+    "سماء العلا",
+    "العلا: مناطيد ورصد نجوم في ليالٍ بلا قمر؛ أوائل نوفمبر",
+    "https://www.arabnews.pk/saudi-arabia/alula-skies-festival-returns-in-november-with-balloons-stargazing-and-night-sky-events-3002785"
+   ],
+   [
+    9,
+    "لحظات العلا",
+    "العلا: تقويم بأكثر من 200 فعالية من سبتمبر إلى فبراير",
+    "https://www.zawya.com/en/press-release/companies-news/alula-moments-reveals-2025-2026-calendar-a-year-of-culture-music-and-discovery-in-arabias-timeless-oasis-hnxfpqik"
+   ]
+  ],
+  "res": [
+   {
+    "n": "Red Mountains Farm Resort",
+    "p": "300 SAR",
+    "u": "",
+    "a": "",
+    "q": "Red Mountains Farm Resort Al-Ula"
+   }
+  ]
+ },
+ {
+  "k": "abha",
+  "n": "أبها والسودة",
+  "city": "أبها",
+  "f": null,
+  "v": null,
+  "pro": [
+   "ضباب وجو بارد في الصيف",
+   "تلفريك الحبلة وممشى الضباب"
+  ],
+  "con": [
+   "زحام شديد وارتفاع الأسعار في الصيف"
+  ],
+  "src": [
+   "https://arabnews.com/node/2563941",
+   "https://www.flynas.com/en/blog/travel-destinations/abha-top-attractions/"
+  ],
+  "h": [
+   {
+    "n": "Abha Garden Millennium",
+    "tier": 1,
+    "p": "292 ريال لشخصين · نوفمبر 2026",
+    "u": "",
+    "su": "https://rahhal.wego.com/blog/%D9%81%D9%86%D8%A7%D8%AF%D9%82-%D8%A3%D8%A8%D9%87%D8%A7-%D9%84%D8%B9%D8%B7%D9%84%D8%A9-%D9%85%D8%AB%D8%A7%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9/",
+    "ll": null
+   },
+   {
+    "n": "Golden Tulip Abha",
+    "tier": 2,
+    "p": "364 ريال (متوسط)",
+    "u": "",
+    "su": "https://rahhal.wego.com/blog/%D9%81%D9%86%D8%A7%D8%AF%D9%82-%D8%A3%D8%A8%D9%87%D8%A7-%D9%84%D8%B9%D8%B7%D9%84%D8%A9-%D9%85%D8%AB%D8%A7%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9/",
+    "ll": null
+   },
+   {
+    "n": "Midtown Majestic Garden Resort",
+    "tier": 2,
+    "p": "520 ريال+",
+    "u": "",
+    "su": "https://sa.trip.com/hotels/abha-hotel-detail-129157207/midtown-majestic-garden-resort/",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Abha_(Saudi_Arabia)",
+   "https://en.wikivoyage.org/wiki/Asir"
+  ]
+ },
+ {
+  "k": "sa_redsea",
+  "n": "السعودية — البحر الأحمر وأمالا",
+  "city": null,
+  "ll": [
+   25.55,
+   36.95
+  ],
+  "f": [
+   "أكثر من 90 جزيرة وشعاب فيها أكثر من 300 نوع من المرجان",
+   "تسعة منتجعات فاخرة مفتوحة حتى مارس 2026",
+   "فلل فوق الماء وخدمة خادم شخصي"
+  ],
+  "v": "عزلة جزيرية فاخرة جدًا في بحر بكر، داخل المملكة ودون جواز سفر.",
+  "pro": [
+   "فخامة عالمية داخل المملكة",
+   "الأسعار تشمل غالبًا الانتقال والإفطار",
+   "مطار خاص (البحر الأحمر الدولي)"
+  ],
+  "con": [
+   "باهظة: 800–2,600 دولار لليلة",
+   "بعض الجزر لا تُبلغ إلا بطائرة مائية أو قارب",
+   "سقف بمليون زائر سنويًا، فالحجز مبكر"
+  ],
+  "src": [
+   "https://raghdan.sa/en/news/the-red-sea-project-2026-the-complete-guide-to-resorts-islands-prices-and-how-to-get-there/",
+   "https://houseofsaud.com/travel/saudi-arabia-honeymoon/",
+   "https://whatsonsaudiarabia.com/2026/03/the-best-hotels-in-the-red-sea/"
+  ],
+  "h": [
+   {
+    "n": "Six Senses Southern Dunes",
+    "tier": 3,
+    "p": "5,734 ريال · 2026",
+    "u": "",
+    "su": "https://raghdan.sa/en/news/the-red-sea-project-2026-the-complete-guide-to-resorts-islands-prices-and-how-to-get-there/",
+    "ll": null
+   },
+   {
+    "n": "Desert Rock",
+    "tier": 3,
+    "p": "USD 1,200–1,500",
+    "u": "",
+    "su": "https://raghdan.sa/en/news/the-red-sea-project-2026-the-complete-guide-to-resorts-islands-prices-and-how-to-get-there/",
+    "ll": null
+   },
+   {
+    "n": "The St. Regis Red Sea Resort",
+    "tier": 3,
+    "p": "7,000 ريال · مارس 2026",
+    "u": "",
+    "su": "https://raghdan.sa/en/news/the-red-sea-project-2026-the-complete-guide-to-resorts-islands-prices-and-how-to-get-there/",
+    "ll": null
+   },
+   {
+    "n": "Nujuma, a Ritz-Carlton Reserve",
+    "tier": 3,
+    "p": "8,400 ريال · مارس 2026",
+    "u": "",
+    "su": "https://raghdan.sa/en/news/the-red-sea-project-2026-the-complete-guide-to-resorts-islands-prices-and-how-to-get-there/",
+    "ll": null
+   },
+   {
+    "n": "Shebara Resort",
+    "tier": 3,
+    "p": "6,000–9,000 ريال (أدلة)",
+    "u": "",
+    "su": "https://www.thesaudiguides.com/hotels/red-sea-resorts/",
+    "ll": null
+   },
+   {
+    "n": "منتجعات جزيرة شورى (Rosewood وFaena وJumeirah وSLS)",
+    "tier": 3,
+    "p": "USD 800–2,000 حسب الموسم",
+    "u": "",
+    "su": "https://raghdan.sa/en/news/the-red-sea-project-2026-the-complete-guide-to-resorts-islands-prices-and-how-to-get-there/",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/السعودية — البحر الأحمر وأمالا"
+  ],
+  "hl": "داخل المملكة: كل الطعام حلال ولا يقدَّم الكحول.",
+  "tr": "من جدة: طيران السعودية إلى مطار البحر الأحمر الدولي رحلتان أسبوعيًا (≈ 60 دقيقة)، أو بالسيارة ≈ 6 ساعات ثم قارب. الطائرة المائية 870 ريالًا للاتجاه الواحد.",
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "t": [
+   25,
+   26,
+   27,
+   30,
+   32,
+   33,
+   35,
+   35,
+   34,
+   33,
+   30,
+   27
+  ],
+  "r": [
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "st": "Al-Wajh Domestic Airport (1991–2020) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Al_Wajh#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Red_Sea_at_Umm_Lajj%2C_Saudi_Arabia_%2825%29.jpg/960px-Red_Sea_at_Umm_Lajj%2C_Saudi_Arabia_%2825%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Red_Sea_at_Umm_Lajj%2C_Saudi_Arabia_%2825%29.jpg"
+  ]
+ },
+ {
+  "k": "sa_jeddah",
+  "n": "السعودية — جدة: الكورنيش والبلد",
+  "city": null,
+  "ll": [
+   21.51,
+   39.17
+  ],
+  "f": [
+   "الكورنيش على البحر الأحمر",
+   "حي البلد التاريخي المسجل في اليونسكو",
+   "أوسع نطاق ميزانيات: 41–434 دولارًا لليلة"
+  ],
+  "v": "مدينة ساحلية مسترخية تجمع التراث بالمطاعم الراقية، وجهة عسل وعطلات طوال العام.",
+  "pro": [
+   "خيارات لكل الميزانيات",
+   "قريبة من الحرمين وقطار الحرمين",
+   "مطاعم راقية مثل Kuuru"
+  ],
+  "con": [
+   "حرارة ورطوبة الصيف",
+   "أسعار فنادق البلد تتقلب بشدة حسب الموسم"
+  ],
+  "src": [
+   "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/",
+   "https://houseofsaud.com/travel/saudi-arabia-honeymoon/",
+   "https://www.sayidaty.net/node/1137626"
+  ],
+  "h": [
+   {
+    "n": "City Center Plaza Aparthotel",
+    "tier": 1,
+    "p": "USD 41 · Wego سبتمبر 2026",
+    "u": "",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/",
+    "ll": null
+   },
+   {
+    "n": "Aluya Hotel",
+    "tier": 1,
+    "p": "USD 84 · Wego سبتمبر 2026",
+    "u": "",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/",
+    "ll": null
+   },
+   {
+    "n": "Prime Al Corniche",
+    "tier": 1,
+    "p": "USD 112 · Wego سبتمبر 2026",
+    "u": "",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/",
+    "ll": null
+   },
+   {
+    "n": "voco Jeddah Gate",
+    "tier": 2,
+    "p": "USD 145 · Wego سبتمبر 2026",
+    "u": "",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/",
+    "ll": null
+   },
+   {
+    "n": "Four Points by Sheraton Jeddah Corniche",
+    "tier": 2,
+    "p": "USD 174 · Wego سبتمبر 2026",
+    "u": "",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/",
+    "ll": null
+   },
+   {
+    "n": "Radisson Blu Jeddah Corniche",
+    "tier": 3,
+    "p": "USD 273 · Wego سبتمبر 2026",
+    "u": "",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/",
+    "ll": null
+   },
+   {
+    "n": "The Ritz-Carlton Jeddah",
+    "tier": 3,
+    "p": "USD 294 · Wego سبتمبر 2026",
+    "u": "",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/",
+    "ll": null
+   },
+   {
+    "n": "Rixos Obhur Jeddah Resort & Villas",
+    "tier": 3,
+    "p": "USD 434 · Wego سبتمبر 2026",
+    "u": "",
+    "su": "https://blog.wego.com/jeddahs-10-most-in-demand-hotels-right-now-live-september-2026-rates/",
+    "ll": null
+   },
+   {
+    "n": "Park Hyatt Jeddah",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://houseofsaud.com/travel/saudi-arabia-honeymoon/",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Souq al-Alawi",
+    "ll": [
+     21.54349,
+     39.17299
+    ]
+   },
+   {
+    "n": "Naseef House",
+    "ll": [
+     21.48389,
+     39.18778
+    ]
+   },
+   {
+    "n": "Abdul Raouf Khalil Museum",
+    "ll": [
+     21.5806,
+     39.1769
+    ]
+   },
+   {
+    "n": "House of Islamic Arts",
+    "ll": [
+     21.55647,
+     39.18404
+    ]
+   },
+   {
+    "n": "teamLab Borderless Jeddah",
+    "ll": [
+     21.5011,
+     39.18205
+    ]
+   },
+   {
+    "n": "King Fahd's Fountain",
+    "ll": [
+     21.51556,
+     39.145
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Jeddah"
+  ],
+  "hl": "داخل المملكة: كل الطعام حلال. يلزم إثبات الزواج لمشاركة الغرفة.",
+  "tr": "جدة نقطة الانطلاق. من الرياض: طيران اقتصادي 150–350 ريالًا تقريبًا، أو حافلة ≈ 135 ريالًا في 9–10 ساعات.",
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "t": [
+   29,
+   30,
+   32,
+   35,
+   37,
+   38,
+   39,
+   39,
+   37,
+   37,
+   33,
+   31
+  ],
+  "r": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1
+  ],
+  "st": "Jeddah (1991–2020, extremes 1991-present) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Jeddah#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Old_Jeddah_%28Al_Balad%29_architecture_3_Feb_2022.jpg/960px-Old_Jeddah_%28Al_Balad%29_architecture_3_Feb_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Old_Jeddah_%28Al_Balad%29_architecture_3_Feb_2022.jpg"
+  ],
+  "ev": [
+   [
+    6,
+    "موسم جدة",
+    "جدة: موسم صيفي بفعاليات ومنطقة واجهة بحرية؛ يونيو–أكتوبر (موعد 2026 غير رسمي)",
+    "https://platinumlist.net/guide/ar/jeddah-season-all-details/"
+   ]
+  ],
+  "res": [
+   {
+    "n": "The Signature Al Murjan Beach Resort Jeddah",
+    "p": "650-950 SAR",
+    "u": "https://m.facebook.com/AlMurjanBeachResort/",
+    "a": "",
+    "q": "The Signature Al Murjan Beach Resort Jeddah Jeddah"
+   },
+   {
+    "n": "Park Hyatt Jeddah–Marina, Club and Spa Resort",
+    "p": "1450 SAR",
+    "u": "https://www.hyatt.com/en-US/hotel/saudi-arabia/park-hyatt-jeddah-marina-club-and-spa/jedph",
+    "a": "",
+    "q": "Park Hyatt Jeddah–Marina, Club and Spa Resort Jeddah"
+   }
+  ]
+ },
+ {
+  "k": "sa_taif",
+  "n": "السعودية — الطائف: الهدا والشفا",
+  "city": null,
+  "ll": [
+   21.3,
+   40.38
+  ],
+  "f": [
+   "جبال السروات على ارتفاع نحو 2,000 م",
+   "موسم الورد الطائفي: مزارع وتقطير وسوق ورد",
+   "مصيف بارد ومشهورة بالعنب والتين والعسل"
+  ],
+  "v": "أجواء جبلية منعشة، وأجمل أوقاتها صباح موسم الورد، والمساء قد يبرد.",
+  "pro": [
+   "ساعتان فقط من جدة",
+   "موسم ورد فريد في الربيع",
+   "صيف معتدل"
+  ],
+  "con": [
+   "منتجعات الأزواج فيها قليلة وتقييماتها متوسطة",
+   "قائمة الفنادق المسعّرة غير متوفرة بعد",
+   "مواعيد مهرجان الورد 2027 لم تُعلن"
+  ],
+  "src": [
+   "https://blog.wego.com/taif-rose-festival/",
+   "https://www.arabnews.com/node/2637885/amp",
+   "https://www.flynas.com/ar/travel-ideas/honeymoon"
+  ],
+  "h": [
+   {
+    "n": "Awaliv International Hotel",
+    "tier": 1,
+    "p": "",
+    "u": "http://awalivhotels.com/",
+    "ll": [
+     21.28888,
+     40.41938
+    ]
+   },
+   {
+    "n": "Meral Oasis Resort",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://www.tripadvisor.com/HotelsList-Saudi_Arabia-Honeymoon-Resorts-zfp31416685.html",
+    "ll": null
+   },
+   {
+    "n": "Swiss Spirit Hotel & Suites Taif",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.swissspirithotels.com/hotels_details.php?slug=taif",
+    "ll": [
+     21.27312,
+     40.41217
+    ]
+   },
+   {
+    "n": "Intercontinental Taif",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.ihg.com/intercontinental/hotels/us/en/taif/tifha/hoteldetail",
+    "ll": [
+     21.37149,
+     40.46185
+    ]
+   },
+   {
+    "n": "Velar Inn Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.velarinn.com/en//",
+    "ll": [
+     21.45172,
+     40.50466
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Souk Okaz",
+    "ll": [
+     21.46788,
+     40.64559
+    ]
+   },
+   {
+    "n": "Abdullah Al-Suleiman Palace",
+    "ll": [
+     21.30271,
+     40.43835
+    ]
+   },
+   {
+    "n": "Al-Kateb House",
+    "ll": [
+     21.26937,
+     40.39937
+    ]
+   },
+   {
+    "n": "Bab Alrea",
+    "ll": [
+     21.27247,
+     40.4065
+    ]
+   },
+   {
+    "n": "Al Gadhi Rose Factory",
+    "ll": [
+     21.27042,
+     40.4028
+    ]
+   },
+   {
+    "n": "Ikrima Dam",
+    "ll": [
+     21.24333,
+     40.35806
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Taif"
+  ],
+  "hl": "داخل المملكة: كل الطعام حلال.",
+  "tr": "من جدة: بالسيارة ≈ ساعتان عبر مكة، أو طيران أقل من ساعة إلى مطار الطائف.",
+  "bm": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "ev": [
+   [
+    4,
+    "مهرجان الورد الطائفي",
+    "أُقيم 2026 من 29 مارس إلى 11 أبريل، ومواعيد 2027 لم تُعلن بعد",
+    "https://blog.wego.com/taif-rose-festival/"
+   ],
+   [
+    7,
+    "موسم الطائف «الطائف تبهج»",
+    "الطائف: أكثر من 170 فعالية في 4 مناطق؛ يوليو–أغسطس",
+    "https://rahhal.wego.com/blog/%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%81%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A3%D9%81%D8%B6%D9%84-%D9%88%D8%AC%D9%87/"
+   ]
+  ],
+  "t": [
+   23,
+   25,
+   28,
+   31,
+   34,
+   36,
+   36,
+   36,
+   35,
+   31,
+   27,
+   24
+  ],
+  "r": [
+   1,
+   0,
+   1,
+   4,
+   4,
+   1,
+   1,
+   2,
+   1,
+   2,
+   3,
+   1
+  ],
+  "st": "Ta'if (1991-2020) — World Meteorological Organization",
+  "u": "https://en.wikipedia.org/wiki/Taif#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81_%D9%85%D9%86_%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D9%87%D8%AF%D9%891.jpg/960px-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81_%D9%85%D9%86_%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D9%87%D8%AF%D9%891.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81_%D9%85%D9%86_%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D9%87%D8%AF%D9%891.jpg"
+  ]
+ },
+ {
+  "k": "sa_riyadh",
+  "n": "السعودية — الرياض والدرعية (لموسم الرياض)",
+  "city": null,
+  "ll": [
+   24.72,
+   46.64
+  ],
+  "f": [
+   "موسم الرياض (انطلق 21 أكتوبر 2026 لنحو 10 أسابيع)",
+   "مطاعم راقية مثل Zuma Riyadh مطعم العام 2025",
+   "رحلات صحراوية مثل حافة العالم"
+  ],
+  "v": "مدينة فعاليات وترفيه أكثر منها محطة رومانسية رئيسية؛ تصلح إضافة في أكتوبر–ديسمبر.",
+  "pro": [
+   "فعاليات كبرى في الموسم",
+   "مطاعم راقية",
+   "رحلات صحراوية قريبة"
+  ],
+  "con": [
+   "ليست محطة رومانسية رئيسية",
+   "حرارة الصيف فوق 40 درجة",
+   "لم نجمع أسعار فنادق الدرعية بعد"
+  ],
+  "src": [
+   "https://gulfnews.com/world/gulf/saudi/riyadh-season-2026-to-begin-on-october-21-with-10-weeks-of-entertainment-1.500689955",
+   "https://destinationksa.com/en/riyadh-season-2026-guide/",
+   "https://houseofsaud.com/travel/saudi-arabia-honeymoon/"
+  ],
+  "h": [
+   {
+    "n": "Almuthana",
+    "tier": 2,
+    "p": "From SR500",
+    "u": "http://www.almuthana.com/",
+    "ll": [
+     24.69181,
+     46.68293
+    ]
+   },
+   {
+    "n": "Swiss Spirit Hotel & Suites Metropolitan",
+    "tier": 2,
+    "p": "From SR 370 per night.",
+    "u": "https://www.swissspirithotels.com/metropolitan-riyadh",
+    "ll": [
+     24.80674,
+     46.62559
+    ]
+   },
+   {
+    "n": "Al Faisaliah Hotel, A Rosewood Hotel",
+    "tier": 3,
+    "p": "SR 1,400",
+    "u": "http://www.alfaisaliahhotels.com/en/alfaisaliah-hotel.html",
+    "ll": [
+     24.69036,
+     46.68411
+    ]
+   },
+   {
+    "n": "Ascott Rafal Olaya Riyadh",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.the-ascott.com/en/saudi-arabia/riyadh/ascott-rafal-olaya-riyadh/index.html",
+    "ll": [
+     24.80908,
+     46.62402
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Masmak Fortress",
+    "ll": [
+     24.6311,
+     46.7133
+    ]
+   },
+   {
+    "n": "Murabba Palace",
+    "ll": [
+     24.6465,
+     46.7093
+    ]
+   },
+   {
+    "n": "National Museum",
+    "ll": [
+     24.6472,
+     46.7108
+    ]
+   },
+   {
+    "n": "As-Sufaat",
+    "ll": [
+     24.63088,
+     46.71184
+    ]
+   },
+   {
+    "n": "Kingdom Centre",
+    "ll": [
+     24.71139,
+     46.67444
+    ]
+   },
+   {
+    "n": "Dirab Golf & Country Club",
+    "ll": [
+     24.43393,
+     46.49068
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Riyadh",
+   "https://en.wikivoyage.org/wiki/Diriyah"
+  ],
+  "hl": "داخل المملكة: كل الطعام حلال.",
+  "tr": "من جدة: طيران ≈ ساعة ونصف، اقتصادي 150–350 ريالًا تقريبًا.",
+  "bm": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "ev": [
+   [
+    10,
+    "موسم الرياض",
+    "انطلق 21 أكتوبر 2026 لنحو 10 أسابيع",
+    "https://gulfnews.com/world/gulf/saudi/riyadh-season-2026-to-begin-on-october-21-with-10-weeks-of-entertainment-1.500689955"
+   ],
+   [
+    9,
+    "اليوم الوطني السعودي",
+    "كل المدن وأكبرها الرياض وجدة: احتفالات وألعاب نارية وعروض جوية؛ 23 سبتمبر",
+    "https://blog.wego.com/saudi-public-holidays/"
+   ]
+  ],
+  "t": [
+   20,
+   24,
+   28,
+   34,
+   39,
+   43,
+   43,
+   44,
+   40,
+   35,
+   28,
+   22
+  ],
+  "r": [
+   2,
+   1,
+   3,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ],
+  "st": "Riyadh Old (1991–2020 normals) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Riyadh#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Riyadh_Region_-_Ad_Diriyah.svg/960px-Riyadh_Region_-_Ad_Diriyah.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Riyadh_Region_-_Ad_Diriyah.svg"
+  ]
+ }
+]

@@ -1,0 +1,58 @@
+<style>
+.ldg{padding:8px 0}.ldg i{display:block;border-radius:14px;background:var(--soft);margin:0 0 12px;animation:ldg 1.2s ease-in-out .15s infinite alternate;opacity:0}
+.ldg i:nth-child(1){height:52px}.ldg i:nth-child(2){height:120px}.ldg i:nth-child(3){height:200px}
+@keyframes ldg{from{opacity:.45}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.ldg i{animation:none;opacity:.7}}
+.lderr{text-align:center;padding:36px 12px}.lderr button{margin-top:12px}
+#offl{margin:0 16px 12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+#offl button,.lderr button{min-height:44px;border:1px solid var(--pri);background:#fff;color:var(--pri);border-radius:14px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
+#offl button:disabled{opacity:.7;cursor:default}
+</style>
+<script>
+/* ===== تحميل بيانات الدولة عند فتحها، وحفظها في الجوال للعمل بدون إنترنت =====
+   كل صفحة تحتاج تفاصيل المناطق تمر من ensure(c)، وبعدها تعمل باقي الدوال على REG وOSM وWD... كأن البيانات كانت موجودة. */
+const DCACHE="rahhal-data",READY={},WAITC={}; // نفس الاسم في sw.js
+const dPath=(c,fl)=>`d/${DV[c][0]}${fl?".fl":""}.json?v=${DV[c][fl?2:1]}`;
+const dUrl=(c,fl)=>new URL(dPath(c,fl),location.origin+location.pathname).href;
+const openDC=()=>window.caches?caches.open(DCACHE).catch(()=>null):Promise.resolve(null);
+async function getData(c,fl){const url=dUrl(c,fl),dc=await openDC();
+ const hit=dc&&await dc.match(url);if(hit)return hit.json();
+ try{const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),20000);let t;
+  try{const r=await fetch(url,{signal:ac.signal});if(!r.ok)throw Error("HTTP "+r.status);t=await r.text();}finally{clearTimeout(tm);}
+  const j=JSON.parse(t);
+  if(dc)try{await dc.put(url,new Response(t,{headers:{"Content-Type":"application/json"}}));
+   const p=new URL(url).pathname;for(const k of await dc.keys())if(k.url!==url&&new URL(k.url).pathname===p)await dc.delete(k);}catch(e){}
+  return j;
+ }catch(e){const old=dc&&await dc.match(url,{ignoreSearch:true});if(old)return old.json();throw e;}} // بدون إنترنت: آخر نسخة محفوظة ولو كانت أقدم
+function hydrate(c,j){for(const [to,from] of [[OSM,j.o],[WD,j.w],[PR.hotel,j.p],[AIR,j.a]])Object.assign(to,from);
+ OSM["@"+c]=j.od;j.r.forEach(r=>{if(r.res)RES[r.k]=r.res;fillCity(r);mergeWD(r);});
+ REG[c].splice(0,REG[c].length,...j.r);READY[c]=1;}
+function ensure(c){if(READY[c]||!DV[c])return Promise.resolve();if(WAITC[c])return WAITC[c];
+ getData(c,1).then(j=>{Object.assign(FLP,j.f);FLP["@"+c]=j.date;},()=>{FLP["@"+c]=0;}).then(()=>document.querySelectorAll(".fl").forEach(b=>{if(b.dataset.c===c)flRender(b);}));
+ return WAITC[c]=getData(c).then(j=>hydrate(c,j)).finally(()=>{delete WAITC[c];});}
+const _showTopL=showTop;
+showTop=function(){const t=STK[STK.length-1],c=t&&t[0]!=="city"?t[1]:null;
+ if(!c||READY[c]||!DV[c])return _showTopL();
+ const pg=$("#page"),k=t[0]==="region"?REG[c][t[2]].k:null,top=()=>STK[STK.length-1]===t;
+ pg.style.display="block";pg.scrollTop=0;$("#ptitle").textContent=c;
+ $("#pbody").innerHTML=`<div class="ldg" role="status" aria-label="جارٍ تحميل ${c}"><i></i><i></i><i></i></div>`;
+ const fail=()=>{if(top())$("#pbody").innerHTML=`<div class="lderr" role="alert"><p><b>ما قدرنا نحمّل بيانات ${c}.</b><br>تأكد من اتصالك بالإنترنت ثم حاول مرة ثانية.</p><button onclick="showTop()">حاول مرة ثانية</button></div>`;};
+ ensure(c).then(()=>{if(k){const i=REG[c].findIndex(r=>r.k===k);if(i<0)return fail();t[2]=i;}if(top())showTop();},fail);};
+const _openCmpL=openCmp;
+openCmp=function(){const need=CMP.map(regionByName).filter(x=>x&&!READY[x[0]]).map(x=>x[0]);if(!need.length)return _openCmpL();
+ Promise.all(need.map(ensure)).then(()=>{if(CMP.length===2)_openCmpL();},()=>toast("المقارنة تحتاج اتصالًا بالإنترنت لتحميل بيانات الوجهتين"));};
+/* ---- حفظ كل الدول قبل السفر ---- */
+(function(){const el=document.createElement("div");el.id="offl";el.innerHTML='<button type="button"></button><span role="status"></span>';$(".hint").after(el);
+ const b=el.firstChild,msg=el.lastChild,all=Object.keys(DV).flatMap(c=>[[c,0],[c,1]]);
+ if(!window.caches){el.remove();return;}
+ async function state(){const dc=await openDC();if(!dc){el.remove();return;}
+  const ks=(await dc.keys()).map(k=>k.url),have=new Set(ks),paths=new Set(ks.map(u=>new URL(u).pathname));
+  const fresh=all.every(([c,f])=>have.has(dUrl(c,f))),any=all.every(([c,f])=>paths.has(new URL(dUrl(c,f)).pathname));
+  b.hidden=fresh;b.disabled=false;b.textContent=any?"حدّث البيانات المحفوظة":"حمّل كل الدول للسفر";
+  msg.textContent=fresh?"كل الدول محفوظة في جوالك وتفتح بدون إنترنت":any?"المحفوظ عندك يفتح بدون إنترنت، وفيه تحديث أحدث":"لتفتحها بدون إنترنت (النصوص والأسعار، بدون الصور والخرائط)";}
+ b.onclick=async()=>{b.disabled=true;let i=0,done=0,bad=0;if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});
+  const dc=await openDC();
+  const work=async()=>{while(i<all.length){const[c,f]=all[i++];try{await getData(c,f);if(!await dc.match(dUrl(c,f)))bad++;}catch(e){bad++;}msg.textContent=`جارٍ الحفظ ${Math.round(++done/all.length*100)}%`;}};
+  await Promise.all([1,2,3,4,5,6].map(work));await state();if(bad)msg.textContent=`ما انحفظ ${bad} ملف من ${all.length}. تأكد من الاتصال وحاول مرة ثانية.`;};
+ state();window.addEventListener("focus",state);})();
+</script>

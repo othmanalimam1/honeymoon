@@ -1,0 +1,297 @@
+[
+ {
+  "k": "paris",
+  "n": "باريس — برج إيفل والسين",
+  "city": "باريس",
+  "f": null,
+  "v": null,
+  "pro": [
+   "أجواء رومانسية ومعالم شهيرة",
+   "الربيع وأول الخريف أفضل توقيت"
+  ],
+  "con": [
+   "ازدحام وارتفاع الأسعار في الصيف",
+   "النشالون في المترو والمعالم، حتى أعلى برج إيفل"
+  ],
+  "src": [
+   "https://theknot.com/content/paris-honeymoon-weather-travel-guide",
+   "https://www.sheknows.com/love-and-sex/articles/988317/honeymoon-travel-guide-to-paris-france"
+  ],
+  "h": [
+   {
+    "n": "Hotel de l'Alma",
+    "tier": 1,
+    "p": "",
+    "u": "http://alma-paris-hotel.com/",
+    "ll": null
+   },
+   {
+    "n": "Timhôtel Best Western Tour Eiffel Invalides",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "ll": [
+     48.859321,
+     2.310303
+    ]
+   },
+   {
+    "n": "Grand Hotel Leveque",
+    "tier": 2,
+    "p": "€75-150.",
+    "u": "http://www.hotel-leveque.com/",
+    "ll": null
+   },
+   {
+    "n": "Hotel Le Bellechasse Saint-Germain",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.lebellechasse.com/",
+    "ll": [
+     48.85964,
+     2.324131
+    ]
+   },
+   {
+    "n": "Hôtel Saint-Dominique",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hotelstdominique.com/",
+    "ll": [
+     48.859868,
+     2.308786
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "La Tour Eiffel",
+    "ll": [
+     48.8583,
+     2.2944
+    ]
+   },
+   {
+    "n": "l'Assemblée Nationale",
+    "ll": [
+     48.862192,
+     2.318716
+    ]
+   },
+   {
+    "n": "Hôtel des Invalides",
+    "ll": [
+     48.855,
+     2.3125
+    ]
+   },
+   {
+    "n": "World Heritage Centre",
+    "ll": [
+     48.8494,
+     2.30611
+    ]
+   },
+   {
+    "n": "Musée de l'Armée",
+    "ll": [
+     48.85694444,
+     2.31277778
+    ]
+   },
+   {
+    "n": "Musée d'Orsay",
+    "ll": [
+     48.86,
+     2.326389
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Paris/7th_arrondissement"
+  ]
+ },
+ {
+  "k": "nice",
+  "n": "نيس — الريفييرا الفرنسية",
+  "city": null,
+  "f": [
+   "كورنيش البروموناد ديزانغليه على البحر المتوسط",
+   "البلدة القديمة وسوق الزهور",
+   "قرى الريفييرا وموناكو على بعد قطار قصير"
+  ],
+  "v": "مدينة ساحلية مشمسة وأهدأ من باريس، تصلح لتكملة الرحلة بعدها.",
+  "pro": [
+   "فنادقها أرخص من باريس",
+   "كل الريفييرا على بعد ساعة بالقطار"
+  ],
+  "con": [
+   "ازدحام شديد في يوليو وأغسطس",
+   "القطارات ممتلئة في عطلات نهاية الأسبوع صيفًا"
+  ],
+  "src": [
+   "https://theknot.com/content/french-riviera-honeymoon-weather-travel-guide",
+   "https://www.fodors.com/community/europe/december-france-honeymoon-1072893/"
+  ],
+  "h": [
+   {
+    "n": "Backpacker's Hostel Chez Patrick",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.backpackerschezpatrick.com/",
+    "ll": null
+   },
+   {
+    "n": "Hotel Riviera Nice - Best Western Collection",
+    "tier": 2,
+    "p": "€190 - 243+",
+    "u": "https://www.hotelrivieracollection.com/",
+    "ll": [
+     43.702805,
+     7.259392
+    ]
+   },
+   {
+    "n": "Hotel Anis",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotel-anis.com/",
+    "ll": [
+     43.679307,
+     7.2241902
+    ]
+   },
+   {
+    "n": "Le Grimaldi Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.le-grimaldi.com/",
+    "ll": [
+     43.699222,
+     7.264761
+    ]
+   },
+   {
+    "n": "La Perouse",
+    "tier": 3,
+    "p": "€134 - 629",
+    "u": "https://www.hotel-la-perouse.com/",
+    "ll": [
+     43.693859,
+     7.279279
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Colline du Château",
+    "ll": [
+     43.69577,
+     7.28014
+    ]
+   },
+   {
+    "n": "Parc Phoenix",
+    "ll": [
+     43.66839,
+     7.2184
+    ]
+   },
+   {
+    "n": "Musée des Arts Asiatiques",
+    "ll": [
+     43.66814,
+     7.216
+    ]
+   },
+   {
+    "n": "Musée Marc Chagall",
+    "ll": [
+     43.70914,
+     7.26986
+    ]
+   },
+   {
+    "n": "Musée Matisse",
+    "ll": [
+     43.71939,
+     7.2763
+    ]
+   },
+   {
+    "n": "Musée d’Archéologie de Nice",
+    "ll": [
+     43.71921,
+     7.27558
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Nice"
+  ],
+  "t": [
+   13,
+   14,
+   15,
+   17,
+   21,
+   25,
+   28,
+   28,
+   25,
+   21,
+   17,
+   14
+  ],
+  "r": [
+   6,
+   5,
+   5,
+   6,
+   5,
+   4,
+   2,
+   2,
+   5,
+   8,
+   9,
+   6
+  ],
+  "st": "Nice (Nice Côte d'Azur Airport), elevation: , 1991–2020 normals, extremes 1942–present — Météo-France",
+  "u": "https://en.wikipedia.org/wiki/Nice#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Promenade_des_Anglais_Nice_IMG_1255.jpg/960px-Promenade_des_Anglais_Nice_IMG_1255.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_Nice_IMG_1255.jpg"
+  ],
+  "ev": [
+   [
+    2,
+    "مهرجان الليمون في مونتون",
+    "مونتون (30 دقيقة من نيس): مجسمات من الحمضيات ومسيرات؛ 13–28 فبراير 2027",
+    "https://www.fete-du-citron.com/Jardins-de-Lumieres.html?lang=en"
+   ],
+   [
+    2,
+    "كرنفال نيس ومعارك الزهور",
+    "نيس: مسيرات ومعارك زهور بشعار «يحيا الحب» 9–28 فبراير 2027؛ ازدحام وأجواء صاخبة",
+    "https://www.france.fr/en/article/not-to-be-missed-events-cote-azur-winter/"
+   ]
+  ],
+  "res": [
+   {
+    "n": "Villa Saint Exupery",
+    "p": "",
+    "u": "http://www.villahostels.com",
+    "a": "",
+    "q": "Villa Saint Exupery Nice"
+   },
+   {
+    "n": "Goldstar Resort & Suites",
+    "p": "",
+    "u": "http://www.hotel-goldstar-nice.com/",
+    "a": "",
+    "q": "Goldstar Resort & Suites Nice"
+   }
+  ]
+ }
+]

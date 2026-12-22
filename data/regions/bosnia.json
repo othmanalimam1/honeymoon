@@ -1,0 +1,307 @@
+[
+ {
+  "k": "sarajevo",
+  "n": "سراييفو",
+  "city": "سراييفو",
+  "f": null,
+  "v": null,
+  "pro": [
+   "تاريخ إسلامي وأكل حلال وأدلاء بالعربية",
+   "هروب من حر الخليج صيفًا وأسعار رخيصة"
+  ],
+  "con": [
+   "اليورو غير مقبول غالبًا — خذ نقودًا محلية"
+  ],
+  "src": [
+   "https://salaamgateway.com/story/top-reasons-why-bosnia-and-herzegovina-is-southern-europes-dream-destination",
+   "https://blog.wego.com/things-to-do-in-sarajevo-mostar-bosnia/"
+  ],
+  "h": [
+   {
+    "n": "Haris Youth Hostel",
+    "tier": 1,
+    "p": "Dorm 18 KM ppn, private rooms 40 KM ppn",
+    "u": "http://www.hyh.ba/",
+    "ll": [
+     43.8621021,
+     18.4390609
+    ]
+   },
+   {
+    "n": "Garni Hotel Konak",
+    "tier": 2,
+    "p": "B&B double from 140 KM",
+    "u": "http://www.konak.ba/",
+    "ll": [
+     43.8599716,
+     18.4297667
+    ]
+   },
+   {
+    "n": "Hotel Michele",
+    "tier": 2,
+    "p": "B&B double 120 KM",
+    "u": "http://www.hotelmichele.ba/",
+    "ll": [
+     43.8615903,
+     18.4224953
+    ]
+   },
+   {
+    "n": "Hotel Holiday",
+    "tier": 3,
+    "p": "236 KM",
+    "u": "http://www.hotelholiday.ba",
+    "ll": [
+     43.8564247,
+     18.4035641
+    ]
+   },
+   {
+    "n": "Novotel Sarajevo Bristol",
+    "tier": 3,
+    "p": "B&B double from 180 KM",
+    "u": "http://www.bristolsarajevo.com",
+    "ll": [
+     43.8528,
+     18.3897
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Avaz Twist Tower",
+    "ll": [
+     43.86093,
+     18.40194
+    ]
+   },
+   {
+    "n": "Sebilj",
+    "ll": [
+     43.85971,
+     18.43122
+    ]
+   },
+   {
+    "n": "Sacred Heart Cathedral",
+    "ll": [
+     43.859444,
+     18.425278
+    ]
+   },
+   {
+    "n": "Morića Inn",
+    "ll": [
+     43.8597,
+     18.4301
+    ]
+   },
+   {
+    "n": "Clock Tower",
+    "ll": [
+     43.8592,
+     18.4286
+    ]
+   },
+   {
+    "n": "Tašlihan",
+    "ll": [
+     43.8585,
+     18.428
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sarajevo"
+  ],
+  "ev": [
+   [
+    7,
+    "ليالي باشتشارشيا",
+    "سراييفو: أكبر مهرجان ثقافي في الحي العثماني طوال يوليو؛ موسيقى وفلكلور",
+    "https://bascarsijskenoci.bkc.ba/en"
+   ],
+   [
+    8,
+    "مهرجان سراييفو السينمائي",
+    "سراييفو: أجواء صيفية حول المدينة القديمة منتصف أغسطس؛ محتوى الأفلام متفاوت",
+    "https://sarajevo.travel/en/event/sarajevo-film-festival-2026/19065"
+   ]
+  ]
+ },
+ {
+  "k": "mostar",
+  "n": "موستار",
+  "city": null,
+  "f": [
+   "الجسر القديم (يونسكو) والقفز منه",
+   "بلدة عثمانية على نهر نيريتفا",
+   "شلالات كرافيتسا القريبة"
+  ],
+  "v": "بلدة عثمانية ساحرة، وأجمل إن بقيت فيها ليلة.",
+  "pro": [
+   "تاريخ إسلامي جميل",
+   "اليورو مقبول غالبًا"
+  ],
+  "con": [
+   "أحر من سراييفو صيفًا",
+   "معظم الزوار يأتون يومًا واحدًا فتزدحم نهارًا"
+  ],
+  "src": [
+   "https://blog.wego.com/things-to-do-in-sarajevo-mostar-bosnia/",
+   "https://www.theculturetrip.com/europe/bosnia-herzegovina/articles/a-solo-travellers-guide-to-bosnia-and-herzegovina"
+  ],
+  "h": [
+   {
+    "n": "Hostel Bojo, bed & breakfast",
+    "tier": 1,
+    "p": "22 KM",
+    "u": "http://www.cheaphostelmostar.com/",
+    "ll": [
+     43.3305,
+     17.8165
+    ]
+   },
+   {
+    "n": "Hotel Bevanda",
+    "tier": 2,
+    "p": "",
+    "u": "http://bevanda.ba/en/",
+    "ll": null
+   },
+   {
+    "n": "Hotel Bristol",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.bristol.ba",
+    "ll": null
+   },
+   {
+    "n": "Hotel Pellegrino",
+    "tier": 3,
+    "p": "136 KM",
+    "u": "https://pellegrino.ba",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "The Old Bridge",
+    "ll": [
+     43.33723,
+     17.81503
+    ]
+   },
+   {
+    "n": "Old Bridge Museum",
+    "ll": [
+     43.33728,
+     17.81528
+    ]
+   },
+   {
+    "n": "Muslibegovića House",
+    "ll": [
+     43.34168,
+     17.81635
+    ]
+   },
+   {
+    "n": "Museum of Herzegovina",
+    "ll": [
+     43.33895,
+     17.81595
+    ]
+   },
+   {
+    "n": "Koski Mehmed Pasha Mosque",
+    "ll": [
+     43.33866,
+     17.81473
+    ]
+   },
+   {
+    "n": "Karađoz Bey Mosque",
+    "ll": [
+     43.34124,
+     17.81369
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Mostar"
+  ],
+  "t": [
+   9,
+   12,
+   16,
+   20,
+   25,
+   30,
+   33,
+   34,
+   27,
+   22,
+   15,
+   10
+  ],
+  "r": [
+   10,
+   9,
+   9,
+   10,
+   9,
+   7,
+   5,
+   5,
+   7,
+   9,
+   11,
+   11
+  ],
+  "st": "Mostar (1991–2020, extremes 1893–present) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Mostar#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Stari_Most_viewed_from_North.jpg/960px-Stari_Most_viewed_from_North.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Stari_Most_viewed_from_North.jpg"
+  ],
+  "ev": [
+   [
+    7,
+    "القفز التقليدي من الجسر القديم",
+    "موستار: مسابقة القفز التاريخية من الجسر العثماني (أواخر يوليو)",
+    "https://www.redbull.com/ba-bs/red-bull-skokovi-sa-starog-mosta-u-mostaru"
+   ],
+   [
+    7,
+    "بطولة ريد بُل للغطس من المرتفعات",
+    "موستار: محطة البطولة العالمية من الجسر القديم؛ أواخر يوليو–أوائل أغسطس",
+    "https://www.redbull.com/int-en/events/red-bull-cliff-diving-world-series-mostar-bosnia-and-herzegovina"
+   ]
+  ],
+  "res": [
+   {
+    "n": "Villa Demadino",
+    "p": "96 KM",
+    "u": "https://m.facebook.com/MotelDemadino",
+    "a": "",
+    "q": "Villa Demadino Mostar"
+   },
+   {
+    "n": "Villa Sann",
+    "p": "",
+    "u": "http://www.villasann.com/",
+    "a": "",
+    "q": "Villa Sann Mostar"
+   },
+   {
+    "n": "Villa Sara",
+    "p": "Dorm bed: 20 KM; double: 50 KM",
+    "u": "",
+    "a": "",
+    "q": "Villa Sara Mostar"
+   }
+  ]
+ }
+]

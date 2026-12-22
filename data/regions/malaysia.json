@@ -1,0 +1,857 @@
+[
+ {
+  "k": "kl",
+  "n": "كوالالمبور — المثلث الذهبي",
+  "city": "كوالالمبور",
+  "f": [
+   "برجا بتروناس وحديقة KLCC",
+   "مراكز تسوق ضخمة مثل بافيليون",
+   "مطاعم حلال في كل مكان"
+  ],
+  "v": "مدينة حديثة ومريحة للمسلمين، مناسبة كبداية أو نهاية للرحلة.",
+  "pro": [
+   "بوكيت بينتانغ للتسوق وKLCC للفخامة",
+   "ممشى مكيف يربط المنطقتين"
+  ],
+  "con": [
+   "حر ورطوبة من 12 إلى 4 عصرًا",
+   "زحمة مرور — استخدم القطار بدل السيارة",
+   "احجز برجي بتروناس قبل أسبوعين"
+  ],
+  "src": [
+   "https://kualalumpurcity.my/?p=9427",
+   "https://travellemming.com/where-to-stay-in-kuala-lumpur/"
+  ],
+  "h": [
+   {
+    "n": "Rainforest Bed & Breakfast",
+    "tier": 1,
+    "p": "Dorms RM39, rooms from RM115",
+    "u": "http://www.rainforestbnbhotel.com/",
+    "ll": [
+     3.148572,
+     101.708781
+    ]
+   },
+   {
+    "n": "Bintang Garden Hotel",
+    "tier": 2,
+    "p": "From RM161.39",
+    "u": "http://www.bintangwarisanhotel.com/",
+    "ll": [
+     3.1448,
+     101.70857
+    ]
+   },
+   {
+    "n": "Bintang Warisan Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.bintangwarisanhotel.com/",
+    "ll": [
+     3.14563,
+     101.7096
+    ]
+   },
+   {
+    "n": "Ascott Kuala Lumpur",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.the-ascott.com/en/malaysia/kuala-lumpur/ascott-kuala-lumpur.html",
+    "ll": [
+     3.15468,
+     101.71044
+    ]
+   },
+   {
+    "n": "Berjaya Times Square Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.berjayahotel.com/kualalumpur/index.asp",
+    "ll": [
+     3.1426284,
+     101.7101426
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Petronas Twin Towers",
+    "ll": [
+     3.157778,
+     101.711667
+    ]
+   },
+   {
+    "n": "Kuala Lumpur Tower",
+    "ll": [
+     3.15281,
+     101.70392
+    ]
+   },
+   {
+    "n": "Aquaria KLCC",
+    "ll": [
+     3.153393,
+     101.713078
+    ]
+   },
+   {
+    "n": "Berjaya Times Square Theme Park",
+    "ll": [
+     3.14218,
+     101.711
+    ]
+   },
+   {
+    "n": "KL Forest Eco Park",
+    "ll": [
+     3.152778,
+     101.7025
+    ]
+   },
+   {
+    "n": "Craft Village @ Kompleks Kraf KL",
+    "ll": [
+     3.149322,
+     101.7185
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
+   "https://en.wikivoyage.org/wiki/Kuala_Lumpur"
+  ],
+  "ev": [
+   [
+    3,
+    "مهرجان بوتراجايا الدولي للمناطيد",
+    "بوتراجايا (نصف ساعة من كوالالمبور): مناطيد هوائية في مارس",
+    "https://www.tourismmalaysia.or.jp/news/pdf/Calender_Of_Event_2026.pdf"
+   ],
+   [
+    8,
+    "اليوم الوطني الماليزي",
+    "كوالالمبور وبوتراجايا: استعراضات وطنية؛ 31 أغسطس",
+    "https://discover-malaysia.pages.dev/festivals"
+   ]
+  ]
+ },
+ {
+  "k": "langkawi",
+  "n": "لنكاوي",
+  "city": "لنكاوي",
+  "f": [
+   "شواطئ هادئة ومنتجعات بين الغابة والبحر",
+   "التلفريك والجسر المعلق فوق الغابة",
+   "جولات المانغروف وشلالات الآبار السبعة"
+  ],
+  "v": "جزيرة استوائية هادئة، مناسبة للعرسان والعائلات.",
+  "pro": [
+   "طبيعة بين الغابة والبحر ومنتجعات راقية",
+   "الأسعار أقل من وجهات مشابهة",
+   "أسواق ليلية بطعام رخيص"
+  ],
+  "con": [
+   "الرحلة تحتاج غالبًا توقفًا في كوالالمبور",
+   "يناسب العائلات أيضًا، فقد لا يكون هادئًا تمامًا"
+  ],
+  "src": [
+   "https://loveandroad.com/reasons-langkawi-malaysia-romantic-getaway/",
+   "https://www.audleytravel.com/us/malaysia/country-guides/malaysia-honeymoons"
+  ],
+  "h": [
+   {
+    "n": "Bumi Langkawi Homestay",
+    "tier": 1,
+    "p": "RM350-450/day (vary during peak season)",
+    "u": "http://bumilangkawi.com/",
+    "ll": [
+     6.322416,
+     99.784516
+    ]
+   },
+   {
+    "n": "Bayview Langkawi",
+    "tier": 2,
+    "p": "RM240-530 w/breakfast",
+    "u": "http://www.bayviewhotels.com/langkawi/",
+    "ll": [
+     6.323057,
+     99.849156
+    ]
+   },
+   {
+    "n": "Citin Hotel Langkawi by Compass Hospitality",
+    "tier": 2,
+    "p": "From RM90",
+    "u": "http://www.citinlangkawi.com/",
+    "ll": [
+     6.324567,
+     99.846124
+    ]
+   },
+   {
+    "n": "Century Suria Suites",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.anytimeholidays.com.my/",
+    "ll": [
+     6.32682,
+     99.83495
+    ]
+   },
+   {
+    "n": "The Andaman",
+    "tier": 3,
+    "p": "From RM690",
+    "u": "http://www.luxurycollection.com/andaman",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Telaga Tujuh Waterfalls aka Seven Wells",
+    "ll": [
+     6.381765,
+     99.672886
+    ]
+   },
+   {
+    "n": "Gunung Raya",
+    "ll": [
+     6.3689,
+     99.81852
+    ]
+   },
+   {
+    "n": "Laman Padi Rice Garden",
+    "ll": [
+     6.29861,
+     99.72248
+    ]
+   },
+   {
+    "n": "Taman Lagenda",
+    "ll": [
+     6.311141,
+     99.854548
+    ]
+   },
+   {
+    "n": "Eagle Square",
+    "ll": [
+     6.30884,
+     99.85143
+    ]
+   },
+   {
+    "n": "Oriental Village",
+    "ll": [
+     6.371,
+     99.6721
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Langkawi"
+  ],
+  "res": [
+   {
+    "n": "Berjaya Langkawi Resort",
+    "p": "",
+    "u": "http://www.berjayahotel.com/langkawi/",
+    "a": "",
+    "d": "",
+    "wv": "https://en.wikivoyage.org/wiki/Langkawi",
+    "q": "Berjaya Langkawi Resort Langkawi"
+   },
+   {
+    "n": "Bon Ton",
+    "p": "RM490-1,190",
+    "u": "http://www.bontonresort.com.my/",
+    "a": "",
+    "d": "",
+    "wv": "https://en.wikivoyage.org/wiki/Langkawi",
+    "q": "Bon Ton Langkawi"
+   },
+   {
+    "n": "Mutiara Burau Bay",
+    "p": "RM270-1,700",
+    "u": "http://www.langkawi-resorts.com/burau/",
+    "a": "",
+    "d": "",
+    "wv": "https://en.wikivoyage.org/wiki/Langkawi",
+    "q": "Mutiara Burau Bay Langkawi"
+   },
+   {
+    "n": "Holiday Villa Resort",
+    "p": "RM300-1,400",
+    "u": "http://www.holidayvillalangkawi.com/",
+    "a": "",
+    "d": "",
+    "wv": "https://en.wikivoyage.org/wiki/Langkawi",
+    "q": "Holiday Villa Resort Langkawi"
+   },
+   {
+    "n": "Sandy Beach Resort",
+    "p": "",
+    "u": "https://sandybeachresort.maktiranahotel.com/",
+    "a": "",
+    "d": "",
+    "wv": "https://en.wikivoyage.org/wiki/Langkawi",
+    "q": "Sandy Beach Resort Langkawi"
+   }
+  ]
+ },
+ {
+  "k": "penang",
+  "n": "بينانغ (جورج تاون)",
+  "city": "بينانغ",
+  "f": [
+   "مدينة تراثية (يونسكو) بجداريات وشوارع ملونة",
+   "من أشهر مدن آسيا في الطعام",
+   "تل بينانغ وشاطئ باتو فرينغي"
+  ],
+  "v": "تراثية ودافئة، جنة للأكل، والجو حار ورطب.",
+  "pro": [
+   "الطعام ممتاز ورخيص",
+   "المنطقة التراثية سهلة المشي",
+   "أسعار معقولة"
+  ],
+  "con": [
+   "حر ورطوبة شديدان",
+   "الأرصفة غير مستوية أحيانًا",
+   "يناسبها البقاء أيامًا قليلة"
+  ],
+  "src": [
+   "https://www.lonelyplanet.com/articles/guide-to-george-town-penang-malaysia",
+   "https://nomads.com/george-town"
+  ],
+  "h": [
+   {
+    "n": "Friendship Motel",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.friendship-motel.com.my",
+    "ll": [
+     5.418054,
+     100.331231
+    ]
+   },
+   {
+    "n": "Berjaya Penang",
+    "tier": 2,
+    "p": "Rooms from RM250/night",
+    "u": "https://www.berjayahotel.com/hotels-and-resorts/malaysia/penang.html",
+    "ll": [
+     5.44306,
+     100.30694
+    ]
+   },
+   {
+    "n": "Sunway Hotel Georgetown",
+    "tier": 2,
+    "p": "RM140-460 per night",
+    "u": "http://georgetown.sunwayhotels.com/",
+    "ll": [
+     5.4142,
+     100.3259
+    ]
+   },
+   {
+    "n": "Cheong Fatt Tze Mansion",
+    "tier": 3,
+    "p": "RM420",
+    "u": "http://www.cheongfatttzemansion.com",
+    "ll": [
+     5.42151,
+     100.33513
+    ]
+   },
+   {
+    "n": "Eastern & Oriental Hotel Penang",
+    "tier": 3,
+    "p": "Rooms from RM400",
+    "u": "https://www.eohotels.com/",
+    "ll": [
+     5.42336,
+     100.33553
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Armenian Street",
+    "ll": [
+     5.415421,
+     100.3345
+    ]
+   },
+   {
+    "n": "Gurney Drive",
+    "ll": [
+     5.439165,
+     100.309897
+    ]
+   },
+   {
+    "n": "Penang Hill",
+    "ll": [
+     5.424582,
+     100.269027
+    ]
+   },
+   {
+    "n": "Penang Botanic Gardens",
+    "ll": [
+     5.439991,
+     100.287194
+    ]
+   },
+   {
+    "n": "Entopia Butterfly Farm",
+    "ll": [
+     5.4474,
+     100.21517
+    ]
+   },
+   {
+    "n": "Tropical Spice Garden",
+    "ll": [
+     5.463627,
+     100.229252
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+  ],
+  "ev": [
+   [
+    2,
+    "مهرجان بينانغ للمناطيد",
+    "بينانغ: مناطيد هوائية منتصف فبراير",
+    "https://www.tourismmalaysia.or.jp/news/pdf/Calender_Of_Event_2026.pdf"
+   ]
+  ],
+  "res": [
+   {
+    "n": "Shangri-La's Rasa Sayang Resort & Spa",
+    "p": "",
+    "u": "http://www.shangri-la.com/en/property/penang/rasasayangresort",
+    "a": "باتو فرينغي (شاطئ شمال الجزيرة)",
+    "d": "",
+    "wv": "https://en.wikivoyage.org/wiki/Batu_Ferringhi",
+    "q": "Shangri-La's Rasa Sayang Resort & Spa Batu Ferringhi"
+   },
+   {
+    "n": "Shangri-La's Golden Sands Resort",
+    "p": "",
+    "u": "http://www.shangri-la.com/penang/goldensandsresort",
+    "a": "باتو فرينغي (شاطئ شمال الجزيرة)",
+    "d": "",
+    "wv": "https://en.wikivoyage.org/wiki/Batu_Ferringhi",
+    "q": "Shangri-La's Golden Sands Resort Batu Ferringhi"
+   },
+   {
+    "n": "DoubleTree Resort by Hilton Penang",
+    "p": "RM 240+",
+    "u": "https://www.hilton.com/en/hotels/penmbdi-doubletree-resort-penang/",
+    "a": "باتو فرينغي (شاطئ شمال الجزيرة)",
+    "d": "",
+    "wv": "https://en.wikivoyage.org/wiki/Batu_Ferringhi",
+    "q": "DoubleTree Resort by Hilton Penang Batu Ferringhi"
+   },
+   {
+    "n": "Bayview Beach Resort Penang",
+    "p": "",
+    "u": "",
+    "a": "باتو فرينغي (شاطئ شمال الجزيرة)",
+    "d": "",
+    "wv": "https://en.wikivoyage.org/wiki/Batu_Ferringhi",
+    "q": "Bayview Beach Resort Penang Batu Ferringhi"
+   }
+  ]
+ },
+ {
+  "k": "cameron",
+  "n": "مرتفعات كاميرون",
+  "city": null,
+  "f": [
+   "مزارع الشاي على التلال الخضراء",
+   "الغابة الطحلبية على جبل برينتشانغ",
+   "جو بارد نسبيًا طوال السنة (حوالي 22°)"
+  ],
+  "v": "باردة وهادئة، هروب من حر المدن الماليزية.",
+  "pro": [
+   "جو لطيف طوال السنة",
+   "مزارع شاي بإطلالات جميلة",
+   "هادئة ومريحة"
+  ],
+  "con": [
+   "زحام مروري شديد في عطلات نهاية الأسبوع، فاذهب وسط الأسبوع",
+   "المواصلات العامة محدودة، فاستأجر سيارة أو خذ جولة",
+   "أمطار كثيرة"
+  ],
+  "src": [
+   "https://www.lonelyplanet.com/articles/how-to-plan-a-trip-to-malaysias-cameron-highlands",
+   "https://www.nomadicmatt.com/travel-guides/malaysia-travel-tips/cameron-highlands/"
+  ],
+  "h": [
+   {
+    "n": "Kang Traveller's Lodge",
+    "tier": 1,
+    "p": "Dorm: RM12-15, rooms: RM20-120 (RM45 for a double June 2017)",
+    "u": "http://www.daniels.cameronhighlands.com",
+    "ll": [
+     4.472507,
+     101.376104
+    ]
+   },
+   {
+    "n": "Westwood Highland",
+    "tier": 2,
+    "p": "Dorm: RM60, single private room w/ shared bathroom: RM90, do",
+    "u": "http://www.westwoodhighland.com",
+    "ll": [
+     4.55667,
+     101.41761
+    ]
+   },
+   {
+    "n": "Bala's Holiday Chalet",
+    "tier": 2,
+    "p": "Cottage style rooms RM120, from RM380 for suites",
+    "u": "http://balaschalet.com.my",
+    "ll": [
+     4.47778,
+     101.37911
+    ]
+   },
+   {
+    "n": "Crown Imperial Court",
+    "tier": 3,
+    "p": "RM250-450",
+    "u": "http://crown.cameron.com.my",
+    "ll": null
+   },
+   {
+    "n": "Equatorial Cameron Highlands",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.equatorial.com",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Gunung (Mount) Brinchang",
+    "ll": [
+     4.5174,
+     101.38308
+    ]
+   },
+   {
+    "n": "Mossy Forest",
+    "ll": [
+     4.52533,
+     101.3805
+    ]
+   },
+   {
+    "n": "Robinson Waterfall",
+    "ll": [
+     4.46467,
+     101.38667
+    ]
+   },
+   {
+    "n": "Boh Tea Centre and Sg Palas Plantation",
+    "ll": [
+     4.448375,
+     101.42307
+    ]
+   },
+   {
+    "n": "Cameron Bharat Tea Plantation",
+    "ll": [
+     4.45409,
+     101.368616
+    ]
+   },
+   {
+    "n": "Sam Poh Temple",
+    "ll": [
+     4.488543,
+     101.390696
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+  ],
+  "t": [
+   21,
+   22,
+   23,
+   23,
+   23,
+   23,
+   22,
+   22,
+   22,
+   22,
+   22,
+   21
+  ],
+  "r": [
+   14,
+   12,
+   17,
+   20,
+   21,
+   15,
+   16,
+   18,
+   22,
+   25,
+   24,
+   20
+  ],
+  "st": "Cameron Highlands — Malaysian Meteorological Department",
+  "u": "https://en.wikipedia.org/wiki/Cameron_Highlands#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tea_fields_%28Will_Ellis%29.jpg/960px-Tea_fields_%28Will_Ellis%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Tea_fields_%28Will_Ellis%29.jpg"
+  ],
+  "res": [
+   {
+    "n": "Cameron Highlands Resort",
+    "p": "US$200+",
+    "u": "http://www.cameronhighlandsresort.com",
+    "a": "",
+    "d": "",
+    "wv": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+    "q": "Cameron Highlands Resort Cameron Highlands"
+   },
+   {
+    "n": "Century Pines Resort",
+    "p": "",
+    "u": "http://www.centurypinesresort.com.my/",
+    "a": "",
+    "d": "",
+    "wv": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+    "q": "Century Pines Resort Cameron Highlands"
+   },
+   {
+    "n": "Equatorial Cameron Highlands",
+    "p": "",
+    "u": "http://www.equatorial.com",
+    "a": "",
+    "d": "",
+    "wv": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+    "q": "Equatorial Cameron Highlands Cameron Highlands"
+   },
+   {
+    "n": "Strawberry Park Resort",
+    "p": "",
+    "u": "http://www.strawberry-cameronhighlands.com/",
+    "a": "",
+    "d": "",
+    "wv": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+    "q": "Strawberry Park Resort Cameron Highlands"
+   }
+  ]
+ },
+ {
+  "k": "my_kotakinabalu",
+  "n": "كوتا كينابالو — صباح في بورنيو",
+  "city": null,
+  "ll": [
+   5.98,
+   116.07
+  ],
+  "f": [
+   "منتجعات شاطئية فاخرة",
+   "بوابة متنزه كينابالو وجبل كينابالو",
+   "مسجد مدينة كوتا كينابالو على الماء معلم بارز"
+  ],
+  "v": "مدينة ساحلية في بورنيو تجمع الشاطئ والغابة والجبل، والحلال فيها سهل.",
+  "pro": [
+   "الحلال متوفر بسهولة",
+   "منتجع تانجونغ آرو على بعد 10 دقائق من المطار",
+   "طبيعة متنوعة"
+  ],
+  "con": [
+   "نوفمبر إلى يناير موسم أمطار",
+   "منتجع راسا ريا بعيد عن المطار (نحو 53 دقيقة)",
+   "الخيارات الموثقة لدينا فاخرة فقط"
+  ],
+  "src": [
+   "https://www.sayidaty.net/node/1301021",
+   "https://says.com/my/lifestyle/malaysia-all-year-travel-calendar",
+   "https://www.tripzilla.com/excellence-awards/2026/dmo/best-muslim-friendly-destination",
+   "https://www.shangri-la.com/kotakinabalu/tanjungaruresort/about"
+  ],
+  "h": [
+   {
+    "n": "Akinabalu Youth Hostel",
+    "tier": 1,
+    "p": "Dorm RM20-30, double RM70-80",
+    "u": "http://www.akinabaluyh.com/",
+    "ll": [
+     5.9821,
+     116.0763
+    ]
+   },
+   {
+    "n": "Asia Adventure Lodge",
+    "tier": 1,
+    "p": "Fan dorm RM17, A/C RM22, single RM40, double RM58",
+    "u": "",
+    "ll": [
+     5.98325,
+     116.07671
+    ]
+   },
+   {
+    "n": "Shangri-La Tanjung Aru, Kota Kinabalu",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://www.shangri-la.com/kotakinabalu/tanjungaruresort/about",
+    "ll": null
+   },
+   {
+    "n": "Shangri-La Rasa Ria, Kota Kinabalu",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://www.hotels.com/ho142966",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Atkinson Tower",
+    "ll": [
+     5.98219,
+     116.07733
+    ]
+   },
+   {
+    "n": "Signal Hill Observatory",
+    "ll": [
+     5.9858,
+     116.07972
+    ]
+   },
+   {
+    "n": "City Park",
+    "ll": [
+     5.98151,
+     116.07465
+    ]
+   },
+   {
+    "n": "Chinatown",
+    "ll": [
+     5.98431,
+     116.07742
+    ]
+   },
+   {
+    "n": "Sembulan Riverfront",
+    "ll": [
+     5.96866,
+     116.07094
+    ]
+   },
+   {
+    "n": "Double Six Monument",
+    "ll": [
+     5.96223,
+     116.06178
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+  ],
+  "hl": "الحلال سهل والمساجد متوفرة. ابحث عن فنادق حاصلة على اعتراف ITC MFAR الماليزي الصديق للمسلمين.",
+  "tr": "شانغريلا تانجونغ آرو نحو 10 دقائق بالطريق من مطار كوتا كينابالو الدولي، وشانغريلا راسا ريا نحو 53 دقيقة.",
+  "bm": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "t": [
+   30,
+   31,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   31,
+   31,
+   31,
+   31
+  ],
+  "r": [
+   11,
+   7,
+   9,
+   12,
+   14,
+   15,
+   14,
+   13,
+   15,
+   18,
+   17,
+   15
+  ],
+  "st": "Labuan (Labuan Airport) (1991–2020 normals, extremes 1930–present) — World Meteorological Organization",
+  "u": "https://en.wikipedia.org/wiki/Labuan#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Panoramic_view_of_Kota_Kinabalu_City.jpg/960px-Panoramic_view_of_Kota_Kinabalu_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Kota_Kinabalu_City.jpg"
+  ],
+  "res": [
+   {
+    "n": "Kasih Sayang Health Resort",
+    "p": "RM130-250",
+    "u": "http://kasihsayang.com.my/",
+    "a": "",
+    "q": "Kasih Sayang Health Resort Kota Kinabalu"
+   },
+   {
+    "n": "Bunga Raya Resort",
+    "p": "RM1,700-8,000 per night",
+    "u": "https://echoresorts.com/bungaraya/",
+    "a": "",
+    "q": "Bunga Raya Resort Kota Kinabalu"
+   },
+   {
+    "n": "Shangri-La Rasa Ria Resort",
+    "p": "",
+    "u": "https://www.shangri-la.com/kotakinabalu/rasariaresort/",
+    "a": "",
+    "q": "Shangri-La Rasa Ria Resort Kota Kinabalu"
+   },
+   {
+    "n": "Shangri-La Tanjung Aru Resort",
+    "p": "",
+    "u": "https://www.shangri-la.com/kotakinabalu/tanjungaruresort/",
+    "a": "",
+    "q": "Shangri-La Tanjung Aru Resort Kota Kinabalu"
+   }
+  ]
+ }
+]

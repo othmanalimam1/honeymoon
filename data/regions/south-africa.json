@@ -1,0 +1,635 @@
+[
+ {
+  "k": "capetown",
+  "n": "كيب تاون",
+  "city": "كيب تاون",
+  "f": null,
+  "v": null,
+  "pro": [
+   "طبيعة مذهلة: البطاريق والحيتان وجبل الطاولة",
+   "الناس ودودون"
+  ],
+  "con": [
+   "بعض المناطق غير آمنة — استخدم Uber ليلًا",
+   "رياح قوية في ديسمبر ويناير",
+   "الرحلة طويلة"
+  ],
+  "src": [
+   "https://www.lonelyplanet.com/articles/things-to-know-before-traveling-to-cape-town",
+   "https://theknot.com/content/cape-town-honeymoon"
+  ],
+  "h": [
+   {
+    "n": "33 South Backpackers",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.33southbackpackers.com",
+    "ll": [
+     -33.939003,
+     18.470006
+    ]
+   },
+   {
+    "n": "Liziwe's Bed and Breakfast",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.sa-venues.com/visit/liziwesguesthouse/",
+    "ll": [
+     -33.97608,
+     18.574844
+    ]
+   },
+   {
+    "n": "Abbey Manor Luxury Guesthouse",
+    "tier": 2,
+    "p": "From",
+    "u": "http://www.abbey.co.za/",
+    "ll": [
+     -33.941511,
+     18.413147
+    ]
+   },
+   {
+    "n": "Cape Grace",
+    "tier": 3,
+    "p": "From ,000 to ,000 for 5 nights, 2 people",
+    "u": "http://www.capegrace.com/",
+    "ll": [
+     -33.908582,
+     18.420426
+    ]
+   },
+   {
+    "n": "De Verdwaalde Boer",
+    "tier": 3,
+    "p": "From p.p.p.n",
+    "u": "http://www.deverdwaaldeboer.com/",
+    "ll": [
+     -34.011877,
+     18.422926
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Bo-Kaap",
+    "ll": [
+     -33.920833,
+     18.4125
+    ]
+   },
+   {
+    "n": "Castle of Good Hope",
+    "ll": [
+     -33.925908,
+     18.427725
+    ]
+   },
+   {
+    "n": "City Hall",
+    "ll": [
+     -33.5531,
+     18.2526
+    ]
+   },
+   {
+    "n": "Kirstenbosch National Botanical Garden",
+    "ll": [
+     -33.989444,
+     18.430278
+    ]
+   },
+   {
+    "n": "Rhodes Memorial",
+    "ll": [
+     -33.95238,
+     18.459005
+    ]
+   },
+   {
+    "n": "South African Houses of Parliament",
+    "ll": [
+     -33.9277,
+     18.4186
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Cape_Town"
+  ],
+  "ev": [
+   [
+    9,
+    "مهرجان الحيتان في هيرمانوس",
+    "هيرمانوس (ساعة ونصف من كيب تاون): مشاهدة الحيتان من المنحدرات؛ آخر سبتمبر–أول أكتوبر",
+    "https://www.capetown.travel/event/the-hermanus-whale-festival/"
+   ]
+  ],
+  "res": [
+   {
+    "n": "De Waterkant Village",
+    "p": "for single room, for a double",
+    "u": "http://www.dewaterkantvillage.co.za",
+    "a": "",
+    "q": "De Waterkant Village Cape Town"
+   },
+   {
+    "n": "Villa Sunshine Guesthouse",
+    "p": "From per room",
+    "u": "http://www.villasunshine.co.za/",
+    "a": "",
+    "q": "Villa Sunshine Guesthouse Cape Town"
+   },
+   {
+    "n": "Villa Zest Boutique Hotel",
+    "p": "From single & double",
+    "u": "http://www.villazest.co.za",
+    "a": "",
+    "q": "Villa Zest Boutique Hotel Cape Town"
+   }
+  ]
+ },
+ {
+  "k": "za_durban",
+  "n": "جنوب أفريقيا — ديربان وأومهلانغا",
+  "city": null,
+  "ll": [
+   -29.78,
+   31.06
+  ],
+  "f": [
+   "أغنى مشهد حلال في البلد: مطاعم كثيرة حلال بالكامل",
+   "جالية مسلمة كبيرة وطابع هندي إسلامي في المطبخ",
+   "منتجع The Oyster Box الفاخر على شاطئ أومهلانغا"
+  ],
+  "v": "مدينة ساحلية دافئة، أسهل وجهة للحلال اليومي في جنوب أفريقيا.",
+  "pro": [
+   "أسهل وجهة للحلال اليومي",
+   "قريبة من محمية فيندا للسفاري",
+   "شواطئ المحيط الهندي الدافئة"
+  ],
+  "con": [
+   "تحذيرات جرائم: سرقة سيارات بالإكراه وجرائم عند الصرافات",
+   "لا أسعار فنادق اقتصادية أو متوسطة موثّقة",
+   "اعتماد المطاعم لدى MJC أو SANHA لم يُتحقق منه"
+  ],
+  "src": [
+   "https://www.zabihah.com/restaurants/c9e30ece-7767-11ef-95ae-6045bdeb9f57/caf-madina-durban-kwazulu-natal",
+   "https://www.halaltrip.com/trip-planning/travel-guides/blog/halal-food-durban-south-africa-locals-guide",
+   "https://www.gov.uk/foreign-travel-advice/south-africa/safety-and-security"
+  ],
+  "h": [
+   {
+    "n": "Anchor's Rest Guest House",
+    "tier": 2,
+    "p": "US$52",
+    "u": "http://www.anchorsrest.co.za/",
+    "ll": [
+     -29.72778,
+     31.08234
+    ]
+   },
+   {
+    "n": "Crooked Tree Cottage B&B",
+    "tier": 2,
+    "p": "US$38",
+    "u": "http://www.crookedtree.co.za/",
+    "ll": [
+     -29.72285,
+     31.0808
+    ]
+   },
+   {
+    "n": "The Oyster Box",
+    "tier": 3,
+    "p": "R 7,052–8,182 لشخصين مع الإفطار",
+    "u": "",
+    "su": "https://www.lekkeslaap.co.za/accommodation/the-oyster-box/rates",
+    "ll": null
+   },
+   {
+    "n": "Ammazulu African Palace",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.afristay.com/p/12205",
+    "ll": [
+     -29.7686,
+     30.8439
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Durban Botanical Gardens",
+    "ll": [
+     -29.8479,
+     31.00824
+    ]
+   },
+   {
+    "n": "Moses Mabhida Stadium",
+    "ll": [
+     -29.82898,
+     31.0304
+    ]
+   },
+   {
+    "n": "City Hall",
+    "ll": [
+     -29.85851,
+     31.02651
+    ]
+   },
+   {
+    "n": "Mahatma Gandhi Settlement",
+    "ll": [
+     -29.70759,
+     30.97648
+    ]
+   },
+   {
+    "n": "Durban North Japanese Gardens",
+    "ll": [
+     -29.79505,
+     31.04084
+    ]
+   },
+   {
+    "n": "Kenneth Stainbank Nature Reserve",
+    "ll": [
+     -29.9101,
+     30.938
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Durban",
+   "https://en.wikivoyage.org/wiki/Umhlanga"
+  ],
+  "hl": "Café Madina (باكستاني، حلال بالكامل بلا كحول) وCasablanca (مأكولات بحرية، حلال بالكامل) وKebabish Tikka وChippewa Spur. المطاعم تتجمع في Florida Road وKensington Drive.",
+  "tr": "من جدة: الإثيوبية عبر أديس أبابا من ≈ 3,022 ريالًا (صفحة حجز). رتّب الاستقبال من المطار مع الفندق.",
+  "t": [
+   28,
+   29,
+   28,
+   26,
+   25,
+   24,
+   23,
+   23,
+   24,
+   24,
+   25,
+   27
+  ],
+  "r": [
+   10,
+   9,
+   8,
+   6,
+   4,
+   2,
+   3,
+   4,
+   7,
+   11,
+   11,
+   11
+  ],
+  "st": "Durban (Durban International Airport) (1991–2020 normals, extremes 1961–1990) — NOAA (sun, extremes and humidity 1961–1990)",
+  "u": "https://en.wikipedia.org/wiki/Durban#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/UmhlangaKZN-pier.jpg/960px-UmhlangaKZN-pier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:UmhlangaKZN-pier.jpg"
+  ]
+ },
+ {
+  "k": "za_kruger",
+  "n": "جنوب أفريقيا — كروغر والمحميات الخاصة",
+  "city": null,
+  "ll": [
+   -24.99,
+   31.59
+  ],
+  "f": [
+   "سفاري في أشهر حدائق أفريقيا",
+   "نُزُل خاصة تقدّم الحلال، بعضها بالكامل",
+   "خصوصية للعرسان في النُّزُل الفاخرة"
+  ],
+  "v": "مغامرة برية خاصة وهادئة.",
+  "pro": [
+   "نُزُل حلال بالكامل بلا كحول (Buckler's)",
+   "نُزُل فاخرة صديقة للحلال",
+   "يمكن جمعها مع ديربان"
+  ],
+  "con": [
+   "تجنب بوابة Numbi (حادث قتل سائحين في مايو 2026)",
+   "الحلال في النُّزُل الفاخرة يُطلب مسبقًا",
+   "لم نجد أسعارًا موثّقة"
+  ],
+  "src": [
+   "https://www.go2africa.com/african-travel-blog/halal-friendly-safaris-in-africa",
+   "https://www.mahlatini.com/blog/a-guide-to-halal-safaris",
+   "https://secretafrica.com/the-best-halal-honeymoons-in-south-africa/"
+  ],
+  "h": [
+   {
+    "n": "Buckler's Africa Lodge",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/buckler-s-africa-lodge-kruger-park/p/168798",
+    "ll": null
+   },
+   {
+    "n": "Cambalala Kruger Park Lodge",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/cambalala-kruger-park-lodge/p/223832",
+    "ll": null
+   },
+   {
+    "n": "Lukimbi Safari Lodge",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://us.halalbooking.com/lukimbi-safari-lodge/p/227187",
+    "ll": [
+     -25.365,
+     31.684
+    ]
+   },
+   {
+    "n": "Londolozi",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://secretafrica.com/the-best-halal-honeymoons-in-south-africa/",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Albasini Ruins",
+    "ll": [
+     -25.02331,
+     31.24396
+    ]
+   },
+   {
+    "n": "James Stevenson-Hamilton Memorial Library and Museum",
+    "ll": [
+     -24.99377,
+     31.59181
+    ]
+   },
+   {
+    "n": "Stevenson-Hamilton Memorial",
+    "ll": [
+     -25.1035,
+     31.5961
+    ]
+   },
+   {
+    "n": "Lake Panic Bird Hide",
+    "ll": [
+     -24.9814,
+     31.5661
+    ]
+   },
+   {
+    "n": "Nthandanyathi Hide",
+    "ll": [
+     -25.2073,
+     31.9596
+    ]
+   },
+   {
+    "n": "Gardenia Hide",
+    "ll": [
+     -25.3736,
+     31.6076
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kruger_National_Park"
+  ],
+  "hl": "Buckler's Africa Lodge: كل الطعام حلال ولا كحول. Cambalala وLukimbi وLa Kruger: حلال بطلب مسبق. Timbavati Safari Lodge لا حلال فيه.",
+  "tr": "من جوهانسبرغ: رتّب الاستقبال من مطار O.R. Tambo مع النُّزُل (تحذير بريطاني من ملاحقة المسافرين من المطار).",
+  "bm": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "t": [
+   33,
+   33,
+   33,
+   31,
+   28,
+   27,
+   27,
+   28,
+   31,
+   32,
+   33,
+   34
+  ],
+  "r": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "st": "Skukuza, (1991–2020 normals, extremes 1960–2023) — Starlings Roost Weather (precipitation 1911–2023)",
+  "u": "https://en.wikipedia.org/wiki/Skukuza#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Kruger_Zebra.JPG/960px-Kruger_Zebra.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Kruger_Zebra.JPG"
+  ]
+ },
+ {
+  "k": "za_gardenroute",
+  "n": "جنوب أفريقيا — طريق الحدائق: كنيسنا وبليتنبرغ",
+  "city": null,
+  "ll": [
+   -34.04,
+   23.05
+  ],
+  "f": [
+   "رحلة بحرية في بحيرة كنيسنا",
+   "مشاهدة الحيتان (يونيو–أكتوبر)",
+   "انزلاق بالحبال (زيبلاين) في بليتنبرغ"
+  ],
+  "v": "رحلة برية ساحلية خضراء على مهل، تكمّل زيارة كيب تاون.",
+  "pro": [
+   "أكثر من 130 منشأة لشهر العسل",
+   "أنشطة متنوعة",
+   "تكمّل كيب تاون"
+  ],
+  "con": [
+   "لا مصادر حلال مؤكدة",
+   "تحتاج قيادة سيارة",
+   "لم نجد أسعار فنادق"
+  ],
+  "src": [
+   "https://www.mahlatini.com/us/south-africa/garden-route",
+   "https://www.sa-venues.com/weddings/gardenroute/honeymoons.php",
+   "https://www.capetownmagazine.com/halaal"
+  ],
+  "h": [
+   {
+    "n": "Knysna Manor House",
+    "tier": 2,
+    "p": "R330 - R440 pps",
+    "u": "http://www.knysnamanor.co.za",
+    "ll": [
+     -34.034,
+     23.0451
+    ]
+   },
+   {
+    "n": "Sandybanks",
+    "tier": 2,
+    "p": "From R800per unit",
+    "u": "http://www.thesenisland.com",
+    "ll": [
+     -34.04629,
+     23.05249
+    ]
+   },
+   {
+    "n": "Elephant Hide of Knysna Accommodation",
+    "tier": 3,
+    "p": "from 740.00",
+    "u": "http://www.elephanthide.co.za",
+    "ll": [
+     -34.03314,
+     23.01081
+    ]
+   },
+   {
+    "n": "47th on Howard Lodge",
+    "tier": 3,
+    "p": "",
+    "u": "http://47howard.co.za/",
+    "ll": [
+     -34.05948,
+     23.08315
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Jubilee Creek",
+    "ll": [
+     -33.91257,
+     22.96023
+    ]
+   },
+   {
+    "n": "Robberg Nature and Marine Reserve",
+    "ll": [
+     -34.1039,
+     23.3956
+    ]
+   },
+   {
+    "n": "Ocean Safaris",
+    "ll": [
+     -34.0599,
+     23.3776
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Knysna",
+   "https://en.wikivoyage.org/wiki/Plettenberg_Bay"
+  ],
+  "hl": "الحلال غير مؤكد هنا؛ الأقرب مطاعم كيب تاون الحلال.",
+  "tr": "من كيب تاون: بالسيارة عادةً (المدة والسعر غير متوفرين في المصادر).",
+  "bm": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "t": [
+   23,
+   24,
+   23,
+   21,
+   20,
+   18,
+   17,
+   18,
+   18,
+   19,
+   20,
+   22
+  ],
+  "r": [
+   14,
+   12,
+   14,
+   12,
+   9,
+   10,
+   10,
+   12,
+   12,
+   14,
+   13,
+   13
+  ],
+  "st": "Knysna — Climate-Data.org",
+  "u": "https://en.wikipedia.org/wiki/Knysna#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Knysna_waterfront.jpg/960px-Knysna_waterfront.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Knysna_waterfront.jpg"
+  ],
+  "res": [
+   {
+    "n": "Pezula Resort Hotel and Spa",
+    "p": "From R3025pps",
+    "u": "https://pezulahotel.com/",
+    "a": "",
+    "q": "Pezula Resort Hotel and Spa Knysna"
+   },
+   {
+    "n": "Villa Afrikana Guest Suites",
+    "p": "R2500 to R3200 Double Occupancy",
+    "u": "http://www.villaafrikana.com/",
+    "a": "",
+    "q": "Villa Afrikana Guest Suites Knysna"
+   },
+   {
+    "n": "Forever Resorts Plettenberg",
+    "p": "",
+    "u": "http://www.foreversa.co.za",
+    "a": "",
+    "q": "Forever Resorts Plettenberg Knysna"
+   },
+   {
+    "n": "Home from Home Holiday Villas, Homes & Apartments",
+    "p": "",
+    "u": "http://www.homefromhomeplett.co.za",
+    "a": "",
+    "q": "Home from Home Holiday Villas, Homes & Apartments Knysna"
+   }
+  ]
+ }
+]

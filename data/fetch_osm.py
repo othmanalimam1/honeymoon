@@ -10,7 +10,7 @@ import os
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT=os.path.join(ROOT,"data","osm.json")
 s=open(os.path.join(ROOT,"core.html"),encoding="utf-8").read()
-i=s.find("const REG=")+10;REG,_=json.JSONDecoder().raw_decode(s[i:])
+import regions;REG=regions.load()
 LL=dict(re.findall(r'"([^"]+)":\[([-\d.]+),([-\d.]+)\]',s[s.find("const LL="):s.find("const LL=")+8000]) and [(a,(float(b),float(c))) for a,b,c in re.findall(r'"([^"]+)":\[([-\d.]+),([-\d.]+)\]',s[s.find("const LL="):s.find("const LL=")+8000])])
 out=json.load(open(OUT,encoding="utf-8")) if os.path.exists(OUT) else {}
 ONLY_MISSING="--missing" in sys.argv
@@ -59,4 +59,6 @@ for c,L in REG.items():
     print(k,len(H),flush=True)
     json.dump(out,open(OUT,"w",encoding="utf-8"),ensure_ascii=False);ok+=1
     time.sleep(4)
+if ok:  # تاريخ آخر جلب ناجح، يظهر في قسم المطاعم الحلال
+  out["_date"]=time.strftime("%Y-%m-%d");json.dump(out,open(OUT,"w",encoding="utf-8"),ensure_ascii=False)
 print(f"done: {ok} updated, {fail} kept old")

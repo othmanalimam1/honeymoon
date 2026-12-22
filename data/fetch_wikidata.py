@@ -10,8 +10,7 @@ import json,os,sys,time,urllib.request,urllib.parse,re
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA={"User-Agent":"rahhal-honeymoon-app/1.0 (https://github.com/othmanalimam1/honeymoon)"}
 OUT=os.path.join(ROOT,"data","wikidata.json")
-s=open(os.path.join(ROOT,"core.html"),encoding="utf-8").read()
-i=s.find("const REG=")+10;REG,_=json.JSONDecoder().raw_decode(s[i:])
+import regions;REG=regions.load()
 OSM=json.load(open(os.path.join(ROOT,"data","osm.json"),encoding="utf-8"))
 old=json.load(open(OUT,encoding="utf-8")) if os.path.exists(OUT) else {}
 ONLY_MISSING="--missing" in sys.argv

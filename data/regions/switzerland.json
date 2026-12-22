@@ -1,0 +1,253 @@
+[
+ {
+  "k": "interlaken",
+  "n": "إنترلاكن",
+  "city": "إنترلاكن",
+  "f": null,
+  "v": null,
+  "pro": [
+   "مطاعم حلال وخدمات وموظفون يتحدثون العربية",
+   "طبيعة بحيرات وجبال خلابة"
+  ],
+  "con": [
+   "أسعار مرتفعة جدًا خصوصًا قرب المعالم",
+   "ازدحام في الشوارع موسم الصيف"
+  ],
+  "src": [
+   "https://worldcrunch.com/food-travel/interlaken-the-new-swiss-mecca-for-rich-muslim-tourists/",
+   "https://www.newsbytesapp.com/news/lifestyle/overtouristed-swiss-destinations-to-skip/story"
+  ],
+  "h": [
+   {
+    "n": "Balmer's Herberge youth hostel",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.balmers.com/",
+    "ll": [
+     46.68109,
+     7.86372
+    ]
+   },
+   {
+    "n": "Swiss Inn",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.swiss-inn.ch/",
+    "ll": [
+     46.68213,
+     7.855
+    ]
+   },
+   {
+    "n": "City Hotel Oberland",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.city-oberland.ch",
+    "ll": [
+     46.68553,
+     7.85484
+    ]
+   },
+   {
+    "n": "Hotel Goldey",
+    "tier": 3,
+    "p": "Fr. 130-390",
+    "u": "http://www.goldey.ch/",
+    "ll": [
+     46.68924,
+     7.8537
+    ]
+   },
+   {
+    "n": "Metropole",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.metropole-interlaken.ch",
+    "ll": [
+     46.68596,
+     7.85634
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Interlaken"
+  ],
+  "res": [
+   {
+    "n": "Backpackers Villa Sonnenhof",
+    "p": "",
+    "u": "http://www.villa.ch",
+    "a": "",
+    "q": "Backpackers Villa Sonnenhof Interlaken"
+   }
+  ]
+ },
+ {
+  "k": "lucerne",
+  "n": "لوسيرن",
+  "city": null,
+  "f": [
+   "جسر الكنيسة الخشبي والبلدة القديمة",
+   "رحلات بحيرة لوسيرن وجبل بيلاتوس وتيتليس",
+   "قطار جميل إلى إنترلاكن عبر ممر بروننغ"
+  ],
+  "v": "مدينة بحيرة أنيقة ومحطة مثالية بين زيورخ وإنترلاكن.",
+  "pro": [
+   "مواصلات ممتازة ببطاقة Swiss Travel Pass",
+   "طبيعة ومدينة في مكان واحد"
+  ],
+  "con": [
+   "جسر الكنيسة مزدحم جدًا في الموسم",
+   "المطاعم غالية — التسوق من Migros وCoop يوفر كثيرًا"
+  ],
+  "src": [
+   "https://gulfbusiness.com/exploring-switzerland-lucerne-interlaken-and-geneva/",
+   "https://www.roughguides.com/switzerland/travel-tips/"
+  ],
+  "h": [
+   {
+    "n": "Camping International Lido",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.camping-international.ch/",
+    "ll": [
+     47.04997,
+     8.33893
+    ]
+   },
+   {
+    "n": "Hotel Central Luzern",
+    "tier": 2,
+    "p": "From Fr. 150",
+    "u": "https://www.hotel-central-luzern.com/en",
+    "ll": [
+     47.04926,
+     8.30779
+    ]
+   },
+   {
+    "n": "Hotel des Alpes",
+    "tier": 2,
+    "p": "Single room starts at Fr.&nbsp;128 per night including break",
+    "u": "http://www.desalpes-luzern.ch",
+    "ll": null
+   },
+   {
+    "n": "Grand Hotel National",
+    "tier": 3,
+    "p": "A single room starts at Fr.&nbsp;300 per room per night",
+    "u": "http://www.national-luzern.ch",
+    "ll": [
+     47.0548,
+     8.314589
+    ]
+   },
+   {
+    "n": "Hotel Schweizerhof",
+    "tier": 3,
+    "p": "Opened 1845 as Lucerne's first proper hotel and housed in a ",
+    "u": "http://www.schweizerhof-luzern.ch",
+    "ll": [
+     47.05429,
+     8.31023
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "The Chapel Bridge",
+    "ll": [
+     47.05197,
+     8.30787
+    ]
+   },
+   {
+    "n": "The Spreuer Bridge",
+    "ll": [
+     47.051972,
+     8.301806
+    ]
+   },
+   {
+    "n": "The Lion Monument",
+    "ll": [
+     47.058333,
+     8.311111
+    ]
+   },
+   {
+    "n": "The old city wall",
+    "ll": [
+     47.054285,
+     8.304197
+    ]
+   },
+   {
+    "n": "Alpineum",
+    "ll": [
+     47.057913,
+     8.310394
+    ]
+   },
+   {
+    "n": "Bourbaki Panorama",
+    "ll": [
+     47.056972,
+     8.311222
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lucerne"
+  ],
+  "t": [
+   4,
+   6,
+   11,
+   15,
+   19,
+   23,
+   25,
+   24,
+   20,
+   14,
+   8,
+   5
+  ],
+  "r": [
+   10,
+   9,
+   11,
+   11,
+   13,
+   14,
+   13,
+   13,
+   10,
+   10,
+   10,
+   11
+  ],
+  "st": "Lucerne, (1991–2020 normals, extremes 1927–present) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Lucerne#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/L%C3%B6wendenkmal_-_panoramio.jpg/960px-L%C3%B6wendenkmal_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:L%C3%B6wendenkmal_-_panoramio.jpg"
+  ],
+  "ev": [
+   [
+    8,
+    "مهرجان لوسيرن الصيفي",
+    "لوسيرن: موسيقى كلاسيكية على البحيرة؛ 12 أغسطس–12 سبتمبر 2027",
+    "https://www.myswitzerland.com/en/experiences/events/lucerne-festival-in-summer/"
+   ],
+   [
+    9,
+    "نزول الأبقار من المراعي",
+    "قرى الألب (أكبرها إنتليبوخ قرب لوسيرن): أبقار مزيّنة وأسواق؛ سبتمبر–أكتوبر وكل قرية بموعدها",
+    "https://community.ricksteves.com/travel-forum/switzerland/switzerland-alpabzug"
+   ]
+  ]
+ }
+]

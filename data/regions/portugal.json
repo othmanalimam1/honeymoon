@@ -1,0 +1,242 @@
+[
+ {
+  "k": "lisbon",
+  "n": "لشبونة",
+  "city": "لشبونة",
+  "f": null,
+  "v": null,
+  "pro": [
+   "رحلة يومية إلى سينترا"
+  ],
+  "con": [
+   "مدينة التلال السبع ومتعبة في المشي",
+   "مزدحمة بالسياح"
+  ],
+  "src": [
+   "https://www.lonelyplanet.com/articles/lisbon-vs-porto",
+   "https://www.roughguides.com/portugal/porto-or-lisbon/"
+  ],
+  "h": [
+   {
+    "n": "Beira Minho",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.pensaobeiraminho.com/",
+    "ll": [
+     38.714198,
+     -9.137737
+    ]
+   },
+   {
+    "n": "Hotel Avenida Palace",
+    "tier": 2,
+    "p": "Expensive",
+    "u": "http://www.hotelavenidapalace.pt",
+    "ll": [
+     38.71477,
+     -9.1412
+    ]
+   },
+   {
+    "n": "Bom Conforto Casa de Hospedes",
+    "tier": 2,
+    "p": "€20 singles",
+    "u": "",
+    "ll": [
+     38.711605,
+     -9.136788
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Palácio Foz",
+    "ll": [
+     38.71578,
+     -9.14249
+    ]
+   },
+   {
+    "n": "Praça do Comércio",
+    "ll": [
+     38.7075,
+     -9.136389
+    ]
+   },
+   {
+    "n": "Rossio Station",
+    "ll": [
+     38.714722,
+     -9.142222
+    ]
+   },
+   {
+    "n": "Santa Justa Lift",
+    "ll": [
+     38.71194,
+     -9.13917
+    ]
+   },
+   {
+    "n": "Lisboa em Fado",
+    "ll": [
+     38.710545,
+     -9.13881
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lisbon/Baixa"
+  ],
+  "ev": [
+   [
+    3,
+    "مهرجان الشوكولاتة في أوبيدوش",
+    "أوبيدوش (ساعة من لشبونة): بلدة مسوّرة تحتفي بالشوكولاتة في مارس وقد يمتد لأبريل",
+    "https://www.portugal.com/food-drink/the-ultimate-guide-to-portugal-food-festivals-2026/"
+   ]
+  ]
+ },
+ {
+  "k": "porto",
+  "n": "بورتو",
+  "city": null,
+  "f": [
+   "إطلالات على نهر دورو والجسور",
+   "أحياء ريبيرا الملونة",
+   "وادي دورو بمدرجاته الخضراء"
+  ],
+  "v": "أهدأ وأرخص من لشبونة بنحو الثلث، وإطلالاتها أجمل.",
+  "pro": [
+   "أقل ازدحامًا",
+   "أرخص من لشبونة"
+  ],
+  "con": [
+   "تلال وأرصفة حجرية"
+  ],
+  "src": [
+   "https://www.lonelyplanet.com/articles/lisbon-vs-porto",
+   "https://www.roughguides.com/portugal/porto-or-lisbon/"
+  ],
+  "h": [
+   {
+    "n": "Alma Porto Hostel",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.facebook.com/Alma-Porto-Hostel-830932213615796/",
+    "ll": [
+     41.1504,
+     -8.5951
+    ]
+   },
+   {
+    "n": "Porto Royal Bridges Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.portobridgeshotel.com/en/",
+    "ll": [
+     41.1466,
+     -8.6099
+    ]
+   },
+   {
+    "n": "Hotel Belver Beta Porto",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.belverhotels.com/beta-porto-hotel.html",
+    "ll": [
+     41.1781,
+     -8.6143
+    ]
+   },
+   {
+    "n": "Pestana Porto",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.pestana.com/en/pestana-porto-hotel/",
+    "ll": [
+     41.1405,
+     -8.6132
+    ]
+   },
+   {
+    "n": "inPatio Guest House",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.inpatio.pt/",
+    "ll": [
+     41.1419,
+     -8.6142
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Palácio da Bolsa",
+    "ll": [
+     41.141369,
+     -8.615686
+    ]
+   },
+   {
+    "n": "Sé do Porto",
+    "ll": [
+     41.142818,
+     -8.611203
+    ]
+   },
+   {
+    "n": "Port Wine Institute",
+    "ll": [
+     41.141961,
+     -8.615486
+    ]
+   },
+   {
+    "n": "City Hall",
+    "ll": [
+     41.149947,
+     -8.610803
+    ]
+   },
+   {
+    "n": "Igreja de São Francisco",
+    "ll": [
+     41.141,
+     -8.616
+    ]
+   },
+   {
+    "n": "Mercado do Bolhão",
+    "ll": [
+     41.149167,
+     -8.606944
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Porto"
+  ],
+  "t": [
+   14,
+   15,
+   17,
+   18,
+   20,
+   24,
+   25,
+   26,
+   24,
+   21,
+   17,
+   14
+  ],
+  "r": null,
+  "st": "Porto (Fontainhas), elevation: 93 m, 1981–2010 normals, extremes 1981–2007, sunshine & hum — IPMA",
+  "u": "https://en.wikipedia.org/wiki/Porto#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG/960px-Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG"
+  ]
+ }
+]

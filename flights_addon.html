@@ -49,15 +49,15 @@ function flLinks(o,a,d1,d2,n,flex){
   ["إكسبيديا","حجز عالمي","https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=from:"+o+",to:"+a+",departure:"+(+M1)+"/"+(+D1)+"/"+Y1+"TANYT&leg2=from:"+a+",to:"+o+",departure:"+(+M2)+"/"+(+D2)+"/"+Y2+"TANYT&passengers=adults:"+n+"&mode=search&options=sortby:price"],
   ["رحلات Google","بحث Google عن الرحلة","https://www.google.com/search?hl=ar&gl=sa&q="+encodeURIComponent("flights from "+o+" to "+a+" "+d1+" return "+d2)]];}
 const FLM=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
-function flPrice(o,a,d1,n){
- if(typeof FLP==="undefined"||!FLP._date)return"";
+function flPrice(o,a,d1,n,c){
+ const dt=FLP["@"+c];if(!dt)return dt===0?`<div class="pr">تعذّر تحميل أسعار التذاكر. افتح المواقع تحت.</div>`:"";
  const row=FLP[o+"-"+a];const m=d1.slice(0,7),mn=k=>FLM[+k.slice(5,7)-1]+" "+k.slice(0,4);
  if(!row)return`<div class="pr">لم يرصد Aviasales أسعارًا حديثة لهذا المسار. افتح المواقع تحت.</div>`;
  const x=row[m],stop=t=>t?(t===1?"توقف واحد":t+" توقفات"):"مباشر",fmt=v=>v.toLocaleString("ar-SA");
  const best=Object.keys(row).sort((p,q)=>row[p][0]-row[q][0]).slice(0,4);
  return`<div class="pr">${x?`أرخص سعر رُصد لـ${mn(m)}: <b class="big">${fmt(x[0])} ريال</b> للشخص، ذهاب وعودة<br><small>${x[1]} ← ${x[2]} · ذهاب ${stop(x[3])} · عودة ${stop(x[4])}${x[5]?` · شركة ${x[5]}`:""} · ${n==2?"لشخصين":"لـ"+n+(n>2?" أشخاص":" شخص")} ≈ ${fmt(x[0]*n)} ريال</small>${x[6]?`<br><a href="https://www.aviasales.com${x[6]}" target="_blank" rel="noopener">افتح هذا السعر في Aviasales</a>`:""}`:`لا يوجد سعر مرصود لـ${mn(m)}.`}
  <div class="ms">أرخص الأشهر: ${best.map(k=>`<span>${mn(k)}: ${fmt(row[k][0])} ريال</span>`).join("")}</div>
- <small class="legend">أسعار تقريبية رصدها مستخدمو Aviasales خلال آخر 2–7 أيام (تحديث ${FLP._date}). السعر الفعلي يتغير، فتأكد منه في موقع الحجز.</small></div>`;}
+ <small class="legend">أسعار تقريبية رصدها مستخدمو Aviasales خلال آخر 2–7 أيام (تحديث ${dt}). السعر الفعلي يتغير، فتأكد منه في موقع الحجز.</small></div>`;}
 function flRender(box){
  const k=box.dataset.k,c=box.dataset.c,aps=AP[k]||[],q=s=>box.querySelector(s);
  const o=q(".fo").value,a=q(".fa").value,d1=q(".f1").value,d2=q(".f2").value,n=q(".fn").value,flex=q(".fx").checked;
@@ -65,7 +65,7 @@ function flRender(box){
  const out=q(".sites");
  if(o===a){out.innerHTML=`<p class="legend">مطار الانطلاق هو نفسه مطار الوجهة.</p>`;return;}
  if(d2<=d1){out.innerHTML=`<p class="legend">اختر تاريخ عودة بعد تاريخ الذهاب.</p>`;return;}
- q(".prc").innerHTML=flPrice(o,a,d1,+n);
+ q(".prc").innerHTML=flPrice(o,a,d1,+n,c);
  out.innerHTML=flLinks(o,a,d1,d2,n,flex).map(([t,s,u])=>`<a href="${u}" target="_blank" rel="noopener"><b>${t}</b><small>${s}</small></a>`).join("");
  const al=[...FL_SA,...(FL_AIR[c]||FL_HUB)];
  q(".air").innerHTML=al.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener"><b>${t}</b><small>ابحث بنفس التاريخ</small></a>`).join("");}

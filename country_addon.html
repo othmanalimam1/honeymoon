@@ -71,7 +71,7 @@ function cHalal(c){const R=REG[c]||[],h=halal(cities(c)[0]);let tot=0;
    <div class="lk"><a href="${gmap(x.n+" "+city)}" target="_blank">⭐ التقييمات في قوقل</a>${x.u?`<a href="${x.u}" target="_blank">الموقع</a>`:""}</div></li>`).join("");
   return`<details${i===0?" open":""}><summary>${r.n} — ${o.nh?o.nh+" مطعم حلال مسجّل":"لا توجد مطاعم موسومة حلال"}</summary>${li?`<ul class="hl">${li}</ul>`:""}</details>`}).join("");
  const note=h&&h.p>=50?"في هذه الدولة أغلب المطاعم حلال أصلًا، لذلك قليل منها موسوم في الخريطة.":"البيانات من متطوعي OpenStreetMap: تأكد من شهادة الحلال في المطعم نفسه.";
- return`<p class="srcn">${note}</p>${blocks||"<p>لا توجد بيانات بعد.</p>"}<p class="srcn">المصدر: <a href="https://www.openstreetmap.org" target="_blank">OpenStreetMap</a> (المطاعم الموسومة حلال ضمن 10 كم من كل منطقة)، تاريخ الجلب ${OSM._date||""}.</p>`;}
+ return`<p class="srcn">${note}</p>${blocks||"<p>لا توجد بيانات بعد.</p>"}<p class="srcn">المصدر: <a href="https://www.openstreetmap.org" target="_blank">OpenStreetMap</a> (المطاعم الموسومة حلال ضمن 10 كم من كل منطقة)، تاريخ الجلب ${OSM["@"+c]||""}.</p>`;}
 const CU={turkish:"تركي",burger:"برجر",pizza:"بيتزا",arab:"عربي",arabic:"عربي",lebanese:"لبناني",indian:"هندي",pakistani:"باكستاني",kebab:"كباب",chicken:"دجاج",italian:"إيطالي",chinese:"صيني",asian:"آسيوي",malaysian:"ماليزي",indonesian:"إندونيسي",thai:"تايلندي",japanese:"ياباني",korean:"كوري",regional:"محلي",local:"محلي",coffee_shop:"مقهى",seafood:"مأكولات بحرية",steak_house:"ستيك",sandwich:"سندويتشات",fried_chicken:"دجاج مقلي",middle_eastern:"شرق أوسطي",mediterranean:"متوسطي",moroccan:"مغربي",persian:"إيراني",afghan:"أفغاني",bangladeshi:"بنغالي",egyptian:"مصري",syrian:"سوري",yemeni:"يمني",somali:"صومالي",african:"أفريقي",international:"عالمي",american:"أمريكي",french:"فرنسي",greek:"يوناني",vietnamese:"فيتنامي",noodle:"نودلز",ice_cream:"آيس كريم",cake:"حلويات",dessert:"حلويات",breakfast:"فطور",grill:"مشويات",bbq:"مشويات",shawarma:"شاورما",falafel:"فلافل",doner:"دونر"};
 const cuAr=x=>CU[x]||"";
 let CMAP=null;
@@ -117,8 +117,8 @@ function countryPage(c){const R=REG[c],Ls=D.map((d,i)=>[d,i]).filter(([d])=>d.c=
  setTimeout(()=>cMap(c),50);}
 
 // أشهر المعالم من Wikidata: تُضاف لمعالم المنطقة (الخريطة والمخطط) وتُعرض في صفحة المنطقة
-if(typeof WD!=="undefined")for(const c in REG)REG[c].forEach(r=>{const w=WD[r.k];if(!w||!w.length)return;
- const have=new Set((r.s||[]).map(x=>x.n));r.s=[...w.filter(x=>!have.has(x.en)).map(x=>({n:x.ar||x.en,ll:x.ll})),...(r.s||[])].slice(0,14);});
+function mergeWD(r){const w=WD[r.k];if(!w||!w.length)return;
+ const have=new Set((r.s||[]).map(x=>x.n));r.s=[...w.filter(x=>!have.has(x.en)).map(x=>({n:x.ar||x.en,ll:x.ll})),...(r.s||[])].slice(0,14);}
 const _openRegionWD=openRegion;openRegion=function(c,i){_openRegionWD(c,i);
  const r=REG[c][i],w=(typeof WD!=="undefined"&&WD[r.k])||[];if(!w.length)return;
  const h=[...document.querySelectorAll("#dbody h3.sec")].find(x=>x.textContent.includes("الأجواء"));if(!h)return;

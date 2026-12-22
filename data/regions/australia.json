@@ -1,0 +1,387 @@
+[
+ {
+  "k": "sydney",
+  "n": "سيدني",
+  "city": "سيدني",
+  "f": null,
+  "v": null,
+  "pro": [
+   "معالم شهيرة ومواصلات جيدة وشواطئ قريبة"
+  ],
+  "con": [
+   "غالية ومزدحمة",
+   "الرحلة طويلة جدًا"
+  ],
+  "src": [
+   "https://www.explorinder.com/compare/gold-coast-vs-sydney",
+   "https://www.budgetyourtrip.com/compare/sydney-vs-gold-coast-2147714-2165087"
+  ],
+  "h": [
+   {
+    "n": "Park Regis City Centre",
+    "tier": 2,
+    "p": "Rooms from $132",
+    "u": "http://www.staywellgroup.com/index.php?option=com_content&view=article&id=20&Itemid=58",
+    "ll": null
+   },
+   {
+    "n": "Rendezvous Studio Hotel Sydney Central",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.rendezvoushotels.com/sydneycentral/default-en.html",
+    "ll": null
+   },
+   {
+    "n": "West Hotel Sydney, Curio Collection by Hilton",
+    "tier": 3,
+    "p": "$180",
+    "u": "https://www.hilton.com/en/hotels/sydwhqq-west-hotel-sydney/",
+    "ll": [
+     -33.867639,
+     151.203415
+    ]
+   },
+   {
+    "n": "QT Sydney",
+    "tier": 3,
+    "p": "from $380 per night",
+    "u": "http://www.qtsydney.com.au",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Sydney Opera House",
+    "ll": [
+     -33.85722,
+     151.21526
+    ]
+   },
+   {
+    "n": "Circular Quay",
+    "ll": [
+     -33.8612,
+     151.2112
+    ]
+   },
+   {
+    "n": "Sydney Tower",
+    "ll": [
+     -33.87053,
+     151.20904
+    ]
+   },
+   {
+    "n": "St. Mary's Cathedral",
+    "ll": [
+     -33.871188,
+     151.21318
+    ]
+   },
+   {
+    "n": "Queen Victoria Building",
+    "ll": [
+     -33.87182,
+     151.20671
+    ]
+   },
+   {
+    "n": "The Strand Arcade",
+    "ll": [
+     -33.8695,
+     151.2076
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sydney/City_Centre"
+  ],
+  "ev": [
+   [
+    5,
+    "فيفيد سيدني",
+    "سيدني: عروض ضوئية على دار الأوبرا وطائرات مسيّرة؛ أواخر مايو–منتصف يونيو",
+    "https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/vivid-sydney-2026"
+   ]
+  ]
+ },
+ {
+  "k": "goldcoast",
+  "n": "غولد كوست",
+  "city": null,
+  "f": [
+   "57 كم من الشواطئ الذهبية",
+   "غابات استوائية في الداخل",
+   "مدن ملاهٍ وأنشطة بحرية"
+  ],
+  "v": "شاطئية مرحة وأرخص قليلًا من سيدني.",
+  "pro": [
+   "شواطئ لا نهاية لها",
+   "أرخص من سيدني"
+  ],
+  "con": [
+   "بعض المناطق مكتظة بالمباني",
+   "التكاليف تتراكم في المناطق السياحية"
+  ],
+  "src": [
+   "https://www.explorinder.com/compare/gold-coast-vs-sydney",
+   "https://www.budgetyourtrip.com/compare/sydney-vs-gold-coast-2147714-2165087"
+  ],
+  "h": [
+   {
+    "n": "Budds in Surfers Backpackers",
+    "tier": 1,
+    "p": "Dorms from $42",
+    "u": "https://buddsinsurfers.com.au/",
+    "ll": [
+     -27.9959,
+     153.4259
+    ]
+   },
+   {
+    "n": "Crowne Plaza Surfers Paradise",
+    "tier": 2,
+    "p": "From $180",
+    "u": "https://crowneplazasurfersparadise.com.au/",
+    "ll": [
+     -28.0116,
+     153.4299
+    ]
+   },
+   {
+    "n": "Mantra Circle On Cavill",
+    "tier": 2,
+    "p": "From $180",
+    "u": "https://www.mantrahotels.com/mantra-circle-on-cavill/",
+    "ll": [
+     -28.0011,
+     153.4271
+    ]
+   },
+   {
+    "n": "Hilton Surfers Paradise Hotel & Residences",
+    "tier": 3,
+    "p": "From $205",
+    "u": "https://www.hiltonsurfersparadise.com.au/",
+    "ll": [
+     -28.0017,
+     153.4285
+    ]
+   },
+   {
+    "n": "Mantra Towers of Chevron",
+    "tier": 3,
+    "p": "From $229",
+    "u": "https://www.mantratowersofchevron.com.au/",
+    "ll": [
+     -28.0003,
+     153.4269
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Q1",
+    "ll": [
+     -27.999,
+     153.427
+    ]
+   },
+   {
+    "n": "Gold Coast Wax Museum",
+    "ll": [
+     -27.998065,
+     153.427163
+    ]
+   },
+   {
+    "n": "Gold Coast Historical Museum",
+    "ll": [
+     -28.01094,
+     153.41287
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Surfers_Paradise"
+  ],
+  "t": [
+   29,
+   29,
+   28,
+   26,
+   24,
+   21,
+   21,
+   22,
+   24,
+   25,
+   27,
+   28
+  ],
+  "r": [
+   9,
+   8,
+   9,
+   9,
+   8,
+   7,
+   7,
+   6,
+   5,
+   6,
+   8,
+   9
+  ],
+  "st": "Gold Coast, Seaway (1992–2020) — Bureau of Meteorology",
+  "u": "https://en.wikipedia.org/wiki/Gold_Coast,_Queensland#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Gold_Coast_skyline_%28Unsplash%29.jpg/960px-Gold_Coast_skyline_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Gold_Coast_skyline_%28Unsplash%29.jpg"
+  ],
+  "res": [
+   {
+    "n": "Maxmee Resort",
+    "p": "From $82",
+    "u": "",
+    "a": "",
+    "q": "Maxmee Resort Surfers Paradise"
+   },
+   {
+    "n": "Paradise Resort Gold Coast",
+    "p": "From $199",
+    "u": "https://paradiseresort.com.au/",
+    "a": "",
+    "q": "Paradise Resort Gold Coast Surfers Paradise"
+   },
+   {
+    "n": "JW Marriott Gold Coast Resort & Spa",
+    "p": "From $280",
+    "u": "https://www.marriott.com/en-us/hotels/oolsp-jw-marriott-gold-coast-resort-and-spa/overview/",
+    "a": "",
+    "q": "JW Marriott Gold Coast Resort & Spa Surfers Paradise"
+   },
+   {
+    "n": "Q1 Resort & Spa",
+    "p": "From $210",
+    "u": "https://www.q1.com.au",
+    "a": "",
+    "q": "Q1 Resort & Spa Surfers Paradise"
+   }
+  ]
+ },
+ {
+  "k": "au_melbourne",
+  "n": "ملبورن وطريق المحيط العظيم",
+  "city": null,
+  "ll": [
+   -37.81,
+   144.96
+  ],
+  "f": [
+   "طريق المحيط العظيم رحلة قيادة ساحلية شهيرة",
+   "مطاعم ومعارض فنية في ملبورن",
+   "دليل رسمي للمسلمين من سياحة أستراليا"
+  ],
+  "v": "مدينة ثقافية فيها شارع كامل من المطاعم الحلال، تتبعها رحلة قيادة ساحلية إلى صخور الحواريين الاثني عشر.",
+  "pro": [
+   "شارع سيدني رود في برنزويك مليء بالمطاعم الحلال",
+   "متحف أستراليا الإسلامي",
+   "مسار قيادة ساحلي صديق للمسلمين من سياحة أستراليا"
+  ],
+  "con": [
+   "القيادة على اليسار في الطريق الساحلي",
+   "لم نجد فنادق موثقة على الطريق الساحلي نفسه",
+   "بعيدة جدًا عن الخليج"
+  ],
+  "src": [
+   "https://www.australia.com/en-sg/places/melbourne-and-surrounds/halal-friendly-guide.html",
+   "https://australia.com/en-my/trips-and-itineraries/melbourne-and-surrounds/muslim-friendly-guide-melbourne-to-sydney-coastal-drive.html",
+   "https://www.theknot.com/content/australia-honeymoon-weather-travel-guide",
+   "https://halalbooking.com/en/miami-hotel-melbourne/p/391839"
+  ],
+  "h": [
+   {
+    "n": "Miami Hotel Melbourne",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/miami-hotel-melbourne/p/391839",
+    "ll": null
+   },
+   {
+    "n": "Hotel Grand Chancellor Melbourne",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/hotel-grand-chancellor-melbourne/p/181424",
+    "ll": null
+   },
+   {
+    "n": "Hyatt Centric Melbourne",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/hyatt-centric-melbourne/p/396370",
+    "ll": null
+   },
+   {
+    "n": "Sheraton Melbourne Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/sheraton-melbourne-hotel/p/181445",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Melbourne",
+   "https://en.wikivoyage.org/wiki/Great_Ocean_Road"
+  ],
+  "hl": "متحف أستراليا الإسلامي في ثورنبري، وشارع سيدني رود في برنزويك فيه مطاعم حلال كثيرة، ومطعم Chinta Ria Soul الماليزي فيه خيارات حلال (سياحة أستراليا).",
+  "tr": "لسياحة أستراليا مسار قيادة ساحلي صديق للمسلمين من ملبورن إلى سيدني. فندق Grand Chancellor على بعد نحو 19 كم من مطار ملبورن.",
+  "bm": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "t": [
+   27,
+   27,
+   24,
+   21,
+   17,
+   14,
+   13,
+   15,
+   17,
+   20,
+   23,
+   25
+  ],
+  "r": [
+   8,
+   8,
+   8,
+   10,
+   12,
+   13,
+   14,
+   15,
+   14,
+   13,
+   11,
+   10
+  ],
+  "st": "Melbourne Airport (1991–2020 averages, 1970–2024 extremes) — ",
+  "u": "https://en.wikipedia.org/wiki/Melbourne#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/The_Twelve_Apostles_2011.jpg/960px-The_Twelve_Apostles_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:The_Twelve_Apostles_2011.jpg"
+  ]
+ }
+]

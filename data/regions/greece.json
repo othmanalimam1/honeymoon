@@ -1,0 +1,258 @@
+[
+ {
+  "k": "santorini",
+  "n": "سانتوريني",
+  "city": "سانتوريني",
+  "f": null,
+  "v": null,
+  "pro": [
+   "مناظر لا مثيل لها في العالم",
+   "المساء بعد رحيل السفن السياحية هو الأجمل"
+  ],
+  "con": [
+   "مزدحمة جدًا صيفًا بركاب السفن",
+   "أغلى بمرتين أو ثلاث من باقي اليونان",
+   "رياح قوية في يوليو وأغسطس"
+  ],
+  "src": [
+   "https://oyster.com/articles/why-you-shouldnt-consider-a-santorini-honeymoon",
+   "https://johnnyafrica.com/greece-honeymoon-itinerary"
+  ],
+  "h": [
+   {
+    "n": "Adamant Suites",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.adamantsuites.com/",
+    "ll": [
+     36.41546,
+     25.431
+    ]
+   },
+   {
+    "n": "Aria Suites",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.ariasuites.com/",
+    "ll": [
+     36.41551,
+     25.43182
+    ]
+   },
+   {
+    "n": "Athina Suites",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.athinasuites.com",
+    "ll": [
+     36.41667,
+     25.43095
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Museum of Prehistoric Thira",
+    "ll": [
+     36.4185,
+     25.437
+    ]
+   },
+   {
+    "n": "Folklore Museum",
+    "ll": [
+     36.42309,
+     25.43456
+    ]
+   },
+   {
+    "n": "Archaeological Museum of Thera",
+    "ll": [
+     36.4178,
+     25.4317
+    ]
+   },
+   {
+    "n": "Megaro Gyzi Museum",
+    "ll": [
+     36.42082,
+     25.43089
+    ]
+   },
+   {
+    "n": "Roger Tourte Exposition",
+    "ll": [
+     36.42226,
+     25.42847
+    ]
+   },
+   {
+    "n": "Catholic Church of the Dormition (The Three Bells of Fira)",
+    "ll": [
+     36.42333,
+     25.42855
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Fira",
+   "https://en.wikivoyage.org/wiki/Oia"
+  ],
+  "res": [
+   {
+    "n": "Villa Evgenia",
+    "p": "€70-120",
+    "u": "http://www.villaevgenia.gr/",
+    "a": "",
+    "q": "Villa Evgenia Fira"
+   },
+   {
+    "n": "Villa Stella",
+    "p": "€35-40",
+    "u": "http://www.santorini-villastella.gr/",
+    "a": "",
+    "q": "Villa Stella Fira"
+   },
+   {
+    "n": "Dana Villas",
+    "p": "",
+    "u": "http://www.danavillas.net",
+    "a": "",
+    "q": "Dana Villas Fira"
+   },
+   {
+    "n": "Santorini Luxury Villas",
+    "p": "from €365",
+    "u": "http://www.santoriniluxuryvilla.com",
+    "a": "",
+    "q": "Santorini Luxury Villas Fira"
+   }
+  ]
+ },
+ {
+  "k": "athens",
+  "n": "أثينا — بلاكا",
+  "city": "أثينا",
+  "f": null,
+  "v": null,
+  "pro": [
+   "مدينة آمنة نسبيًا",
+   "عشاء على السطح بإطلالة على البارثينون"
+  ],
+  "con": [
+   "احذر النشالين",
+   "حارة صيفًا"
+  ],
+  "src": [
+   "https://www.theknot.com/content/athens-honeymoon-weather-travel-guide",
+   "https://www.audleytravel.com/greece/country-guides/honeymoons-in-greece"
+  ],
+  "h": [
+   {
+    "n": "Dionissotis Camping",
+    "tier": 1,
+    "p": "€6 per person, €4 per small tent, €6 per large tent/caravan",
+    "u": "http://www.campingdionissotis.gr",
+    "ll": [
+     38.1051,
+     23.8134
+    ]
+   },
+   {
+    "n": "Athos",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.athoshotel.gr/english/profile.htm",
+    "ll": [
+     37.97489,
+     23.73073
+    ]
+   },
+   {
+    "n": "Central Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.centralhotel.gr/",
+    "ll": [
+     37.97462,
+     23.73103
+    ]
+   },
+   {
+    "n": "Radisson Blu Park Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.radissonblu.com/en/hotel-athens?facilitatorId=CSOSEO&csref=org_gmb_sk_en_sn_ho_ATHZH",
+    "ll": [
+     37.99126,
+     23.7333
+    ]
+   },
+   {
+    "n": "The St George Lycabettus Hotel Athens",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.sglycabettus.gr/",
+    "ll": [
+     37.97942,
+     23.74248
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Acropolis of Athens",
+    "ll": [
+     37.97145,
+     23.72377
+    ]
+   },
+   {
+    "n": "Theatre of Dionysus",
+    "ll": [
+     37.97067,
+     23.72764
+    ]
+   },
+   {
+    "n": "Odeon of Herodes Atticus",
+    "ll": [
+     37.9709,
+     23.72457
+    ]
+   },
+   {
+    "n": "Pnyx",
+    "ll": [
+     37.971667,
+     23.719444
+    ]
+   },
+   {
+    "n": "Ancient Agora",
+    "ll": [
+     37.9751,
+     23.7224
+    ]
+   },
+   {
+    "n": "Temple of Hephaestus",
+    "ll": [
+     37.9757,
+     23.7215
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Athens/Plaka"
+  ],
+  "ev": [
+   [
+    6,
+    "مهرجان أثينا وإبيداوروس",
+    "أثينا ومسرح إبيداوروس الأثري: عروض صيفية من يونيو إلى أغسطس",
+    "https://www.visitgreece.gr/en/events/festival/epidaurus-festival-2026"
+   ]
+  ]
+ }
+]

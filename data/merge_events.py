@@ -1,4 +1,4 @@
-"""يدمج فعاليات البحث (data/events_research.json) في core.html: للمدن في D وللمناطق في REG.
+"""يدمج فعاليات البحث (data/events_research.json) للمدن في D (core.html) وللمناطق في data/regions/.
 الاستخدام: python -X utf8 data/merge_events.py"""
 import json,re,sys
 S=open("core.html",encoding="utf-8").read()
@@ -14,7 +14,7 @@ def fix(e):
       if kw in n+d:return [mm,n,d if "يتغير" in d else (d+" — "+note+" (تقريبي، يتغير مع التقويم الهجري)")[:200],u]
     return None
   return [int(m),n,d,u]
-i=S.find("const REG=")+10;R,j=json.JSONDecoder().raw_decode(S[i:])
+import regions;R=regions.load()
 ni=S.find("const NEW=")+10;NEW,nj=json.JSONDecoder().raw_decode(S[ni:])
 cities=set(re.findall(r'\{n:"([^"]+)",c:"',S));newc={d["n"]:d for d in NEW}
 regk={r["k"]:r for L in R.values() for r in L}
@@ -35,8 +35,7 @@ for k,evs in E.items():
   elif k in cities:city_add.setdefault(k,[]).extend(evs);cnt+=len(evs)
   else:miss.append(k)
 S=S[:ni]+"[\n"+",\n".join(json.dumps(d,ensure_ascii=False) for d in NEW)+"\n]"+S[ni+nj:]
-i=S.find("const REG=")+10;j=json.JSONDecoder().raw_decode(S[i:])[1]
-S=S[:i]+json.dumps(R,ensure_ascii=False)+S[i+j:]
+regions.save(R)
 js=lambda s:json.dumps(s,ensure_ascii=False)
 for n,evs in city_add.items():
   a=S.find('{n:"%s",c:"'%n);b=S.find("ev:[",a)+4

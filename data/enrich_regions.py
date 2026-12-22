@@ -1,8 +1,7 @@
 # إثراء مناطق قائمة من نتائج البحث المعمّق (الدفعة الأولى)
 import json,os
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-p=os.path.join(ROOT,"core.html");s=open(p,encoding="utf-8").read()
-i=s.find("const REG=")+10;REG,end=json.JSONDecoder().raw_decode(s[i:])
+import regions;REG=regions.load()
 def reg(c,k):return next(r for r in REG[c] if r["k"]==k)
 def addh(r,L):
   have={h["n"].lower() for h in r["h"]}
@@ -36,5 +35,4 @@ r=next(x for x in REG["السعودية"] if "أبها" in x["n"])
 addh(r,[H("Abha Garden Millennium",1,"292 ريال لشخصين · نوفمبر 2026","https://rahhal.wego.com/blog/%D9%81%D9%86%D8%A7%D8%AF%D9%82-%D8%A3%D8%A8%D9%87%D8%A7-%D9%84%D8%B9%D8%B7%D9%84%D8%A9-%D9%85%D8%AB%D8%A7%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9/"),
         H("Golden Tulip Abha",2,"364 ريال (متوسط)","https://rahhal.wego.com/blog/%D9%81%D9%86%D8%A7%D8%AF%D9%82-%D8%A3%D8%A8%D9%87%D8%A7-%D9%84%D8%B9%D8%B7%D9%84%D8%A9-%D9%85%D8%AB%D8%A7%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9/"),
         H("Midtown Majestic Garden Resort",2,"520 ريال+","https://sa.trip.com/hotels/abha-hotel-detail-129157207/midtown-majestic-garden-resort/")])
-s=s[:i]+json.dumps(REG,ensure_ascii=False)+s[i+end:]
-open(p,"w",encoding="utf-8").write(s);print("enriched")
+regions.save(REG);print("enriched")

@@ -1,0 +1,471 @@
+[
+ {
+  "k": "maldives",
+  "n": "المالديف",
+  "city": "المالديف",
+  "f": null,
+  "v": null,
+  "pro": [
+   "منتجع خاص على جزيرة كاملة",
+   "الجزر المحلية أرخص بكثير وبلد مسلم"
+  ],
+  "con": [
+   "المنتجعات غالية جدًا والطائرة المائية تكلف كثيرًا",
+   "الجزر المحلية بلا مسابح غالبًا"
+  ],
+  "src": [
+   "https://maldives-magazine.com/resort-vs-local-island-pros-cons-cost.htm",
+   "https://www.cestee.com/blog/the-maldives-local-vs-resort-islands"
+  ],
+  "h": [
+   {
+    "n": "Luckyhiya Hotel",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "ll": null
+   },
+   {
+    "n": "Beehive Nalahiya Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.beehivehotels.com/",
+    "ll": [
+     4.174231,
+     73.502842
+    ]
+   },
+   {
+    "n": "Mookai Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.mookai.com.mv/",
+    "ll": [
+     4.177164,
+     73.517063
+    ]
+   },
+   {
+    "n": "Hulhulé Island Hotel",
+    "tier": 3,
+    "p": "US$250",
+    "u": "http://www.hih.com.mv/",
+    "ll": [
+     4.194762,
+     73.526137
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Friday Mosque",
+    "ll": [
+     4.178015,
+     73.512375
+    ]
+   },
+   {
+    "n": "Kalhu Vakaru Miskiy",
+    "ll": [
+     4.1777845,
+     73.5101883
+    ]
+   },
+   {
+    "n": "Republic Square",
+    "ll": [
+     4.17914,
+     73.511064
+    ]
+   },
+   {
+    "n": "Islamic Centre",
+    "ll": [
+     4.178505,
+     73.510513
+    ]
+   },
+   {
+    "n": "Ministry of Defence HQ",
+    "ll": [
+     4.178327,
+     73.511481
+    ]
+   },
+   {
+    "n": "Sultan Park and National Museum",
+    "ll": [
+     4.17726,
+     73.510162
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Maldives",
+   "https://en.wikivoyage.org/wiki/Malé"
+  ],
+  "ev": [
+   [
+    11,
+    "يوم الجمهورية",
+    "ماليه: مسيرات واحتفالات وطنية؛ 11 نوفمبر",
+    "https://lovethemaldives.com/complete-guide-festivals-maldives"
+   ]
+  ],
+  "res": [
+   {
+    "n": "Baglioni Maldives Resort",
+    "p": "",
+    "u": "https://maldives.baglionihotels.com/",
+    "a": "",
+    "q": "Baglioni Maldives Resort Maldives"
+   }
+  ]
+ },
+ {
+  "k": "mv_northmale",
+  "n": "المالديف — أتول شمال ماليه",
+  "city": "المالديف",
+  "ll": [
+   4.45,
+   73.5
+  ],
+  "f": [
+   "الأقرب إلى المطار: قارب سريع 15–45 دقيقة",
+   "أرخص انتقال ويناسب الوصول المتأخر",
+   "منتجعات بشعاب منزلية وباقات شاملة"
+  ],
+  "v": "منتجعات جزيرية خاصة قريبة من المطار، مثالية للرحلات القصيرة (5 ليالٍ فأقل).",
+  "pro": [
+   "انتقال سريع ورخيص نسبيًا",
+   "بعض المنتجعات تقدّم الانتقال مجانًا",
+   "مناسب للرحلات القصيرة"
+  ],
+  "con": [
+   "أسعار فاخرة: 300–1,500 دولار لليلة في الموسم",
+   "أسعار الانتقال تختلف من منتجع لآخر",
+   "من مايو إلى أكتوبر رياح موسمية (لكن أرخص بـ20–40%)"
+  ],
+  "src": [
+   "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html",
+   "https://www.mightytravels.com/2026/12/maldives-2026-how-to-verify-seaplane-vs-domestic-flight-transfers/"
+  ],
+  "h": [
+   {
+    "n": "OBLU Xperience Ailafushi",
+    "tier": 2,
+    "p": "USD 250–400 خارج الموسم · مايو 2026",
+    "u": "",
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html",
+    "ll": null
+   },
+   {
+    "n": "OBLU NATURE Helengeli",
+    "tier": 3,
+    "p": "USD 300–1,500 في الموسم · مايو 2026",
+    "u": "",
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html",
+    "ll": null
+   },
+   {
+    "n": "Centara Ras Fushi",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html",
+    "ll": null
+   },
+   {
+    "n": "VARU by Atmosphere",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html",
+    "ll": null
+   },
+   {
+    "n": "Hilton Maldives Amingiri",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/المالديف — أتول شمال ماليه"
+  ],
+  "hl": "المالديف دولة مسلمة والطعام المحلي حلال؛ في المنتجعات اسأل عن مصدر اللحوم.",
+  "tr": "من ماليه: قارب سريع 15–45 دقيقة، 100–300 دولار للشخص ذهابًا وإيابًا.",
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "k": "mv_southari",
+  "n": "المالديف — جنوب أري: ديغوراه وماميغيلي",
+  "city": "المالديف",
+  "ll": [
+   3.53,
+   72.92
+  ],
+  "f": [
+   "موطن أسماك قرش الحوت طوال العام",
+   "منتجعات فاخرة وبيوت ضيافة محلية معًا",
+   "بديل اقتصادي عبر رحلة داخلية قصيرة"
+  ],
+  "v": "تجربة بحرية مغامرة، بين عزلة المنتجعات وحياة الجزيرة المحلية.",
+  "pro": [
+   "السباحة مع قرش الحوت",
+   "خيارات اقتصادية في ديغوراه",
+   "خصم على الطائرة المائية في بعض المنتجعات للإقامات الطويلة"
+  ],
+  "con": [
+   "الطائرة المائية غالية ولا تطير إلا نهارًا",
+   "قيود اللباس في الجزر المحلية",
+   "منتجعات الخمس نجوم 450–1,800 دولار لليلة"
+  ],
+  "src": [
+   "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html",
+   "https://amaldives.com/guesthouses/tides-dhigurah",
+   "https://www.hostelworld.com/blog/?p=1305012"
+  ],
+  "h": [
+   {
+    "n": "Whale Shark Inn",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "https://us.halalbooking.com/whale-shark-inn-maldives/p/403201",
+    "ll": null
+   },
+   {
+    "n": "Whaleshark Beach Dhigurah",
+    "tier": 1,
+    "p": "USD 162 (تاريخ غير واضح)",
+    "u": "",
+    "su": "https://za.hotels.com/ho3153239840/whaleshark-beach-dhigurah-maldives",
+    "ll": null
+   },
+   {
+    "n": "Dhiguveli Maldives",
+    "tier": 2,
+    "p": "USD 191 (255 مع الضرائب، السنة غير واضحة)",
+    "u": "",
+    "su": "https://www.bluewaterdivetravel.com/resort/dhiguveli-maldives",
+    "ll": null
+   },
+   {
+    "n": "Centara Grand Island Resort (Machchafushi)",
+    "tier": 3,
+    "p": "USD 450–1,800 في الموسم · مايو 2026",
+    "u": "",
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/المالديف — جنوب أري: ديغوراه وماميغيلي"
+  ],
+  "hl": "الجزر المحلية خالية من الكحول بحكم القانون، وWhale Shark Inn مدرج على HalalBooking.",
+  "tr": "من ماليه: طائرة مائية 25–35 دقيقة (250–600+ دولار للشخص ذهابًا وإيابًا)، أو رحلة داخلية ≈ 20 دقيقة إلى ماميغيلي ثم قارب 10–15 دقيقة.",
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/4/4f/AriAtoll.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:AriAtoll.jpg"
+  ],
+  "ev": [
+   [
+    6,
+    "مهرجان القرش الحوتي",
+    "جنوب أري (ديغوراه): مهرجان مجتمعي حول يوم القرش الحوتي؛ يونيو–أغسطس (استمراره غير مؤكد)",
+    "https://maldives.net.mv/13247/the-third-annual-maldives-whale-shark-festival-returns-to-south-ari-atoll/"
+   ]
+  ]
+ },
+ {
+  "k": "mv_baa",
+  "n": "المالديف — أتول با: خليج هانيفارو",
+  "city": "المالديف",
+  "ll": [
+   5.16,
+   73.13
+  ],
+  "f": [
+   "محمية محيط حيوي مسجلة في اليونسكو",
+   "تجمعات أسماك المانتا في خليج هانيفارو",
+   "منتجعات راقية جدًا"
+  ],
+  "v": "فخامة هادئة مع تجربة طبيعية فريدة، ومعها بيوت ضيافة اقتصادية في جزيرة داراڤاندو.",
+  "pro": [
+   "أشهر تجربة مانتا في المالديف (تقريبًا يونيو–نوفمبر)",
+   "منتجعات فاخرة",
+   "بيوت ضيافة في داراڤاندو"
+  ],
+  "con": [
+   "الأغلى: 7 ليالٍ لشخصين 9,500 إلى أكثر من 22,000 دولار",
+   "زيارة هانيفارو بتذكرة وعبر منشأة مرخّصة",
+   "موسم المانتا هو موسم الأمطار"
+  ],
+  "src": [
+   "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html",
+   "https://maldivesfinest.com/hanifaru-bay"
+  ],
+  "h": [
+   {
+    "n": "Aveyla Manta Village",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "https://travel.padi.com/dive-resort/maldives/aveyla-manta-village",
+    "ll": null
+   },
+   {
+    "n": "Hanifaru Transit Inn",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "https://nz.trip.com/hotels/dharavandhoo-island-hotel-detail-9031662/hanifaru-transit-inn",
+    "ll": null
+   },
+   {
+    "n": "منتجعات الخمس نجوم في أتول با",
+    "tier": 3,
+    "p": "USD 550–2,000+ في الموسم · مايو 2026",
+    "u": "",
+    "su": "https://maldives-magazine.com/hotels/north-male-travel-costs-vs-other-atolls.html",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/المالديف — أتول با: خليج هانيفارو"
+  ],
+  "hl": "الجزر المحلية مثل داراڤاندو خالية من الكحول بحكم القانون.",
+  "tr": "من ماليه: طائرة مائية 35–45 دقيقة، 350–800 دولار للشخص ذهابًا وإيابًا.",
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Baa_Atoll.png/960px-Baa_Atoll.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Baa_Atoll.png"
+  ],
+  "ev": [
+   [
+    5,
+    "موسم شيطان البحر في هانيفارو",
+    "أتول با: تجمعات شياطين البحر والقرش الحوتي؛ مايو–نوفمبر والذروة يونيو–أكتوبر",
+    "https://events.visitmaldives.com/events/giants-of-the-maldivian-sea"
+   ]
+  ]
+ },
+ {
+  "k": "mv_local",
+  "n": "المالديف — الجزر المحلية: مافوشي وغولهي",
+  "city": "المالديف",
+  "ll": [
+   3.94,
+   73.49
+  ],
+  "f": [
+   "الخيار الاقتصادي في المالديف",
+   "جزر مسلمة يُحظر فيها الكحول بحكم القانون",
+   "وجبات محلية بين 3 و7 دولارات"
+  ],
+  "v": "حياة جزيرة محلية مشتركة لا عزلة منتجع، وملابس السباحة فقط في «شواطئ البكيني» المخصصة.",
+  "pro": [
+   "أرخص بكثير: 150–250 دولارًا لليوم للزوجين مع الرحلات",
+   "بيئة إسلامية خالية من الكحول",
+   "عبّارات عامة رخيصة"
+  ],
+  "con": [
+   "خصوصية أقل من المنتجعات (ملاءمتها لشهر العسل محل خلاف)",
+   "مافوشي مكتظة بالعمران",
+   "لا صرافات في غولهي، ولا عبّارات عامة يوم الجمعة"
+  ],
+  "src": [
+   "https://maldives-magazine.com/budget/maldives-budget-guide-south-male-local-islands-maafushi-gulhi-guraidhoo.html",
+   "https://360degreeworld.com/blogs/maldives-travel-journal/local-island-or-resort-island-what-your-money-actually-buys-in-the-maldives",
+   "https://mira.gov.mv/Pages/View/FAQ_GreenTax"
+  ],
+  "h": [
+   {
+    "n": "Sandy Heaven Gulhi",
+    "tier": 1,
+    "p": "USD 50 · ديسمبر 2025",
+    "u": "",
+    "su": "https://maldives-magazine.com/budget/maldives-budget-guide-south-male-local-islands-maafushi-gulhi-guraidhoo.html",
+    "ll": null
+   },
+   {
+    "n": "Sun Shine View Maafushi",
+    "tier": 1,
+    "p": "USD 40–120 (نطاق مافوشي)",
+    "u": "",
+    "su": "https://www.booking.com/guest-house/city/mv/maafushi.html",
+    "ll": null
+   },
+   {
+    "n": "Arora View Maafushi",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "https://www.booking.com/guest-house/city/mv/maafushi.html",
+    "ll": null
+   },
+   {
+    "n": "Alaika Maafushi",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://www.booking.com/guest-house/city/mv/maafushi.html",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Maafushi"
+  ],
+  "hl": "الطعام المحلي حلال والبيئة خالية من الكحول (بعض بيوت الضيافة تقدّمه على قوارب راسية في البحر). ضريبة خضراء 3 دولارات للشخص يوميًا في بيوت الضيافة الصغيرة.",
+  "tr": "من ماليه: عبّارة عامة إلى مافوشي 1.5–2 دولار في ≈ 90 دقيقة (نقدًا، لا رحلات الجمعة)، أو قارب سريع مجدول 25–35 دولارًا في ≈ ساعة.",
+  "bm": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Gulhi_Island%2C_Maldives.jpg/960px-Gulhi_Island%2C_Maldives.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Gulhi_Island%2C_Maldives.jpg"
+  ],
+  "ev": [
+   [
+    2,
+    "ليالي رمضان المالديفية",
+    "الجزر المحلية وماليه: أمسيات رمضان بموسيقى البودو بيرو التقليدية؛ يتغير موعده مع التقويم الهجري",
+    "https://lovethemaldives.com/complete-guide-festivals-maldives"
+   ]
+  ]
+ }
+]

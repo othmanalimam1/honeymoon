@@ -47,7 +47,7 @@ jobs:
         run: |
           git config user.name "rahhal-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/osm.json data/wikidata.json data/prices.json country_data.html index.html
+          git add data/osm.json data/wikidata.json data/prices.json d country_data.html index.html
           if git diff --cached --quiet; then
             echo "لا تغييرات"; echo "changed=false" >> "$GITHUB_OUTPUT"
           else

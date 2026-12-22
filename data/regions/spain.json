@@ -1,0 +1,633 @@
+[
+ {
+  "k": "barcelona",
+  "n": "برشلونة",
+  "city": "برشلونة",
+  "f": null,
+  "v": null,
+  "pro": [
+   "عمارة غاودي وشواطئ داخل المدينة"
+  ],
+  "con": [
+   "أشهر مدينة في أوروبا بالنشالين، خصوصًا شارع لا رامبلا"
+  ],
+  "src": [
+   "https://gocity.com/barcelona/en-us/blog/is-barcelona-safe",
+   "https://www.responsibletravel.com/holidays/spain/travel-guide/spain-travel-advice"
+  ],
+  "h": [
+   {
+    "n": "Safestay Passeig de Gracia",
+    "tier": 1,
+    "p": "From €39 for a dorm bed",
+    "u": "https://www.safestay.com/barcelona-passeig-de-gracia/",
+    "ll": [
+     41.390944,
+     2.165797
+    ]
+   },
+   {
+    "n": "Hotel Soho Barcelona",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotelsohobarcelona.com/",
+    "ll": [
+     41.38349,
+     2.15983
+    ]
+   },
+   {
+    "n": "B-Hotel",
+    "tier": 2,
+    "p": "€90",
+    "u": "http://www.b-hotel.com/",
+    "ll": [
+     41.37664,
+     2.15057
+    ]
+   },
+   {
+    "n": "Hotel Omm",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hotelomm.es/",
+    "ll": [
+     41.39624,
+     2.16093
+    ]
+   },
+   {
+    "n": "Hotel Majestic",
+    "tier": 3,
+    "p": "Rooms from €250",
+    "u": "http://www.hotelmajestic.es/en",
+    "ll": [
+     41.39343,
+     2.16404
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Sagrada Família",
+    "ll": [
+     41.403608,
+     2.174442
+    ]
+   },
+   {
+    "n": "Casa Batlló",
+    "ll": [
+     41.3916384,
+     2.16476979
+    ]
+   },
+   {
+    "n": "La Pedrera",
+    "ll": [
+     41.395278,
+     2.161667
+    ]
+   },
+   {
+    "n": "Casa Amatller",
+    "ll": [
+     41.391667,
+     2.165
+    ]
+   },
+   {
+    "n": "Casa Lleó-Morera",
+    "ll": [
+     41.391244,
+     2.165528
+    ]
+   },
+   {
+    "n": "Fundació Antoni Tàpies",
+    "ll": [
+     41.39167,
+     2.16361
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Barcelona/Eixample"
+  ],
+  "res": [
+   {
+    "n": "Hotel Villa Emilia",
+    "p": "",
+    "u": "http://www.hotelvillaemilia.com/",
+    "a": "",
+    "q": "Hotel Villa Emilia Barcelona/Eixample"
+   }
+  ]
+ },
+ {
+  "k": "malaga",
+  "n": "ملقة وكوستا ديل سول",
+  "city": null,
+  "f": [
+   "شواطئ مشمسة معظم السنة",
+   "قلعة القصبة والبلدة القديمة",
+   "قريبة من ماربيا وغرناطة"
+  ],
+  "v": "ساحلية دافئة ومريحة، وأفضل بوابة إلى غرناطة.",
+  "pro": [
+   "طقس معتدل حتى في الشتاء",
+   "حافلة مباشرة ورخيصة إلى غرناطة"
+  ],
+  "con": [
+   "حارة في يوليو وأغسطس",
+   "مزدحمة بالسياح الأوروبيين صيفًا"
+  ],
+  "src": [
+   "https://www.lonelyplanet.com/articles/guide-to-granada-spain",
+   "https://www.responsibletravel.com/holidays/spain/travel-guide/spain-travel-advice"
+  ],
+  "h": [
+   {
+    "n": "Oasis Backpackers' Hostel Malaga",
+    "tier": 1,
+    "p": "from €14",
+    "u": "http://www.hostelsoasis.com/",
+    "ll": [
+     36.721905,
+     -4.422411
+    ]
+   },
+   {
+    "n": "Hotel Alameda",
+    "tier": 2,
+    "p": "From €55",
+    "u": "http://www.hotelalamedamalaga.com",
+    "ll": [
+     36.7164,
+     -4.4218
+    ]
+   },
+   {
+    "n": "Apartamentos Debambú",
+    "tier": 2,
+    "p": "From €60/studio",
+    "u": "http://debambu.es/",
+    "ll": [
+     36.71963,
+     -4.42324
+    ]
+   },
+   {
+    "n": "NH Málaga",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.nh-hotels.com/nh/en/hotels/spain/malaga/nh-malaga.html?action=search",
+    "ll": null
+   },
+   {
+    "n": "Parador de Málaga Gibralfaro",
+    "tier": 3,
+    "p": "€135 +VAT, breakfast €11",
+    "u": "http://www.paradores.es",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Alcazaba",
+    "ll": [
+     36.721389,
+     -4.415556
+    ]
+   },
+   {
+    "n": "Roman Theater",
+    "ll": [
+     36.721189,
+     -4.416871
+    ]
+   },
+   {
+    "n": "Castillo de Gibralfaro",
+    "ll": [
+     36.723344,
+     -4.411653
+    ]
+   },
+   {
+    "n": "Málaga Cathedral",
+    "ll": [
+     36.720172,
+     -4.41972
+    ]
+   },
+   {
+    "n": "Picasso Museum",
+    "ll": [
+     36.721771,
+     -4.41847
+    ]
+   },
+   {
+    "n": "Picasso's birthplace",
+    "ll": [
+     36.724089,
+     -4.417607
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Málaga"
+  ],
+  "t": [
+   17,
+   18,
+   20,
+   22,
+   25,
+   29,
+   31,
+   32,
+   28,
+   24,
+   20,
+   18
+  ],
+  "r": [
+   5,
+   5,
+   5,
+   4,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   5,
+   6
+  ],
+  "st": "Málaga Airport (AGP), Churriana<br>coordinates ; elevation: ; (1991–2020, extremes 1942–pr — Agencia Estatal de Meteorología",
+  "u": "https://en.wikipedia.org/wiki/Málaga#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Da_Gibralfaro_%28cropped%292.jpg/960px-Da_Gibralfaro_%28cropped%292.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Da_Gibralfaro_%28cropped%292.jpg"
+  ]
+ },
+ {
+  "k": "granada",
+  "n": "غرناطة — قصر الحمراء",
+  "city": null,
+  "f": [
+   "قصر الحمراء وجنة العريف",
+   "حي البيازين بإطلالته على الحمراء",
+   "تراث أندلسي يهم الزائر المسلم"
+  ],
+  "v": "أندلسية حالمة، وقصر الحمراء عند الغروب من أجمل مشاهد أوروبا.",
+  "pro": [
+   "أهدأ بكثير من برشلونة",
+   "تاريخ إسلامي حي"
+  ],
+  "con": [
+   "حرارة فوق 35° في الصيف والمشي صاعد",
+   "تذاكر الحمراء تنفد قبل أيام — اشترِ من الموقع الرسمي فقط واحذر المواقع المزيفة"
+  ],
+  "src": [
+   "https://www.smartertravel.com/alhambra-tickets-granada-warnings-dangers/",
+   "https://inbetweentravels.com/granada-city-guide/"
+  ],
+  "h": [
+   {
+    "n": "AB Pension Granada",
+    "tier": 1,
+    "p": "€12",
+    "u": "http://www.hostalab.com",
+    "ll": [
+     37.1731403,
+     -3.6073186
+    ]
+   },
+   {
+    "n": "Abadia Hotel Granada",
+    "tier": 2,
+    "p": "€49",
+    "u": "http://www.abadiahotel.com",
+    "ll": [
+     37.181736,
+     -3.603241
+    ]
+   },
+   {
+    "n": "Hotel Cerro del Sol",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.cerrodelsol.es/",
+    "ll": [
+     37.1634,
+     -3.545709
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Plaza Isabel la Catolica",
+    "ll": [
+     37.175644,
+     -3.597506
+    ]
+   },
+   {
+    "n": "Cathedral of Granada",
+    "ll": [
+     37.17599,
+     -3.59904
+    ]
+   },
+   {
+    "n": "Royal Chapel",
+    "ll": [
+     37.175986,
+     -3.599036
+    ]
+   },
+   {
+    "n": "Plaza de Bib-Rambla",
+    "ll": [
+     37.175278,
+     -3.6
+    ]
+   },
+   {
+    "n": "Alcaiceria",
+    "ll": [
+     37.17563,
+     -3.59887
+    ]
+   },
+   {
+    "n": "Corral del Carbón",
+    "ll": [
+     37.17492,
+     -3.59795
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Granada"
+  ],
+  "t": [
+   13,
+   15,
+   18,
+   20,
+   24,
+   30,
+   34,
+   34,
+   29,
+   23,
+   17,
+   13
+  ],
+  "r": [
+   6,
+   6,
+   5,
+   6,
+   5,
+   2,
+   0,
+   1,
+   3,
+   5,
+   7,
+   7
+  ],
+  "st": "Granada <small>(Granada Base Aérea, altitude )</small> — Agencia Estatal de Meteorología",
+  "u": "https://en.wikipedia.org/wiki/Granada#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Granada_%2825987961022%29.jpg/960px-Granada_%2825987961022%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Granada_%2825987961022%29.jpg"
+  ],
+  "res": [
+   {
+    "n": "Hotel Villa Blanca Granada",
+    "p": "",
+    "u": "http://www.maciavillablanca.com/en/",
+    "a": "",
+    "q": "Hotel Villa Blanca Granada Granada"
+   }
+  ]
+ },
+ {
+  "k": "es_sevillecordoba",
+  "n": "إشبيلية وقرطبة — قلب الأندلس",
+  "city": null,
+  "ll": [
+   37.39,
+   -5.99
+  ],
+  "f": [
+   "إرث أندلسي: قصر إشبيلية والخيرالدا والمسجد الجامع بقرطبة",
+   "أفنية مزهرة وأزقة تاريخية",
+   "43 دقيقة فقط بالقطار السريع بين المدينتين"
+  ],
+  "v": "رحلة في التاريخ الإسلامي بالأندلس، ولها مسار رسمي بالعربية لزوار الخليج من هيئة السياحة الإسبانية.",
+  "pro": [
+   "تراث إسلامي يهم الزوجين",
+   "مطاعم حلال ومسجد",
+   "قطار AVE سريع ومريح"
+  ],
+  "con": [
+   "الصيف شديد الحرارة جدًا",
+   "المسجد الجامع بقرطبة كاتدرائية اليوم ولا يُسمح بالصلاة فيه",
+   "الحلال محدود خارج أماكن معدودة"
+  ],
+  "src": [
+   "https://www.spain.info/gcc/ar/route/11-days-madrid-andalusia-itinerary",
+   "https://www.spain.info/gcc/ar/route/andalusia-by-train-luxury-hotel-al-andalus/",
+   "https://www.sayidaty.net/node/1283436",
+   "https://www.kimkim.com/c/planning-your-perfect-honeymoon-in-spain",
+   "https://issuu.com/spain.info/docs/andalusia_for_muslim_travelers",
+   "https://esra-a.squarespace.com/blog/muslim-friendly-guide-to-seville"
+  ],
+  "h": [
+   {
+    "n": "B&B Naranjo",
+    "tier": 1,
+    "p": "B&B double €40",
+    "u": "https://www.bandbsevilla.com/",
+    "ll": [
+     37.391,
+     -5.999
+    ]
+   },
+   {
+    "n": "Oasis Backpackers' Hostel",
+    "tier": 1,
+    "p": "Dorm €25",
+    "u": "https://www.oasisbackpackershostels.com/sevilla/",
+    "ll": [
+     37.392,
+     -5.992
+    ]
+   },
+   {
+    "n": "Hotel Casa 1800 Sevilla",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://www.oyster.com/articles/best-hotels-in-seville/",
+    "ll": null
+   },
+   {
+    "n": "Hotel Pasarela",
+    "tier": 2,
+    "p": "B&B double €50",
+    "u": "https://www.hotelpasarela.com",
+    "ll": [
+     37.377,
+     -5.984
+    ]
+   },
+   {
+    "n": "Hotel Alfonso XIII, a Luxury Collection Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/hotel-alfonso-xiii-a-luxury-collection-hotel-seville/p/55184",
+    "ll": null
+   },
+   {
+    "n": "Hospes Palacio del Bailío (قرطبة)",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://fodors.com/world/europe/spain/andalusia/hotels",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Cathedral",
+    "ll": [
+     37.38592,
+     -5.99311
+    ]
+   },
+   {
+    "n": "Real Alcázar",
+    "ll": [
+     37.38447,
+     -5.99214
+    ]
+   },
+   {
+    "n": "Hospital de los Venerables",
+    "ll": [
+     37.38511,
+     -5.98986
+    ]
+   },
+   {
+    "n": "Torre del Oro",
+    "ll": [
+     37.38245,
+     -5.99631
+    ]
+   },
+   {
+    "n": "Alameda de Hercules",
+    "ll": [
+     37.3986,
+     -5.99381
+    ]
+   },
+   {
+    "n": "Parque María Luisa",
+    "ll": [
+     37.37415,
+     -5.9881
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Seville",
+   "https://en.wikivoyage.org/wiki/Córdoba_(city,_Spain)"
+  ],
+  "hl": "إشبيلية: مسجد الهداية (أول مسجد دائم فيها، 2003) ومطعم Jimios الحلال للطلبات الخارجية. قرطبة: Damasquino Halal (حلال بلا كحول) ومطعم Los Almendros الحاصل على شهادة حلال، وBocaíto Andalusí في دليل السياحة الإسبانية. تحقّق من الشهادات قبل الذهاب.",
+  "tr": "القطار السريع AVE بين إشبيلية وقرطبة نحو 43 دقيقة.",
+  "bm": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "ev": [
+   [
+    5,
+    "مهرجان أفنية قرطبة",
+    "قرطبة: أفنية بيوت مزهرة تُفتح للزوار حول المسجد الجامع؛ أوائل مايو (تراث يونسكو)",
+    "https://www.turismodecordoba.org/-en-1-1"
+   ]
+  ],
+  "t": [
+   16,
+   18,
+   22,
+   24,
+   28,
+   33,
+   36,
+   36,
+   32,
+   26,
+   20,
+   17
+  ],
+  "r": [
+   6,
+   5,
+   6,
+   6,
+   4,
+   1,
+   0,
+   0,
+   3,
+   6,
+   6,
+   7
+  ],
+  "st": "Seville Airport (1991–2020 normals, extremes 1951–present) — Agencia Estatal de Meteorologia (AEMET OpenData)",
+  "u": "https://en.wikipedia.org/wiki/Seville#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/960px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg"
+  ],
+  "res": [
+   {
+    "n": "Sevilla Inn",
+    "p": "Dorm €15",
+    "u": "https://innhostels.com/sevilla/",
+    "a": "",
+    "q": "Sevilla Inn Seville"
+   },
+   {
+    "n": "Hotel Bellavista Sevilla",
+    "p": "B&B double €100",
+    "u": "http://www.hotelbellavistasevilla.com",
+    "a": "",
+    "q": "Hotel Bellavista Sevilla Seville"
+   },
+   {
+    "n": "Hotel Villa de la Palmera",
+    "p": "",
+    "u": "http://www.sevilla5.com/hotels/seville.html?hotel-villa-de-la-palmera",
+    "a": "",
+    "q": "Hotel Villa de la Palmera Seville"
+   }
+  ]
+ }
+]

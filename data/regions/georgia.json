@@ -1,0 +1,512 @@
+[
+ {
+  "k": "tbilisi",
+  "n": "تبليسي",
+  "city": "تبليسي",
+  "f": [
+   "البلدة القديمة بشرفاتها الخشبية وحمامات الكبريت",
+   "قلعة ناريكالا والتلفريك المطل على المدينة",
+   "مطاعم ومقاهٍ بأسعار مناسبة"
+  ],
+  "v": "مدينة جميلة وآمنة نسبيًا بأسعار معقولة، وتلالها تحتاج مشيًا كثيرًا.",
+  "pro": [
+   "آمنة نسبيًا مع الحذر المعتاد",
+   "تطبيق Bolt هو الأشهر للتنقل وأسعاره واضحة",
+   "المدينة القديمة صغيرة ويمكن استكشافها مشيًا"
+  ],
+  "con": [
+   "المدينة مليئة بالتلال وتحتاج حذاء مريحًا",
+   "لا يوجد مترو في المدينة القديمة",
+   "سيارات الأجرة من الشارع بلا عداد، فاتفق على السعر"
+  ],
+  "src": [
+   "https://wander-lush.org/taxi-tbilisi/",
+   "https://thatadventurer.co.uk/visiting-tbilisi-georgia-14-best-travel-tips/"
+  ],
+  "h": [
+   {
+    "n": "George Apartment",
+    "tier": 1,
+    "p": "",
+    "u": "https://george-apartment.business.site/",
+    "ll": [
+     41.70747,
+     44.80232
+    ]
+   },
+   {
+    "n": "Beaumonde",
+    "tier": 2,
+    "p": "Double B&B from US$50",
+    "u": "http://hotelbeaumonde.com/",
+    "ll": [
+     41.69956,
+     44.79272
+    ]
+   },
+   {
+    "n": "Betsy's Hotel",
+    "tier": 2,
+    "p": "Doubles from US$80",
+    "u": "http://betsyshotel.com",
+    "ll": [
+     41.7014,
+     44.78705
+    ]
+   },
+   {
+    "n": "Courtyard by Marriott Tbilisi",
+    "tier": 3,
+    "p": "Doubles (room only) from US$170",
+    "u": "https://www.marriott.com/property/propertypage/TBSCY",
+    "ll": [
+     41.69346,
+     44.80081
+    ]
+   },
+   {
+    "n": "Mercure Tbilisi Old Town",
+    "tier": 3,
+    "p": "Doubles from US$100",
+    "u": "https://all.accor.com/hotel/9417/index.en.shtml",
+    "ll": [
+     41.6886,
+     44.81341
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Open Air Museum of Ethnography",
+    "ll": [
+     41.702,
+     44.743
+    ]
+   },
+   {
+    "n": "Museum of Fine Arts",
+    "ll": [
+     41.69512,
+     44.80209
+    ]
+   },
+   {
+    "n": "Museum of Georgia",
+    "ll": [
+     41.69605,
+     44.80026
+    ]
+   },
+   {
+    "n": "Tbilisi Art Gallery",
+    "ll": [
+     41.6982,
+     44.7988
+    ]
+   },
+   {
+    "n": "E. Akhvlediani House-Museum",
+    "ll": [
+     41.70578,
+     44.79052
+    ]
+   },
+   {
+    "n": "Writer's House of Georgia",
+    "ll": [
+     41.6901,
+     44.7998
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Tbilisi"
+  ],
+  "ev": [
+   [
+    10,
+    "تبليسوبا — عيد مدينة تبليسي",
+    "تبليسي: حِرف وأطعمة شعبية في أكتوبر (الموعد بين أول وآخر أسبوع)؛ يُقدَّم النبيذ في الشوارع",
+    "https://georgiatoday.ge/festivals-in-tbilisi-the-best-events-to-plan-your-trip-around/"
+   ]
+  ]
+ },
+ {
+  "k": "batumi",
+  "n": "باتومي",
+  "city": "باتومي",
+  "f": [
+   "كورنيش بحري طويل ونافورة موسيقية ليلية",
+   "حديقة باتومي النباتية",
+   "أبراج حديثة وشلالات قريبة للرحلات"
+  ],
+  "v": "مصيف ساحلي حيوي في الصيف، والآراء عنه منقسمة.",
+  "pro": [
+   "أسعار منخفضة وشقق بإطلالة بحرية بسعر مناسب",
+   "الكورنيش والشاطئ مجانيان",
+   "الطعام المحلي جيد وبسعر جيد"
+  ],
+  "con": [
+   "الشاطئ حصى وليس رملًا",
+   "أكثر مدن جورجيا مطرًا، حتى في الصيف",
+   "زحمة مرورية وقيادة متهورة وكثرة البناء",
+   "كثير من الأماكن تُغلق خارج الصيف"
+  ],
+  "src": [
+   "https://www.indietraveller.co/batumi-not-my-favorite-place/",
+   "https://nomads.com/batumi"
+  ],
+  "h": [
+   {
+    "n": "Batumi Hostel",
+    "tier": 1,
+    "p": "Dorm 20 lari",
+    "u": "https://www.facebook.com/batumihostel",
+    "ll": [
+     41.650621,
+     41.639771
+    ]
+   },
+   {
+    "n": "Hotel Black Sea Star",
+    "tier": 2,
+    "p": "46 lari",
+    "u": "http://www.blackseastar.ge/",
+    "ll": null
+   },
+   {
+    "n": "Hotel Ritsa",
+    "tier": 2,
+    "p": "60-100 lari for two people, breakfast included",
+    "u": "https://www.facebook.com/HOTEL-RITSA-101012277921908/",
+    "ll": null
+   },
+   {
+    "n": "Sheraton Batumi Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.marriott.com/hotels/travel/bussi-sheraton-batumi-hotel/",
+    "ll": [
+     41.6509,
+     41.6304
+    ]
+   },
+   {
+    "n": "Intourist Palace",
+    "tier": 3,
+    "p": "From US$110",
+    "u": "https://www.intouristpalace.com/",
+    "ll": [
+     41.65168,
+     41.63068
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Music fountain",
+    "ll": [
+     41.65408,
+     41.63527
+    ]
+   },
+   {
+    "n": "Batumi Botanical Garden",
+    "ll": [
+     41.6918,
+     41.7073
+    ]
+   },
+   {
+    "n": "Medea statue",
+    "ll": [
+     41.651111,
+     41.636889
+    ]
+   },
+   {
+    "n": "Archaeological Museum",
+    "ll": [
+     41.6431922,
+     41.6300058
+    ]
+   },
+   {
+    "n": "Adjara Art Museum",
+    "ll": [
+     41.6486,
+     41.6339
+    ]
+   },
+   {
+    "n": "Makhuntseti Bridge and Waterfall",
+    "ll": [
+     41.57183,
+     41.85996
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Batumi"
+  ]
+ },
+ {
+  "k": "kazbegi",
+  "n": "كازبيغي (ستيبانتسميندا)",
+  "city": null,
+  "f": [
+   "كنيسة غيرغيتي على قمة تطل على جبل كازبيك",
+   "طريق جورجيا العسكري بمناظره الجبلية",
+   "قرى وأودية مثل سنو وجوتا"
+  ],
+  "v": "جبلية وهادئة بمناظر مذهلة، على بعد نحو 3 ساعات من تبليسي.",
+  "pro": [
+   "مناظر جبلية خلابة يذكرها أغلب الزوار",
+   "محطات جميلة على الطريق مثل قلعة أنانوري"
+  ],
+  "con": [
+   "الطريق جبلي متعرج وقد يُغلق في الشتاء بسبب الثلوج",
+   "الطقس متقلب",
+   "زحام في موسم الذروة"
+  ],
+  "src": [
+   "https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/",
+   "https://wander-lush.org/georgian-military-highway-road/"
+  ],
+  "h": [
+   {
+    "n": "Kazbegi Mountain Hut",
+    "tier": 1,
+    "p": "",
+    "u": "http://kazbegi-hut.cdn.ge/",
+    "ll": null
+   },
+   {
+    "n": "B&B Iago Arabuli",
+    "tier": 2,
+    "p": "40 lari per person with delicious Georgian food",
+    "u": "",
+    "ll": null
+   },
+   {
+    "n": "Alpenhaus",
+    "tier": 3,
+    "p": "US$70+",
+    "u": "http://alpenhaus-b-amp-b-ge.book.direct/",
+    "ll": null
+   },
+   {
+    "n": "Rooms Hotel Kazbegi",
+    "tier": 3,
+    "p": "US$150+. Keep an eye out for discount codes",
+    "u": "https://roomshotels.com/kazbegi/",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Gergeti Trinity Church",
+    "ll": [
+     42.6625,
+     44.620278
+    ]
+   },
+   {
+    "n": "Mineral Spring Pool",
+    "ll": [
+     42.646329,
+     44.629442
+    ]
+   },
+   {
+    "n": "Sno Valley",
+    "ll": [
+     42.605615,
+     44.63685
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Stepantsminda"
+  ],
+  "t": [
+   -2,
+   -1,
+   3,
+   9,
+   14,
+   18,
+   20,
+   20,
+   16,
+   11,
+   4,
+   0
+  ],
+  "r": null,
+  "st": "Stepantsminda — Climate-Data.org",
+  "u": "https://en.wikipedia.org/wiki/Stepantsminda#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/View_of_Stepantsminda_09.23.jpg/960px-View_of_Stepantsminda_09.23.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:View_of_Stepantsminda_09.23.jpg"
+  ]
+ },
+ {
+  "k": "ge_sighnaghi",
+  "n": "سيغناغي — «مدينة الحب» فوق وادي ألازاني",
+  "city": null,
+  "ll": [
+   41.62,
+   45.92
+  ],
+  "f": [
+   "أزقة حجرية وسور من القرن الثامن عشر بطول نحو 4 كم",
+   "إطلالات على وادي ألازاني",
+   "مكتب زواج يعمل 24 ساعة جعلها «مدينة الحب»"
+  ],
+  "v": "بلدة صغيرة رومانسية على تلة، يرشحها موقع السياحة الجورجي الرسمي للعرسان.",
+  "pro": [
+   "هدوء وإطلالات بانورامية",
+   "فنادق بوتيك صغيرة",
+   "مناسبة لزيارة قصيرة من تبليسي"
+  ],
+  "con": [
+   "تقع في منطقة كاخيتي المشهورة بالنبيذ: اختر الفندق بعناية وتجنب جولات التذوق",
+   "الحلال محدود جدًا خارج تبليسي",
+   "لا تفاصيل نقل موثقة في مصادرنا"
+  ],
+  "src": [
+   "https://georgia.travel/honeymoon-in-georgia",
+   "https://georgia.travel/en/cities-towns/sighnaghi",
+   "https://www.sayidaty.net/node/1504496",
+   "https://ms.hotels.com/ho623268/kabadoni-boutique-hotel-sighnaghi-georgia"
+  ],
+  "h": [
+   {
+    "n": "Hotel Brigitte",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "https://www.advantour.com/georgia/hotels/sighnaghi.htm",
+    "ll": null
+   },
+   {
+    "n": "Hotel Maia",
+    "tier": 2,
+    "p": "US$15 per person (incl breakfast)",
+    "u": "",
+    "ll": [
+     41.61763,
+     45.92451
+    ]
+   },
+   {
+    "n": "Hostel Tura",
+    "tier": 2,
+    "p": "Dorm bed 20 lari, breakfast included",
+    "u": "http://www.hosteltura.blogspot.com",
+    "ll": [
+     41.60276,
+     45.93309
+    ]
+   },
+   {
+    "n": "Kabadoni Boutique Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://ms.hotels.com/ho623268/kabadoni-boutique-hotel-sighnaghi-georgia",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Sighnaghi town wall",
+    "ll": [
+     41.6235,
+     45.9241
+    ]
+   },
+   {
+    "n": "St. Stephen Church",
+    "ll": [
+     41.62129,
+     45.92131
+    ]
+   },
+   {
+    "n": "Bodbe Convent",
+    "ll": [
+     41.6061,
+     45.9325
+    ]
+   },
+   {
+    "n": "St. Nino's Spring",
+    "ll": [
+     41.6091,
+     45.9371
+    ]
+   },
+   {
+    "n": "St. Giorgi Church",
+    "ll": [
+     41.62202,
+     45.9237
+    ]
+   },
+   {
+    "n": "Sighnaghi Museum",
+    "ll": [
+     41.61967,
+     45.92292
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sighnaghi"
+  ],
+  "hl": "لا مطاعم حلال موثقة في سيغناغي، والنبيذ حاضر في أغلب المطاعم. الأفضل الاعتماد على الأطباق النباتية والسمك أو الأكل في تبليسي.",
+  "tr": "لا تفاصيل نقل موثقة في مصادرنا.",
+  "bm": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "t": [
+   6,
+   8,
+   13,
+   18,
+   23,
+   27,
+   30,
+   30,
+   25,
+   19,
+   12,
+   8
+  ],
+  "r": [
+   5,
+   5,
+   8,
+   10,
+   12,
+   9,
+   7,
+   6,
+   7,
+   7,
+   6,
+   5
+  ],
+  "st": "Telavi (1991–2020, extremes 1981-2020) — NCEI",
+  "u": "https://en.wikipedia.org/wiki/Telavi#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sighnagi_2009.jpg/960px-Sighnagi_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Sighnagi_2009.jpg"
+  ]
+ }
+]

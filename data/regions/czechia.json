@@ -1,0 +1,579 @@
+[
+ {
+  "k": "prague",
+  "n": "براغ — البلدة القديمة",
+  "city": "براغ",
+  "f": null,
+  "v": null,
+  "pro": [
+   "عمارة ساحرة ومواصلات رخيصة",
+   "الفنادق الفاخرة أرخص خارج الموسم"
+  ],
+  "con": [
+   "مزدحمة بالسياح في البلدة القديمة",
+   "نشالون عند جسر تشارلز واحتيال سيارات الأجرة"
+  ],
+  "src": [
+   "https://www.lonelyplanet.com/articles/things-to-know-before-traveling-to-prague",
+   "https://happytowander.com/prague-travel-tips/"
+  ],
+  "h": [
+   {
+    "n": "Bunker Factory",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "ll": [
+     50.0842397,
+     14.424099
+    ]
+   },
+   {
+    "n": "Residence Bene",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.residence-bene.cz/",
+    "ll": [
+     50.090621,
+     14.426878
+    ]
+   },
+   {
+    "n": "Hotel U Tri Bubnu",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.utribubnu.cz",
+    "ll": [
+     50.08749,
+     14.4194
+    ]
+   },
+   {
+    "n": "Four Seasons Hotel Prague",
+    "tier": 3,
+    "p": "Bed and breakfast for 2 people is approximately €250, advanc",
+    "u": "http://www.fourseasons.com/prague",
+    "ll": [
+     50.087639,
+     14.415056
+    ]
+   },
+   {
+    "n": "Hilton Prague Old Town",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.hilton.com/en/hotels/prgothi-hilton-prague-old-town/",
+    "ll": [
+     50.088691,
+     14.431864
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Old Town Square",
+    "ll": [
+     50.0875,
+     14.421389
+    ]
+   },
+   {
+    "n": "Týn Church",
+    "ll": [
+     50.08772,
+     14.42269
+    ]
+   },
+   {
+    "n": "Storch Building",
+    "ll": [
+     50.087253,
+     14.421903
+    ]
+   },
+   {
+    "n": "Jan Hus Memorial",
+    "ll": [
+     50.087778,
+     14.421111
+    ]
+   },
+   {
+    "n": "Astronomical Clock",
+    "ll": [
+     50.087008,
+     14.420917
+    ]
+   },
+   {
+    "n": "Municipal House",
+    "ll": [
+     50.08762,
+     14.42824
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Prague/Old_Town"
+  ],
+  "ev": [
+   [
+    5,
+    "مهرجان ربيع براغ الموسيقي",
+    "براغ: موسيقى كلاسيكية 12 مايو–2 يونيو 2027؛ حفل الختام قدّاس كنسي",
+    "https://www.visitczechia.com/en-us/things-to-do/events/2027/05/e-prague-spring"
+   ],
+   [
+    10,
+    "مهرجان سيغنال للأضواء",
+    "براغ: أعمال فنية ضوئية على مسارات مشي وسط المدينة؛ منتصف أكتوبر",
+    "https://www.visitczechia.com/pl-pl/things-to-do/events/2026/10/e-prague-signal-festival"
+   ]
+  ]
+ },
+ {
+  "k": "cz_karlovyvary",
+  "n": "التشيك — كارلوفي فاري",
+  "city": null,
+  "ll": [
+   50.23,
+   12.87
+  ],
+  "f": [
+   "أكثر من 80 نبعًا حارًا وأعمدة الينابيع المسقوفة",
+   "برج ديانا بالقطار الجبلي، المفضل لدى العائلات الخليجية",
+   "مدينة منتجعات علاجية يقصدها الخليجيون منذ عقود"
+  ],
+  "v": "مدينة منتجعات علاجية أنيقة وهادئة، يألفها الزائر الخليجي ويجد فيها خدمات تناسبه.",
+  "pro": [
+   "خبرة طويلة في خدمة الزوار الخليجيين",
+   "مطعم حلال وفنادق صديقة للمسلمين",
+   "ساعتان فقط من براغ"
+  ],
+  "con": [
+   "لا مسجد ولا مصلى موثّق في المدينة",
+   "أسعار بعض الفنادق متضاربة بين مواقع الحجز",
+   "أعداد الخليجيين تراجعت في 2026"
+  ],
+  "src": [
+   "https://www.ajnet.me/travel/2026/7/23/سياحة-واستشفاء-بمياه-الينابيع-رحلة-في",
+   "https://www.zabihah.com/biz/Karlovy-Vary/Saffron/CjQDhFXhsB",
+   "https://halalbooking.com/en/spa-hotel-imperial/p/343479"
+  ],
+  "h": [
+   {
+    "n": "Olympia Wellness Hotel",
+    "tier": 1,
+    "p": "USD 79–91 · ديسمبر 2026",
+    "u": "",
+    "su": "https://hotel.routard.com/city/cz/karlovy-vary.en-gb.html",
+    "ll": null
+   },
+   {
+    "n": "Hotel Heluan",
+    "tier": 1,
+    "p": "USD 78+ · ديسمبر 2026",
+    "u": "",
+    "su": "https://hotel.routard.com/city/cz/karlovy-vary.en-gb.html",
+    "ll": null
+   },
+   {
+    "n": "Spa Hotel Imperial",
+    "tier": 2,
+    "p": "USD 172–238 · ديسمبر 2026",
+    "u": "",
+    "su": "https://halalbooking.com/en/spa-hotel-imperial/p/343479",
+    "ll": null
+   },
+   {
+    "n": "Hotel Cordoba",
+    "tier": 2,
+    "p": "From 1,800 Kč",
+    "u": "http://www.hotel-cordoba.com/",
+    "ll": [
+     50.22821,
+     12.87491
+    ]
+   },
+   {
+    "n": "Grandhotel Pupp",
+    "tier": 3,
+    "p": "USD 143–284 · ديسمبر 2026",
+    "u": "",
+    "su": "https://www.priceline.com/hotel-deals/en-us/P5000495549/H7132603/grandhotel-pupp.ssp",
+    "ll": null
+   },
+   {
+    "n": "Savoy Westend Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/savoy-westend-hotel/p/343642",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Mill Colonade",
+    "ll": [
+     50.22528,
+     12.88194
+    ]
+   },
+   {
+    "n": "Rock Spring",
+    "ll": [
+     50.22546,
+     12.8816
+    ]
+   },
+   {
+    "n": "Hot Springs Colonade",
+    "ll": [
+     50.22274,
+     12.88344
+    ]
+   },
+   {
+    "n": "Lázně III",
+    "ll": [
+     50.22642,
+     12.88045
+    ]
+   },
+   {
+    "n": "Lázně I",
+    "ll": [
+     50.21888,
+     12.88156
+    ]
+   },
+   {
+    "n": "Diana Lookout Tower",
+    "ll": [
+     50.21898,
+     12.87228
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Karlovy_Vary"
+  ],
+  "hl": "مطعم Saffron (هندي باكستاني، حلال بالكامل بلا كحول بحسب الإدارة — تحقق من العنوان). فنادق Spa Hotel Imperial وSavoy Westend مدرجة صديقة للحلال على HalalBooking.",
+  "tr": "من براغ: حافلة RegioJet ≈ ساعتان، من ≈ 7 يورو.",
+  "bm": [
+   4,
+   5,
+   6,
+   9
+  ],
+  "t": [
+   1,
+   2,
+   7,
+   13,
+   17,
+   21,
+   23,
+   22,
+   17,
+   11,
+   5,
+   1
+  ],
+  "r": [
+   9,
+   7,
+   8,
+   7,
+   10,
+   10,
+   11,
+   9,
+   8,
+   9,
+   9,
+   9
+  ],
+  "st": "Karlovy Vary (1991−2020 normals, extremes 1961-present) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Karlovy_Vary#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/d/d8/Karlovy_Vary_Czech.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Karlovy_Vary_Czech.jpg"
+  ]
+ },
+ {
+  "k": "cz_krumlov",
+  "n": "التشيك — تشيسكي كروملوف",
+  "city": null,
+  "ll": [
+   48.81,
+   14.32
+  ],
+  "f": [
+   "بلدة «الحكايات الخيالية» الرومانسية على نهر فلتافا",
+   "من الوجهات المفضلة للمتزوجين حديثًا",
+   "قلعة ومطاعم رومانسية"
+  ],
+  "v": "بلدة قديمة ساحرة صغيرة تناسب ليلة أو ليلتين.",
+  "pro": [
+   "رومانسية عالية",
+   "حافلات مباشرة يومية من براغ",
+   "فنادق مدرجة على HalalBooking"
+  ],
+  "con": [
+   "لا مطعم حلال",
+   "زحام في يوليو وأغسطس",
+   "لم نجد أسعار فنادق حالية"
+  ],
+  "src": [
+   "https://www.bring-you.info/en/destinations/cesky-krumlov",
+   "https://twodrifters.us/blog/find-fairytale-magic-on-a-czech-republic-honeymoon.html",
+   "https://www.checkmybus.com/prague/cesky-krumlov"
+  ],
+  "h": [
+   {
+    "n": "Bellevue Hotel Český Krumlov",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/bellevue-hotel-%C4%8Desk%C3%BD-krumlov/p/343451",
+    "ll": null
+   },
+   {
+    "n": "Hotel Peregrin",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/hotel-peregrin/p/343716",
+    "ll": null
+   },
+   {
+    "n": "Boutique Hotel Romantick",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/boutique-hotel-romantick/p/343767",
+    "ll": null
+   },
+   {
+    "n": "Hotel Zlatý Anděl",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "https://halalbooking.com/en/hotel-zlaty-andel/p/343700",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Český Krumlov State Castle and Chateau",
+    "ll": [
+     48.81274,
+     14.31584
+    ]
+   },
+   {
+    "n": "Regional Museum",
+    "ll": [
+     48.81068,
+     14.31772
+    ]
+   },
+   {
+    "n": "Egon Schiele Centrum Museum",
+    "ll": [
+     48.81066,
+     14.31322
+    ]
+   },
+   {
+    "n": "Technical Monument - Graphite Mine",
+    "ll": [
+     48.81701,
+     14.30446
+    ]
+   },
+   {
+    "n": "Chapel on the Mountain of the Cross",
+    "ll": [
+     48.80274,
+     14.31947
+    ]
+   },
+   {
+    "n": "Český Krumlov Monasteries",
+    "ll": [
+     48.81287,
+     14.31869
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Český_Krumlov"
+  ],
+  "hl": "لا مطعم حلال ولا مسجد موثّق؛ اعتمد على إفطار الفندق والسمك والنباتي، أو خذ معك من حلال براغ.",
+  "tr": "من براغ: حافلة RegioJet ≈ ساعتان و40 دقيقة، من ≈ 14 دولارًا.",
+  "bm": [
+   4,
+   5,
+   6,
+   9
+  ],
+  "t": [
+   3,
+   5,
+   10,
+   16,
+   20,
+   24,
+   26,
+   26,
+   20,
+   14,
+   8,
+   4
+  ],
+  "r": [
+   7,
+   6,
+   9,
+   7,
+   11,
+   10,
+   11,
+   9,
+   8,
+   8,
+   8,
+   7
+  ],
+  "st": "České Budějovice, 1991–2020 normals, extremes 1883–present — NOAA",
+  "u": "https://en.wikipedia.org/wiki/České_Budějovice#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Blick_auf_das_Stadtzentrum_von_Krumau_%282026%29.jpg/960px-Blick_auf_das_Stadtzentrum_von_Krumau_%282026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Blick_auf_das_Stadtzentrum_von_Krumau_%282026%29.jpg"
+  ],
+  "ev": [
+   [
+    6,
+    "مهرجان الوردة ذات البتلات الخمس",
+    "تشيسكي كروملوف: مسيرات وفرسان بأزياء عصر النهضة؛ 18–20 يونيو 2027",
+    "https://www.slavnostipetilisteruze.cz/en/five-petalled-rose-festival-cesky-krumlov/"
+   ]
+  ],
+  "res": [
+   {
+    "n": "Villa Jana",
+    "p": "",
+    "u": "http://www.villa-jana.cz/",
+    "a": "",
+    "q": "Villa Jana Český Krumlov"
+   }
+  ]
+ },
+ {
+  "k": "cz_bohemian",
+  "n": "التشيك — سويسرا البوهيمية",
+  "city": null,
+  "ll": [
+   50.87,
+   14.24
+  ],
+  "f": [
+   "أكبر قوس صخري رملي طبيعي في أوروبا (برافتشيتسكا برانا)",
+   "رحلات القوارب في مضيق إدموند",
+   "حديقة وطنية أعيد فتحها بالكامل في 2026"
+  ],
+  "v": "طبيعة صخرية وغابات، ورحلة يوم مغامرة من براغ.",
+  "pro": [
+   "قريبة من براغ",
+   "مفتوحة بلا قيود بحسب إعلان مايو 2026",
+   "مشهد طبيعي فريد"
+  ],
+  "con": [
+   "قوارب إدموند محدودة بـ50 زائرًا يوميًا والتذاكر حضوريًا",
+   "مشي ≈ 60 دقيقة إلى القوس",
+   "لا فنادق ولا حلال موثّق — خذ طعامك من براغ"
+  ],
+  "src": [
+   "https://www.idecin.cz/en/novinky/current-information-from-the-national-park-bohemian-switzerland",
+   "https://www.idecin.cz/en/pravcicka-brana",
+   "https://www.prague-trip.com/blog/bohemian-switzerland-reopened/"
+  ],
+  "h": [
+   {
+    "n": "Stará Plynárna",
+    "tier": 2,
+    "p": "",
+    "u": "https://staraplynarna.cz",
+    "ll": [
+     50.87366,
+     14.24415
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Pravčická Brána",
+    "ll": [
+     50.8837,
+     14.2812
+    ]
+   },
+   {
+    "n": "Edmundova Soutěska",
+    "ll": [
+     50.87,
+     14.2806
+    ]
+   },
+   {
+    "n": "Divoká Soutěska",
+    "ll": [
+     50.864,
+     14.3054
+    ]
+   },
+   {
+    "n": "Dolský Mlýn",
+    "ll": [
+     50.8486,
+     14.3475
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bohemian_Switzerland_National_Park"
+  ],
+  "hl": "لا حلال؛ الأفضل أخذ الطعام من براغ.",
+  "tr": "من براغ: قطار إلى ديتشين ≈ ساعة، ثم حافلة إلى هرشينسكو ≈ 25 دقيقة.",
+  "bm": [
+   4,
+   5,
+   6,
+   9
+  ],
+  "t": [
+   3,
+   6,
+   10,
+   16,
+   21,
+   24,
+   26,
+   26,
+   20,
+   14,
+   8,
+   4
+  ],
+  "r": null,
+  "st": "Děčín, 1991–2020 normals, extremes 1861–present — Czech Hydrometeorological Institute",
+  "u": "https://en.wikipedia.org/wiki/Děčín#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Prav%C4%8Dick%C3%A1_br%C3%A1na_%28Prebischtor%29_-_by_Pudelek.jpg/960px-Prav%C4%8Dick%C3%A1_br%C3%A1na_%28Prebischtor%29_-_by_Pudelek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Prav%C4%8Dick%C3%A1_br%C3%A1na_%28Prebischtor%29_-_by_Pudelek.jpg"
+  ]
+ }
+]
