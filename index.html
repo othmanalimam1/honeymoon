@@ -1165,7 +1165,7 @@ function flRender(box){
  const k=box.dataset.k,c=box.dataset.c,aps=AP[k]||[],q=s=>box.querySelector(s);
  const o=q(".fo").value,a=q(".fa").value,d1=q(".f1").value,d2=q(".f2").value,n=q(".fn").value,flex=q(".fx").checked;
  FLS={o,n,flex,d1,d2};localStorage.setItem("rahhal_fl",JSON.stringify(FLS));
- const out=q(".sites");
+ const out=q(".sites");q(".prc").innerHTML="";
  if(o===a){out.innerHTML=`<p class="legend">مطار الانطلاق هو نفسه مطار الوجهة.</p>`;return;}
  if(d2<=d1){out.innerHTML=`<p class="legend">اختر تاريخ عودة بعد تاريخ الذهاب.</p>`;return;}
  q(".prc").innerHTML=flPrice(o,a,d1,+n,c);
@@ -1191,7 +1191,9 @@ const _openRegionFL=openRegion;openRegion=function(c,i){_openRegionFL(c,i);
  const r=REG[c][i],html=flBox(c,r.k);if(!html)return;
  const h=[...document.querySelectorAll("#dbody h3.sec")].find(x=>/الفنادق|المناخ/.test(x.textContent));
  if(h)h.insertAdjacentHTML("beforebegin",html);else document.querySelector("#dbody").insertAdjacentHTML("beforeend",html);
- const box=document.querySelector("#dbody .fl");box.addEventListener("change",()=>flRender(box));flRender(box);};
+ flRender(document.querySelector("#dbody .fl"));};
+// على مستوى الصفحة: detailPage تنسخ المحتوى كنص HTML فتضيع المستمعات المربوطة بالصندوق نفسه
+document.addEventListener("change",e=>{const b=e.target.closest(".fl");if(b)flRender(b);});
 </script>
 <style>
 .ldg{padding:8px 0}.ldg i{display:block;border-radius:14px;background:var(--soft);margin:0 0 12px;animation:ldg 1.2s ease-in-out .15s infinite alternate;opacity:0}
