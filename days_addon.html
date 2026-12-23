@@ -1,0 +1,54 @@
+<style>
+/* ===== أيام جاهزة لكل منطقة ===== */
+.dyf{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.dyf button{min-height:44px;border:1px solid #e6dccb;background:#fff;border-radius:14px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+.dyf button[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}
+.dy{background:#fff;border-radius:14px;box-shadow:0 1px 6px #3a253010;margin:0 0 10px;padding:0 14px}
+.dy[hidden]{display:none}
+.dy summary{cursor:pointer;padding:12px 0;min-height:44px;font-weight:700;line-height:1.6}
+.dy summary small{display:block;font-weight:400;color:var(--mute);font-size:12.5px}
+.dy ol{list-style:none;margin:0;padding:0}
+.dy li{display:grid;grid-template-columns:62px 1fr;gap:8px;border-top:1px solid var(--soft);padding:10px 0;font-size:14px;line-height:1.7}
+.dy li>b{color:var(--pri);font-size:13px;padding-top:1px}
+.dy li small{display:block;color:var(--mute);font-size:12.5px}
+.dy a{color:var(--pri);display:inline-flex;align-items:center;min-height:32px}
+.dy .nt{background:var(--soft);border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.7;margin:4px 0 8px}
+.dy .mt{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--mute)}
+.dy .use{width:100%;min-height:48px;margin:6px 0 14px;border:1px solid var(--pri);border-radius:14px;background:#fff;color:var(--pri);font:inherit;font-weight:700;cursor:pointer}
+</style>
+<script>
+/* أيام جاهزة: المصدر data/days.json، وتصل في r.dy. البنود: h الوقت، t النشاط، d المدة، p السعر، q بحث الخريطة. m أشهر اليوم، وwet يناسب المطر */
+const DYC={c:"هادئ",l:"نتعلم سوا",n:"طبيعة",m:"مغامرة"};
+const dyMon=m=>{if(!m)return"طول السنة";return`من ${GM[m[0]-1]} إلى ${GM[m[m.length-1]-1]}`;};
+const dyIt=d=>d.st.map(s=>({tm:s.h,txt:s.t,sub:[s.d,s.p].filter(Boolean).join(" · "),q:s.q||"",k:s.q?"a":"r"}));
+function dyBox(c,r){const has=[...new Set(r.dy.map(d=>d.c))],wet=r.dy.some(d=>d.wet);
+ return`<h3 class="sec">${ic("party")}وش تسوون في يومكم؟</h3>
+ <div class="dyf" role="group" aria-label="نوع اليوم">${["",...Object.keys(DYC).filter(k=>has.includes(k)),...(wet?["wet"]:[])].map(k=>`<button type="button" data-dyf="${k}" aria-pressed="${!k}">${k==="wet"?"يناسب المطر":DYC[k]||"الكل"}</button>`).join("")}</div>
+ ${r.dy.map((d,i)=>`<details class="dy" data-c="${d.c}"${d.wet?" data-wet":""}><summary>${d.t}<small>${DYC[d.c]} · ${dyMon(d.m)}${d.wet?" · يناسب المطر":""}</small></summary>
+  <ol>${d.st.map(s=>`<li><b>${s.h}</b><div>${s.t}${s.d||s.p?`<small>${[s.d,s.p].filter(Boolean).join(" · ")}</small>`:""}${s.q?`<a href="${gmap(s.q)}" target="_blank" rel="noopener">على الخريطة</a>`:""}</div></li>`).join("")}</ol>
+  ${d.nt?`<p class="nt">${d.nt}</p>`:""}<div class="mt">${d.src.map((u,j)=>`<a href="${u}" target="_blank" rel="noopener">المصدر ${j+1}</a>`).join("")}</div>
+  <button type="button" class="use" onclick="dyAdd('${c}','${r.k}',${i})">أضف اليوم إلى خطتي</button></details>`).join("")}
+ <p class="srcn">الأنشطة والأسعار من أدلة ومدونات حتى ديسمبر 2026، وترتيب الأوقات من عندنا. تأكدوا من السعر والمواعيد قبل ما تروحون.</p>`;}
+const _orDY=openRegion;openRegion=function(c,i){_orDY(c,i);const r=REG[c][i];if(!r.dy)return;
+ const h=[...document.querySelectorAll("#dbody h3.sec")].find(e=>e.textContent.includes("المناخ على مدار"));if(h)h.insertAdjacentHTML("beforebegin",dyBox(c,r));};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-dyf]");if(!b)return;const k=b.dataset.dyf;
+ b.parentNode.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+ b.closest("#pbody,#dbody").querySelectorAll(".dy").forEach(d=>d.hidden=!!k&&(k==="wet"?!("wet" in d.dataset):d.dataset.c!==k));});
+/* يدخل اليوم في أول يوم فاضٍ لهذه المنطقة، وإلا يزيد لها ليلة. تعديل المستخدم يحوّل الخطة إلى يدوية */
+function dyAdd(c,k,i){const r=REG[c].find(x=>x.k===k),d=r.dy[i],raw=localStorage.getItem(PK(c)),p=loadPlan(c);
+ if(!raw)p.stops.forEach(s=>s.days=0);
+ if(!p.days)p.days=raw&&p.mode==="auto"?gen(p):[];
+ if(p.days.some(x=>x.dy===k+"|"+d.t)){toast("هذا اليوم موجود في خطتك");return;}
+ p.mode="manual";let s=p.stops.find(x=>x.id===k);if(!s)p.stops.push(s={id:k,days:0});
+ const day={u:k,dy:k+"|"+d.t,it:dyIt(d)},e=p.days.findIndex(x=>x.u===k&&!x.it.length);
+ if(e>=0)p.days[e]=day;
+ else{let at=p.days.map(x=>x.u).lastIndexOf(k);
+  if(at>=0&&p.days[at].it.some(x=>x.tm==="المغادرة"))at--;
+  p.days.splice(at<0?p.days.length:at+1,0,day);s.days++;}
+ savePlan(p);toast("أضفنا اليوم إلى خطتك");}
+/* المخطط التلقائي: الأيام الكاملة تأخذ برنامجًا جاهزًا بلا تكرار، والباقي بالطريقة السابقة */
+const _genDY=gen;gen=function(p){const D=_genDY(p),used={};
+ return D.map(x=>{const r=(REG[p.c]||[]).find(q=>q.k===x.u);if(!r||!r.dy||x.it.some(y=>y.k==="t"))return x;
+  const L=r.dy.filter(d=>!d.wet).sort((a,b)=>!!a.m-!!b.m),n=used[x.u]||0;if(n>=L.length)return x;used[x.u]=n+1;
+  return{u:x.u,dy:x.u+"|"+L[n].t,it:[...(L[n].m?[{tm:"تنبيه",txt:`هذا اليوم يناسب ${dyMon(L[n].m)}`,k:"r"}]:[]),...dyIt(L[n])]};});};
+</script>

@@ -56,11 +56,17 @@ def extra(c,L):
   for k,o in x.pop("op",{}).items():
     if k in by and not by[k].get("pro"):by[k].update(pro=o["pro"],con=o["con"],src=o["src"])
   return x
+DY=rd("days.json")  # أيام جاهزة لكل منطقة (تُعرض عبر days_addon.html)
+for k,v in DY.items():
+  if k[0]=="_":continue
+  assert any(r["k"]==k for L in REG.values() for r in L),"منطقة غير معروفة في days.json: "+k
+  for d in v:assert d["st"] and d["src"] and d["c"] in "clnm" and all(s.get("h") and s.get("t") for s in d["st"]),"يوم ناقص في "+k+": "+d["t"]
 CT=rd("categories.json")  # تصنيفات المناطق: حرف لكل تصنيف، والأهم أولًا (الأسماء في CATN داخل ui_addon.html)
 for c,L in REG.items():
   X=extra(c,L)
   for r in L:
     climate(r)
+    if DY.get(r["k"]):r["dy"]=DY[r["k"]]
     if CT.get(r["k"]):r["ct"]=CT[r["k"]]
     else:print("بلا تصنيف",r["k"])
   skip=[r["k"] for r in L if not r.get("t") and not r.get("city")]  # بلا مناخ: لا تُعرض حتى يكتمل
