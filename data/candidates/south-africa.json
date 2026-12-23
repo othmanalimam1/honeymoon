@@ -97,7 +97,8 @@
    380,
    "za_kruger"
   ],
-  "score": 19.2
+  "score": 19.2,
+  "k": "southafrica_johannesburg"
  },
  {
   "q": "Q131662",
@@ -458,5 +459,152 @@
    "za_durban"
   ],
   "score": 5.1
+ },
+ {
+  "q": "Q353318",
+  "wv": "Addo Elephant National Park",
+  "ar": "محمية أدو للأفيال",
+  "arw": "",
+  "enw": "Addo Elephant National Park",
+  "ll": [
+   -33.4461,
+   25.7458
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 29,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "southafrica_addo"
+ },
+ {
+  "q": "Q1613480",
+  "wv": "Hermanus",
+  "ar": "هيرمانوس",
+  "arw": "",
+  "enw": "Hermanus",
+  "ll": [
+   -34.4167,
+   19.2333
+  ],
+  "see": 7,
+  "bed": 8,
+  "lang": 25,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "southafrica_hermanus"
+ },
+ {
+  "q": "Q951049",
+  "wv": "Oudtshoorn",
+  "ar": "أودتسهورن وكارو الصغرى",
+  "arw": "",
+  "enw": "Oudtshoorn",
+  "ll": [
+   -33.5833,
+   22.2
+  ],
+  "see": 10,
+  "bed": 5,
+  "lang": 31,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "southafrica_oudtshoorn"
+ },
+ {
+  "q": "Q1021700",
+  "wv": "Paternoster",
+  "ar": "باتيرنوستر والساحل الغربي",
+  "arw": "",
+  "enw": "Paternoster, South Africa",
+  "ll": [
+   -32.8092,
+   17.8856
+  ],
+  "see": 8,
+  "bed": 11,
+  "lang": 15,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "southafrica_paternoster"
+ },
+ {
+  "q": "Q1381505",
+  "wv": "Royal Natal National Park",
+  "ar": "جبال دراكنزبرغ",
+  "arw": "",
+  "enw": "Royal Natal National Park",
+  "ll": [
+   -28.69,
+   28.95
+  ],
+  "see": 10,
+  "bed": 4,
+  "lang": 16,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "southafrica_drakensberg"
+ },
+ {
+  "q": "Q7594032",
+  "wv": "St Lucia (KwaZulu-Natal)",
+  "ar": "سانت لوسيا وإيسيمانغاليسو",
+  "arw": "",
+  "enw": "St Lucia, South Africa",
+  "ll": [
+   -28.3789,
+   32.4122
+  ],
+  "see": 2,
+  "bed": 4,
+  "lang": 12,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "southafrica_stlucia"
+ },
+ {
+  "q": "Q14237418",
+  "wv": "Tsitsikamma",
+  "ar": "تسيتسيكاما ونهر ستورمز",
+  "arw": "",
+  "enw": "",
+  "ll": [
+   -33.9774,
+   23.8079
+  ],
+  "see": 10,
+  "bed": 14,
+  "lang": 1,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "southafrica_tsitsikamma"
  }
 ]

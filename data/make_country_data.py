@@ -13,7 +13,7 @@ REG=regions.load();SLUG={c:s for s,c in regions.index()}
 O=rd("osm.json");P=rd("prices.json");A=rd("airports.json");F=rd("flights.json");CL=rd("climate.json")
 import re
 AUTO={r["k"] for L in REG.values() for r in L if r.get("auto")}  # المناطق الآلية: بلا دور عبادة ولا أحداث
-HIDE=re.compile(r"tekke|teqe|khalwati|daniyar|prophet daniel|doniyor|doniyar|danial|mausoleum of daniel|chor-bakr|chashma|hovendi|hafs kabir|saif ed-din|pahlavon|qaffol|kulol|turki jandi|abdolbobo|xalfa|khoja gaukushan|rukhabad|uc avlija|modar-i-khan|dorus saodat|dorut tilavat|crypt of|shah-i-zinda|kwan im|kapllan|salltëku|iconographic|onufri|dervish|grand prix|tank man|tiananmen square protests|zhongnanhai|love land|hong kong(?! disney)|maca[uo]|sai van bridge|comintern|red army|mosque|mar elias|mausoleums of aghbil|slaughterhouse|trinity column|holy land|terreiro|disaster|collapse of|holocaust|victims of communism|hurricane center|republic of hawaii|d[óo]m square|wet .n wild|honeymoon bridge|miếu|martyr|capsiz|air ?crash|aviation accident|friendly fire|fall of saigon|plane crash|shipwreck|religious complex|cheikh al|sufi|zawiya|(mausoleum|tomb|shrine) of (s[iy]di|sheikh|imam)|church|cathedral|monaster|temple|shrine|synagogue|bah[aá]|earthquake|reformation|mahalle|administrative|neighbou?rhood|directorate|archive|former municipality|quarter (of|in)|village|settlement|iron-steel|observatory|certosa|notre-dame|diocesan|venus|\bvins?\b|wine|\(DO\)|statue|genocide|necropolis|hebrew|jewish|abbey|convent|priory|bullring|toros|cemetery|crematori|memorial to|masonic|\bgay\b|^sanctuary|christ the|sacred|f[üu]hrer|igreja|bishop|ossuary|pagoda|buddh|hindu|brewery|beer|whisky|distiller|casino|nightclub|prison|massacre|chapel|basilica|greece|greek",re.I)
+HIDE=re.compile(r"gold reef city|tekke|teqe|khalwati|daniyar|prophet daniel|doniyor|doniyar|danial|mausoleum of daniel|chor-bakr|chashma|hovendi|hafs kabir|saif ed-din|pahlavon|qaffol|kulol|turki jandi|abdolbobo|xalfa|khoja gaukushan|rukhabad|uc avlija|modar-i-khan|dorus saodat|dorut tilavat|crypt of|shah-i-zinda|kwan im|kapllan|salltëku|iconographic|onufri|dervish|grand prix|tank man|tiananmen square protests|zhongnanhai|love land|hong kong(?! disney)|maca[uo]|sai van bridge|comintern|red army|mosque|mar elias|mausoleums of aghbil|slaughterhouse|trinity column|holy land|terreiro|disaster|collapse of|holocaust|victims of communism|hurricane center|republic of hawaii|d[óo]m square|wet .n wild|honeymoon bridge|miếu|martyr|capsiz|air ?crash|aviation accident|friendly fire|fall of saigon|plane crash|shipwreck|religious complex|cheikh al|sufi|zawiya|(mausoleum|tomb|shrine) of (s[iy]di|sheikh|imam)|church|cathedral|monaster|temple|shrine|synagogue|bah[aá]|earthquake|reformation|mahalle|administrative|neighbou?rhood|directorate|archive|former municipality|quarter (of|in)|village|settlement|iron-steel|observatory|certosa|notre-dame|diocesan|venus|\bvins?\b|wine|\(DO\)|statue|genocide|necropolis|hebrew|jewish|abbey|convent|priory|bullring|toros|cemetery|crematori|memorial to|masonic|\bgay\b|^sanctuary|christ the|sacred|f[üu]hrer|igreja|bishop|ossuary|pagoda|buddh|hindu|brewery|beer|whisky|distiller|casino|nightclub|prison|massacre|chapel|basilica|greece|greek",re.I)
 # لا مساجد ضمن المعالم في أي منطقة (ساحة جامع الفنا ليست مسجدًا)
 MOSQ=re.compile(r"mosque|masjid|minaret|mezquita|hagia sophia|آيا صوفيا|\bcamii?\b|مسجد|جامع(?!ة| الفنا)|مئذنة",re.I)
 for L in REG.values():
@@ -39,8 +39,24 @@ def out(name,o):
   with open(os.path.join(OUT,name),"w",encoding="utf-8",newline="\n") as f:f.write(t)
   return hashlib.sha256(t.encode()).hexdigest()[:10]
 LIGHT={};DV={}
+def extra(c,L):
+  """بحث يدوي لكل دولة (data/extra/<slug>.json): الفعاليات تُضاف لمناطقها، والآراء للمناطق التي بلا آراء، والباقي يُعرض في صفحة الدولة"""
+  p=os.path.join(ROOT,"data","extra",SLUG[c]+".json")
+  if not os.path.exists(p):return None
+  with open(p,encoding="utf-8") as f:x=json.load(f)
+  by={r["k"]:r for r in L}
+  for e in x.get("ev",[]):
+    r=by.get(e.get("k"))
+    if r is not None:r["ev"]=[v for v in r.get("ev") or [] if v[1]!=e["n"]]+[[e["m"],e["n"],e["d"],e["src"][0]]]
+  for q in x.get("pl",[]):  # أماكن لها موقع تدخل معالم المنطقة، فتظهر في الخريطة ويستخدمها المخطط
+    r=by.get(q.get("k"))
+    if r is not None and q.get("ll") and q.get("c") and all(v["n"]!=q["n"] for v in r["s"]):r["s"].append({"n":q["n"],"ll":q["ll"]})
+  for k,o in x.pop("op",{}).items():
+    if k in by and not by[k].get("pro"):by[k].update(pro=o["pro"],con=o["con"],src=o["src"])
+  return x
 CT=rd("categories.json")  # تصنيفات المناطق: حرف لكل تصنيف، والأهم أولًا (الأسماء في CATN داخل ui_addon.html)
 for c,L in REG.items():
+  X=extra(c,L)
   for r in L:
     climate(r)
     if CT.get(r["k"]):r["ct"]=CT[r["k"]]
@@ -51,7 +67,7 @@ for c,L in REG.items():
   pick=lambda S:{k:S[k] for k in ks if k in S}
   hot={h["n"]+"|"+r["k"]:P["hotel"][h["n"]+"|"+r["k"]] for r in L for h in r["h"] if h["n"]+"|"+r["k"] in P.get("hotel",{})}
   air=pick(A);dst={a[0] for v in air.values() for a in v}
-  DV[c]=[s,out(s+".json",{"r":L,"o":pick(O),"od":O.get("_date",""),"w":pick(W),"p":hot,"a":air}),
+  DV[c]=[s,out(s+".json",{"r":L,"o":pick(O),"od":O.get("_date",""),"w":pick(W),"p":hot,"a":air,**({"x":X} if X else {})}),
          out(s+".fl.json",{"date":F.get("_date",""),"f":{k:v for k,v in F.items() if k[0]!="_" and k.split("-")[1] in dst}})]
   # الفهرس: ما تحتاجه الرئيسية والمفضلة قبل فتح الدولة (من الفعاليات: الشهر فقط)
   LIGHT[c]=[{k:v for k,v in(("k",r["k"]),("n",r["n"]),("city",r.get("city")),("ct",r.get("ct")),("img",r["img"][:1] if r.get("img") else None),("ev",[[e[0]] for e in r.get("ev",[])])) if v} for r in L]

@@ -1193,5 +1193,807 @@
   "tg": [
    "طبيعة"
   ]
+ },
+ {
+  "k": "southafrica_johannesburg",
+  "n": "جوهانسبرغ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -26.1667,
+   28.0333
+  ],
+  "f": [
+   "تسوق ساندتون",
+   "محمية الأسود والسفاري",
+   "متاحف المدينة"
+  ],
+  "v": "أكبر مدن البلاد وبوابة السفاري: تسوق ومتاحف وأحياء فيها مطاعم حلال كثيرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Rosebank Boarding House",
+    "tier": 1,
+    "p": "4-bed dorm R326 pp",
+    "u": "",
+    "su": "",
+    "ll": [
+     -26.142,
+     28.0354
+    ]
+   },
+   {
+    "n": "Protea Hotel Wanderers",
+    "tier": 2,
+    "p": "From R1330",
+    "u": "http://www.proteahotels.com/",
+    "su": "",
+    "ll": [
+     -26.13416,
+     28.05255
+    ]
+   },
+   {
+    "n": "Orangerie Guest House",
+    "tier": 2,
+    "p": "From R880",
+    "u": "https://www.orangerieguesthouse.co.za/",
+    "su": "",
+    "ll": [
+     -26.1457,
+     27.9764
+    ]
+   },
+   {
+    "n": "ANEW Hotel Parktonian",
+    "tier": 2,
+    "p": "",
+    "u": "https://anewhotels.com/hotels/parktonian/",
+    "su": "",
+    "ll": [
+     -26.1936,
+     28.0393
+    ]
+   },
+   {
+    "n": "African Pride Melrose Arch, Autograph Collection",
+    "tier": 3,
+    "p": "From R2,625",
+    "u": "https://www.marriott.com/hotels/travel/jnbma-african-pride-melrose-arch-autograph-collection/",
+    "su": "",
+    "ll": [
+     -26.13363,
+     28.06763
+    ]
+   },
+   {
+    "n": "Hyatt Regency Johannesburg",
+    "tier": 3,
+    "p": "",
+    "u": "https://johannesburg.regency.hyatt.com/",
+    "su": "",
+    "ll": [
+     -26.1436,
+     28.0433
+    ]
+   },
+   {
+    "n": "African Rock Hotels",
+    "tier": 3,
+    "p": "From R5,333",
+    "u": "http://www.africanrockhotels.com/",
+    "su": "",
+    "ll": [
+     -26.0765,
+     28.0244
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Sophiatown Heritage & Cultural Centre",
+    "ll": [
+     -26.17614,
+     27.98324
+    ]
+   },
+   {
+    "n": "South African Lipizzaners",
+    "ll": [
+     -25.9718,
+     28.0542
+    ]
+   },
+   {
+    "n": "Walter Sisulu Botanical Gardens",
+    "ll": [
+     -26.0874,
+     27.8447
+    ]
+   },
+   {
+    "n": "Nelson Mandela National Museum",
+    "ll": [
+     -26.23854,
+     27.90877
+    ]
+   },
+   {
+    "n": "Hector Pietersen Museum",
+    "ll": [
+     -26.23528,
+     27.90806
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Johannesburg"
+  ],
+  "auto": 1,
+  "q": "Q34647",
+  "arw": "جوهانسبرغ",
+  "t": [
+   26,
+   26,
+   24,
+   22,
+   20,
+   17,
+   16,
+   20,
+   24,
+   25,
+   25,
+   26
+  ],
+  "r": [
+   10,
+   8,
+   8,
+   5,
+   2,
+   1,
+   0,
+   1,
+   2,
+   7,
+   10,
+   13
+  ],
+  "st": "Johannesburg (O. R. Tambo International Airport), elevation , (1991–2020 normals — NOAA (humidity and sun 1961–1990)",
+  "u": "https://en.wikipedia.org/wiki/Johannesburg#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Johannesburg_skyline_2017.jpg/960px-Johannesburg_skyline_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Johannesburg_skyline_2017.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "southafrica_addo",
+  "n": "محمية أدو للأفيال",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -33.4461,
+   25.7458
+  ],
+  "f": [
+   "قطعان الأفيال",
+   "القيادة الذاتية",
+   "نزل السفاري"
+  ],
+  "v": "سفاري أفيال سهل بالسيارة قرب بورت إليزابيث، في منطقة خالية من الملاريا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Addo_Elephant_National_Park"
+  ],
+  "auto": 1,
+  "q": "Q353318",
+  "arw": "",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Elephant_Addo.jpg/960px-Elephant_Addo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Elephant_Addo.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "southafrica_hermanus",
+  "n": "هيرمانوس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -34.4167,
+   19.2333
+  ],
+  "f": [
+   "مشاهدة الحيتان",
+   "ممشى الجرف",
+   "محمية فيرنكلوف"
+  ],
+  "v": "بلدة ساحلية قرب كيب تاون، من أشهر أماكن مشاهدة الحيتان من البر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Livesy Lodge",
+    "tier": 2,
+    "p": "~R750 per person sharing (high season)",
+    "u": "",
+    "su": "",
+    "ll": [
+     -34.41857,
+     19.22711
+    ]
+   },
+   {
+    "n": "Hermanus Whale View Beach Front",
+    "tier": 2,
+    "p": "1500",
+    "u": "https://www.afristay.com/p/43317",
+    "su": "",
+    "ll": [
+     -34.43608,
+     19.2206
+    ]
+   },
+   {
+    "n": "19th Hole Guest Lodge",
+    "tier": 3,
+    "p": "R900",
+    "u": "http://www.19thhole.net",
+    "su": "",
+    "ll": [
+     -34.41134,
+     19.25449
+    ]
+   },
+   {
+    "n": "Fisherhaven Travellers Lodge",
+    "tier": 3,
+    "p": "From R500 per night",
+    "u": "https://www.afristay.com/p/18193",
+    "su": "",
+    "ll": [
+     -34.36487,
+     19.13772
+    ]
+   },
+   {
+    "n": "FrancolinHof Guest House",
+    "tier": 3,
+    "p": "From R410 per person, discounted in winter",
+    "u": "http://www.francolinhof.co.za",
+    "su": "",
+    "ll": [
+     -34.40548,
+     19.28878
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "خليج ووكر",
+    "ll": [
+     -34.5,
+     19.33333
+    ]
+   },
+   {
+    "n": "بلدة خانسباي",
+    "ll": [
+     -34.58278,
+     19.35222
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Hermanus"
+  ],
+  "auto": 1,
+  "q": "Q1613480",
+  "arw": "",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Hermanus_Old_Harbour.jpg/960px-Hermanus_Old_Harbour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Hermanus_Old_Harbour.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "southafrica_oudtshoorn",
+  "n": "أودتسهورن وكارو الصغرى",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -33.5833,
+   22.2
+  ],
+  "f": [
+   "كهوف كانغو",
+   "ممر سوارتبرغ الجبلي",
+   "الميركات عند الشروق"
+  ],
+  "v": "بلدة المزارع والنعام بين الجبال: كهوف كانغو وممر سوارتبرغ والميركات.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Miles B&B Guest House",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.milesguesthouse.com",
+    "su": "",
+    "ll": [
+     -33.58713,
+     22.19539
+    ]
+   },
+   {
+    "n": "La Pension Guest House",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.lapension.co.za/",
+    "su": "",
+    "ll": [
+     -33.5874,
+     22.1944
+    ]
+   },
+   {
+    "n": "Karoo Soul Travellers Lodge",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.karoosoul.com",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Cango Ostrich Show Farm",
+    "ll": [
+     -33.47646,
+     22.24824
+    ]
+   },
+   {
+    "n": "Bufflesdrift Game Lodge",
+    "ll": [
+     -33.5288,
+     22.2521
+    ]
+   },
+   {
+    "n": "Cango Wildlife Ranch",
+    "ll": [
+     -33.5651,
+     22.2167
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Oudtshoorn"
+  ],
+  "auto": 1,
+  "q": "Q951049",
+  "arw": "",
+  "t": [
+   29,
+   29,
+   27,
+   24,
+   21,
+   18,
+   18,
+   19,
+   21,
+   24,
+   25,
+   27
+  ],
+  "r": null,
+  "st": "Oudtshoorn — world weather online(2009-2023) Weatherbase (sunhine-dew point-humidity)",
+  "u": "https://en.wikipedia.org/wiki/Oudtshoorn#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/6/6b/Wall_of_Fire_Swartberg_Pass.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Wall_of_Fire_Swartberg_Pass.JPG"
+  ],
+  "imgt": "Swartberg Pass",
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "southafrica_paternoster",
+  "n": "باتيرنوستر والساحل الغربي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -32.8092,
+   17.8856
+  ],
+  "f": [
+   "بيوت الشاطئ البيضاء",
+   "محمية كيب كولومبين",
+   "لاغون لانغبان"
+  ],
+  "v": "قرية صيادين بيضاء على شاطئ طويل، وقريبة من لاغون لانغبان وزهور الربيع.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Abalone House",
+    "tier": 2,
+    "p": "From R1100 per person sharing per night",
+    "u": "http://www.abalonehouse.co.za/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Blue Dolphin",
+    "tier": 2,
+    "p": "From R350 per person or R800 per night (4 people) self-cater",
+    "u": "http://www.bluedolphin.co.za/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Die Opstal Self-Catering Accommodation",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.paternoster.co.za",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Cape Columbine Lighthouse",
+    "ll": [
+     -32.82767,
+     17.8555
+    ]
+   },
+   {
+    "n": "محمية الساحل الغربي",
+    "ll": [
+     -33.12083,
+     18.06667
+    ]
+   },
+   {
+    "n": "لاغون لانغبان",
+    "ll": [
+     -33.13333,
+     18.05
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Paternoster"
+  ],
+  "auto": 1,
+  "q": "Q1021700",
+  "arw": "",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Paternoster_South_Africa_1.jpg/960px-Paternoster_South_Africa_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Paternoster_South_Africa_1.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "southafrica_drakensberg",
+  "n": "جبال دراكنزبرغ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -28.69,
+   28.95
+  ],
+  "f": [
+   "جدار الأمفيثياتر",
+   "شلالات توغيلا",
+   "ممر ساني"
+  ],
+  "v": "جدار جبلي هائل في كوازولو ناتال: مسارات وشلالات ونُزل بإطلالات واسعة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Thendele Lodge",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.kznwildlife.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Witsieshoek Mountain Lodge",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.witsieshoek.co.za",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "The Cascades",
+    "ll": [
+     -28.68947,
+     28.93793
+    ]
+   },
+   {
+    "n": "Devil's Hoek Valley",
+    "ll": [
+     -28.7111,
+     28.9264
+    ]
+   },
+   {
+    "n": "Fairy Glen",
+    "ll": [
+     -28.68338,
+     28.94997
+    ]
+   },
+   {
+    "n": "Tugela Gorge Walk",
+    "ll": [
+     -28.7125,
+     28.9366
+    ]
+   },
+   {
+    "n": "Policeman's Helmet",
+    "ll": [
+     -28.72386,
+     28.92505
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Royal_Natal_National_Park"
+  ],
+  "auto": 1,
+  "q": "Q1381505",
+  "arw": "",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Amphitheatre_Drakensberg.jpg/960px-Amphitheatre_Drakensberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Amphitheatre_Drakensberg.jpg"
+  ],
+  "imgt": "Amphitheatre (Drakensberg)",
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "southafrica_stlucia",
+  "n": "سانت لوسيا وإيسيمانغاليسو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -28.3789,
+   32.4122
+  ],
+  "f": [
+   "قارب أفراس النهر",
+   "شاطئ كيب فيدال",
+   "سفاري وحيد القرن في هلوهلوي"
+  ],
+  "v": "بلدة على مصب تعيش فيه أفراس النهر والتماسيح، قرب شواطئ ومحمية هلوهلوي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Ingwenya Lodge",
+    "tier": 2,
+    "p": "From R350/unit/day",
+    "u": "http://www.ingwenyalodge.co.za/",
+    "su": "",
+    "ll": [
+     -28.38358,
+     32.41259
+    ]
+   },
+   {
+    "n": "Zulani Guest House B&B",
+    "tier": 2,
+    "p": "R385 per person sharing, including breakfast",
+    "u": "http://www.zulani.co.za",
+    "su": "",
+    "ll": [
+     -28.3805,
+     32.4142
+    ]
+   },
+   {
+    "n": "Monzi Safari Lodge",
+    "tier": 2,
+    "p": "from R175 per person",
+    "u": "http://www.monzisafaris.com/",
+    "su": "",
+    "ll": [
+     -28.4365,
+     32.301
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "محمية هلوهلوي",
+    "ll": [
+     -28.21972,
+     31.95194
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/St_Lucia_(KwaZulu-Natal)"
+  ],
+  "auto": 1,
+  "q": "Q7594032",
+  "arw": "",
+  "t": [
+   29,
+   29,
+   29,
+   27,
+   25,
+   23,
+   23,
+   24,
+   24,
+   25,
+   26,
+   28
+  ],
+  "r": [
+   12,
+   12,
+   11,
+   9,
+   8,
+   7,
+   7,
+   7,
+   9,
+   12,
+   13,
+   10
+  ],
+  "st": "St Lucia — Climate-Data.org",
+  "u": "https://en.wikipedia.org/wiki/St_Lucia,_South_Africa#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/GreaterStLucia.jpg/960px-GreaterStLucia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:GreaterStLucia.jpg"
+  ],
+  "imgt": "ISimangaliso Wetland Park",
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "southafrica_tsitsikamma",
+  "n": "تسيتسيكاما ونهر ستورمز",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -33.9774,
+   23.8079
+  ],
+  "f": [
+   "جسر نهر ستورمز المعلق",
+   "التجديف في الوادي",
+   "الانزلاق بين الأشجار"
+  ],
+  "v": "غابات وساحل صخري في طريق الحدائق: جسر معلق وتجديف ومغامرات بين الأشجار.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Tsitsikamma Faith Farm",
+    "tier": 1,
+    "p": "From R80-R200pps",
+    "u": "http://www.myweb.absamail.co.za/faithfarm",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Bishops Cove Lodge & Self-Catering",
+    "tier": 2,
+    "p": "R290pps",
+    "u": "http://www.bishopscove.co.za",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Boschkloof Cottage Farm Stay",
+    "tier": 2,
+    "p": "From R250pps",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Dolphin View Guest House",
+    "tier": 2,
+    "p": "R395pp",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Elands Rivier Guest House",
+    "tier": 3,
+    "p": "From 650pps",
+    "u": "http://www.elandsrivier.co.za",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Oyster Bay Lodge",
+    "tier": 3,
+    "p": "From R580pps",
+    "u": "http://www.oysterbaylodge.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Plateau Country House",
+    "tier": 3,
+    "p": "R1,150 pps b&b",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Waterfall Zipline Tour",
+    "ll": [
+     -33.9832,
+     24.0223
+    ]
+   },
+   {
+    "n": "Wolf sanctuary",
+    "ll": [
+     -34.0169,
+     23.8935
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Tsitsikamma"
+  ],
+  "auto": 1,
+  "q": "Q14237418",
+  "arw": "",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Tsitsikamma_Park.JPG/960px-Tsitsikamma_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Tsitsikamma_Park.JPG"
+  ],
+  "imgt": "Tsitsikamma National Park",
+  "tg": [
+   "طبيعة"
+  ]
  }
 ]

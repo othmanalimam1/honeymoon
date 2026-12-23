@@ -1,0 +1,45 @@
+<style>
+/* ===== إضافات الدولة: الجديد، الفعاليات، الأماكن المميزة، البرامج الجاهزة ===== */
+.xl{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.xl li{background:#fff;border-radius:14px;padding:12px 14px;box-shadow:0 1px 6px #3a253010;font-size:14px;line-height:1.7}
+.xl b{display:block;font-size:15px}.xl .mt{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;font-size:12px;color:var(--mute);margin-top:4px}
+.xl .mt a,.xit .mt a{color:var(--pri);display:inline-flex;align-items:center;min-height:32px}
+.xl .new{display:inline;font-size:12px;color:#2e9e6a;margin-inline-start:6px}
+.xm{margin:14px 0 6px;font-size:14px;color:var(--mute);font-weight:700}
+.xit{background:#fff;border-radius:14px;box-shadow:0 1px 6px #3a253010;margin:0 0 10px;padding:0 14px}
+.xit summary{cursor:pointer;padding:12px 0;min-height:44px;font-weight:700}.xit summary small{display:block;font-weight:400;color:var(--mute)}
+.xit ol{list-style:none;margin:0;padding:0}.xit ol li{border-top:1px solid var(--soft);padding:10px 0;font-size:14px;line-height:1.7}
+.xit ol b{color:var(--pri)}.xit ol small{display:block;color:var(--mute)}
+.xit .use{width:100%;min-height:48px;margin:6px 0 14px;border:1px solid var(--pri);border-radius:14px;background:#fff;color:var(--pri);font:inherit;font-weight:700;cursor:pointer}
+.xit .mt{font-size:12px;color:var(--mute);margin:6px 0}
+.xmore{margin-top:8px}.xmore>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--pri)}
+</style>
+<script>
+/* بيانات x من d/<slug>.json (مصدرها data/extra/<slug>.json). كل بند معه مصادره، وone تعني مصدرًا واحدًا فقط */
+const XT={},_hydX=hydrate;hydrate=function(c,j){_hydX(c,j);if(j.x)XT[c]=j.x;};
+const xSrc=x=>(x.src||[]).slice(0,3).map((u,i,a)=>`<a href="${u}" target="_blank" rel="noopener">المصدر${a.length>1?" "+(i+1):""}</a>`).join("")+(x.one?`<span>من مصدر واحد، تأكد قبل الاعتماد عليه</span>`:"");
+const xReg=(c,k)=>{const i=k?REG[c].findIndex(r=>r.k===k):-1;return i<0?"":`<a href="#" onclick="openPage('region','${c}',${i});return false">${REG[c][i].n.split(" — ")[0]}</a>`;};
+const xList=(A,f,n)=>`<ul class="xl">${A.slice(0,n).map(f).join("")}</ul>${A.length>n?`<details class="xmore"><summary>اعرض الباقي (${A.length-n})</summary><ul class="xl">${A.slice(n).map(f).join("")}</ul></details>`:""}`;
+const xPlace=(c,reg)=>p=>`<li><b>${p.n}${p.nw?'<span class="new">جديد</span>':""}</b>${p.d}<div class="mt">${[...(p.c||"")].map(k=>`<span>${CATN[k]||""}</span>`).join("")}${reg?xReg(c,p.k):""}<a href="${p.ll?`https://www.google.com/maps/search/?api=1&query=${p.ll.join(",")}`:gmap((p.en||p.n)+" "+c)}" target="_blank" rel="noopener">على الخريطة</a>${xSrc(p)}</div></li>`;
+const xEv=c=>e=>`<li><b>${e.n}</b>${e.d}<div class="mt"><span>${GM[e.m-1]}</span>${xReg(c,e.k)}${xSrc(e)}</div></li>`;
+const xDays=n=>n<11?n+" أيام":n+" يومًا";
+function extraBox(c){const x=XT[c];if(!x)return"";let h="";
+ if(x.news&&x.news.length)h+=`<h3 class="sec">${ic("star")}الجديد قبل السفر</h3>${xList(x.news,n=>`<li>${n.t}<div class="mt"><span>${n.at||""}</span>${xSrc(n)}</div></li>`,4)}`;
+ if(x.it&&x.it.length)h+=`<h3 class="sec">${ic("party")}برامج جاهزة</h3>${x.it.map((t,i)=>`<details class="xit"><summary>${t.t}<small>${xDays(t.days)} · ${t.st.map(s=>s[0]).join("، ")}${t.m&&t.m.length?` · أنسب الأشهر: ${t.m.map(m=>GM[m-1]).join("، ")}`:""}</small></summary>
+  <ol>${t.pl.map((d,k)=>`<li><b>اليوم ${k+1}: ${d.a}</b> ${d.mv?`<small>${d.mv}</small>`:""}${d.do.join("، ")}</li>`).join("")}</ol>
+  ${t.note?`<p class="mt">${t.note}</p>`:""}<div class="mt">${xSrc(t)}</div><button class="use" onclick="useItin('${c}',${i})">انسخ البرنامج إلى خطتي</button></details>`).join("")}`;
+ if(x.ev&&x.ev.length){const A=[...x.ev].sort((a,b)=>a.m-b.m);h+=`<h3 class="sec">${ic("sun")}الفعاليات والمواسم</h3><p class="srcn">مرتبة حسب الشهر، والتواريخ قد تتغير: تأكد من المصدر قبل الحجز.</p>${xList(A,xEv(c),6)}`;}
+ if(x.pl&&x.pl.length)h+=`<h3 class="sec">${ic("palm")}أماكن مميزة</h3>${xList(x.pl,xPlace(c,1),8)}`;
+ return h;}
+const _cpX=countryPage;countryPage=function(c){_cpX(c);const h=extraBox(c);if(!h)return;
+ const m=[...document.querySelectorAll("#pbody h3.sec")].find(e=>e.textContent.includes("الخريطة"));if(m)m.insertAdjacentHTML("beforebegin",h);};
+const _orX=openRegion;openRegion=function(c,i){_orX(c,i);const x=XT[c],r=REG[c][i],A=x&&x.pl?x.pl.filter(p=>p.k===r.k):[];if(!A.length)return;
+ const h=[...document.querySelectorAll("#dbody h3.sec")].find(e=>e.textContent.includes("المناخ على مدار"));
+ if(h)h.insertAdjacentHTML("beforebegin",`<h3 class="sec">${ic("palm")}أماكن مميزة في المنطقة</h3>${xList(A,xPlace(c,0),4)}`);};
+function useItin(c,i){const t=XT[c].it[i],U=units(c),old=localStorage.getItem(PK(c));
+ if(old&&!confirm(`عندك خطة محفوظة لـ${c}. تستبدلها بهذا البرنامج؟`))return;
+ const p=loadPlan(c),N={};let last=null;t.st.forEach(s=>{if(s[2]&&U.find(u=>u.id===s[2]))N[s[2]]=(N[s[2]]||0)+s[1];});
+ p.mode="manual";p.stops=Object.entries(N).map(([id,days])=>({id,days})).concat(U.filter(u=>!N[u.id]).map(u=>({id:u.id,days:0})));
+ p.days=t.pl.map(d=>{last=d.k&&U.find(u=>u.id===d.k)?d.k:last||(p.stops[0]||{}).id;return{u:last,it:(d.mv?[{tm:"التنقل",txt:d.mv,k:"t"}]:[]).concat(d.do.map((x,j)=>({tm:["الصباح","العصر","المساء"][Math.min(2,j)],txt:x,k:"a"})))};});
+ savePlan(p);openPage("plan",c);toast("نسخنا البرنامج إلى خطتك، وتقدر تعدّله");}
+</script>

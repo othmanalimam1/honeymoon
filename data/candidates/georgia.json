@@ -137,7 +137,8 @@
    110,
    "batumi"
   ],
-  "score": 12.1
+  "score": 12.1,
+  "k": "georgia_akhaltsikhe"
  },
  {
   "q": "Q691813",
@@ -198,5 +199,131 @@
    "batumi"
   ],
   "score": 6.7
+ },
+ {
+  "q": "Q305677",
+  "wv": "Abastumani",
+  "ar": "أباستوماني",
+  "arw": "",
+  "enw": "Abastumani",
+  "ll": [
+   41.7065,
+   42.8412
+  ],
+  "see": 9,
+  "bed": 0,
+  "lang": 36,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "georgia_abastumani"
+ },
+ {
+  "q": "Q1011051",
+  "wv": "Mestia",
+  "ar": "ميستيا وسفانيتي",
+  "arw": "",
+  "enw": "Mestia",
+  "ll": [
+   43.0456,
+   42.7297
+  ],
+  "see": 11,
+  "bed": 17,
+  "lang": 41,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "georgia_mestia"
+ },
+ {
+  "q": "Q1553013",
+  "wv": "Gudauri",
+  "ar": "غوداوري",
+  "arw": "",
+  "enw": "Gudauri",
+  "ll": [
+   42.4775,
+   44.4744
+  ],
+  "see": 0,
+  "bed": 3,
+  "lang": 27,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "georgia_gudauri"
+ },
+ {
+  "q": "Q1142561",
+  "wv": "Tusheti",
+  "ar": "توشيتي",
+  "arw": "",
+  "enw": "Tusheti",
+  "ll": [
+   42.3706,
+   45.6347
+  ],
+  "see": 5,
+  "bed": 4,
+  "lang": 33,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "georgia_tusheti"
+ },
+ {
+  "q": "Q456842",
+  "wv": "Ambrolauri",
+  "ar": "راتشا وبحيرة شاوري",
+  "arw": "",
+  "enw": "Ambrolauri",
+  "ll": [
+   42.5204,
+   43.1519
+  ],
+  "see": 1,
+  "bed": 1,
+  "lang": 51,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "georgia_racha"
+ },
+ {
+  "q": "Q179290",
+  "wv": "Martvili",
+  "ar": "مارتويلي",
+  "arw": "",
+  "enw": "Martvili",
+  "ll": [
+   42.4144,
+   42.3786
+  ],
+  "see": 6,
+  "bed": 4,
+  "lang": 37,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "georgia_martvili"
  }
 ]

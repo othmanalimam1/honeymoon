@@ -4231,5 +4231,218 @@ null
 "Tirana International Airport Mother Teresa",
 null
 ]
+],
+"indonesia_bedugul": [
+[
+"DPS",
+"Denpasar I Gusti Ngurah Rai International Airport",
+52
+]
+],
+"indonesia_bukittinggi": [
+[
+"PDG",
+"Minangkabau International Airport",
+54
+]
+],
+"indonesia_dieng": [
+[
+"SRG",
+"Jenderal Ahmad Yani Airport",
+62
+]
+],
+"indonesia_karimunjawa": [
+[
+"SRG",
+"Jenderal Ahmad Yani Airport",
+127
+]
+],
+"georgia_akhaltsikhe": [
+[
+"TBS",
+"Tbilisi International Airport",
+null
+]
+],
+"georgia_abastumani": [
+[
+"TBS",
+"Tbilisi International Airport",
+null
+],
+[
+"KUT",
+"David the Builder Kutaisi International Airport",
+null
+]
+],
+"georgia_mestia": [
+[
+"KUT",
+"David the Builder Kutaisi International Airport",
+null
+],
+[
+"TBS",
+"Tbilisi International Airport",
+null
+]
+],
+"georgia_gudauri": [
+[
+"TBS",
+"Tbilisi International Airport",
+null
+]
+],
+"georgia_tusheti": [
+[
+"TBS",
+"Tbilisi International Airport",
+null
+]
+],
+"georgia_racha": [
+[
+"KUT",
+"David the Builder Kutaisi International Airport",
+null
+],
+[
+"TBS",
+"Tbilisi International Airport",
+null
+]
+],
+"georgia_martvili": [
+[
+"KUT",
+"David the Builder Kutaisi International Airport",
+null
+],
+[
+"BUS",
+"Batumi International Airport",
+null
+]
+],
+"southafrica_johannesburg": [
+[
+"JNB",
+"O.R. Tambo International Airport",
+null
+]
+],
+"southafrica_addo": [
+[
+"PLZ",
+"Chief Dawid Stuurman International Airport",
+null
+]
+],
+"southafrica_hermanus": [
+[
+"CPT",
+"Cape Town International Airport",
+null
+]
+],
+"southafrica_oudtshoorn": [
+[
+"GRJ",
+"George Airport",
+null
+],
+[
+"CPT",
+"Cape Town International Airport",
+null
+]
+],
+"southafrica_paternoster": [
+[
+"CPT",
+"Cape Town International Airport",
+null
+]
+],
+"southafrica_drakensberg": [
+[
+"JNB",
+"O.R. Tambo International Airport",
+null
+],
+[
+"DUR",
+"King Shaka International Airport",
+null
+]
+],
+"southafrica_stlucia": [
+[
+"DUR",
+"King Shaka International Airport",
+null
+]
+],
+"southafrica_tsitsikamma": [
+[
+"PLZ",
+"Chief Dawid Stuurman International Airport",
+null
+],
+[
+"GRJ",
+"George Airport",
+null
+]
+],
+"indonesia_rajaampat": [
+[
+"SOQ",
+"Domine Eduard Osok Airport",
+null
+]
+],
+"indonesia_banyuwangi": [
+[
+"BWX",
+"Banyuwangi International Airport",
+null
+]
+],
+"indonesia_belitung": [
+[
+"TJQ",
+"H.A.S. Hanandjoeddin International Airport",
+null
+]
+],
+"indonesia_gili": [
+[
+"LOP",
+"Lombok International Airport",
+null
+],
+[
+"DPS",
+"I Gusti Ngurah Rai International Airport",
+null
+]
+],
+"indonesia_sumba": [
+[
+"TMC",
+"Tambolaka Airport",
+null
+],
+[
+"WGP",
+"Waingapu Airport",
+null
+]
 ]
 }

@@ -757,7 +757,8 @@
    1848,
    "id_lombok"
   ],
-  "score": 13.4
+  "score": 13.4,
+  "k": "indonesia_rajaampat"
  },
  {
   "q": "Q271030",
@@ -797,7 +798,8 @@
    41,
    "bali"
   ],
-  "score": 12.7
+  "score": 12.7,
+  "k": "indonesia_bedugul"
  },
  {
   "q": "Q14155",
@@ -1057,7 +1059,8 @@
    1088,
    "id_bandung"
   ],
-  "score": 10.1
+  "score": 10.1,
+  "k": "indonesia_bukittinggi"
  },
  {
   "q": "Q7578",
@@ -1458,5 +1461,131 @@
    "id_lombok"
   ],
   "score": 2.8
+ },
+ {
+  "q": "Q4857377",
+  "wv": "Banyuwangi",
+  "ar": "بانيووانجي",
+  "arw": "",
+  "enw": "Banyuwangi (town)",
+  "ll": [
+   -8.2186,
+   114.3669
+  ],
+  "see": 1,
+  "bed": 12,
+  "lang": 22,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "indonesia_banyuwangi"
+ },
+ {
+  "q": "Q334771",
+  "wv": "Belitung",
+  "ar": "بليتونغ",
+  "arw": "بليتونغ",
+  "enw": "Belitung",
+  "ll": [
+   -2.8333,
+   107.9167
+  ],
+  "see": 16,
+  "bed": 5,
+  "lang": 48,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "indonesia_belitung"
+ },
+ {
+  "q": "Q1220857",
+  "wv": "Dieng Plateau",
+  "ar": "هضبة دينغ",
+  "arw": "هضبة دينغ",
+  "enw": "Dieng Plateau",
+  "ll": [
+   -7.207,
+   109.8641
+  ],
+  "see": 11,
+  "bed": 5,
+  "lang": 26,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "indonesia_dieng"
+ },
+ {
+  "q": "Q1524354",
+  "wv": "Gili Islands",
+  "ar": "جزر جيلي",
+  "arw": "جزر جيلي",
+  "enw": "Gili Islands",
+  "ll": [
+   -8.35,
+   116.06
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 25,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "indonesia_gili"
+ },
+ {
+  "q": "Q1729398",
+  "wv": "Karimunjawa",
+  "ar": "كاريمون جاوة",
+  "arw": "كاريمون جاوة",
+  "enw": "Karimunjawa",
+  "ll": [
+   -5.8333,
+   110.4167
+  ],
+  "see": 20,
+  "bed": 14,
+  "lang": 22,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "indonesia_karimunjawa"
+ },
+ {
+  "q": "Q206368",
+  "wv": "Sumba",
+  "ar": "جزيرة سومبا",
+  "arw": "جزيرة سومبا",
+  "enw": "Sumba",
+  "ll": [
+   -9.6,
+   119.4
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 64,
+  "lvl": "manual",
+  "near": [
+   0,
+   ""
+  ],
+  "score": 0,
+  "k": "indonesia_sumba"
  }
 ]

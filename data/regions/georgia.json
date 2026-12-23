@@ -814,5 +814,570 @@
    "تاريخ",
    "ترفيه وحدائق"
   ]
+ },
+ {
+  "k": "georgia_akhaltsikhe",
+  "n": "أخالتسيخي وقلعة راباتي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.6389,
+   42.9861
+  ],
+  "f": [
+   "قلعة راباتي",
+   "قلعة خيرتفيسي",
+   "الطريق إلى أباستوماني"
+  ],
+  "v": "مدينة في جنوب جورجيا تتوسطها قلعة راباتي المرممة، وحولها وديان وقلاع.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Shin Hotel",
+    "tier": 2,
+    "p": "Double/twin 60-80 lari, dorm bed 20 lari",
+    "u": "",
+    "su": "",
+    "ll": [
+     41.64191,
+     42.99473
+    ]
+   },
+   {
+    "n": "Hotel Gino Wellness Rabati",
+    "tier": 2,
+    "p": "From 390 lari",
+    "u": "http://www.gino.ge/",
+    "su": "",
+    "ll": [
+     41.6423,
+     42.97751
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Akhaltsikhe Castle",
+    "ll": [
+     41.64289,
+     42.97815
+    ]
+   },
+   {
+    "n": "Hot Thermal Source (CO2)",
+    "ll": [
+     41.63951,
+     42.96834
+    ]
+   },
+   {
+    "n": "قلعة خيرتفيسي",
+    "ll": [
+     41.47667,
+     43.28583
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Akhaltsikhe"
+  ],
+  "auto": 1,
+  "q": "Q212546",
+  "arw": "آخالتسيخه",
+  "t": [
+   4,
+   6,
+   12,
+   18,
+   22,
+   26,
+   30,
+   30,
+   26,
+   19,
+   11,
+   5
+  ],
+  "r": [
+   5,
+   6,
+   7,
+   9,
+   12,
+   11,
+   8,
+   8,
+   7,
+   7,
+   5,
+   6
+  ],
+  "st": "Akhaltsikhe (1991–2020, extremes 1981-2020) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Akhaltsikhe#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Akhalcikhe%2C_old_city_general_view.jpg/960px-Akhalcikhe%2C_old_city_general_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Akhalcikhe%2C_old_city_general_view.jpg"
+  ],
+  "imgt": "Rabati Castle",
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "georgia_abastumani",
+  "n": "أباستوماني",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.7065,
+   42.8412
+  ],
+  "f": [
+   "الينابيع الدافئة",
+   "غابات الصنوبر",
+   "مرصد النجوم"
+  ],
+  "v": "بلدة استجمام هادئة بين غابات الصنوبر: ينابيع دافئة وسماء صافية للنجوم.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Abastumani"
+  ],
+  "auto": 1,
+  "q": "Q305677",
+  "arw": "",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Romanovs_Bath%2C_Abastumani.jpg/960px-Romanovs_Bath%2C_Abastumani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Romanovs_Bath%2C_Abastumani.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "georgia_mestia",
+  "n": "ميستيا وسفانيتي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.0456,
+   42.7297
+  ],
+  "f": [
+   "أبراج سفانيتي",
+   "بحيرات كورولدي",
+   "نهر تشالادي الجليدي"
+  ],
+  "v": "قلب جبال القوقاز: أبراج حجرية قديمة وقمم ثلجية ومسارات إلى الأنهار الجليدية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Gurami Khvintelani's Guesthouse",
+    "tier": 2,
+    "p": "5 lari tent, 10 lari tent+shower; 20 lari room, 15 lari dinn",
+    "u": "",
+    "su": "",
+    "ll": [
+     43.0409,
+     42.7142
+    ]
+   },
+   {
+    "n": "Hotel \"Mestia\"",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Muradi Chartolani's Guesthouse",
+    "tier": 2,
+    "p": "US$10-20",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Svaneti Historical-Ethnographic Museum",
+    "ll": [
+     43.04089,
+     42.72668
+    ]
+   },
+   {
+    "n": "Ski lift",
+    "ll": [
+     43.0295,
+     42.734
+    ]
+   },
+   {
+    "n": "Tower of Love",
+    "ll": [
+     43.00024,
+     42.83463
+    ]
+   },
+   {
+    "n": "جبل شخارا",
+    "ll": [
+     43.00056,
+     43.11222
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Mestia"
+  ],
+  "auto": 1,
+  "q": "Q1011051",
+  "arw": "",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Gold_of_Svaneti.jpg/960px-Gold_of_Svaneti.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Gold_of_Svaneti.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "georgia_gudauri",
+  "n": "غوداوري",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   42.4775,
+   44.4744
+  ],
+  "f": [
+   "التزلج شتاءً",
+   "الطيران الشراعي",
+   "نصب الصداقة المطل على الوادي"
+  ],
+  "v": "أشهر منتجع تزلج في جورجيا على طريق كازبيغي: ثلج شتاءً وطيران شراعي وإطلالات صيفًا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Marcopolo",
+    "tier": 2,
+    "p": "",
+    "u": "https://marcopolo.ge/",
+    "su": "",
+    "ll": [
+     42.4616,
+     44.4842
+    ]
+   },
+   {
+    "n": "Sports Hotel Gudauri",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "نصب الصداقة المطل على الوادي",
+    "ll": [
+     42.492,
+     44.4527
+    ]
+   },
+   {
+    "n": "ممر جفاري الجبلي",
+    "ll": [
+     42.5042,
+     44.4538
+    ]
+   },
+   {
+    "n": "بلدة وبحيرة جينفالي",
+    "ll": [
+     42.10756,
+     44.76908
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Gudauri"
+  ],
+  "auto": 1,
+  "q": "Q1553013",
+  "arw": "",
+  "tg": [],
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/b/b7/Gudauri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Gudauri.jpg"
+  ],
+  "imgt": "File:Gudauri.jpg"
+ },
+ {
+  "k": "georgia_tusheti",
+  "n": "توشيتي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   42.3706,
+   45.6347
+  ],
+  "f": [
+   "قرية أومالو",
+   "قرية دارتلو",
+   "الطريق الجبلي أبانو"
+  ],
+  "v": "قرى أبراج حجرية في أعالي القوقاز، طريقها يفتح في الصيف فقط وبسيارة دفع رباعي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Tusheti National Park Visitor Centre",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.36421,
+     45.62595
+    ]
+   },
+   {
+    "n": "Guesthouse Lasharai",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.guesthouselasharai.com/",
+    "su": "",
+    "ll": [
+     42.37903,
+     45.63082
+    ]
+   },
+   {
+    "n": "Guesthouse Shina",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.shina.ge/",
+    "su": "",
+    "ll": [
+     42.37886,
+     45.63117
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Oreti Lake",
+    "ll": [
+     42.30764,
+     45.6406
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Tusheti"
+  ],
+  "auto": 1,
+  "q": "Q1142561",
+  "arw": "",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Upper_Omalo_%28cropped%29.JPG/960px-Upper_Omalo_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Upper_Omalo_%28cropped%29.JPG"
+  ],
+  "imgt": "Omalo",
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "georgia_racha",
+  "n": "راتشا وبحيرة شاوري",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   42.5204,
+   43.1519
+  ],
+  "f": [
+   "بحيرة شاوري",
+   "بلدة أوني",
+   "ينابيع شوفي"
+  ],
+  "v": "إقليم جبلي أخضر قليل الزحام: بحيرة شاوري وغابات وقرى هادئة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Guesthouse Racha",
+    "tier": 2,
+    "p": "40 lari twin/double",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.52055,
+     43.15709
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Ambrolauri Museum of Fine Arts",
+    "ll": [
+     42.51886,
+     43.15364
+    ]
+   },
+   {
+    "n": "بلدة أوني",
+    "ll": [
+     42.58389,
+     43.44167
+    ]
+   },
+   {
+    "n": "ينابيع شوفي",
+    "ll": [
+     42.7,
+     43.68333
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ambrolauri"
+  ],
+  "auto": 1,
+  "q": "Q456842",
+  "arw": "",
+  "t": [
+   6,
+   8,
+   13,
+   19,
+   24,
+   28,
+   30,
+   31,
+   27,
+   21,
+   13,
+   7
+  ],
+  "r": [
+   12,
+   9,
+   11,
+   11,
+   12,
+   11,
+   8,
+   7,
+   8,
+   9,
+   10,
+   10
+  ],
+  "st": "Ambrolauri (1991–2020, extremes 1981-present) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Ambrolauri#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ambrolauri_%28Photo_A._Muhranoff%2C_2011%29.jpg/960px-Ambrolauri_%28Photo_A._Muhranoff%2C_2011%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ambrolauri_%28Photo_A._Muhranoff%2C_2011%29.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "georgia_martvili",
+  "n": "مارتفيلي ووديان إيميريتي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   42.4144,
+   42.3786
+  ],
+  "f": [
+   "قارب وادي مارتفيلي",
+   "ممشى وادي أوكاتسي",
+   "شلال كينتشخا"
+  ],
+  "v": "وديان خضراء في غرب جورجيا: قوارب في ماء زمردي وممرات معلقة وشلالات.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Canyon Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Guest House Boboti",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Martvili Canyon",
+    "ll": [
+     42.45673,
+     42.37615
+    ]
+   },
+   {
+    "n": "Dadiani summer palace",
+    "ll": [
+     42.50478,
+     42.3215
+    ]
+   },
+   {
+    "n": "Nokalakevi Geothermal Park",
+    "ll": [
+     42.36553,
+     42.19589
+    ]
+   },
+   {
+    "n": "كهف بروميثيوس",
+    "ll": [
+     42.37667,
+     42.60056
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Martvili"
+  ],
+  "auto": 1,
+  "q": "Q179290",
+  "arw": "",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/f/f1/Martvili_center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Martvili_center.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ]
  }
 ]

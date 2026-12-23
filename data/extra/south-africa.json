@@ -1,0 +1,980 @@
+{
+ "date": "2026-12-23",
+ "news": [
+  {
+   "t": "السعوديون يدخلون بلا تأشيرة حتى 90 يومًا. الجواز صالح 30 يومًا على الأقل بعد المغادرة، وفيه صفحتان فارغتان",
+   "at": "2026-12",
+   "src": [
+    "https://dirco.gov.za/uk/visa-countries-waivers/",
+    "https://www.visa-requirements.io/visa-requirements/south-africa/visa-free-entry/",
+    "https://www.gov.uk/foreign-travel-advice/south-africa/print"
+   ]
+  },
+  {
+   "t": "منذ 1 يوليو 2026: إقرار جمركي إلكتروني (SARS) لكل مسافر دخولاً وخروجاً، خلال 24 ساعة قبل الرحلة",
+   "at": "2026-07",
+   "src": [
+    "https://www.sars.gov.za/travellerdeclaration/faqs-for-the-required-online-traveller-declarations-from-1-july-2026/",
+    "https://www.gov.uk/foreign-travel-advice/south-africa/print"
+   ]
+  },
+  {
+   "t": "رسوم الأجانب 1 نوفمبر 2026-31 أكتوبر 2027: كروجر 692 راند للبالغ باليوم، رأس الرجاء 592، بولدرز 282، أدو 565",
+   "at": "2026-11",
+   "src": [
+    "https://www.sanparks.org/wp-content/uploads/2026/02/daily_conservation_fees_2026_27.pdf",
+    "https://tourismupdate.com/article/sanparks-increases-conservation-fees"
+   ]
+  },
+  {
+   "t": "تلفريك الطاولة: من 15 ديسمبر 2026 التذاكر أونلاين فقط (475 ذهاب وعودة). صيانة 2027 لم تُعلن، وغالباً أواخر يوليو-أوائل أغسطس",
+   "at": "2026-12",
+   "src": [
+    "https://www.tablemountain.net/plan-your-visit/buy-tickets",
+    "https://wonderfulwanderings.com/table-top-mountain/",
+    "https://apta.biz/2026/"
+   ]
+  },
+  {
+   "t": "لا رحلات مباشرة من السعودية (الخطوط السعودية أوقفت جدة-جوهانسبرغ 2024). التوقف: أديس أو دبي أو الدوحة أو إسطنبول أو القاهرة",
+   "at": "2026-12",
+   "src": [
+    "https://www.aeroroutes.com/eng/241104-svnw24int",
+    "https://www.flightconnections.com/flights-from-jed-to-jnb",
+    "https://ajil-sa.com/destinations/south-africa"
+   ]
+  },
+  {
+   "t": "الإثيوبية استأنفت رحلة يومية أديس-ديربان منذ 11 ديسمبر 2026",
+   "at": "2026-12",
+   "src": [
+    "https://corporate.ethiopianairlines.com/Press-release-open-page/ethiopian-airlines-resumes-passenger-service-to-durban-south-africa",
+    "https://www.ena.et/web/eng/w/eng_10072809"
+   ]
+  },
+  {
+   "t": "الكهرباء: لا قطع مبرمج منذ مايو 2025 (حتى ديسمبر 2026)، مع قطع محلي محدود في بعض الأحياء",
+   "at": "2026-12",
+   "src": [
+    "https://www.eskom.co.za/eskom-enters-festive-season-with-strengthened-energy-security-eaf-at-a-six-year-high-of-67-90-7-334mw-of-surplus-capacity-a-94-reduction-in-load-reduction-and-improved-particulate-emissions-perform/",
+    "https://www.sanews.gov.za/south-africa/festive-electricity-demand-will-be-met-eskom"
+   ]
+  },
+  {
+   "t": "السلامة: جرائم عنيفة وسرقة سيارات في بعض المناطق. رتّب استقبالًا من المطار، وتجنب المشي ليلًا، وفي كيب تاون ابق على N2 وM3 وتجنب R300، وامش في الجبال مع مجموعة. الطوارئ 112",
+   "at": "2026-12",
+   "src": [
+    "https://www.gov.uk/foreign-travel-advice/south-africa/print",
+    "https://wildabouttravel.boardingarea.com/2026/02/gqeberha-port-elizabeth-a-city-that-has-lost-its-way/"
+   ]
+  },
+  {
+   "t": "الملاريا: كروجر وسابي ساند وشمال كوازولو (الأعلى صيفاً). بلا ملاريا: ماديكوي وبيلانسبرغ وأدو وكيب تاون وغاردن روت. استشر طبيباً",
+   "at": "2026-12",
+   "src": [
+    "https://encountersafrica.com/blog/malaria-free-safaris-south-africa-madikwe-pilanesberg-eastern-cape",
+    "https://africansafarireserve.com/south-africa-safaris/malaria-free-safaris",
+    "https://www.africansafarimag.com/malaria-free-safaris-south-africa"
+   ]
+  },
+  {
+   "t": "إقامة حلال بلا كحول: فندق Monarch وفندق Qurtuba في جوهانسبرغ. وفندق Capetonian في كيب تاون مطعمه حلال حسب نزلائه. ومطاعم حلال كثيرة في الواجهة البحرية V&A",
+   "at": "2026-12",
+   "src": [
+    "https://capetonian.co.za/",
+    "https://www.capetourism.com/muslim-traveller-guide-cape-town/",
+    "https://themonarchhotel.co.za/faq/"
+   ]
+  },
+  {
+   "t": "في سابي ساند وماديكوي: نُزل Lion Sands وIdube وMadikwe Safari Lodge تقدم حلالاً بالطلب المسبق؛ أكّد ذلك كتابةً قبل الدفع",
+   "at": "2026-12",
+   "src": [
+    "https://halalbooking.com/en/lion-sands-river-lodge/p/168722",
+    "https://halalbooking.com/en/madikwe-safari-lodge/p/231426",
+    "https://www.discoverafrica.com/blog/muslim-friendly-african-safaris/"
+   ]
+  },
+  {
+   "t": "جديد: حوض بطاريق أكبر في حوض المحيطين بكيب تاون (30 نوفمبر 2026)",
+   "at": "2026-11",
+   "src": [
+    "https://www.capetourism.com/two-oceans-aquarium-new-penguin-exhibit/",
+    "https://iol.co.za/capetimes/news/2026-11-30-two-oceans-aquarium-opens-new-penguin-exhibit-featuring-african-and-northern-rockhopper-penguins/"
+   ]
+  }
+ ],
+ "it": [
+  {
+   "t": "7 أيام: كيب تاون وهيرمانوس",
+   "days": 7,
+   "m": [
+    9,
+    10,
+    11,
+    3
+   ],
+   "st": [
+    [
+     "كيب تاون",
+     4,
+     "capetown"
+    ],
+    [
+     "هيرمانوس",
+     2,
+     "southafrica_hermanus"
+    ]
+   ],
+   "pl": [
+    {
+     "a": "كيب تاون",
+     "do": [
+      "استلام السكن",
+      "الواجهة البحرية V&A"
+     ],
+     "mv": "من المطار بسائق موثوق 30 دقيقة",
+     "k": "capetown"
+    },
+    {
+     "a": "كيب تاون",
+     "do": [
+      "جبل الطاولة صباحاً إن كان صحواً",
+      "حي بو كاب وغداء حلال"
+     ],
+     "mv": "تطبيق سيارات",
+     "k": "capetown"
+    },
+    {
+     "a": "شبه الجزيرة",
+     "do": [
+      "طريق تشابمانز بيك",
+      "رأس الرجاء الصالح",
+      "بطاريق بولدرز"
+     ],
+     "mv": "سيارة أو سائق، يوم كامل",
+     "k": "capetown"
+    },
+    {
+     "a": "كيب تاون",
+     "do": [
+      "حدائق كيرستنبوش",
+      "شاطئ كامبس باي"
+     ],
+     "k": "capetown"
+    },
+    {
+     "a": "هيرمانوس",
+     "do": [
+      "ممشى المنحدر لرؤية الحيتان"
+     ],
+     "mv": "سيارة نحو ساعتين",
+     "k": "southafrica_hermanus"
+    },
+    {
+     "a": "هيرمانوس",
+     "do": [
+      "رحلة قارب للحيتان"
+     ],
+     "k": "southafrica_hermanus"
+    },
+    {
+     "a": "المطار",
+     "do": [
+      "العودة"
+     ],
+     "mv": "سيارة نحو ساعة ونصف لمطار كيب تاون",
+     "k": "capetown"
+    }
+   ],
+   "note": "الحيتان من يونيو إلى نوفمبر؛ خارجها استبدل هيرمانوس بيوم في لانغبان.",
+   "src": [
+    "https://lheureduvoyage.com/destinations/afrique-du-sud/itineraire-2-semaines/",
+    "https://www.almosaferoon.com/blogs/africa/south-africa/honeymoon-in-south-africa/"
+   ]
+  },
+  {
+   "t": "10 أيام: كيب تاون وغاردن روت وسفاري بلا ملاريا",
+   "days": 10,
+   "m": [
+    10,
+    11,
+    2,
+    3,
+    4
+   ],
+   "st": [
+    [
+     "كيب تاون",
+     4,
+     "capetown"
+    ],
+    [
+     "موسل باي",
+     1,
+     "southafrica_mosselbay"
+    ],
+    [
+     "نايسنا وبليتنبرغ",
+     2,
+     "za_gardenroute"
+    ],
+    [
+     "أدو",
+     2,
+     "southafrica_addo"
+    ]
+   ],
+   "pl": [
+    {
+     "a": "كيب تاون",
+     "do": [
+      "الواجهة البحرية"
+     ],
+     "mv": "وصول",
+     "k": "capetown"
+    },
+    {
+     "a": "كيب تاون",
+     "do": [
+      "جبل الطاولة",
+      "بو كاب"
+     ],
+     "k": "capetown"
+    },
+    {
+     "a": "شبه الجزيرة",
+     "do": [
+      "رأس الرجاء",
+      "بطاريق بولدرز"
+     ],
+     "mv": "سيارة، يوم كامل",
+     "k": "capetown"
+    },
+    {
+     "a": "كيب تاون",
+     "do": [
+      "كيرستنبوش"
+     ],
+     "k": "capetown"
+    },
+    {
+     "a": "موسل باي",
+     "do": [
+      "ممشى سانت بليز"
+     ],
+     "mv": "سيارة نحو 4-5 ساعات",
+     "k": "southafrica_mosselbay"
+    },
+    {
+     "a": "نايسنا",
+     "do": [
+      "بحيرة نايسنا"
+     ],
+     "mv": "سيارة نحو ساعة ونصف",
+     "k": "za_gardenroute"
+    },
+    {
+     "a": "تسيتسيكاما",
+     "do": [
+      "جسور ستورمز ريفر المعلقة"
+     ],
+     "mv": "سيارة",
+     "k": "za_gardenroute"
+    },
+    {
+     "a": "أدو",
+     "do": [
+      "الوصول لمنطقة أدو"
+     ],
+     "mv": "سيارة نحو 3-4 ساعات عبر N2",
+     "k": "southafrica_addo"
+    },
+    {
+     "a": "أدو",
+     "do": [
+      "سفاري الفيلة صباحاً وعصراً"
+     ],
+     "k": "southafrica_addo"
+    },
+    {
+     "a": "غكيبيرها",
+     "do": [
+      "شاطئ سمرستراند",
+      "رحلة العودة"
+     ],
+     "mv": "N2 عبر كولشيستر ثم طيران داخلي",
+     "k": "southafrica_addo"
+    }
+   ],
+   "note": "قُد نهاراً فقط.",
+   "src": [
+    "https://lheureduvoyage.com/destinations/afrique-du-sud/itineraire-2-semaines/",
+    "https://viel-unterwegs.de/schoenste-reiserouten-suedafrika/",
+    "https://www.almosaferoon.com/blogs/africa/south-africa/my-experience-in-south-africa/"
+   ]
+  },
+  {
+   "t": "14 يوماً: كيب تاون وغاردن روت وكروجر وبانوراما",
+   "days": 14,
+   "m": [
+    5,
+    6,
+    8,
+    9
+   ],
+   "st": [
+    [
+     "كيب تاون",
+     4,
+     "capetown"
+    ],
+    [
+     "غاردن روت",
+     3,
+     "za_gardenroute"
+    ],
+    [
+     "كروجر",
+     4,
+     "za_kruger"
+    ],
+    [
+     "وادي نهر بلايد",
+     2,
+     "southafrica_blyderivercanyon"
+    ]
+   ],
+   "pl": [
+    {
+     "a": "كيب تاون",
+     "do": [
+      "الوصول والراحة"
+     ],
+     "k": "capetown"
+    },
+    {
+     "a": "كيب تاون",
+     "do": [
+      "جبل الطاولة",
+      "بو كاب"
+     ],
+     "k": "capetown"
+    },
+    {
+     "a": "شبه الجزيرة",
+     "do": [
+      "رأس الرجاء",
+      "بولدرز"
+     ],
+     "mv": "سيارة",
+     "k": "capetown"
+    },
+    {
+     "a": "كيب تاون",
+     "do": [
+      "كيرستنبوش"
+     ],
+     "k": "capetown"
+    },
+    {
+     "a": "جورج",
+     "do": [
+      "أودتسهورن أو الوصول لنايسنا"
+     ],
+     "mv": "طيران داخلي لجورج ثم سيارة",
+     "k": "za_gardenroute"
+    },
+    {
+     "a": "نايسنا",
+     "do": [
+      "البحيرة"
+     ],
+     "k": "za_gardenroute"
+    },
+    {
+     "a": "بليتنبيرغ",
+     "do": [
+      "محمية روبرغ",
+      "ستورمز ريفر"
+     ],
+     "mv": "سيارة",
+     "k": "za_gardenroute"
+    },
+    {
+     "a": "كروجر",
+     "do": [
+      "الوصول للنُّزل"
+     ],
+     "mv": "طيران من جورج إلى مطار قرب كروجر (مع تغيير محتمل)",
+     "k": "za_kruger"
+    },
+    {
+     "a": "كروجر",
+     "do": [
+      "سفاري صباحي ومسائي"
+     ],
+     "k": "za_kruger"
+    },
+    {
+     "a": "كروجر",
+     "do": [
+      "سفاري"
+     ],
+     "k": "za_kruger"
+    },
+    {
+     "a": "كروجر",
+     "do": [
+      "سفاري"
+     ],
+     "k": "za_kruger"
+    },
+    {
+     "a": "غراسكوب",
+     "do": [
+      "ثري روندافيلز عصراً",
+      "مصعد الوادي"
+     ],
+     "mv": "سيارة نحو 2-3 ساعات",
+     "k": "southafrica_blyderivercanyon"
+    },
+    {
+     "a": "وادي بلايد",
+     "do": [
+      "إطلالة الوادي (God's Window) صباحًا",
+      "حفر بورك"
+     ],
+     "k": "southafrica_blyderivercanyon"
+    },
+    {
+     "a": "جوهانسبرغ",
+     "do": [
+      "العودة"
+     ],
+     "mv": "سيارة 5-6 ساعات نهاراً لمطار OR Tambo",
+     "k": "southafrica_blyderivercanyon"
+    }
+   ],
+   "note": "كروجر منطقة ملاريا؛ الشتاء أقل خطراً لكنه ليس صفراً. تجنب بوابة نومبي.",
+   "src": [
+    "https://lheureduvoyage.com/destinations/afrique-du-sud/itineraire-2-semaines/",
+    "https://lesdoudzenvadrouille.fr/2026/07/10/road-trip-en-afrique-du-sud-notre-itineraire/",
+    "https://viel-unterwegs.de/schoenste-reiserouten-suedafrika/"
+   ]
+  }
+ ],
+ "ev": [
+  {
+   "m": 8,
+   "n": "موسم الحيتان في هيرمانوس",
+   "d": "حيتان تُرى من ممشى المنحدر المجاني أو بالقارب، من يونيو إلى نوفمبر والذروة أغسطس إلى أكتوبر",
+   "src": [
+    "https://www.hermanus.co.za/what-to-do/water-based/",
+    "https://whaleseasons.com/hermanus/"
+   ],
+   "k": "southafrica_hermanus"
+  },
+  {
+   "m": 8,
+   "n": "زهور ناماكوالاند البرية",
+   "d": "سجاد زهور في محمية ناماكوا، أفضلها منتصف أغسطس إلى منتصف سبتمبر، في الأيام المشمسة من 11 صباحًا إلى 3 عصرًا",
+   "src": [
+    "https://www.sanparks.org/news/namaqua-national-park-begins-to-bloom-as-wildflower-season-unfolds",
+    "https://safaridispatch.com/namaqualand-flowers-namaqua-national-park/",
+    "https://www.lekkeslaap.co.za/blog/blommekyk-in-sa"
+   ]
+  },
+  {
+   "m": 8,
+   "n": "زهور الساحل الغربي وبوستبرغ",
+   "d": "زهور برية على بحيرة لانغبان قرب كيب تاون، أغسطس وسبتمبر (موعد 2027 لم يُعلن)",
+   "src": [
+    "https://www.sanparks.org/news/west-coast-national-park-welcomes-visitors-to-the-2026-wildflower-season",
+    "https://fm.co.za/pleasure/2026-08-14-the-fm-s-guide-to-west-coast-flower-spotting/"
+   ],
+   "k": "southafrica_paternoster"
+  },
+  {
+   "m": 9,
+   "n": "حقول الكانولا الصفراء",
+   "d": "حقول صفراء حول سويليندام وأوفربيرغ أواخر الشتاء والربيع على طريق غاردن روت",
+   "src": [
+    "https://fm.co.za/pleasure/2026-08-14-the-fm-s-guide-to-west-coast-flower-spotting/"
+   ],
+   "one": 1
+  },
+  {
+   "m": 6,
+   "n": "هجرة السردين",
+   "d": "أسراب سردين تتبعها الدلافين والطيور قبالة بورت سانت جونز، رحلات قارب وغطس من يونيو إلى يوليو، ورؤيتها غير مضمونة. الموعد: 12 يونيو - 30 يوليو 2027 (مواعيد المنظمين)",
+   "src": [
+    "https://offshoreportstjohns.com/sardine-run/",
+    "https://prodivesardinerun.co.za/sardine-run-port-st-johns/"
+   ]
+  },
+  {
+   "m": 6,
+   "n": "ماراثون كومرادز (النسخة 100)",
+   "d": "سباق فائق شهير بين بيترماريتسبرغ وديربان، تزدحم الطرق والفنادق. الموعد: 2027-06-13",
+   "src": [
+    "https://comrades.com/blogs/2027-comrades-marathon-date-announced",
+    "https://comrades.com/blogs/the-greatest-story-ever-run-comrades-marathon-launches-2027-centenary-edition"
+   ],
+   "k": "za_durban"
+  },
+  {
+   "m": 3,
+   "n": "طواف كيب تاون للدراجات",
+   "d": "سباق دراجات حول شبه الجزيرة يغلق طرقاً منها تشابمانز بيك. الموعد: 2027-03-14",
+   "src": [
+    "https://www.capetowncycletour.com/entries",
+    "https://saffachat.co.za/p/cape-town-cycle-tour-2027-date-and-entry-fees"
+   ],
+   "k": "capetown"
+  },
+  {
+   "m": 4,
+   "n": "ماراثون المحيطين",
+   "d": "سباق ساحلي خلاب في كيب تاون، نصف ماراثون 3 أبريل وسباق 56 كم يوم 4. الموعد: 2027-04-03 إلى 04",
+   "src": [
+    "https://www.twooceansmarathon.org.za/totalsports-two-oceans-marathon-powered-by-byd-announces-2027-dates-and-increased-entry-capacity/",
+    "https://www.citybreakgeek.com/cape-town/cape-town-events/"
+   ],
+   "k": "capetown"
+  },
+  {
+   "m": 5,
+   "n": "ماراثون كيب تاون الدولي",
+   "d": "أول ماراثون عالمي كبير (Major) في أفريقيا، احجز السكن مبكراً. الموعد: 2027-05-22 إلى 23",
+   "src": [
+    "https://capetownmarathon.com/faq/",
+    "https://www.citybreakgeek.com/cape-town/cape-town-events/"
+   ],
+   "k": "capetown"
+  },
+  {
+   "m": 10,
+   "n": "موسم الجاكرندا في بريتوريا",
+   "d": "شوارع بنفسجية من أواخر سبتمبر إلى نوفمبر والذروة منتصف أكتوبر: هربرت بيكر ومباني الاتحاد",
+   "src": [
+    "https://www.timeout.com/pretoria/things-to-do/the-best-streets-to-see-jacarandas-in-pretoria",
+    "https://diesuid-afrikaner.com/nuus/waar-om-die-ikoniese-pers-jacaranda-blomme-in-pretoria-te-sien-26-october-2023/"
+   ],
+   "k": "southafrica_pretoria"
+  },
+  {
+   "m": 11,
+   "n": "سرب السنونو في ماونت مورلاند",
+   "d": "آلاف السنونو تعود لمبيتها وقت الغروب قرب مطار ديربان، مساء الجمعة إلى الأحد من نوفمبر إلى أبريل",
+   "src": [
+    "https://barnswallows.co.za/",
+    "https://visitdurban.travel/storage/Umhlanga%20Tourism%20Guide%202025%20web.pdf"
+   ],
+   "k": "za_durban"
+  },
+  {
+   "m": 11,
+   "n": "تعشيش السلاحف البحرية",
+   "d": "سلاحف تضع بيضها ليلاً على شواطئ إيسيمانغاليسو من نوفمبر إلى فبراير مع مرشد مرخّص فقط (منطقة ملاريا)",
+   "src": [
+    "https://safaridispatch.com/st-lucia-safari-base/",
+    "https://visitisimangaliso.com/things-to-do/"
+   ],
+   "k": "southafrica_stlucia"
+  },
+  {
+   "m": 7,
+   "n": "حيتان سانت لوسيا",
+   "d": "رحلات قوارب لرؤية الحيتان الحدباء من يونيو إلى نوفمبر",
+   "src": [
+    "https://safaridispatch.com/st-lucia-safari-base/"
+   ],
+   "k": "southafrica_stlucia",
+   "one": 1
+  }
+ ],
+ "pl": [
+  {
+   "n": "أجنحة الكهوف في كاغا كاما",
+   "en": "Kagga Kamma cave suites",
+   "d": "غرف محفورة بين الصخور وأجنحة مفتوحة تحت النجوم في جبال سيدربيرغ",
+   "src": [
+    "https://kaggakamma.co.za/cave-suites/",
+    "https://kaggakamma.co.za/open-air-suites/",
+    "https://www.getaway.co.za/travel/travel-ideas/unusual-romantic-escapes-western-cape/"
+   ],
+   "ll": [
+    -32.7478,
+    19.5632
+   ]
+  },
+  {
+   "n": "قوس وولفبيرغ وشقوقه",
+   "en": "Wolfberg Arch and Cracks",
+   "d": "مسار جبلي في سيدربيرغ بين صخور حمراء إلى قوس طبيعي ضخم، ليوم كامل",
+   "src": [
+    "https://fraeulein-draussen.de/wandern-cederberge-suedafrika/",
+    "https://kommwirmachendaseinfach.de/suedafrika-geheimtipps/"
+   ],
+   "c": "a",
+   "ll": [
+    -32.4491,
+    19.2563
+   ]
+  },
+  {
+   "n": "مدرج دراكنزبرغ وشلالات توغيلا",
+   "en": "Amphitheatre and Tugela Falls",
+   "d": "جدار صخري هائل وشلال 948 م؛ مسار بسلالم حديدية من موقف سنتينل أو مشي الوادي الأسهل",
+   "src": [
+    "https://www.pathroam.co.za/destinations/drakensberg",
+    "https://www.southafrica-spirit.com/guides/drakensberg-overview/"
+   ],
+   "k": "southafrica_drakensberg",
+   "c": "n",
+   "ll": [
+    -28.7522,
+    28.8941
+   ]
+  },
+  {
+   "n": "ممر ساني إلى ليسوتو",
+   "en": "Sani Pass",
+   "d": "طريق جبلي متعرج للدفع الرباعي فقط مع جولة منظمة وجواز؛ قد يغلق بالثلج شتاءً",
+   "src": [
+    "https://bazbus.com/guides/sani-pass-and-lesotho-travel-guide-the-highest-pub-in-africa-and-how-to-get/",
+    "https://www.roowanders.com/sani-pass-lesotho/"
+   ],
+   "k": "southafrica_drakensberg",
+   "c": "a",
+   "ll": [
+    -29.5881,
+    29.2927
+   ]
+  },
+  {
+   "n": "غولدن غيت وقرية كلارنس",
+   "en": "Golden Gate Highlands and Clarens",
+   "d": "جروف ذهبية ومشي وخيل قرب قرية فنية هادئة؛ رسم الأجنبي 358 راند (2026-27)",
+   "src": [
+    "https://goldengatenationalpark.co.za/day-visitors/",
+    "https://www.luxurysafaristanzania.com/golden-gate-highlands-national-park/",
+    "https://www.sanparks.org/wp-content/uploads/2026/02/daily_conservation_fees_2026_27.pdf"
+   ],
+   "c": "n",
+   "ll": [
+    -28.5061,
+    28.6167
+   ]
+  },
+  {
+   "n": "كهوف كانغو",
+   "en": "Cango Caves",
+   "d": "كهوف صواعد ونوازل ضخمة؛ اختر جولة التراث السهلة",
+   "src": [
+    "https://viel-unterwegs.de/en/destinations/south-africa/oudtshoorn/",
+    "https://www.thesouthafricanguide.com/destinations/oudtshoorn/"
+   ],
+   "k": "southafrica_oudtshoorn",
+   "c": "n",
+   "ll": [
+    -33.3928,
+    22.2147
+   ]
+  },
+  {
+   "n": "سرقاط الفجر في أودتسهورن",
+   "en": "Wild meerkats at sunrise",
+   "d": "جلوس قرب جحور سرقاط برية عند الشروق مع مرشد؛ احجز مبكراً",
+   "src": [
+    "https://viel-unterwegs.de/en/destinations/south-africa/oudtshoorn/",
+    "https://www.thesouthafricanguide.com/destinations/oudtshoorn/"
+   ],
+   "k": "southafrica_oudtshoorn",
+   "c": "n",
+   "ll": [
+    -33.638,
+    22.1428
+   ]
+  },
+  {
+   "n": "ممر سوارتبرغ",
+   "en": "Swartberg Pass",
+   "d": "طريق حصى جبلي مدهش؛ تكرر إغلاقه في 2026 فتأكد من حالة الطرق قبل الذهاب",
+   "src": [
+    "https://capetowntravelguide.net/destinations/garden-route-klein-karoo/oudtshoorn/",
+    "https://viel-unterwegs.de/en/destinations/south-africa/oudtshoorn/"
+   ],
+   "k": "southafrica_oudtshoorn",
+   "c": "n",
+   "ll": [
+    -33.3522,
+    22.0461
+   ]
+  },
+  {
+   "n": "مراصد ساذرلاند",
+   "en": "Sutherland stargazing",
+   "d": "سماء كارو الصافية وجولات المرصد الفلكي الكبير، نحو 340 كم من كيب تاون",
+   "src": [
+    "https://glampinginafrica.com/karoo-stargazing-glamping/",
+    "https://www.getaway.co.za/accommodation/south-africas-best-stays-for-stargazing/"
+   ],
+   "c": "n",
+   "ll": [
+    -32.3759,
+    20.8108
+   ]
+  },
+  {
+   "n": "مصعد وادي غراسكوب",
+   "en": "Graskop Gorge Lift",
+   "d": "مصعد زجاجي ينزل 51 م لغابة وممشى 600 م على طريق بانوراما",
+   "src": [
+    "https://southafrica-guidebook.com/regions/panorama-route-blyde-river-canyon/",
+    "https://alwayspacked.com/2026/11/24/panorama-route-south-africa-driving-nov24/"
+   ],
+   "k": "southafrica_blyderivercanyon",
+   "c": "a",
+   "ll": [
+    -24.9443,
+    30.8415
+   ]
+  },
+  {
+   "n": "جسر ستورمز ريفر المعلق المجدد",
+   "en": "Storms River Mouth bridges",
+   "d": "الجسر المعلق أعيد افتتاحه في 9 ديسمبر 2026 بعد تجديده، ومعه مجمع مطاعم جديد على البحر",
+   "src": [
+    "https://www.sanparks.org/news/sanparks-gears-up-for-the-festive-season-with-the-opening-of-refurbished-suspension-bridge-and-new-restaurant-precinct-in-tsitsikamma",
+    "https://tourismupdate.com/article/storms-river-mouth-upgraded"
+   ],
+   "k": "southafrica_tsitsikamma",
+   "c": "a",
+   "ll": [
+    -34.0221,
+    23.8859
+   ],
+   "nw": 1
+  },
+  {
+   "n": "محمية دي هوب",
+   "en": "De Hoop Nature Reserve",
+   "d": "كثبان بيضاء على البحر، وحيتان تُرى من الشاطئ في موسمها",
+   "src": [
+    "https://www.dehoopcollection.com/specials/"
+   ],
+   "c": "b",
+   "ll": [
+    -34.4342,
+    20.5478
+   ],
+   "one": 1
+  },
+  {
+   "n": "قرية باترنوستر",
+   "en": "Paternoster",
+   "d": "قرية صيادين ببيوت بيضاء وشاطئ هادئ ومنارة كولومباين",
+   "src": [
+    "https://fm.co.za/pleasure/2026-08-14-the-fm-s-guide-to-west-coast-flower-spotting/",
+    "https://www.22places.de/suedafrika-westkueste/"
+   ],
+   "k": "southafrica_paternoster",
+   "c": "b",
+   "ll": [
+    -32.8167,
+    17.8833
+   ]
+  },
+  {
+   "n": "تلفريك هارتبيسبورت",
+   "en": "Harties Aerial Cableway",
+   "d": "تلفريك فوق جبال ماغاليسبيرغ والسد، مغلق الاثنين والثلاثاء، الكبير نحو 400 راند",
+   "src": [
+    "https://hartiescableway.co.za/"
+   ],
+   "k": "southafrica_pretoria",
+   "c": "n",
+   "ll": [
+    -25.7157,
+    27.8852
+   ],
+   "one": 1
+  },
+  {
+   "n": "رحلة أفراس النهر في سانت لوسيا",
+   "en": "St Lucia estuary hippo cruise",
+   "d": "قارب بين أفراس النهر والتماسيح؛ لا تمشِ ليلاً في البلدة (خطر ملاريا منخفض)",
+   "src": [
+    "https://safaridispatch.com/st-lucia-safari-base/",
+    "https://visitisimangaliso.com/things-to-do/"
+   ],
+   "k": "southafrica_stlucia",
+   "c": "n",
+   "ll": [
+    -28.383,
+    32.417
+   ]
+  },
+  {
+   "n": "محمية كوانتو: سفاري حلال",
+   "en": "Kwantu Private Game Reserve",
+   "d": "سفاري خاص حلال بالكامل وبلا كحول مع مصلى، خالٍ من الملاريا، نحو ساعة من غكيبيرها",
+   "src": [
+    "https://kwantu.co.za/halaal-safari-south-africa/",
+    "https://www.discoverafrica.com/blog/muslim-friendly-african-safaris/"
+   ],
+   "k": "southafrica_addo",
+   "ll": [
+    -33.4216,
+    26.1684
+   ]
+  },
+  {
+   "n": "نُزل إيتالي في ماديكوي",
+   "en": "Etali Safari Lodge",
+   "d": "أجنحة بمسابح دافئة، ووجبات حلال بالطلب المسبق. محمية ماديكوي بلا ملاريا، ونحو 5 ساعات من جوهانسبرغ",
+   "src": [
+    "https://etalisafari.co.za/etali/experience/",
+    "https://etalisafari.co.za/faqs/",
+    "https://www.safari.com/etali-safari-lodge"
+   ],
+   "ll": [
+    -24.8167,
+    26.2167
+   ]
+  },
+  {
+   "n": "قطار شالاتي على جسر كروجر",
+   "en": "Kruger Shalati",
+   "d": "غرف داخل قطار متوقف على جسر فوق النهر. مغلق من 4 يناير إلى 7 أبريل 2027",
+   "src": [
+    "https://www.africansafarimag.com/kruger-shalati-review",
+    "https://www.krugershalati.com/accommodation/"
+   ],
+   "k": "za_kruger",
+   "ll": [
+    -24.991,
+    31.5968
+   ],
+   "one": 1
+  },
+  {
+   "n": "ممشى سانت بليز الساحلي",
+   "en": "St Blaize Trail",
+   "d": "مشي مجاني على الجروف 13.5 كم من المنارة، دلافين وحيتان بالموسم",
+   "src": [
+    "https://bazbus.com/guides/mossel-bay-travel-guide-the-gateway-to-the-garden-route/",
+    "https://viel-unterwegs.de/reiseziele/suedafrika/mossel-bay-suedafrika/"
+   ],
+   "k": "southafrica_mosselbay",
+   "c": "n",
+   "ll": [
+    -34.1861,
+    22.1564
+   ]
+  },
+  {
+   "n": "مخابئ مشاهدة الحيوانات في بيلانسبرغ",
+   "en": "Pilanesberg hides",
+   "d": "مخابئ عند موارد الماء لمشاهدة الفيلة ووحيد القرن عن قرب، وأهدأ وقتها الظهر",
+   "src": [
+    "https://www.safaribookings.com/pilanesberg/expert-reviews",
+    "https://www.safaribookings.com/pilanesberg"
+   ],
+   "k": "southafrica_pilanesbergnationalpark",
+   "c": "n",
+   "ll": [
+    -25.2611,
+    27.1008
+   ]
+  }
+ ],
+ "op": {
+  "southafrica_pretoria": {
+   "pro": [
+    "شوارع الجاكرندا البنفسجية في أكتوبر",
+    "فريدم بارك ونصب فورتريكر مؤثران ويستحقان نصف يوم",
+    "حي السفارات أركاديا هادئ وآمن نسبياً"
+   ],
+   "con": [
+    "ساحة تشيرش مهملة وسُجلت فيها سرقات",
+    "لا يُنصح بالمشي ليلاً",
+    "تكفيها رحلة يوم لمن لا يهتم بالتاريخ"
+   ],
+   "src": [
+    "https://wildabouttravel.boardingarea.com/2026/03/pretoria-tshwane-the-capital-that-surprised-me/",
+    "https://www.hiddenhorizons.net/africa/is-pretoria-worth-visiting-outside-jacaranda-season.html"
+   ]
+  },
+  "southafrica_portelizabeth": {
+   "pro": [
+    "شواطئ سمرستراند وهيوموود دافئة وصالحة للسباحة",
+    "قاعدة قريبة لمنتزه أدو للفيلة الخالي من الملاريا",
+    "أرخص وأهدأ من كيب تاون"
+   ],
+   "con": [
+    "وسط المدينة متهالك وغير آمن",
+    "تحتاج سيارة أو تطبيقاً دائماً",
+    "مشاكل خدمات وقلق من الجريمة"
+   ],
+   "src": [
+    "https://wildabouttravel.boardingarea.com/2026/02/gqeberha-port-elizabeth-a-city-that-has-lost-its-way/",
+    "https://www.hiddenhorizons.net/africa/gqeberha-is-the-friendly-city-worth-visiting.html",
+    "https://roamee.xyz/guide/port-elizabeth"
+   ]
+  },
+  "southafrica_mosselbay": {
+   "pro": [
+    "ممشى سانت بليز الساحلي مجاني وجميل",
+    "بحر أدفأ وأهدأ وأسعار أقل من نايسنا",
+    "مقاهٍ ظريفة ودلافين من المنارة"
+   ],
+   "con": [
+    "منظر الصناعة والمصفاة عند المدخل",
+    "أقل سحراً من نايسنا وبليت",
+    "هادئة جداً خارج الموسم"
+   ],
+   "src": [
+    "https://viel-unterwegs.de/reiseziele/suedafrika/mossel-bay-suedafrika/",
+    "https://bazbus.com/guides/mossel-bay-travel-guide-the-gateway-to-the-garden-route/",
+    "https://wanderwiles.com/2022/02/03/south-africa-the-garden-route/"
+   ]
+  },
+  "southafrica_pilanesbergnationalpark": {
+   "pro": [
+    "بلا ملاريا وقريب من جوهانسبرغ",
+    "فرصة جيدة لرؤية الخمسة الكبار خاصة وحيد القرن والفيلة",
+    "مخابئ المشاهدة ممتعة"
+   ],
+   "con": [
+    "يزدحم نهاية الأسبوع والإجازات",
+    "بعض الطرق سيئة",
+    "رؤية الأسود والنمور ليست مضمونة"
+   ],
+   "src": [
+    "https://www.safaribookings.com/pilanesberg",
+    "https://www.safaribookings.com/pilanesberg/expert-reviews",
+    "https://mayadursun.com/guney-afrika-johannesburg-lesedi-kynsna-cape-town/"
+   ]
+  },
+  "southafrica_blyderivercanyon": {
+   "pro": [
+    "ثري روندافيلز أجمل إطلالة خاصة عصراً",
+    "وادٍ أخضر ضخم ومسارات قليلة الزحام",
+    "يكمل رحلة كروجر"
+   ],
+   "con": [
+    "الضباب يحجب الإطلالات خاصة في موسم المطر",
+    "رسوم صغيرة لكل موقع تتراكم",
+    "زحام الحافلات والباعة ظهراً"
+   ],
+   "src": [
+    "https://anywhereweroam.com/blyde-river-canyon/",
+    "https://www.mowando.com/destinations/south-africa/kruger-mpumalanga/blyde-river-canyon",
+    "https://tobinka.com/kruger-park-safari/"
+   ]
+  }
+ }
+}
