@@ -60,7 +60,7 @@ DY=rd("days.json")  # أيام جاهزة لكل منطقة (تُعرض عبر d
 for k,v in DY.items():
   if k[0]=="_":continue
   assert any(r["k"]==k for L in REG.values() for r in L),"منطقة غير معروفة في days.json: "+k
-  for d in v:assert d["st"] and d["src"] and d["c"] in "clnm" and all(s.get("h") and s.get("t") for s in d["st"]),"يوم ناقص في "+k+": "+d["t"]
+  for d in v:assert d["st"] and d["src"] and d["c"] in "clnmb" and all(s.get("h") and s.get("t") for s in d["st"]),"يوم ناقص في "+k+": "+d["t"]
 CT=rd("categories.json")  # تصنيفات المناطق: حرف لكل تصنيف، والأهم أولًا (الأسماء في CATN داخل ui_addon.html)
 for c,L in REG.items():
   X=extra(c,L)
