@@ -47,6 +47,7 @@ body,button,input,select{font-family:"Tajawal","Segoe UI",Tahoma,sans-serif}
 .card{border-radius:16px;box-shadow:0 2px 10px #3a253012;transition:transform .15s,box-shadow .15s}
 .card:active{transform:scale(.98)}
 .tabs button{transition:background .15s,color .15s}
+body.srch #when,body.srch #whenre{display:none}
 .favbtn{display:grid;place-items:center;font-size:22px}
 .tabs button{display:flex;align-items:center;gap:6px}.tabs .ico{width:17px;height:17px}
 </style>
@@ -68,10 +69,30 @@ render=function(){_render();
  const n=[$("#region").value,$("#month").value,$("#type").value,$("#bud").value,$("#novisa").checked].filter(Boolean).length;
  $("#fbtn").textContent=n?`⚙️ تصفية (${n})`:"⚙️ تصفية";$("#fbtn").classList.toggle("on",!!n);
  $("#cmpn").textContent=CMP.length||"";
- if(MODE==="home"&&!fActive()&&!$("#favonly").checked)renderCountries();};
+ const q=$("#q").value.trim(),home=MODE==="home"&&!$("#favonly").checked;
+ document.body.classList.toggle("srch",home&&!!q);
+ if(home){if(q)renderSearch(q);else if(!fActive())renderCountries();}};
+// البحث يشمل الدول وكل المناطق (من الفهرس الخفيف)، ويتجاهل فروق الهمزات والتاء المربوطة وق/ك وغ/ج، ويقبل الاسم الإنجليزي
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f\u064b-\u0655\u0640ءَ]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/ؤ/g,"و").replace(/ئ/g,"ي").replace(/ق/g,"ك").replace(/غ/g,"ج");
+const ALIAS={nyc:"new york",kl:"kuala lumpur",rio:"rio de janeiro",fes:"fez",nuwara:"nuwara eliya",sharm:"sharm el sheikh",uae:"emirates",usa:"america united states",uk:"united kingdom england britain",saudi:"saudi arabia",za_kruger:"kruger"};
+let SIX=null;
+function searchIndex(){return SIX||(SIX=Object.keys(REG).map(c=>{const sl=(typeof DV!=="undefined"&&DV[c]||[""])[0],en=sl.replace(/-/g," ")+" "+(ALIAS[sl]||"");
+ return{c,cn:norm(c)+" "+en,R:REG[c].map((r,i)=>({r,i,n:norm(r.n+" "+(r.city||"")),en:r.k.replace(/^[^_]+_/,"")+" "+(ALIAS[r.k]||"")}))};}));}
+function renderSearch(q){const T=norm(q).split(/\s+/).filter(Boolean).map(w=>w.length>4?w.replace(/^ال/,""):w),hit=s=>T.every(w=>s.includes(w));
+ // بقية المرشحات تعمل على مستوى الدولة
+ const $v=id=>$("#"+id).value,m=+$v("month"),ok=new Set(D.filter(d=>(!$v("region")||d.reg===$v("region"))&&(!m||d.best.includes(m))&&(!$v("type")||d.ty.includes($v("type")))&&(!+$v("bud")||d.bud===+$v("bud"))&&(!$("#novisa").checked||["free","gcc","home","voa"].includes((CV[d.c]||[])[0]))).map(d=>d.c));
+ const cs=[],rs=[];
+ searchIndex().filter(x=>ok.has(x.c)).forEach(x=>{const ch=hit(x.cn);if(ch)cs.push(x.c);
+  x.R.forEach(e=>{const nh=hit(e.n+" "+e.en);if(nh||ch||hit(e.n+" "+e.en+" "+x.cn))rs.push([nh?(e.n.split(" ").some(w=>w.replace(/^ال/,"")===T[0])?0:e.n.startsWith(T[0])||e.en.startsWith(T[0])?1:2):3,x.c,e]);});});
+ rs.sort((a,b)=>a[0]-b[0]);
+ $("#count").textContent=[cs.length?(cs.length===1?"دولة واحدة":cs.length===2?"دولتان":cs.length+(cs.length>10?" دولة":" دول")):"",rs.length?(rs.length===1?"منطقة واحدة":RG(rs.length)):""].filter(Boolean).join(" · ")||"لا نتائج";
+ const card=(go,img,h,sub)=>`<div class="card" onclick="${go}"><div class="ph" style="background-image:url('${img}')"></div><div class="bd"><h3>${h}</h3><span class="cnt">${sub}</span></div></div>`;
+ $("#grid").innerHTML=cs.map(c=>card(`openPage('country','${c}')`,(IMG[D.find(d=>d.c===c).n]||[""])[0],c,"🗂️ "+RG(REG[c].length))).join("")
+  +rs.slice(0,60).map(([,c,{r,i}])=>card(`openPage('region','${c}',${i})`,(r.img||IMG[r.city]||[""])[0],r.n,"📍 "+c)).join("")
+  ||"<p>ما لقينا نتيجة. جرّب اسم الدولة أو المدينة بكتابة ثانية، أو بالإنجليزي.</p>";}
 ["q","region","month","type","bud","favonly","novisa"].forEach(id=>$("#"+id).addEventListener("input",()=>render()));
 function renderCountries(){const cs=[...new Set(D.map(d=>d.c))];
- $("#count").textContent=`${cs.length} دولة · ${D.length} وجهة`;
+ $("#count").textContent=`${cs.length} دولة · ${RG(Object.values(REG).reduce((a,L)=>a+L.length,0))}`;
  $("#grid").innerHTML=cs.map(c=>{const L=D.filter(d=>d.c===c),R=REG[c];return`<div class="card" onclick="openPage('country','${c}')">
   <div class="ph" style="background-image:url('${(IMG[L[0].n]||[""])[0]}')"></div><div class="bd">
   <h3>${c}</h3><span class="tag">${(VS[(CV[c]||[])[0]]||["🛂 —"])[0]}</span><br>
