@@ -1,0 +1,4057 @@
+[
+ {
+  "k": "china_shanghai",
+  "n": "شنغهاي",
+  "tx": 1,
+  "city": "شنغهاي",
+  "ll": [
+   31.2,
+   121.5
+  ],
+  "f": [
+   "ممشى البوند",
+   "برج شنغهاي",
+   "ديزني لاند شنغهاي"
+  ],
+  "v": "أكبر مدن الصين: أبراج على النهر وممشى تاريخي وتسوق ومدينة ديزني.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Jin Jiang Galaxy Hotel",
+    "tier": 1,
+    "p": "Rates start at ¥277",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Asset Hotel Shanghai",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.assethotelshanghai.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Shanghai Bin Guan",
+    "tier": 1,
+    "p": "¥200-300",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Mercure Shanghai Royalton",
+    "tier": 2,
+    "p": "Starting from ¥360",
+    "u": "https://all.accor.com/hotel/A0A5/index.en.shtml",
+    "su": "",
+    "ll": [
+     31.21639,
+     121.40861
+    ]
+   },
+   {
+    "n": "Somerset Xu Hui Shanghai",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.somerset.com/en/china/shanghai/somerset-xu-hui-shanghai/index.html",
+    "su": "",
+    "ll": [
+     31.20444,
+     121.45869
+    ]
+   },
+   {
+    "n": "Crowne Plaza Century Park",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.ihg.com/crowneplaza/hotels/us/en/shanghai/shgmr/hoteldetail",
+    "su": "",
+    "ll": [
+     31.22538,
+     121.54662
+    ]
+   },
+   {
+    "n": "Renaissance Shanghai Zhongshan Park Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.marriott.com/hotels/travel/shabz-renaissance-shanghai-zhongshan-park-hotel/",
+    "su": "",
+    "ll": [
+     31.2205,
+     121.4125
+    ]
+   },
+   {
+    "n": "Ascott Huai Hai Road Shanghai",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.the-ascott.com/en/china/shanghai/ascott-huai-hai-road-shanghai/index.html",
+    "su": "",
+    "ll": [
+     31.22369,
+     121.47273
+    ]
+   },
+   {
+    "n": "The Kunlun Jing An",
+    "tier": 3,
+    "p": "",
+    "u": "https://thekunlunjingan.com/en/",
+    "su": "",
+    "ll": [
+     31.222,
+     121.4408
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "The Bund",
+    "ll": [
+     31.23803,
+     121.48614
+    ]
+   },
+   {
+    "n": "Yu Garden",
+    "ll": [
+     31.22917,
+     121.4875
+    ]
+   },
+   {
+    "n": "Shanghai Tower",
+    "ll": [
+     31.2355,
+     121.501
+    ]
+   },
+   {
+    "n": "Nanjing Road",
+    "ll": [
+     31.23472,
+     121.47444
+    ]
+   },
+   {
+    "n": "Shanghai Disneyland Park",
+    "ll": [
+     31.144,
+     121.657
+    ]
+   },
+   {
+    "n": "Zhongshan Park",
+    "ll": [
+     31.223,
+     121.414
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Shanghai"
+  ],
+  "auto": 1,
+  "q": "Q8686",
+  "arw": "شانغهاي",
+  "t": [
+   9,
+   11,
+   15,
+   21,
+   26,
+   29,
+   33,
+   33,
+   29,
+   24,
+   18,
+   11
+  ],
+  "r": [
+   11,
+   10,
+   13,
+   11,
+   11,
+   14,
+   12,
+   13,
+   10,
+   8,
+   9,
+   9
+  ],
+  "st": "Shanghai (Xujiahui), elevation , (1991–2020 normals, extremes 1951–present) — China Meteorological Administration (sun 1981–2010)",
+  "u": "https://en.wikipedia.org/wiki/Shanghai#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Huangpu_Park_20124-Shanghai_%2832208802494%29.jpg/960px-Huangpu_Park_20124-Shanghai_%2832208802494%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Huangpu_Park_20124-Shanghai_%2832208802494%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "china_nanjing",
+  "n": "نانجينغ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   32.0484,
+   118.769
+  ],
+  "f": [
+   "سور المدينة",
+   "بحيرة شوانوو",
+   "الجبل الأرجواني"
+  ],
+  "v": "عاصمة قديمة بأسوار ضخمة وبحيرات وحدائق، وقطار سريع من شنغهاي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Nanjing Danfeng International Hotel",
+    "tier": 1,
+    "p": "Small dorm rooms (3 people/room) from about ¥50, larger sing",
+    "u": "",
+    "su": "",
+    "ll": [
+     32.05198,
+     118.78684
+    ]
+   },
+   {
+    "n": "International Conference Hotel Nanjing",
+    "tier": 2,
+    "p": "~¥498",
+    "u": "http://www.nic-hotel.com/",
+    "su": "",
+    "ll": [
+     32.05707,
+     118.85507
+    ]
+   },
+   {
+    "n": "White Palace Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     32.09097,
+     118.7846
+    ]
+   },
+   {
+    "n": "Holiday Inn @Aqua City",
+    "tier": 3,
+    "p": "approx ¥600-700",
+    "u": "http://www.holidayinn.com/hotels/us/en/nanjing/nkgzr/hoteldetail",
+    "su": "",
+    "ll": [
+     32.02361,
+     118.78564
+    ]
+   },
+   {
+    "n": "Kayumanis Nanjing Private Villa & Spa",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.kayumanis.com/",
+    "su": "",
+    "ll": [
+     32.04475,
+     119.04999
+    ]
+   },
+   {
+    "n": "Grand Metropark Hotel Nanjing",
+    "tier": 3,
+    "p": "",
+    "u": "http://grandmetroparknanjing.com/",
+    "su": "",
+    "ll": [
+     32.03985,
+     118.82318
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Xuanwu Lake",
+    "ll": [
+     32.07235,
+     118.7989
+    ]
+   },
+   {
+    "n": "Hongshan Forest Zoo",
+    "ll": [
+     32.09399,
+     118.7978
+    ]
+   },
+   {
+    "n": "Xuanwu Lake Park",
+    "ll": [
+     32.07209,
+     118.79237
+    ]
+   },
+   {
+    "n": "Yuhuatai Scenic Area",
+    "ll": [
+     31.99983,
+     118.77657
+    ]
+   },
+   {
+    "n": "Art Museum of Nanjing University of the Arts (AMNUA)",
+    "ll": [
+     32.06641,
+     118.74944
+    ]
+   },
+   {
+    "n": "Jiangsu Art Museum (New Branch)",
+    "ll": [
+     32.04359,
+     118.79359
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Nanjing"
+  ],
+  "auto": 1,
+  "q": "Q16666",
+  "arw": "نانجينغ",
+  "t": [
+   7,
+   10,
+   15,
+   21,
+   27,
+   29,
+   32,
+   32,
+   28,
+   23,
+   17,
+   10
+  ],
+  "r": [
+   9,
+   9,
+   11,
+   10,
+   10,
+   11,
+   12,
+   12,
+   8,
+   7,
+   8,
+   7
+  ],
+  "st": "Nanjing, elevation , (1991–2020 normals, extremes 1951–present) — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Nanjing#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Taicheng_sunny.jpg/960px-Taicheng_sunny.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Taicheng_sunny.jpg"
+  ],
+  "imgt": "Xuanwu Lake",
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "china_xian",
+  "n": "شيان",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   34.261,
+   108.9423
+  ],
+  "f": [
+   "جيش التيراكوتا",
+   "سور المدينة بالدراجة",
+   "الحي الإسلامي وأكلاته"
+  ],
+  "v": "عاصمة قديمة بسور كامل وجيش التيراكوتا، وفيها حي مسلم مشهور بأكله.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Bob's Guesthouse",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     34.27871,
+     108.94917
+    ]
+   },
+   {
+    "n": "Hq Guesthouse in Xi'an",
+    "tier": 1,
+    "p": "1-bedroom apartments from ¥300",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Citadines Xingqing Palace Xi'an",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.citadines.com/en/china/xian/citadines-xingqing-palace-xian/index.html",
+    "su": "",
+    "ll": [
+     34.24888,
+     108.98625
+    ]
+   },
+   {
+    "n": "Qindao Business Hotel",
+    "tier": 2,
+    "p": "¥286 for a double room (2 people) and up",
+    "u": "",
+    "su": "",
+    "ll": [
+     34.2606,
+     108.9338
+    ]
+   },
+   {
+    "n": "Grand Mercure on Renmin Square",
+    "tier": 2,
+    "p": "",
+    "u": "https://all.accor.com/hotel/5974/index.en.shtml",
+    "su": "",
+    "ll": [
+     34.2678,
+     108.9542
+    ]
+   },
+   {
+    "n": "Howard Johnson Ginwa Plaza Hotel",
+    "tier": 3,
+    "p": "From US$ 60 ppn",
+    "u": "",
+    "su": "",
+    "ll": [
+     34.2518,
+     108.9386
+    ]
+   },
+   {
+    "n": "Golden Flower Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     34.2698,
+     108.9898
+    ]
+   },
+   {
+    "n": "Sheraton Xi'an Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.marriott.com.cn/default.mi",
+    "su": "",
+    "ll": [
+     34.2602,
+     108.8929
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Terracotta Army",
+    "ll": [
+     34.385,
+     109.27306
+    ]
+   },
+   {
+    "n": "Fortifications of Xi'an",
+    "ll": [
+     34.25343,
+     108.94234
+    ]
+   },
+   {
+    "n": "Shaanxi History Museum",
+    "ll": [
+     34.22528,
+     108.95139
+    ]
+   },
+   {
+    "n": "Stele Forest",
+    "ll": [
+     34.25246,
+     108.95281
+    ]
+   },
+   {
+    "n": "Drum Tower of Xi'an",
+    "ll": [
+     34.26167,
+     108.93861
+    ]
+   },
+   {
+    "n": "Beilin (or Stele) Museum",
+    "ll": [
+     34.255,
+     108.94806
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Xi'an"
+  ],
+  "auto": 1,
+  "q": "Q5826",
+  "arw": "شيان",
+  "t": [
+   5,
+   9,
+   16,
+   22,
+   27,
+   32,
+   33,
+   31,
+   25,
+   19,
+   13,
+   7
+  ],
+  "r": [
+   4,
+   5,
+   7,
+   8,
+   10,
+   9,
+   11,
+   10,
+   12,
+   11,
+   6,
+   4
+  ],
+  "st": "Xi'an (Chang'an District), elevation , (1991–2020 normals, extremes 1967–present — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Xi'an#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/City_wall_of_Xi%27an_51550-Xian_%2827959363326%29.jpg/960px-City_wall_of_Xi%27an_51550-Xian_%2827959363326%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:City_wall_of_Xi%27an_51550-Xian_%2827959363326%29.jpg"
+  ],
+  "imgt": "Fortifications of Xi'an",
+  "tg": [
+   "طبيعة",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "china_chengdu",
+  "n": "تشنغدو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   30.6586,
+   104.0647
+  ],
+  "f": [
+   "مركز أبحاث الباندا",
+   "حديقة الشعب",
+   "الأزقة القديمة"
+  ],
+  "v": "مدينة هادئة الإيقاع مشهورة بالباندا، وبوابة جبال سيتشوان.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Sam's Guest house",
+    "tier": 1,
+    "p": "From ¥80, doubles ¥138",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Somerset Riverview Chengdu",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.somerset.com/en/china/chengdu/somerset-riverview-chengdu/index.html",
+    "su": "",
+    "ll": [
+     30.64606,
+     104.06428
+    ]
+   },
+   {
+    "n": "Barsby Hotel",
+    "tier": 2,
+    "p": "&yen;180",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Chengdu Garden City Hotel",
+    "tier": 2,
+    "p": "¥290+",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Crowne Plaza Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.65892,
+     104.07872
+    ]
+   },
+   {
+    "n": "JAHO Forstar Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.jahoforstar.com/",
+    "su": "",
+    "ll": [
+     30.6242,
+     104.0665
+    ]
+   },
+   {
+    "n": "Jin Jiang Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.jjhotel.com",
+    "su": "",
+    "ll": [
+     30.657,
+     104.066
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Chengdu Research Base of Giant Panda Breeding",
+    "ll": [
+     30.73861,
+     104.14194
+    ]
+   },
+   {
+    "n": "Jinli",
+    "ll": [
+     30.64848,
+     104.04738
+    ]
+   },
+   {
+    "n": "Tianfu Square",
+    "ll": [
+     30.6599,
+     104.0634
+    ]
+   },
+   {
+    "n": "Dujiangyan",
+    "ll": [
+     31.00167,
+     103.60528
+    ]
+   },
+   {
+    "n": "Chengdu Museum",
+    "ll": [
+     30.65973,
+     104.0612
+    ]
+   },
+   {
+    "n": "Kuanzhaixiangzi",
+    "ll": [
+     30.6642,
+     104.052
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Chengdu"
+  ],
+  "auto": 1,
+  "q": "Q30002",
+  "arw": "تشنغدو",
+  "t": [
+   10,
+   13,
+   18,
+   23,
+   27,
+   29,
+   31,
+   31,
+   26,
+   21,
+   17,
+   11
+  ],
+  "r": [
+   8,
+   8,
+   11,
+   14,
+   14,
+   16,
+   17,
+   16,
+   15,
+   15,
+   8,
+   7
+  ],
+  "st": "Chengdu (Shuangliu District), elevation , (1991–2020 normals, extremes 1951–pres — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Chengdu#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.JPG/960px-Grosser_Panda.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG"
+  ],
+  "imgt": "Giant panda",
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "china_harbin",
+  "n": "هاربن",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   45.75,
+   126.6333
+  ],
+  "f": [
+   "عالم الجليد والثلج",
+   "الشارع المركزي",
+   "نهر سونغهوا المتجمد"
+  ],
+  "v": "مدينة الثلج: مهرجان المنحوتات الجليدية في الشتاء، وبردها قارس جدًا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Meijia (Beautiful Home) Apartment",
+    "tier": 1,
+    "p": "",
+    "u": "http://meijia.livejournal.com/524.html",
+    "su": "",
+    "ll": [
+     45.76258,
+     126.60171
+    ]
+   },
+   {
+    "n": "Bremen Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     45.73196,
+     126.66529
+    ]
+   },
+   {
+    "n": "Harbin Overseas Chinese Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     45.75848,
+     126.63984
+    ]
+   },
+   {
+    "n": "Harbin Modern Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.modernhotelharbin.com/en/",
+    "su": "",
+    "ll": [
+     45.77309,
+     126.61939
+    ]
+   },
+   {
+    "n": "Friendship Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hrbyyg.com/",
+    "su": "",
+    "ll": [
+     45.7768,
+     126.60974
+    ]
+   },
+   {
+    "n": "Holiday Inn",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     45.76712,
+     126.62014
+    ]
+   },
+   {
+    "n": "Kunlun Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     45.75899,
+     126.63209
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Zhongyang Dajie",
+    "ll": [
+     45.76778,
+     126.61402
+    ]
+   },
+   {
+    "n": "Harbin Ice and Snow World",
+    "ll": [
+     45.8056,
+     126.563
+    ]
+   },
+   {
+    "n": "Songhua River Railway Bridge",
+    "ll": [
+     45.78,
+     126.632
+    ]
+   },
+   {
+    "n": "Siberian Tiger Park",
+    "ll": [
+     45.8195,
+     126.5932
+    ]
+   },
+   {
+    "n": "Riverbank Park",
+    "ll": [
+     45.77721,
+     126.60545
+    ]
+   },
+   {
+    "n": "Sun Island",
+    "ll": [
+     45.79108,
+     126.5956
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Harbin"
+  ],
+  "auto": 1,
+  "q": "Q42956",
+  "arw": "هاربن",
+  "t": [
+   -12,
+   -6,
+   3,
+   14,
+   22,
+   27,
+   28,
+   27,
+   22,
+   13,
+   0,
+   -10
+  ],
+  "r": [
+   5,
+   4,
+   5,
+   7,
+   11,
+   14,
+   14,
+   12,
+   9,
+   7,
+   6,
+   7
+  ],
+  "st": "Harbin, elevation , (1991–2020 normals, extremes 1951–present) — Weather Atlas China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Harbin#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Harbin_Ice_Festival.jpg/960px-Harbin_Ice_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Harbin_Ice_Festival.jpg"
+  ],
+  "imgt": "Harbin International Ice and Snow Sculpture Festival",
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "china_hangzhou",
+  "n": "هانغتشو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   30.25,
+   120.1667
+  ],
+  "f": [
+   "البحيرة الغربية",
+   "مزارع شاي لونغجينغ",
+   "قوارب البحيرة"
+  ],
+  "v": "بحيرة رومانسية تحيطها التلال ومزارع الشاي، ساعة بالقطار من شنغهاي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "My Inn Hotel",
+    "tier": 1,
+    "p": "¥99 per night.",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Pod Inn",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.podinns.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "West Lake Youth House",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hangzhou Overseas Chinese Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.25875,
+     120.15557
+    ]
+   },
+   {
+    "n": "Enjoyor Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.enjoyorhotelhangzhou.com/index.php",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hangzhou Sunny Huansha Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hangzhou Sunny Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.25333,
+     120.17004
+    ]
+   },
+   {
+    "n": "Huachen-Tang Palace",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.25634,
+     120.16404
+    ]
+   },
+   {
+    "n": "Hyatt Regency Hangzhou",
+    "tier": 3,
+    "p": "",
+    "u": "https://hangzhou.regency.hyatt.com",
+    "su": "",
+    "ll": [
+     30.25715,
+     120.15681
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "West Lake",
+    "ll": [
+     30.2375,
+     120.14083
+    ]
+   },
+   {
+    "n": "Spring Dawn at Su Causeway",
+    "ll": [
+     30.2484,
+     120.1327
+    ]
+   },
+   {
+    "n": "Wind and Lotus at the Crooked Courtyard (in Summer)",
+    "ll": [
+     30.25161,
+     120.1269
+    ]
+   },
+   {
+    "n": "Autumn Moon over the Calm Lake",
+    "ll": [
+     30.2542,
+     120.14161
+    ]
+   },
+   {
+    "n": "Lingering Snow on Broken Bridge",
+    "ll": [
+     30.2609,
+     120.14694
+    ]
+   },
+   {
+    "n": "Twin Peaks Piercing the Clouds",
+    "ll": [
+     30.2528,
+     120.11705
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Hangzhou"
+  ],
+  "auto": 1,
+  "q": "Q4970",
+  "arw": "هانغتشو",
+  "t": [
+   9,
+   11,
+   16,
+   22,
+   27,
+   29,
+   34,
+   33,
+   29,
+   24,
+   18,
+   11
+  ],
+  "r": [
+   12,
+   12,
+   15,
+   14,
+   13,
+   15,
+   12,
+   14,
+   11,
+   8,
+   11,
+   10
+  ],
+  "st": "Hangzhou, elevation , (1991–2020 normals, extremes 1951–present) — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Hangzhou#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/West_Lake%2C_Hangzhou_2025.jpg/960px-West_Lake%2C_Hangzhou_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangzhou_2025.jpg"
+  ],
+  "imgt": "West Lake",
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "china_kunming",
+  "n": "كونمينغ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   25.038,
+   102.712
+  ],
+  "f": [
+   "الغابة الحجرية",
+   "البحيرة الخضراء",
+   "سوق الزهور"
+  ],
+  "v": "مدينة الربيع الدائم في يونان، ومنها رحلة يوم إلى الغابة الحجرية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Xingyi Hotel",
+    "tier": 1,
+    "p": "Doubles from ¥90",
+    "u": "",
+    "su": "",
+    "ll": [
+     25.05007,
+     102.74055
+    ]
+   },
+   {
+    "n": "Hanting Hotel Kunming Chenggong Plaza",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     24.88909,
+     102.79969
+    ]
+   },
+   {
+    "n": "Hanting Hotel Kunming Nanping Pedestrian Street Old Street",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     25.03601,
+     102.7107
+    ]
+   },
+   {
+    "n": "Home Inn Kunming Railway Station Chuncheng Road",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.bthhotels.com/Hotel/087114",
+    "su": "",
+    "ll": [
+     25.02936,
+     102.72374
+    ]
+   },
+   {
+    "n": "Hanting Hotel Kunming Railway Station",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     25.022,
+     102.7184
+    ]
+   },
+   {
+    "n": "Home Inn Selected Kunming Railway Station",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.bthhotels.com/hotel/T87110",
+    "su": "",
+    "ll": [
+     25.01997,
+     102.7186
+    ]
+   },
+   {
+    "n": "Expo Garden Hotel",
+    "tier": 3,
+    "p": "From ¥530",
+    "u": "",
+    "su": "",
+    "ll": [
+     25.07841,
+     102.75281
+    ]
+   },
+   {
+    "n": "Grand Park Hotel Kunming",
+    "tier": 3,
+    "p": "From ¥595",
+    "u": "https://www.parkhotelgroup.com/en/kunming",
+    "su": "",
+    "ll": [
+     25.04759,
+     102.69906
+    ]
+   },
+   {
+    "n": "Green Lake Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.zhongweihotels.com/hotels/glh/hotel_details",
+    "su": "",
+    "ll": [
+     25.05059,
+     102.70543
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Burma Road History Museum",
+    "ll": [
+     25.02807,
+     102.63031
+    ]
+   },
+   {
+    "n": "Kunming City Museum",
+    "ll": [
+     25.0355,
+     102.72696
+    ]
+   },
+   {
+    "n": "Kunming Flying Tigers Memorial",
+    "ll": [
+     25.03867,
+     102.71811
+    ]
+   },
+   {
+    "n": "Kunming Zoology Museum",
+    "ll": [
+     25.07024,
+     102.70355
+    ]
+   },
+   {
+    "n": "Victory over Japan Memorial Hall",
+    "ll": [
+     25.04357,
+     102.70604
+    ]
+   },
+   {
+    "n": "Yunnan Art Museum",
+    "ll": [
+     25.03993,
+     102.70298
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kunming"
+  ],
+  "auto": 1,
+  "q": "Q182852",
+  "arw": "كونمينغ",
+  "t": [
+   16,
+   19,
+   22,
+   24,
+   25,
+   25,
+   25,
+   25,
+   24,
+   21,
+   19,
+   16
+  ],
+  "r": [
+   4,
+   4,
+   5,
+   7,
+   11,
+   17,
+   20,
+   19,
+   14,
+   12,
+   5,
+   4
+  ],
+  "st": "Kunming, elevation , (1991–2020 normals, extremes 1951–present) — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Kunming#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Shilin%2C_Yunnan_24740.jpg/960px-Shilin%2C_Yunnan_24740.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Shilin%2C_Yunnan_24740.jpg"
+  ],
+  "imgt": "Stone Forest",
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "china_guilin",
+  "n": "غويلين",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   25.2667,
+   110.2833
+  ],
+  "f": [
+   "رحلة نهر لي",
+   "مدرجات أرز لونغجي",
+   "كهف مزمار القصب"
+  ],
+  "v": "نهر لي بين جبال كلسية خضراء، من أشهر مناظر الصين الطبيعية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Fu Yuan Hotel",
+    "tier": 1,
+    "p": "Single bed ¥88, Twin bed ¥118, double prices during Chinese ",
+    "u": "",
+    "su": "",
+    "ll": [
+     25.25952,
+     110.30287
+    ]
+   },
+   {
+    "n": "Ming Cheng Hotel",
+    "tier": 1,
+    "p": "¥180+",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Soluxe Qixia Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://sites.google.com/site/soluxeguilin/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Guilin Bravo Hotel",
+    "tier": 2,
+    "p": "Best rates on official website start at ¥622",
+    "u": "http://www.guilinbravohotel.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Guilin Osmansthus Flower Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Lijiang Waterfall Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.waterfallguilin.com/en/index_main.html",
+    "su": "",
+    "ll": [
+     25.27278,
+     110.29634
+    ]
+   },
+   {
+    "n": "Sheraton Guilin Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.marriott.com/hotels/travel/kwlsi-sheraton-guilin-hotel/",
+    "su": "",
+    "ll": [
+     25.27662,
+     110.29472
+    ]
+   },
+   {
+    "n": "Eva Inn",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Central Square",
+    "ll": [
+     25.2778,
+     110.2916
+    ]
+   },
+   {
+    "n": "Jingjiang Princes' City",
+    "ll": [
+     25.2845,
+     110.2946
+    ]
+   },
+   {
+    "n": "Official Residence of Li Zongren",
+    "ll": [
+     25.27395,
+     110.28903
+    ]
+   },
+   {
+    "n": "Eighth Route Army Guilin Office Museum",
+    "ll": [
+     25.28969,
+     110.29488
+    ]
+   },
+   {
+    "n": "Guilin Art Museum",
+    "ll": [
+     25.2845,
+     110.2946
+    ]
+   },
+   {
+    "n": "Guilin Guanshitang Chicken-Blood Stone Museum",
+    "ll": [
+     25.30657,
+     110.2683
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Guilin"
+  ],
+  "auto": 1,
+  "q": "Q189633",
+  "arw": "غويلين",
+  "t": [
+   12,
+   14,
+   18,
+   24,
+   28,
+   31,
+   33,
+   33,
+   31,
+   26,
+   21,
+   15
+  ],
+  "r": [
+   14,
+   14,
+   19,
+   19,
+   18,
+   19,
+   16,
+   13,
+   8,
+   7,
+   9,
+   10
+  ],
+  "st": "Guilin, elevation , (1991–2020 normals, extremes 1951–present) — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Guilin#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/87318-Li-River.jpg/960px-87318-Li-River.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:87318-Li-River.jpg"
+  ],
+  "imgt": "Li River (Guangxi)",
+  "tg": [
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "china_qingdao",
+  "n": "تشينغداو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   36.066,
+   120.383
+  ],
+  "f": [
+   "رصيف تشانتشياو",
+   "جبل لاوشان",
+   "الشواطئ"
+  ],
+  "v": "مدينة بحرية بشواطئ وبيوت بأسقف حمراء وجبل لاوشان القريب.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Home Inn (Qingdao Yinchuan W Rd Branch)",
+    "tier": 1,
+    "p": "Listed rates for doubles from ¥179, breakfast ¥12",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "YHA Old Observatory",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Nordic Osheania",
+    "tier": 1,
+    "p": "Dorm bed ¥35",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Aegean Sea Boutique Hotel",
+    "tier": 2,
+    "p": "Listed rates for doubles from ¥858, often available for ¥219",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Sifang Hotel",
+    "tier": 2,
+    "p": "Listed rates for doubles from ¥360, discounted from ¥158",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "TOP YiHe International Serviced Apartments",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Crowne Plaza Qingdao",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.ichotelsgroup.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Grand Regency Hotel Qingdao",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Latour Laguens (Qingdao)",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.latourlaguens.com",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Qingdao TV Tower",
+    "ll": [
+     36.06877,
+     120.35117
+    ]
+   },
+   {
+    "n": "Zhan Qiao",
+    "ll": [
+     36.05982,
+     120.31542
+    ]
+   },
+   {
+    "n": "Qingdao Textile Valley",
+    "ll": [
+     36.145,
+     120.385
+    ]
+   },
+   {
+    "n": "Qingdao Jiaozhou Bay Bridge",
+    "ll": [
+     36.16991,
+     120.2983
+    ]
+   },
+   {
+    "n": "Baihuayuan Gardens",
+    "ll": [
+     36.0658,
+     120.34005
+    ]
+   },
+   {
+    "n": "Badaguan",
+    "ll": [
+     36.05245,
+     120.35627
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Qingdao"
+  ],
+  "auto": 1,
+  "q": "Q170322",
+  "arw": "تشينغداو",
+  "t": [
+   3,
+   6,
+   10,
+   16,
+   21,
+   24,
+   28,
+   29,
+   26,
+   20,
+   13,
+   6
+  ],
+  "r": [
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   12,
+   11,
+   7,
+   5,
+   5,
+   4
+  ],
+  "st": "Qingdao, elevation , (1991–2020 normals, extremes 1951–present) — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Qingdao#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Qingdao_Harbour_51341-Qingdao_%2849055637186%29.jpg/960px-Qingdao_Harbour_51341-Qingdao_%2849055637186%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Qingdao_Harbour_51341-Qingdao_%2849055637186%29.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "china_zhuhai",
+  "n": "زوهاي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   22.261,
+   113.551
+  ],
+  "f": [
+   "مملكة تشيملونغ البحرية",
+   "طريق العشاق البحري"
+  ],
+  "v": "مدينة ساحلية نظيفة فيها مملكة تشيملونغ البحرية، مناسبة لاستراحة قصيرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "7 Days Inn - Zhuhai Gongbei Port Pedestrian Street Branch",
+    "tier": 2,
+    "p": "From ¥188",
+    "u": "",
+    "su": "",
+    "ll": [
+     22.2268,
+     113.54934
+    ]
+   },
+   {
+    "n": "Dahai Hotel",
+    "tier": 2,
+    "p": "¥130",
+    "u": "",
+    "su": "",
+    "ll": [
+     22.22556,
+     113.55005
+    ]
+   },
+   {
+    "n": "Friendship Hotel",
+    "tier": 2,
+    "p": "Price for a basic room is around ¥180-200 on weekdays and ¥2",
+    "u": "",
+    "su": "",
+    "ll": [
+     22.22136,
+     113.55
+    ]
+   },
+   {
+    "n": "Crowne Plaza Zhuhai City Center",
+    "tier": 3,
+    "p": "Rooms start from ¥607",
+    "u": "http://www.ichotelsgroup.com/h/d/hi/1/en/hotel/zuhch?rpb=hotel&crUrl=/h/d/hi/1/en/hotelsearchresults",
+    "su": "",
+    "ll": [
+     22.2556,
+     113.57218
+    ]
+   },
+   {
+    "n": "Grand Bay View Hotel",
+    "tier": 3,
+    "p": "Listed rates for doubles ¥1,000-2,944",
+    "u": "http://zhuhai.gbvh.com/en-us/index.html",
+    "su": "",
+    "ll": [
+     22.23358,
+     113.56055
+    ]
+   },
+   {
+    "n": "Harbour View Hotel Zhuhai",
+    "tier": 3,
+    "p": "",
+    "u": "http://harbourviewzhuhai.com/",
+    "su": "",
+    "ll": [
+     22.25552,
+     113.58518
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Zhuhai Fisher Girl",
+    "ll": [
+     22.26508,
+     113.58303
+    ]
+   },
+   {
+    "n": "Guyuan Museum of Art",
+    "ll": [
+     22.28661,
+     113.54679
+    ]
+   },
+   {
+    "n": "New Yuanming Palace",
+    "ll": [
+     22.24344,
+     113.53306
+    ]
+   },
+   {
+    "n": "Zhuhai Museum",
+    "ll": [
+     22.26047,
+     113.57423
+    ]
+   },
+   {
+    "n": "Former residence of Su Zhaozheng",
+    "ll": [
+     22.41479,
+     113.64147
+    ]
+   },
+   {
+    "n": "Meixi Royal Stone Archways",
+    "ll": [
+     22.28912,
+     113.5102
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Zhuhai"
+  ],
+  "auto": 1,
+  "q": "Q59095",
+  "arw": "زوهاي",
+  "t": [
+   19,
+   20,
+   22,
+   26,
+   29,
+   31,
+   32,
+   32,
+   31,
+   29,
+   25,
+   20
+  ],
+  "r": [
+   6,
+   9,
+   13,
+   13,
+   16,
+   19,
+   17,
+   16,
+   13,
+   7,
+   5,
+   5
+  ],
+  "st": "Zhuhai, elevation , (1991–2020 normals, extremes 1962–2016) — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Zhuhai#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/%E4%BB%8E%E5%87%A4%E5%87%B0%E5%B1%B1%E8%BF%9C%E7%9C%BA%E7%8F%A0%E6%B5%B7%E4%B8%BB%E5%9F%8E%E5%8C%BA.jpg/960px-%E4%BB%8E%E5%87%A4%E5%87%B0%E5%B1%B1%E8%BF%9C%E7%9C%BA%E7%8F%A0%E6%B5%B7%E4%B8%BB%E5%9F%8E%E5%8C%BA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:%E4%BB%8E%E5%87%A4%E5%87%B0%E5%B1%B1%E8%BF%9C%E7%9C%BA%E7%8F%A0%E6%B5%B7%E4%B8%BB%E5%9F%8E%E5%8C%BA.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "china_guangzhou",
+  "n": "غوانزو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   23.133,
+   113.267
+  ],
+  "f": [
+   "برج كانتون",
+   "أسواق الجملة",
+   "رحلة نهر اللؤلؤ"
+  ],
+  "v": "مدينة تجارة وتسوق كبيرة في الجنوب، فيها جالية عربية ومطاعم حلال.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Tielu Tong Tong Hotel",
+    "tier": 1,
+    "p": "¥160",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Oriental Resort",
+    "tier": 2,
+    "p": "¥480",
+    "u": "",
+    "su": "",
+    "ll": [
+     23.185,
+     113.295
+    ]
+   },
+   {
+    "n": "Dragon Lake Princess Hotel",
+    "tier": 2,
+    "p": "¥750",
+    "u": "https://www.dragonlake-hotel.cn/en",
+    "su": "",
+    "ll": [
+     23.385,
+     113.315
+    ]
+   },
+   {
+    "n": "Springdale Serviced Residence Guangzhou",
+    "tier": 2,
+    "p": "Daily rates starts from ¥480",
+    "u": "http://www.somerset.com/en/china/guangzhou/springdale_serviced_residence.html",
+    "su": "",
+    "ll": [
+     23.13573,
+     113.319
+    ]
+   },
+   {
+    "n": "Royal Marina Plaza",
+    "tier": 3,
+    "p": "¥528",
+    "u": "",
+    "su": "",
+    "ll": [
+     22.93716,
+     113.37725
+    ]
+   },
+   {
+    "n": "The Westin Guangzhou",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.marriott.com/hotels/travel/cangw-the-westin-guangzhou/",
+    "su": "",
+    "ll": [
+     23.14612,
+     113.3207
+    ]
+   },
+   {
+    "n": "China Mayors Plaza",
+    "tier": 3,
+    "p": "¥600",
+    "u": "http://www.chinamayorsplaza.com/",
+    "su": "",
+    "ll": [
+     23.14432,
+     113.31709
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Lingnan Impression",
+    "ll": [
+     23.03804,
+     113.40024
+    ]
+   },
+   {
+    "n": "Lianhua Shan (Lotus Mountain)",
+    "ll": [
+     22.9977,
+     113.4994
+    ]
+   },
+   {
+    "n": "Baomo Garden",
+    "ll": [
+     22.89724,
+     113.28902
+    ]
+   },
+   {
+    "n": "Panyu Museum",
+    "ll": [
+     22.9549,
+     113.33969
+    ]
+   },
+   {
+    "n": "Guangzhou Oriental Museum",
+    "ll": [
+     22.95299,
+     113.49157
+    ]
+   },
+   {
+    "n": "Chimelong Paradise",
+    "ll": [
+     23.0021,
+     113.3255
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Guangzhou"
+  ],
+  "auto": 1,
+  "q": "Q16572",
+  "arw": "غوانغجو",
+  "t": [
+   19,
+   20,
+   22,
+   26,
+   30,
+   32,
+   33,
+   33,
+   32,
+   29,
+   25,
+   21
+  ],
+  "r": [
+   7,
+   9,
+   14,
+   15,
+   17,
+   19,
+   17,
+   17,
+   12,
+   6,
+   6,
+   6
+  ],
+  "st": "Guangzhou, elevation , (1991–2020 normals, extremes 1934–present) — China Meteorological Administration, China Meteorological Data Service Center",
+  "u": "https://en.wikipedia.org/wiki/Guangzhou#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Canton_Tower_20241027_%28cropped%29.jpg/960px-Canton_Tower_20241027_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Canton_Tower_20241027_%28cropped%29.jpg"
+  ],
+  "imgt": "Canton Tower",
+  "tg": [
+   "طبيعة",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "china_sanya",
+  "n": "سانيا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   18.257,
+   109.5028
+  ],
+  "f": [
+   "خليج يالونغ",
+   "خليج هايتانغ",
+   "جزيرة ووتشيتشو"
+  ],
+  "v": "شواطئ استوائية ومنتجعات في جزيرة هاينان، دافئة في الشتاء.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Guoxi Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     18.26279,
+     109.4969
+    ]
+   },
+   {
+    "n": "Tianze Beach Resort Sanya",
+    "tier": 2,
+    "p": "¥299",
+    "u": "",
+    "su": "",
+    "ll": [
+     18.25471,
+     109.49581
+    ]
+   },
+   {
+    "n": "Sanya Royal Garden Resort",
+    "tier": 2,
+    "p": "Best rates on official website start at ¥388",
+    "u": "",
+    "su": "",
+    "ll": [
+     18.22302,
+     109.50991
+    ]
+   },
+   {
+    "n": "Banyan Tree Resort",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     18.21985,
+     109.49364
+    ]
+   },
+   {
+    "n": "Mandarin Oriental",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     18.21274,
+     109.53355
+    ]
+   },
+   {
+    "n": "Haitang Bay Gloria Sanya",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     18.29145,
+     109.71598
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "DaDongHai (BigEastSea)",
+    "ll": [
+     18.22056,
+     109.52222
+    ]
+   },
+   {
+    "n": "Luhuitou Park",
+    "ll": [
+     18.22714,
+     109.49841
+    ]
+   },
+   {
+    "n": "Dongtian Park",
+    "ll": [
+     18.30345,
+     109.15402
+    ]
+   },
+   {
+    "n": "Paddy Field National Park",
+    "ll": [
+     18.31995,
+     109.68846
+    ]
+   },
+   {
+    "n": "Phoenix Hill",
+    "ll": [
+     18.25839,
+     109.54599
+    ]
+   },
+   {
+    "n": "Tianya Haijiao",
+    "ll": [
+     18.29423,
+     109.34857
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sanya"
+  ],
+  "auto": 1,
+  "q": "Q319804",
+  "arw": "سانيا",
+  "t": [
+   27,
+   27,
+   29,
+   31,
+   32,
+   33,
+   32,
+   32,
+   32,
+   31,
+   30,
+   27
+  ],
+  "r": [
+   3,
+   4,
+   4,
+   6,
+   10,
+   14,
+   14,
+   16,
+   17,
+   14,
+   7,
+   4
+  ],
+  "st": "Sanya, elevation , (1991–2020 normals, extremes 1951–present) — China Meteorological Administration (precipitation and sun 1981–2008)",
+  "u": "https://en.wikipedia.org/wiki/Sanya#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Yalong_Bay_01.jpg/960px-Yalong_Bay_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Yalong_Bay_01.jpg"
+  ],
+  "imgt": "Yalong Bay",
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "china_beijing",
+  "n": "بكين",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   39.913,
+   116.391
+  ],
+  "f": [
+   "السور العظيم",
+   "المدينة المحرمة",
+   "القصر الصيفي"
+  ],
+  "v": "العاصمة: السور العظيم والمدينة المحرمة وحدائق القصر الصيفي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Purple Courtyard",
+    "tier": 1,
+    "p": "Price example, ¥408 for a triple room",
+    "u": "",
+    "su": "",
+    "ll": [
+     39.93761,
+     116.40045
+    ]
+   },
+   {
+    "n": "Wangfujing Dawan Hotel",
+    "tier": 1,
+    "p": "Listed rates for doubles from ¥238, discounted from ¥137; br",
+    "u": "",
+    "su": "",
+    "ll": [
+     39.9158,
+     116.41122
+    ]
+   },
+   {
+    "n": "Beijing Zaoyuanju Hotel",
+    "tier": 1,
+    "p": "Listed rates for doubles from ¥288, discounted from ¥170; br",
+    "u": "http://www.hutonginnbeijing.cn",
+    "su": "",
+    "ll": [
+     39.94322,
+     116.38888
+    ]
+   },
+   {
+    "n": "Beijing Fuhao Hotel",
+    "tier": 2,
+    "p": "Rates for doubles on official website from ¥364.47",
+    "u": "http://www.fuhaohotelbeijing.cn/",
+    "su": "",
+    "ll": [
+     39.92047,
+     116.40415
+    ]
+   },
+   {
+    "n": "Beijing Golden Palace Silver Street",
+    "tier": 2,
+    "p": "Listed rates for doubles without window from ¥588, discounte",
+    "u": "",
+    "su": "",
+    "ll": [
+     39.91573,
+     116.40979
+    ]
+   },
+   {
+    "n": "Beijing Harmony Hotel",
+    "tier": 2,
+    "p": "¥488",
+    "u": "",
+    "su": "",
+    "ll": [
+     39.90457,
+     116.41816
+    ]
+   },
+   {
+    "n": "Beijing Hotel Nuo",
+    "tier": 3,
+    "p": "From ¥950",
+    "u": "https://www.nuohotel.com/en/beijing-hotel-nuo",
+    "su": "",
+    "ll": [
+     39.90725,
+     116.40196
+    ]
+   },
+   {
+    "n": "Grand Hotel Beijing",
+    "tier": 3,
+    "p": "Listed rates for doubles &yen;3,450-14,950, discounted rates",
+    "u": "https://www.grandhotelbeijing.com/en_US/index.html",
+    "su": "",
+    "ll": [
+     39.90734,
+     116.40133
+    ]
+   },
+   {
+    "n": "Grand Hyatt Beijing",
+    "tier": 3,
+    "p": "¥1,200/night and up",
+    "u": "https://beijing.grand.hyatt.com/",
+    "su": "",
+    "ll": [
+     39.90778,
+     116.40806
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Forbidden City",
+    "ll": [
+     39.91583,
+     116.39083
+    ]
+   },
+   {
+    "n": "Mutianyu",
+    "ll": [
+     40.43802,
+     116.5619
+    ]
+   },
+   {
+    "n": "Summer Palace",
+    "ll": [
+     39.9975,
+     116.2689
+    ]
+   },
+   {
+    "n": "Beihai Park",
+    "ll": [
+     39.92444,
+     116.38306
+    ]
+   },
+   {
+    "n": "Nanluoguxiang",
+    "ll": [
+     39.9425,
+     116.39639
+    ]
+   },
+   {
+    "n": "Beijing National Stadium",
+    "ll": [
+     39.99167,
+     116.39056
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Beijing"
+  ],
+  "auto": 1,
+  "q": "Q956",
+  "arw": "بكين",
+  "t": [
+   3,
+   7,
+   13,
+   21,
+   28,
+   31,
+   32,
+   31,
+   27,
+   20,
+   11,
+   4
+  ],
+  "r": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   10,
+   13,
+   11,
+   8,
+   5,
+   3,
+   2
+  ],
+  "st": "Beijing (Haidian District), elevation , (1991–2020 normals, extremes 1961–presen — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Beijing#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+  ],
+  "imgt": "Great Wall of China",
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "china_dali",
+  "n": "دالي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   25.7003,
+   100.1564
+  ],
+  "f": [
+   "بحيرة إرهاي",
+   "بلدة دالي القديمة",
+   "تلفريك جبال تسانغ"
+  ],
+  "v": "بحيرة واسعة بين الجبال وبلدة قديمة هادئة، جوها معتدل أغلب السنة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Dali Private House",
+    "tier": 2,
+    "p": "180",
+    "u": "http://www.douban.com/photos/album/64155614/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Jim's Tibetan Guest House",
+    "tier": 2,
+    "p": "Singles/doubles from ¥150",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Koreana Guesthouse",
+    "tier": 2,
+    "p": "¥150-300",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Regent Hotel",
+    "tier": 3,
+    "p": "Listed rates for doubles &yen;880-5,800 including breakfast",
+    "u": "",
+    "su": "",
+    "ll": [
+     25.70184,
+     100.17098
+    ]
+   },
+   {
+    "n": "Pullman Dali",
+    "tier": 3,
+    "p": "from about ¥600 per night",
+    "u": "https://all.accor.com/hotel/8627/index.en.shtml",
+    "su": "",
+    "ll": [
+     25.5903,
+     100.2364
+    ]
+   },
+   {
+    "n": "Hotel Indigo Dali Erhai",
+    "tier": 3,
+    "p": "from about ¥850 per night",
+    "u": "https://www.ihg.com/hotelindigo/hotels/us/en/dali/dlude/hoteldetail",
+    "su": "",
+    "ll": [
+     25.5908,
+     100.2496
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Erhai Lake",
+    "ll": [
+     25.76333,
+     100.1875
+    ]
+   },
+   {
+    "n": "Butterfly Spring",
+    "ll": [
+     25.9092,
+     100.0961
+    ]
+   },
+   {
+    "n": "Dali Bai Nationality Autonomous Prefecture Museum",
+    "ll": [
+     25.60025,
+     100.23054
+    ]
+   },
+   {
+    "n": "Xizhou Town",
+    "ll": [
+     25.8559,
+     100.13028
+    ]
+   },
+   {
+    "n": "Shuanglang Ancient Village",
+    "ll": [
+     25.91274,
+     100.1925
+    ]
+   },
+   {
+    "n": "Erhai Park",
+    "ll": [
+     25.60677,
+     100.24502
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Dali"
+  ],
+  "auto": 1,
+  "q": "Q855228",
+  "arw": "دالي (الصين)",
+  "t": [
+   16,
+   18,
+   21,
+   23,
+   25,
+   26,
+   25,
+   25,
+   24,
+   22,
+   19,
+   17
+  ],
+  "r": [
+   4,
+   6,
+   8,
+   9,
+   11,
+   15,
+   19,
+   19,
+   18,
+   13,
+   5,
+   3
+  ],
+  "st": "Dali, elevation , (1991–2020 normals, extremes 1971–present) — China Meteorological AdministrationNOAA",
+  "u": "https://en.wikipedia.org/wiki/Dali_City#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/1/1b/Erhai_lake%2C_Yunnan%2C_China.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Erhai_lake%2C_Yunnan%2C_China.jpg"
+  ],
+  "imgt": "Erhai Lake",
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "china_jiuzhaigounaturereserve",
+  "n": "جيوتشايقو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   33.44,
+   104
+  ],
+  "f": [
+   "بحيرة الزهور الخمس",
+   "شلال نوريلانغ",
+   "ألوان الخريف"
+  ],
+  "v": "بحيرات فيروزية وشلالات في جبال سيتشوان، أجملها في أكتوبر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Tibetan and Qiang dance performance",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Roast Lamb Party",
+    "tier": 2,
+    "p": "About ￥100-200",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Jiuzhaigou",
+    "ll": [
+     33.2,
+     103.9
+    ]
+   },
+   {
+    "n": "Huanglong Scenic and Historic Interest Area",
+    "ll": [
+     32.7432,
+     103.833
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Jiuzhaigou_Nature_Reserve"
+  ],
+  "auto": 1,
+  "q": "Q4111",
+  "arw": "وادي جيوتشاي",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg"
+  ],
+  "imgt": "Jiuzhaigou",
+  "tg": []
+ },
+ {
+  "k": "china_huangshan",
+  "n": "جبل هوانغشان",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   30.1341,
+   118.1638
+  ],
+  "f": [
+   "شروق القمة",
+   "التلفريك",
+   "قرية هونغتسون القديمة"
+  ],
+  "v": "قمم صخرية وصنوبر فوق بحر من السحاب، والمبيت على الجبل لمشاهدة الشروق.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Beihai Hotel",
+    "tier": 2,
+    "p": "Doubles ¥700-9700, dorms may exist at the ~¥300 level.",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.144,
+     118.1655
+    ]
+   },
+   {
+    "n": "Shilin Hotel",
+    "tier": 2,
+    "p": "&yen;900-3,000 for doubles, &yen;200-300 for dorms",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.1454,
+     118.1651
+    ]
+   },
+   {
+    "n": "Yupinglou Hotel",
+    "tier": 2,
+    "p": "Doubles ¥600-2500",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.1253,
+     118.1701
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Huangshan",
+    "ll": [
+     30.125,
+     118.16667
+    ]
+   },
+   {
+    "n": "Hongcun",
+    "ll": [
+     30.0033,
+     117.9905
+    ]
+   },
+   {
+    "n": "Xidi",
+    "ll": [
+     29.9033,
+     117.996
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Huangshan"
+  ],
+  "auto": 1,
+  "q": "Q36034",
+  "arw": "جبل هوانغشان",
+  "t": [
+   2,
+   4,
+   7,
+   12,
+   16,
+   18,
+   21,
+   21,
+   17,
+   13,
+   9,
+   3
+  ],
+  "r": [
+   15,
+   14,
+   17,
+   16,
+   17,
+   19,
+   17,
+   19,
+   14,
+   11,
+   11,
+   11
+  ],
+  "st": "Huangshan, elevation , (1991–2020 normals, extremes 1981–present) — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Huangshan#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Huangshan_pic_4.jpg/960px-Huangshan_pic_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Huangshan_pic_4.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "china_lijiang",
+  "n": "ليجيانغ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   26.8702,
+   100.2344
+  ],
+  "f": [
+   "البلدة القديمة",
+   "جبل يولونغ الثلجي",
+   "بركة التنين الأسود"
+  ],
+  "v": "بلدة قديمة بأزقة حجرية وقنوات تحت جبل ثلجي في يونان.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Garden Inn",
+    "tier": 1,
+    "p": "Dorms from ¥40 (updated July 2012), standard rooms from ¥120",
+    "u": "",
+    "su": "",
+    "ll": [
+     26.87699,
+     100.23908
+    ]
+   },
+   {
+    "n": "Enjoy Inn",
+    "tier": 1,
+    "p": "Single room/twin room shared bathroom ¥40/¥70, double bed pr",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Happiness Inn",
+    "tier": 1,
+    "p": "¥80-120",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hidden Garden",
+    "tier": 2,
+    "p": "Listed rates from ¥228",
+    "u": "",
+    "su": "",
+    "ll": [
+     26.87377,
+     100.24178
+    ]
+   },
+   {
+    "n": "Baisui Inn",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Bruce Chalet (纳西明珠渡假居)",
+    "tier": 2,
+    "p": "¥170-450",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Pullman Lijiang Resort & Spa",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Banyan Tree, Lijiang",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.banyantree.com",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Old Town of Lijiang",
+    "ll": [
+     26.86667,
+     100.23333
+    ]
+   },
+   {
+    "n": "Mu Palace",
+    "ll": [
+     26.87267,
+     100.23334
+    ]
+   },
+   {
+    "n": "Black Dragon Pool",
+    "ll": [
+     26.88761,
+     100.23328
+    ]
+   },
+   {
+    "n": "Dongba Cultural Museum",
+    "ll": [
+     26.89079,
+     100.23194
+    ]
+   },
+   {
+    "n": "Shuhe Old Town",
+    "ll": [
+     26.92306,
+     100.20462
+    ]
+   },
+   {
+    "n": "Old Tea Horse Road Museum",
+    "ll": [
+     26.9256,
+     100.20391
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lijiang"
+  ],
+  "auto": 1,
+  "q": "Q205914",
+  "arw": "ليجيانج",
+  "t": [
+   14,
+   16,
+   18,
+   21,
+   23,
+   25,
+   23,
+   23,
+   22,
+   20,
+   17,
+   15
+  ],
+  "r": [
+   2,
+   4,
+   5,
+   7,
+   12,
+   18,
+   24,
+   23,
+   20,
+   11,
+   3,
+   1
+  ],
+  "st": "Lijiang, elevation , (1991–2020 normals, extremes 1951–present) — China Meteorological Administration All-time October highall-time November record high",
+  "u": "https://en.wikipedia.org/wiki/Lijiang#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Yulong_xue_shan.jpg/960px-Yulong_xue_shan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Yulong_xue_shan.jpg"
+  ],
+  "imgt": "Jade Dragon Snow Mountain",
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "china_yangshuo",
+  "n": "يانغشو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   24.7811,
+   110.4903
+  ],
+  "f": [
+   "نهر يولونغ",
+   "ركوب الدراجات بين الحقول",
+   "تل القمر"
+  ],
+  "v": "بلدة صغيرة بين الجبال والنهر، دراجات وقوارب وفنادق بإطلالات.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Monkey Jane's Hotel & Rooftop Bar",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     24.7801,
+     110.49222
+    ]
+   },
+   {
+    "n": "Climbers Inn",
+    "tier": 1,
+    "p": "From ¥40 for a dorm bed.",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Double Moon Hotel",
+    "tier": 1,
+    "p": "From ¥40, but you need to negotiate",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Fawlty Towers",
+    "tier": 2,
+    "p": "¥50 (private room, off-season)",
+    "u": "",
+    "su": "",
+    "ll": [
+     24.7812,
+     110.488
+    ]
+   },
+   {
+    "n": "Friend Hotel",
+    "tier": 2,
+    "p": "¥80-120 (twin/double, off-season)",
+    "u": "",
+    "su": "",
+    "ll": [
+     24.7804,
+     110.4903
+    ]
+   },
+   {
+    "n": "Blue Lotus",
+    "tier": 2,
+    "p": "Singles ¥60",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Rosewood Hotel",
+    "tier": 3,
+    "p": "From ¥280-480",
+    "u": "http://www.yangshuorosewood.com/yangshuo-rosewood-inn",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Dragon River Retreat",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "The Giggling Tree",
+    "tier": 3,
+    "p": "¥120-250",
+    "u": "http://www.gigglingtree.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Yangdi-Xingping scenic area",
+    "ll": [
+     25.00056,
+     110.45531
+    ]
+   },
+   {
+    "n": "Yulong River valley",
+    "ll": [
+     24.77769,
+     110.42996
+    ]
+   },
+   {
+    "n": "Moon Hill",
+    "ll": [
+     24.7309,
+     110.46718
+    ]
+   },
+   {
+    "n": "Assembling Dragon Cave",
+    "ll": [
+     24.7281,
+     110.47835
+    ]
+   },
+   {
+    "n": "Yangshuo Park",
+    "ll": [
+     24.77932,
+     110.48539
+    ]
+   },
+   {
+    "n": "West Street",
+    "ll": [
+     24.77801,
+     110.49041
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Yangshuo"
+  ],
+  "auto": 1,
+  "q": "Q31358",
+  "arw": "",
+  "t": [
+   13,
+   16,
+   19,
+   25,
+   29,
+   31,
+   33,
+   34,
+   32,
+   27,
+   22,
+   16
+  ],
+  "r": [
+   13,
+   13,
+   18,
+   17,
+   18,
+   19,
+   16,
+   14,
+   9,
+   7,
+   8,
+   9
+  ],
+  "st": "Yangshuo, elevation , (1991–2020 normals, extremes 1991–present) — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Yangshuo_County#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Yulong.JPG/960px-Yulong.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Yulong.JPG"
+  ],
+  "imgt": "Yulong River",
+  "tg": [
+   "طبيعة",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "china_zhangjiajie",
+  "n": "تشانغجياجيه",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   29.1232,
+   110.4837
+  ],
+  "f": [
+   "متنزه تشانغجياجيه",
+   "مصعد بايلونغ",
+   "جبل تيانمن"
+  ],
+  "v": "أعمدة صخرية شاهقة وسط الضباب، وتلفريك طويل وجسر زجاجي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hilton Garden Inn Zhangjiajie Wulingyuan",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Pullman Zhangjiajie",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hampton by Hilton Zhangjiajie National Forest Park",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Zhangjiajie Museum",
+    "ll": [
+     29.13505,
+     110.44973
+    ]
+   },
+   {
+    "n": "Tujia Folk Customs Park",
+    "ll": [
+     29.11404,
+     110.45451
+    ]
+   },
+   {
+    "n": "Zhangjiajie National Forest Park",
+    "ll": [
+     29.12355,
+     110.46403
+    ]
+   },
+   {
+    "n": "Huanglong Cave",
+    "ll": [
+     29.36296,
+     110.61495
+    ]
+   },
+   {
+    "n": "Baofeng Lake",
+    "ll": [
+     29.32735,
+     110.54889
+    ]
+   },
+   {
+    "n": "Tianmen Mountain",
+    "ll": [
+     29.11146,
+     110.48336
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Zhangjiajie"
+  ],
+  "auto": 1,
+  "q": "Q197379",
+  "arw": "تشانغجياجيه",
+  "t": [
+   10,
+   12,
+   17,
+   23,
+   27,
+   31,
+   34,
+   34,
+   29,
+   23,
+   18,
+   12
+  ],
+  "r": [
+   11,
+   11,
+   14,
+   14,
+   16,
+   15,
+   14,
+   11,
+   9,
+   13,
+   10,
+   9
+  ],
+  "st": "Zhangjiajie, elevation , (1991–2020 normals, extremes 1951–present) — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Zhangjiajie#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/960px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
+  ],
+  "imgt": "Zhangjiajie National Forest Park",
+  "tg": [
+   "طبيعة",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "china_chongqing",
+  "n": "تشونغتشينغ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   29.5583,
+   106.5667
+  ],
+  "f": [
+   "منطقة هونغيا دونغ",
+   "تلفريك نهر يانغتسي",
+   "رحلات نهر يانغتسي"
+  ],
+  "v": "مدينة جبلية فوق نهرين، قطارات تمر بين المباني وإضاءة ليلية مبهرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "DLT Hotel",
+    "tier": 2,
+    "p": "From about ¥320",
+    "u": "https://www.cqdlt.cn/",
+    "su": "",
+    "ll": [
+     29.56437,
+     106.55094
+    ]
+   },
+   {
+    "n": "Somerset JieFangBei Chongqing",
+    "tier": 2,
+    "p": "Daily rates starts from ¥350",
+    "u": "http://www.somerset.com/en/china/chongqing/somerset_jiefangbei.html",
+    "su": "",
+    "ll": [
+     29.56378,
+     106.57624
+    ]
+   },
+   {
+    "n": "Somerset Yangtze River Chongqing",
+    "tier": 2,
+    "p": "about ¥341 per person",
+    "u": "https://www.discoverasr.com/en/somerset-serviced-residence/greater-china/somerset-yangtze-river-chongqing",
+    "su": "",
+    "ll": [
+     29.56052,
+     106.57747
+    ]
+   },
+   {
+    "n": "Hilton Chongqing",
+    "tier": 3,
+    "p": "about ¥699 per person",
+    "u": "https://www.hilton.com/en/hotels/ckghihi-hilton-chongqing/",
+    "su": "",
+    "ll": [
+     29.55789,
+     106.54583
+    ]
+   },
+   {
+    "n": "InterContinental Chongqing Raffles City",
+    "tier": 3,
+    "p": "about ¥1599 per person",
+    "u": "https://www.ihg.com/intercontinental/hotels/us/en/chongqing/chghb/hoteldetail?utm",
+    "su": "",
+    "ll": [
+     29.56591,
+     106.58763
+    ]
+   },
+   {
+    "n": "JW Marriott Chongqing",
+    "tier": 3,
+    "p": "about ¥750 per person",
+    "u": "https://www.marriott.com/en-us/hotels/ckgjw-jw-marriott-hotel-chongqing/overview/",
+    "su": "",
+    "ll": [
+     29.55998,
+     106.56744
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Chaotianmen Square",
+    "ll": [
+     29.56976,
+     106.58409
+    ]
+   },
+   {
+    "n": "Great Hall of the People",
+    "ll": [
+     29.56445,
+     106.55003
+    ]
+   },
+   {
+    "n": "Hongyadong",
+    "ll": [
+     29.56473,
+     106.57516
+    ]
+   },
+   {
+    "n": "Jiefangbei Pedestrian Street",
+    "ll": [
+     29.56008,
+     106.57331
+    ]
+   },
+   {
+    "n": "Raffles City Chongqing",
+    "ll": [
+     29.56822,
+     106.58375
+    ]
+   },
+   {
+    "n": "Shibati (18 Stairs)",
+    "ll": [
+     29.55435,
+     106.56909
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Chongqing"
+  ],
+  "auto": 1,
+  "q": "Q11725",
+  "arw": "تشونغتشينغ",
+  "t": [
+   10,
+   14,
+   19,
+   24,
+   27,
+   30,
+   34,
+   34,
+   29,
+   22,
+   17,
+   12
+  ],
+  "r": [
+   10,
+   9,
+   12,
+   14,
+   16,
+   16,
+   11,
+   12,
+   13,
+   16,
+   11,
+   11
+  ],
+  "st": "Chongqing (Shapingba District), elevation , (1991–2020 normals, extremes 1951–pr — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Chongqing#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg/960px-202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg"
+  ],
+  "imgt": "Hongya Cave",
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "china_xiamen",
+  "n": "شيامن",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   24.4798,
+   118.0894
+  ],
+  "f": [
+   "جزيرة غولانغيو",
+   "ممشى البحر",
+   "شواطئ المدينة"
+  ],
+  "v": "مدينة ساحلية لطيفة، وجزيرة غولانغيو الخالية من السيارات.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Meihulu Hotel",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Xiamen Travellers' Home",
+    "tier": 1,
+    "p": "low season ¥200, high season ¥280/night",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Lujiang Harbourview Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.lujiang-hotel.com/en/index.html",
+    "su": "",
+    "ll": [
+     24.4561,
+     118.0699
+    ]
+   },
+   {
+    "n": "Somerset Software Park Xiamen",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.somerset.com/en/china/xiamen/somerset-software-park-xiamen/index.html",
+    "su": "",
+    "ll": [
+     24.48186,
+     118.09283
+    ]
+   },
+   {
+    "n": "Riyuegu Hotsprings Hotel",
+    "tier": 2,
+    "p": "Rooms start from around ¥798. There is preferred pricing for",
+    "u": "https://intl.riyuegu.com/",
+    "su": "",
+    "ll": [
+     24.55833,
+     117.94085
+    ]
+   },
+   {
+    "n": "Marco Polo Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     24.4782,
+     118.0835
+    ]
+   },
+   {
+    "n": "Le Méridien Xiamen",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.marriott.com/hotels/travel/xmnmd-le-meridien-xiamen/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Millennium Harbourview Hotel Xiamen",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.millenniumhotels.com/cn/millenniumxiamen/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Gulangyu",
+    "ll": [
+     24.4475,
+     118.0625
+    ]
+   },
+   {
+    "n": "Xiamen Botanical Gardens",
+    "ll": [
+     24.455,
+     118.09167
+    ]
+   },
+   {
+    "n": "Oriental Fishbone Gallery",
+    "ll": [
+     24.4492,
+     118.06356
+    ]
+   },
+   {
+    "n": "China Records Museum",
+    "ll": [
+     24.44593,
+     118.06818
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Xiamen"
+  ],
+  "auto": 1,
+  "q": "Q68744",
+  "arw": "شيامن",
+  "t": [
+   18,
+   18,
+   20,
+   24,
+   28,
+   30,
+   33,
+   32,
+   31,
+   28,
+   24,
+   20
+  ],
+  "r": [
+   7,
+   9,
+   13,
+   12,
+   15,
+   15,
+   10,
+   12,
+   9,
+   3,
+   5,
+   6
+  ],
+  "st": "Xiamen, elevation , (1991–2020 normals, extremes 1951–present) — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Xiamen#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2018%E5%B9%B4%E7%9A%84%E9%BC%93%E6%B5%AA%E5%B1%BF.jpg/960px-2018%E5%B9%B4%E7%9A%84%E9%BC%93%E6%B5%AA%E5%B1%BF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:2018%E5%B9%B4%E7%9A%84%E9%BC%93%E6%B5%AA%E5%B1%BF.jpg"
+  ],
+  "imgt": "Gulangyu",
+  "tg": [
+   "بحر",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "china_shenzhen",
+  "n": "شنجن",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   22.55,
+   114.1
+  ],
+  "f": [
+   "سوق هواتشيانغبي للإلكترونيات",
+   "نافذة على العالم",
+   "شواطئ دابنغ"
+  ],
+  "v": "مدينة حديثة بجوار هونغ كونغ: تقنية وتسوق ومدن ترفيه وشواطئ قريبة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Home Inn (Shenzhen Luohu Kou'an)",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     22.53623,
+     114.11716
+    ]
+   },
+   {
+    "n": "Home Inn (Shenzhen Xinzhou)",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     22.52038,
+     114.03864
+    ]
+   },
+   {
+    "n": "Home Inn (Shenzhen Zhuzilin)",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     22.53831,
+     114.00835
+    ]
+   },
+   {
+    "n": "Crowne Plaza Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.ihg.com/crowneplaza/hotels/gb/en/shenzhen/szxlm/hoteldetail",
+    "su": "",
+    "ll": [
+     22.54496,
+     114.11576
+    ]
+   },
+   {
+    "n": "Empire Hotel",
+    "tier": 2,
+    "p": "Listed rates for doubles from ¥880, discounted from ¥248",
+    "u": "http://www.shenzhenempirehotel.com/index.htm",
+    "su": "",
+    "ll": [
+     22.55515,
+     114.12846
+    ]
+   },
+   {
+    "n": "Holiday Inn",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     22.55233,
+     114.1059
+    ]
+   },
+   {
+    "n": "Sunshine Hotel Shenzhen",
+    "tier": 3,
+    "p": "Listed rates for doubles ¥1,840-3,450",
+    "u": "http://www.sunshinehotel.com/",
+    "su": "",
+    "ll": [
+     22.54264,
+     114.11762
+    ]
+   },
+   {
+    "n": "Shenzhen Ritz Carlton",
+    "tier": 3,
+    "p": "Listed rates for doubles ¥4,600-5,750, discounted ¥1,288-1,6",
+    "u": "http://www.ritzcarlton.com/en/Properties/Shenzhen/Default.htm",
+    "su": "",
+    "ll": [
+     22.53588,
+     114.05643
+    ]
+   },
+   {
+    "n": "Futian Shangri-La",
+    "tier": 3,
+    "p": "Listed rates for doubles ¥2,967-3,163, discounted from ¥1,58",
+    "u": "http://www.shangri-la.com/en/property/shenzhen/futianshangrila",
+    "su": "",
+    "ll": [
+     22.53901,
+     114.0523
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Window of the World",
+    "ll": [
+     22.53751,
+     113.96976
+    ]
+   },
+   {
+    "n": "Splendid China Folk Village",
+    "ll": [
+     22.535,
+     113.98361
+    ]
+   },
+   {
+    "n": "Shenzhen Museum",
+    "ll": [
+     22.5465,
+     114.0568
+    ]
+   },
+   {
+    "n": "Lianhuashan Park",
+    "ll": [
+     22.555,
+     114.05
+    ]
+   },
+   {
+    "n": "Dameisha Beach",
+    "ll": [
+     22.5963,
+     114.3051
+    ]
+   },
+   {
+    "n": "Ping An Finance Center",
+    "ll": [
+     22.5367,
+     114.0503
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Shenzhen"
+  ],
+  "auto": 1,
+  "q": "Q15174",
+  "arw": "شنجن (الصين)",
+  "t": [
+   20,
+   21,
+   23,
+   27,
+   30,
+   31,
+   32,
+   32,
+   32,
+   29,
+   26,
+   22
+  ],
+  "r": [
+   6,
+   8,
+   10,
+   11,
+   14,
+   18,
+   17,
+   17,
+   13,
+   6,
+   5,
+   5
+  ],
+  "st": "Shenzhen, elevation , (1991–2020 normals, extremes 1951–present) — Shenzhen Meteorological Bureau",
+  "u": "https://en.wikipedia.org/wiki/Shenzhen#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pingan_International_Finance_Center2020.jpg/960px-Pingan_International_Finance_Center2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Pingan_International_Finance_Center2020.jpg"
+  ],
+  "imgt": "Ping An Finance Centre",
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "china_suzhou",
+  "n": "سوجو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   31.3023,
+   120.6215
+  ],
+  "f": [
+   "حديقة المسؤول المتواضع",
+   "شارع بينغجيانغ",
+   "قوارب القنوات"
+  ],
+  "v": "حدائق كلاسيكية وقنوات مائية قرب شنغهاي، تصلح ليوم أو ليلتين.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Dongwu Hotel Wuyachang",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Citadines Xinghai Suzhou",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     31.30928,
+     120.67047
+    ]
+   },
+   {
+    "n": "Bamboo Grove Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     31.29669,
+     120.63315
+    ]
+   },
+   {
+    "n": "Gloria Plaza Hotel",
+    "tier": 2,
+    "p": "Over ¥1000 at rack rate, discounts often",
+    "u": "",
+    "su": "",
+    "ll": [
+     31.31073,
+     120.63124
+    ]
+   },
+   {
+    "n": "Holiday Inn Jasmine",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.ichotelsgroup.com/h/d/hi/1/en/hotel/suzcx",
+    "su": "",
+    "ll": [
+     31.31177,
+     120.59945
+    ]
+   },
+   {
+    "n": "Renaissance Suzhou Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://renaissancehotels.com/szvbr",
+    "su": "",
+    "ll": [
+     31.31626,
+     120.66058
+    ]
+   },
+   {
+    "n": "Pan Pacific Suzhou",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.panpacific.com/en/hotels-and-resorts/pp-suzhou.html",
+    "su": "",
+    "ll": [
+     31.2924,
+     120.6122
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "The Humble Administrator's Garden",
+    "ll": [
+     31.326,
+     120.625
+    ]
+   },
+   {
+    "n": "The Garden of the Master of the Nets",
+    "ll": [
+     31.3,
+     120.629
+    ]
+   },
+   {
+    "n": "The Lingering Garden",
+    "ll": [
+     31.31753,
+     120.58811
+    ]
+   },
+   {
+    "n": "Mountain Villa with Embracing Beauty",
+    "ll": [
+     31.31317,
+     120.6089
+    ]
+   },
+   {
+    "n": "Lion Grove Garden",
+    "ll": [
+     31.32322,
+     120.62506
+    ]
+   },
+   {
+    "n": "The Surging Wave Pavilion",
+    "ll": [
+     31.29655,
+     120.62152
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Suzhou"
+  ],
+  "auto": 1,
+  "q": "Q42622",
+  "arw": "سوجو (مدينة)",
+  "t": [
+   8,
+   10,
+   15,
+   21,
+   26,
+   29,
+   33,
+   33,
+   28,
+   23,
+   17,
+   11
+  ],
+  "r": [
+   11,
+   10,
+   12,
+   11,
+   11,
+   14,
+   12,
+   13,
+   9,
+   8,
+   9,
+   8
+  ],
+  "st": "Suzhou (Wuzhong District), elevation , (1991–2020 normals) — China Meteorological Administration",
+  "u": "https://en.wikipedia.org/wiki/Suzhou#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_%281%29.jpg/960px-%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_%281%29.jpg"
+  ],
+  "imgt": "Humble Administrator's Garden",
+  "tg": [
+   "طبيعة",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ }
+]

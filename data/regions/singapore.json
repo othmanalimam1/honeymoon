@@ -1,0 +1,519 @@
+[
+ {
+  "k": "singapore_singapore",
+  "n": "سنغافورة",
+  "tx": 1,
+  "city": "سنغافورة",
+  "ll": [
+   1.29,
+   103.85
+  ],
+  "f": [
+   "حدائق الخليج",
+   "شارع أورتشارد",
+   "محمية الليل"
+  ],
+  "v": "مدينة حديثة نظيفة وآمنة، حدائق وتسوق وأكل حلال سهل طوال العام.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Cozy Corner Guesthouse",
+    "tier": 1,
+    "p": "Dorms $12-17, rooms $50-85",
+    "u": "",
+    "su": "",
+    "ll": [
+     1.29845,
+     103.85572
+    ]
+   },
+   {
+    "n": "Harbour Ville Hotel",
+    "tier": 1,
+    "p": "$125+",
+    "u": "http://www.harbourvillehotel.com/",
+    "su": "",
+    "ll": [
+     1.27261,
+     103.82773
+    ]
+   },
+   {
+    "n": "YMCA International House",
+    "tier": 1,
+    "p": "Dorm $30, single/twin $125/130",
+    "u": "http://www.ymcaih.com.sg/",
+    "su": "",
+    "ll": [
+     1.29757,
+     103.84808
+    ]
+   },
+   {
+    "n": "Hotel Royal",
+    "tier": 2,
+    "p": "From $100",
+    "u": "http://www.hotelroyal.com.sg/",
+    "su": "",
+    "ll": [
+     1.31682,
+     103.8416
+    ]
+   },
+   {
+    "n": "Quality Hotel",
+    "tier": 2,
+    "p": "$145",
+    "u": "http://www.qualityhotel.com.sg/",
+    "su": "",
+    "ll": [
+     1.32002,
+     103.8525
+    ]
+   },
+   {
+    "n": "Beach Hotel Singapore",
+    "tier": 2,
+    "p": "$130+",
+    "u": "http://www.beachhotel.com.sg/",
+    "su": "",
+    "ll": [
+     1.29749,
+     103.85676
+    ]
+   },
+   {
+    "n": "Sheraton Towers",
+    "tier": 3,
+    "p": "$250",
+    "u": "http://www.sheratonsingapore.com/",
+    "su": "",
+    "ll": [
+     1.31187,
+     103.8362
+    ]
+   },
+   {
+    "n": "InterContinental Singapore",
+    "tier": 3,
+    "p": "$380",
+    "u": "https://www.ihg.com/intercontinental/hotels/us/en/singapore/sinhb/hoteldetail",
+    "su": "",
+    "ll": [
+     1.29836,
+     103.85492
+    ]
+   },
+   {
+    "n": "Andaz Singapore",
+    "tier": 3,
+    "p": "From $400",
+    "u": "https://www.hyatt.com/en-US/hotel/singapore/andaz-singapore/sinaz",
+    "su": "",
+    "ll": [
+     1.29923,
+     103.85805
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Singapore Botanic Gardens",
+    "ll": [
+     1.3151,
+     103.8162
+    ]
+   },
+   {
+    "n": "Singapore Zoo",
+    "ll": [
+     1.40378,
+     103.79414
+    ]
+   },
+   {
+    "n": "Jewel Changi Airport",
+    "ll": [
+     1.3644,
+     103.9915
+    ]
+   },
+   {
+    "n": "Orchard Road",
+    "ll": [
+     1.30483,
+     103.83183
+    ]
+   },
+   {
+    "n": "National Museum of Singapore",
+    "ll": [
+     1.29672,
+     103.84864
+    ]
+   },
+   {
+    "n": "Malay Heritage Centre",
+    "ll": [
+     1.30222,
+     103.86028
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Singapore"
+  ],
+  "auto": 1,
+  "q": "Q334",
+  "arw": "سنغافورة",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/960px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg"
+  ],
+  "imgt": "Gardens by the Bay",
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ],
+  "t": [
+   31,
+   32,
+   32,
+   32,
+   32,
+   32,
+   31,
+   31,
+   32,
+   32,
+   31,
+   31
+  ],
+  "r": [
+   13,
+   9,
+   12,
+   15,
+   15,
+   13,
+   14,
+   14,
+   13,
+   15,
+   19,
+   19
+  ],
+  "st": "Singapore (1991–2020 normals, extremes 1929–1941 and 1948–present) — National Environment Agency",
+  "u": "https://en.wikipedia.org/wiki/Climate_of_Singapore#Climate"
+ },
+ {
+  "k": "singapore_sentosa",
+  "n": "سنتوسا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   1.2494,
+   103.8303
+  ],
+  "f": [
+   "يونيفرسال ستوديوز",
+   "شاطئ سيلوسو",
+   "التلفريك"
+  ],
+  "v": "جزيرة منتجعات وألعاب جنوب سنغافورة، شواطئ ويونيفرسال وأكواريوم.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Siloso Beach Resort",
+    "tier": 2,
+    "p": "From $140",
+    "u": "https://www.silosobeachresort.com/",
+    "su": "",
+    "ll": [
+     1.25467,
+     103.81465
+    ]
+   },
+   {
+    "n": "Travelodge Harbourfront",
+    "tier": 2,
+    "p": "$160",
+    "u": "https://www.travelodgehotels.asia/travelodge-harbourfront/",
+    "su": "",
+    "ll": [
+     1.26619,
+     103.82376
+    ]
+   },
+   {
+    "n": "Tiny Away Escape @ Lazarus",
+    "tier": 2,
+    "p": "$300",
+    "u": "https://www.escapeatlazarus.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Amara Sanctuary",
+    "tier": 3,
+    "p": "$500",
+    "u": "https://sentosa.amarahotels.com",
+    "su": "",
+    "ll": [
+     1.25177,
+     103.82225
+    ]
+   },
+   {
+    "n": "Capella Singapore",
+    "tier": 3,
+    "p": "$1000",
+    "u": "http://www.capellahotels.com/singapore/",
+    "su": "",
+    "ll": [
+     1.2496,
+     103.82447
+    ]
+   },
+   {
+    "n": "Shangri-La Rasa Sentosa Resort",
+    "tier": 3,
+    "p": "$400",
+    "u": "http://www.shangri-la.com/singapore/rasasentosaresort/",
+    "su": "",
+    "ll": [
+     1.25736,
+     103.81039
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Universal Studios Singapore",
+    "ll": [
+     1.254,
+     103.8238
+    ]
+   },
+   {
+    "n": "Siloso Beach",
+    "ll": [
+     1.2553,
+     103.8112
+    ]
+   },
+   {
+    "n": "Palawan Beach",
+    "ll": [
+     1.2482,
+     103.8207
+    ]
+   },
+   {
+    "n": "Fort Siloso",
+    "ll": [
+     1.259,
+     103.8089
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Singapore/Sentosa_and_Harbourfront"
+  ],
+  "auto": 1,
+  "q": "Q870844",
+  "arw": "سينتوسا",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/1_sentosa_aerial_2016.jpg/960px-1_sentosa_aerial_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:1_sentosa_aerial_2016.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ],
+  "t": [
+   31,
+   32,
+   32,
+   32,
+   32,
+   32,
+   31,
+   31,
+   32,
+   32,
+   31,
+   31
+  ],
+  "r": [
+   13,
+   9,
+   12,
+   15,
+   15,
+   13,
+   14,
+   14,
+   13,
+   15,
+   19,
+   19
+  ],
+  "st": "Singapore (1991–2020 normals, extremes 1929–1941 and 1948–present) — National Environment Agency",
+  "u": "https://en.wikipedia.org/wiki/Climate_of_Singapore#Climate"
+ },
+ {
+  "k": "singapore_marinabay",
+  "n": "مارينا باي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   1.2829,
+   103.859
+  ],
+  "f": [
+   "أشجار حدائق الخليج",
+   "جسر هيلكس",
+   "عرض الأضواء المسائي"
+  ],
+  "v": "واجهة سنغافورة المضيئة: ممشى على الماء وحدائق الخليج وإطلالات عالية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Conrad Centennial",
+    "tier": 3,
+    "p": "$500",
+    "u": "https://www.hilton.com/en/hotels/sincici-conrad-centennial-singapore/",
+    "su": "",
+    "ll": [
+     1.29349,
+     103.85876
+    ]
+   },
+   {
+    "n": "Marina Bay Sands",
+    "tier": 3,
+    "p": "From $800",
+    "u": "http://www.marinabaysands.com",
+    "su": "",
+    "ll": [
+     1.28256,
+     103.86014
+    ]
+   },
+   {
+    "n": "Pan Pacific Singapore",
+    "tier": 3,
+    "p": "From $350",
+    "u": "http://www.panpacific.com/Singapore/Marina",
+    "su": "",
+    "ll": [
+     1.29225,
+     103.85879
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Sands SkyPark",
+    "ll": [
+     1.28489,
+     103.86117
+    ]
+   },
+   {
+    "n": "ArtScience Museum",
+    "ll": [
+     1.28611,
+     103.859
+    ]
+   },
+   {
+    "n": "Light and Water Show",
+    "ll": [
+     1.28446,
+     103.85906
+    ]
+   },
+   {
+    "n": "Red Dot Design Museum",
+    "ll": [
+     1.2801,
+     103.8563
+    ]
+   },
+   {
+    "n": "Gardens by the Bay",
+    "ll": [
+     1.28332,
+     103.86527
+    ]
+   },
+   {
+    "n": "Conservatory domes",
+    "ll": [
+     1.28433,
+     103.8655
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Singapore/Marina_Bay"
+  ],
+  "auto": 1,
+  "q": "Q40129",
+  "arw": "خليج مارينا (سنغافورة)",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marina_Bay_Singapore-3499.jpg/960px-Marina_Bay_Singapore-3499.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Marina_Bay_Singapore-3499.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "متاحف",
+   "ترفيه وحدائق"
+  ],
+  "t": [
+   31,
+   32,
+   32,
+   32,
+   32,
+   32,
+   31,
+   31,
+   32,
+   32,
+   31,
+   31
+  ],
+  "r": [
+   13,
+   9,
+   12,
+   15,
+   15,
+   13,
+   14,
+   14,
+   13,
+   15,
+   19,
+   19
+  ],
+  "st": "Singapore (1991–2020 normals, extremes 1929–1941 and 1948–present) — National Environment Agency",
+  "u": "https://en.wikipedia.org/wiki/Climate_of_Singapore#Climate"
+ }
+]

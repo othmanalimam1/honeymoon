@@ -1,0 +1,1810 @@
+[
+ {
+  "k": "albania_sarande",
+  "n": "ساراندا وكساميل",
+  "tx": 1,
+  "city": "ساراندا",
+  "ll": [
+   39.8756,
+   20.0053
+  ],
+  "f": [
+   "شواطئ وجزر كساميل",
+   "آثار بوترينت",
+   "نبع العين الزرقاء"
+  ],
+  "v": "خليج أزرق وشواطئ كساميل القريبة من جزيرة كورفو، قلب الريفيرا الألبانية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Epirus Hotel",
+    "tier": 2,
+    "p": "dbl €23 incl. breakfast",
+    "u": "",
+    "su": "",
+    "ll": [
+     39.87223,
+     19.99302
+    ]
+   },
+   {
+    "n": "Hotel Palma",
+    "tier": 2,
+    "p": "sgl from €20",
+    "u": "",
+    "su": "",
+    "ll": [
+     39.87004,
+     20.00212
+    ]
+   },
+   {
+    "n": "Porto Eda Hotel",
+    "tier": 2,
+    "p": "dbl €45",
+    "u": "http://www.portoeda.com/",
+    "su": "",
+    "ll": [
+     39.87399,
+     20.00828
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Museum of Archaeology",
+    "ll": [
+     39.87424,
+     20.00902
+    ]
+   },
+   {
+    "n": "Borsh",
+    "ll": [
+     40.0625,
+     19.85667
+    ]
+   },
+   {
+    "n": "Butrint National Park and Archaeological Site",
+    "ll": [
+     39.74611,
+     20.02028
+    ]
+   },
+   {
+    "n": "Ksamil beach",
+    "ll": [
+     39.76667,
+     20.0
+    ]
+   },
+   {
+    "n": "Lukove beach",
+    "ll": [
+     39.98333,
+     19.91667
+    ]
+   },
+   {
+    "n": "Central Park",
+    "ll": [
+     39.87503,
+     20.00738
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sarandë"
+  ],
+  "auto": 1,
+  "q": "Q193226",
+  "arw": "سارنده",
+  "t": [
+   14,
+   14,
+   16,
+   21,
+   24,
+   30,
+   34,
+   34,
+   29,
+   23,
+   20,
+   15
+  ],
+  "r": [
+   8,
+   8,
+   8,
+   7,
+   5,
+   2,
+   1,
+   2,
+   6,
+   7,
+   9,
+   10
+  ],
+  "st": "Sarandë — ",
+  "u": "https://en.wikipedia.org/wiki/Sarandë#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/CIty_of_Saranda_Albania_2016.jpg/960px-CIty_of_Saranda_Albania_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:CIty_of_Saranda_Albania_2016.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "albania_tirana",
+  "n": "تيرانا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.3237,
+   19.8203
+  ],
+  "f": [
+   "ساحة سكاندربغ",
+   "تلفريك جبل دايتي",
+   "البحيرة والحديقة الكبرى"
+  ],
+  "v": "عاصمة ملونة صغيرة، مقاهٍ وحدائق وتلفريك إلى جبل دايتي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Star Hotel",
+    "tier": 1,
+    "p": "Double/twin: €30 [2013]",
+    "u": "",
+    "su": "",
+    "ll": [
+     41.32998,
+     19.81956
+    ]
+   },
+   {
+    "n": "Hotel Victoria",
+    "tier": 1,
+    "p": "Single €22, double/twin €34, triple €44, quad €54",
+    "u": "https://hotelvictoria.al/",
+    "su": "",
+    "ll": [
+     41.34111,
+     19.83088
+    ]
+   },
+   {
+    "n": "Hotel Verzaci",
+    "tier": 1,
+    "p": "€25 (single)",
+    "u": "",
+    "su": "",
+    "ll": [
+     41.42445,
+     19.71207
+    ]
+   },
+   {
+    "n": "Hotel Baron",
+    "tier": 2,
+    "p": "Single €35; double/twin €50; triple €55; quad €65",
+    "u": "https://hotelbaron.al/",
+    "su": "",
+    "ll": [
+     41.29945,
+     19.84985
+    ]
+   },
+   {
+    "n": "Hotel City Tirana",
+    "tier": 2,
+    "p": "Single €34-€50; double €75",
+    "u": "http://www.hotelcitytirana.com/",
+    "su": "",
+    "ll": [
+     41.32217,
+     19.82427
+    ]
+   },
+   {
+    "n": "Hotel Meg Klaus",
+    "tier": 2,
+    "p": "Single €30, double €40",
+    "u": "",
+    "su": "",
+    "ll": [
+     41.33053,
+     19.81238
+    ]
+   },
+   {
+    "n": "Hotel Airport Tirana",
+    "tier": 3,
+    "p": "Single 8,850 lek; double 11,800 lek",
+    "u": "http://www.hotelairportirana.com",
+    "su": "",
+    "ll": [
+     41.41647,
+     19.71258
+    ]
+   },
+   {
+    "n": "Hotel Brilant Antik",
+    "tier": 3,
+    "p": "€70, breakfast included",
+    "u": "http://hotelbrilant.com",
+    "su": "",
+    "ll": [
+     41.32728,
+     19.82519
+    ]
+   },
+   {
+    "n": "Hotel Grand",
+    "tier": 3,
+    "p": "single €120; double €160",
+    "u": "http://www.grandhoteltirana.com/",
+    "su": "",
+    "ll": [
+     41.32045,
+     19.8167
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "National History Museum",
+    "ll": [
+     41.32917,
+     19.81694
+    ]
+   },
+   {
+    "n": "National Gallery of Arts",
+    "ll": [
+     41.32546,
+     19.82021
+    ]
+   },
+   {
+    "n": "National Archaeological Museum",
+    "ll": [
+     41.31829,
+     19.8219
+    ]
+   },
+   {
+    "n": "Natural Sciences Museum of Albania",
+    "ll": [
+     41.327,
+     19.8057
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Tirana"
+  ],
+  "auto": 1,
+  "q": "Q19689",
+  "arw": "تيرانا",
+  "t": [
+   13,
+   14,
+   17,
+   21,
+   25,
+   29,
+   32,
+   33,
+   28,
+   23,
+   18,
+   13
+  ],
+  "r": [
+   11,
+   10,
+   11,
+   13,
+   11,
+   7,
+   5,
+   5,
+   9,
+   9,
+   11,
+   12
+  ],
+  "st": "Tirana Airport (WMO #13615) — 1991–2020 normals — DWD, Meteo Climat (record highs and lows), NOAA (some records, rain and snow days) and Wea",
+  "u": "https://en.wikipedia.org/wiki/Tirana#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Skanderbeg_square_from_the_Municipality_building_rooftop.jpeg/960px-Skanderbeg_square_from_the_Municipality_building_rooftop.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Skanderbeg_square_from_the_Municipality_building_rooftop.jpeg"
+  ],
+  "imgt": "Skanderbeg Square",
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "albania_durres",
+  "n": "دوريس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.323,
+   19.441
+  ],
+  "f": [
+   "الشاطئ الرملي",
+   "المدرج الروماني",
+   "الممشى البحري"
+  ],
+  "v": "أقرب شاطئ لتيرانا، بحر رملي ومدرج روماني وممشى طويل.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Arragosta Hotel & Restaurant",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.aragosta.al/sq/",
+    "su": "",
+    "ll": [
+     41.31827,
+     19.45344
+    ]
+   },
+   {
+    "n": "Hotel Adriatik",
+    "tier": 2,
+    "p": "Rooms from €100 (April 2026)",
+    "u": "http://www.adriatikhotel.com/",
+    "su": "",
+    "ll": [
+     41.3053,
+     19.4917
+    ]
+   },
+   {
+    "n": "Hotel Arvi",
+    "tier": 2,
+    "p": "Single from €60 (2014.jun)",
+    "u": "http://hotelarvi.com",
+    "su": "",
+    "ll": [
+     41.3105,
+     19.4433
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Archaeological Museum",
+    "ll": [
+     41.31139,
+     19.44028
+    ]
+   },
+   {
+    "n": "Popular Culture Museum",
+    "ll": [
+     41.18,
+     19.5549
+    ]
+   },
+   {
+    "n": "World War II Relics Hall",
+    "ll": [
+     41.31894,
+     19.44425
+    ]
+   },
+   {
+    "n": "Durrës Amphitheatre",
+    "ll": [
+     41.31222,
+     19.44487
+    ]
+   },
+   {
+    "n": "Durrës Ancient City Wall",
+    "ll": [
+     41.3126,
+     19.4441
+    ]
+   },
+   {
+    "n": "Venetian Tower",
+    "ll": [
+     41.3097,
+     19.4469
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Durrës"
+  ],
+  "auto": 1,
+  "q": "Q83285",
+  "arw": "دراس",
+  "t": [
+   14,
+   15,
+   18,
+   21,
+   25,
+   30,
+   34,
+   34,
+   30,
+   25,
+   20,
+   15
+  ],
+  "r": [
+   12,
+   10,
+   10,
+   10,
+   9,
+   4,
+   2,
+   3,
+   7,
+   8,
+   11,
+   10
+  ],
+  "st": "Durrës — Meteomanz (Temperatures-precipitation-precip days-snow days 2011-2024), Weather Atlas (Day",
+  "u": "https://en.wikipedia.org/wiki/Durrës#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Durres_beach2005.jpg/960px-Durres_beach2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Durres_beach2005.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ],
+  "imgt": "File:Durres beach2005.jpg"
+ },
+ {
+  "k": "albania_vlore",
+  "n": "فلورا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.4667,
+   19.4897
+  ],
+  "f": [
+   "ممشى لونغوماري",
+   "شبه جزيرة كارابورون",
+   "ممر لوغارا الجبلي"
+  ],
+  "v": "مدينة ساحلية يلتقي عندها بحران، وبداية طريق الريفيرا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Rolex",
+    "tier": 2,
+    "p": "€45 for a double room with breakfast",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.46159,
+     19.49331
+    ]
+   },
+   {
+    "n": "Maritim Resort Marina Bay",
+    "tier": 2,
+    "p": "12,819 lek",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.41522,
+     19.48407
+    ]
+   },
+   {
+    "n": "Hotel Roalb",
+    "tier": 2,
+    "p": "",
+    "u": "https://roalb.al/",
+    "su": "",
+    "ll": [
+     40.35601,
+     19.48356
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Castle of Kanina",
+    "ll": [
+     40.44402,
+     19.5206
+    ]
+   },
+   {
+    "n": "Flag Square & Independence Monument",
+    "ll": [
+     40.4707,
+     19.4913
+    ]
+   },
+   {
+    "n": "Historic Museum",
+    "ll": [
+     40.4725,
+     19.491
+    ]
+   },
+   {
+    "n": "Museum of Independence",
+    "ll": [
+     40.4522,
+     19.4854
+    ]
+   },
+   {
+    "n": "Orikum",
+    "ll": [
+     40.328,
+     19.474
+    ]
+   },
+   {
+    "n": "Castle of Gjon Boçari",
+    "ll": [
+     40.325,
+     19.507
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Vlorë"
+  ],
+  "auto": 1,
+  "q": "Q159610",
+  "arw": "فلوره",
+  "t": [
+   13,
+   14,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   23,
+   18,
+   15
+  ],
+  "r": [
+   13,
+   12,
+   14,
+   11,
+   9,
+   6,
+   3,
+   3,
+   5,
+   10,
+   17,
+   17
+  ],
+  "st": "Vlorë — NOAA (extremes 1961–1990)",
+  "u": "https://en.wikipedia.org/wiki/Vlorë#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Qyteti_I_Vlores_Naten_%28cropped%29.jpg/960px-Qyteti_I_Vlores_Naten_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Qyteti_I_Vlores_Naten_%28cropped%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "albania_berat",
+  "n": "بيرات",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.7,
+   19.95
+  ],
+  "f": [
+   "قلعة بيرات",
+   "حي مانغاليم",
+   "وادي أوسوم"
+  ],
+  "v": "مدينة الألف نافذة: بيوت بيضاء عثمانية على سفح فوق النهر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Nasho Vruho",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.berathotelnashovruho.com/en-gb",
+    "su": "",
+    "ll": [
+     40.70526,
+     19.95011
+    ]
+   },
+   {
+    "n": "Hotel Omer",
+    "tier": 2,
+    "p": "Doubles €32",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.7049,
+     19.95025
+    ]
+   },
+   {
+    "n": "Grand White City hotel",
+    "tier": 2,
+    "p": "6.280ALL",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.72944,
+     19.87254
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "The Castle",
+    "ll": [
+     40.708,
+     19.945
+    ]
+   },
+   {
+    "n": "Berat Ethnographic Museum",
+    "ll": [
+     40.7076,
+     19.9504
+    ]
+   },
+   {
+    "n": "Mangalem old town area",
+    "ll": [
+     40.705,
+     19.95
+    ]
+   },
+   {
+    "n": "Gorica old town area",
+    "ll": [
+     40.702,
+     19.947
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Berat"
+  ],
+  "auto": 1,
+  "q": "Q170244",
+  "arw": "بيرات",
+  "t": [
+   8,
+   11,
+   17,
+   22,
+   25,
+   30,
+   33,
+   34,
+   29,
+   24,
+   20,
+   13
+  ],
+  "r": null,
+  "st": "Berat (1991 - 2010) — METEOALB Weather Station",
+  "u": "https://en.wikipedia.org/wiki/Berat#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Berat_57.jpg/960px-Berat_57.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Berat_57.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "albania_shkoder",
+  "n": "شكودرا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   42.0667,
+   19.5
+  ],
+  "f": [
+   "قلعة روزافا",
+   "بحيرة شكودرا بالدراجة",
+   "بحيرة كومان"
+  ],
+  "v": "مدينة شمالية على بحيرة كبيرة، وبوابة جبال الألب الألبانية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Florian's Guest House",
+    "tier": 1,
+    "p": "€15, breakfast included",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Kaduku",
+    "tier": 2,
+    "p": "€50 for double, with breakfast",
+    "u": "http://www.hotel-kaduku.com/",
+    "su": "",
+    "ll": [
+     42.0672,
+     19.512
+    ]
+   },
+   {
+    "n": "Hotel Tradita",
+    "tier": 2,
+    "p": "€50",
+    "u": "http://www.hoteltradita.com",
+    "su": "",
+    "ll": [
+     42.0626,
+     19.5153
+    ]
+   },
+   {
+    "n": "Hotel Colosseo",
+    "tier": 2,
+    "p": "Single €50, double €60, suite €70",
+    "u": "http://www.colosseohotel.com/",
+    "su": "",
+    "ll": [
+     42.0675,
+     19.5147
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Kalaja/Rozafa Fortress",
+    "ll": [
+     42.04653,
+     19.49391
+    ]
+   },
+   {
+    "n": "Shkodër Historical Museum",
+    "ll": [
+     42.06917,
+     19.5091
+    ]
+   },
+   {
+    "n": "Marubi National Museum of Photography",
+    "ll": [
+     42.0685,
+     19.5156
+    ]
+   },
+   {
+    "n": "Lake Shkodra",
+    "ll": [
+     42.05968,
+     19.4564
+    ]
+   },
+   {
+    "n": "Five Heroes monument",
+    "ll": [
+     42.0681,
+     19.5121
+    ]
+   },
+   {
+    "n": "Museum of Witness & Memory",
+    "ll": [
+     42.06479,
+     19.51691
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Shkodër"
+  ],
+  "auto": 1,
+  "q": "Q131638",
+  "arw": "إشقودرة",
+  "t": [
+   10,
+   12,
+   16,
+   20,
+   24,
+   29,
+   33,
+   34,
+   28,
+   22,
+   16,
+   11
+  ],
+  "r": [
+   9,
+   10,
+   11,
+   10,
+   9,
+   4,
+   3,
+   4,
+   7,
+   9,
+   12,
+   11
+  ],
+  "st": "Shkodër (1991–2020 normals, extremes 1951–present) — National Oceanic and Atmospheric Administration (NOAA)",
+  "u": "https://en.wikipedia.org/wiki/Shkodër#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Rozafa_Castle_in_July_2013_%285%29.JPG/960px-Rozafa_Castle_in_July_2013_%285%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Rozafa_Castle_in_July_2013_%285%29.JPG"
+  ],
+  "imgt": "Rozafa Castle",
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "albania_gjirokaster",
+  "n": "جيروكاسترا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.0833,
+   20.1333
+  ],
+  "f": [
+   "قلعة جيروكاسترا",
+   "البازار القديم",
+   "البيوت العثمانية"
+  ],
+  "v": "مدينة حجرية على سفح جبل، أسقف فضية وسوق قديم وقلعة كبيرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Kotoni Bed&Breakfast",
+    "tier": 2,
+    "p": "€30",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.07383,
+     20.13652
+    ]
+   },
+   {
+    "n": "Hashorva Guesthouse",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.076,
+     20.1378
+    ]
+   },
+   {
+    "n": "Hotel Sopoti",
+    "tier": 2,
+    "p": "1000 leke/person",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.07447,
+     20.13924
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Gjirokastër Castle",
+    "ll": [
+     40.074,
+     20.141
+    ]
+   },
+   {
+    "n": "Ethnographic Museum",
+    "ll": [
+     40.07556,
+     20.13472
+    ]
+   },
+   {
+    "n": "Kadare House",
+    "ll": [
+     40.07619,
+     20.13628
+    ]
+   },
+   {
+    "n": "Skenduli House",
+    "ll": [
+     40.07519,
+     20.1354
+    ]
+   },
+   {
+    "n": "Zekate House",
+    "ll": [
+     40.0748,
+     20.1323
+    ]
+   },
+   {
+    "n": "Sofratike",
+    "ll": [
+     39.99318,
+     20.21523
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Gjirokastër"
+  ],
+  "auto": 1,
+  "q": "Q173690",
+  "arw": "جيروكاستر",
+  "t": [
+   9,
+   11,
+   13,
+   18,
+   23,
+   28,
+   32,
+   34,
+   27,
+   23,
+   15,
+   11
+  ],
+  "r": [
+   11,
+   10,
+   8,
+   7,
+   5,
+   2,
+   1,
+   1,
+   3,
+   7,
+   14,
+   12
+  ],
+  "st": "Gjirokastër — Weatherbase, Nomadseason(Precipitation-UV)",
+  "u": "https://en.wikipedia.org/wiki/Gjirokastër#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Gjirokaster_2016-2017.jpg/960px-Gjirokaster_2016-2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Gjirokaster_2016-2017.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "albania_korce",
+  "n": "كورتشا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.6167,
+   20.7667
+  ],
+  "f": [
+   "البازار القديم",
+   "قرى الجبال القريبة",
+   "الشارع المشجر"
+  ],
+  "v": "مدينة مرتفعة جوها بارد صيفًا، بازار مرمم وشوارع مشجرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Kocibelli",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.hotelkocibelli.com",
+    "su": "",
+    "ll": [
+     40.6179,
+     20.77775
+    ]
+   },
+   {
+    "n": "IN Gallery Hotel & Spa",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.61656,
+     20.78049
+    ]
+   },
+   {
+    "n": "Bujtina Oxhaku",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.61913,
+     20.7865
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "National Museum of Medieval Art",
+    "ll": [
+     40.6158,
+     20.7837
+    ]
+   },
+   {
+    "n": "Archaeological Museum",
+    "ll": [
+     40.61533,
+     20.78144
+    ]
+   },
+   {
+    "n": "Gjon Mili Museum of Photography",
+    "ll": [
+     40.61665,
+     20.77921
+    ]
+   },
+   {
+    "n": "Bratko Museum",
+    "ll": [
+     40.61271,
+     20.78463
+    ]
+   },
+   {
+    "n": "First Albanian School & Museum of Education",
+    "ll": [
+     40.61663,
+     20.77983
+    ]
+   },
+   {
+    "n": "French Lyceum",
+    "ll": [
+     40.89859,
+     20.73609
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Korçë"
+  ],
+  "auto": 1,
+  "q": "Q116341",
+  "arw": "كورتشي",
+  "t": [
+   4,
+   6,
+   10,
+   14,
+   20,
+   24,
+   27,
+   26,
+   23,
+   17,
+   11,
+   6
+  ],
+  "r": [
+   8,
+   9,
+   10,
+   7,
+   10,
+   7,
+   4,
+   4,
+   5,
+   7,
+   9,
+   9
+  ],
+  "st": "Korçë (1961-1990) — NOAA (precipitation 1973-2023)",
+  "u": "https://en.wikipedia.org/wiki/Korçë#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Korca_Old_Bazaar.jpg/960px-Korca_Old_Bazaar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Korca_Old_Bazaar.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "File:Korca Old Bazaar.jpg"
+ },
+ {
+  "k": "albania_kruje",
+  "n": "كرويا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.5167,
+   19.8
+  ],
+  "f": [
+   "قلعة كرويا",
+   "البازار القديم",
+   "إطلالة البحر"
+  ],
+  "v": "قلعة وبازار تراثي على جبل قريب من المطار، نصف يوم من تيرانا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Panorama",
+    "tier": 2,
+    "p": "5,504 lek",
+    "u": "http://hotelpanoramakruje.com/",
+    "su": "",
+    "ll": [
+     41.51027,
+     19.79389
+    ]
+   },
+   {
+    "n": "Mervin Hotel",
+    "tier": 2,
+    "p": "4,846 lek",
+    "u": "",
+    "su": "",
+    "ll": [
+     41.51064,
+     19.79186
+    ]
+   },
+   {
+    "n": "Shkreli Resort Qafeshtame",
+    "tier": 2,
+    "p": "7,647 lek",
+    "u": "",
+    "su": "",
+    "ll": [
+     41.51997,
+     19.89919
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Kruje Castle",
+    "ll": [
+     41.5075,
+     19.7939
+    ]
+   },
+   {
+    "n": "Kruja Ethnographic Museum",
+    "ll": [
+     41.5067,
+     19.79376
+    ]
+   },
+   {
+    "n": "Skanderbeg Museum",
+    "ll": [
+     41.50742,
+     19.79408
+    ]
+   },
+   {
+    "n": "Medieval Hamam",
+    "ll": [
+     41.50647,
+     19.79275
+    ]
+   },
+   {
+    "n": "Old Bazaar",
+    "ll": [
+     41.50928,
+     19.79419
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Krujë"
+  ],
+  "auto": 1,
+  "q": "Q194164",
+  "arw": "كرويه",
+  "t": [
+   7,
+   9,
+   12,
+   15,
+   20,
+   24,
+   27,
+   27,
+   23,
+   18,
+   13,
+   9
+  ],
+  "r": null,
+  "st": "Krujë — ",
+  "u": "https://en.wikipedia.org/wiki/Krujë#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Kalaja_e_Krujes_8.jpg/960px-Kalaja_e_Krujes_8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Kalaja_e_Krujes_8.jpg"
+  ],
+  "imgt": "Krujë Castle",
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف",
+   "تسوق"
+  ]
+ },
+ {
+  "k": "albania_pogradec",
+  "n": "بوغراديتس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.9,
+   20.65
+  ],
+  "f": [
+   "بحيرة أوهريد",
+   "ينابيع دريلون",
+   "ممشى البحيرة"
+  ],
+  "v": "بلدة على بحيرة أوهريد الصافية، هادئة وبعيدة عن الزحام.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Enkelana Hotel",
+    "tier": 2,
+    "p": "Double/triple/quad €25-35/30/45 (2014)",
+    "u": "http://www.enkelanahotel.com/",
+    "su": "",
+    "ll": [
+     40.90282,
+     20.65844
+    ]
+   },
+   {
+    "n": "Hotel Perla",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.90056,
+     20.67194
+    ]
+   },
+   {
+    "n": "Hotel Kalaja",
+    "tier": 2,
+    "p": "€10 p.p. (breakfast included )",
+    "u": "http://www.hotelkalaja.al/",
+    "su": "",
+    "ll": [
+     40.9002,
+     20.67416
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Lakeside resorts",
+    "ll": [
+     40.963,
+     20.637
+    ]
+   },
+   {
+    "n": "Selca village",
+    "ll": [
+     40.953,
+     20.541
+    ]
+   },
+   {
+    "n": "Tushemisht resort village",
+    "ll": [
+     40.901,
+     20.72
+    ]
+   },
+   {
+    "n": "Lin village",
+    "ll": [
+     41.066,
+     20.6398
+    ]
+   },
+   {
+    "n": "Shebenik-Jabllanice National Park",
+    "ll": [
+     41.222,
+     20.449
+    ]
+   },
+   {
+    "n": "Pogradec Beach",
+    "ll": [
+     40.9033,
+     20.6581
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Pogradec"
+  ],
+  "auto": 1,
+  "q": "Q73639",
+  "arw": "بوغراديس",
+  "t": [
+   3,
+   8,
+   13,
+   17,
+   22,
+   27,
+   30,
+   30,
+   25,
+   19,
+   12,
+   5
+  ],
+  "r": [
+   8,
+   8,
+   8,
+   12,
+   10,
+   7,
+   6,
+   4,
+   7,
+   9,
+   11,
+   13
+  ],
+  "st": "Pogradec — World Weather Online",
+  "u": "https://en.wikipedia.org/wiki/Pogradec#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Pogradec_from_Kalaja.jpg/960px-Pogradec_from_Kalaja.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Pogradec_from_Kalaja.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "بحر"
+  ]
+ },
+ {
+  "k": "albania_permet",
+  "n": "برمت",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.2333,
+   20.35
+  ],
+  "f": [
+   "ينابيع بينيا الحارة",
+   "نهر فيوسا",
+   "متنزه غابة التنوب"
+  ],
+  "v": "بلدة جبلية بينابيع حارة طبيعية ونهر فيوسا البري.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "RAMIS Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://ramis.al/",
+    "su": "",
+    "ll": [
+     40.23436,
+     20.35144
+    ]
+   },
+   {
+    "n": "Hotel Trifon Kludhi",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.23436,
+     20.35144
+    ]
+   },
+   {
+    "n": "Hotel Villa Ago",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.2305,
+     20.36052
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Thermal pools",
+    "ll": [
+     40.24403,
+     20.4325
+    ]
+   },
+   {
+    "n": "Langarica Canyon",
+    "ll": [
+     40.24666,
+     20.43817
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Përmet"
+  ],
+  "auto": 1,
+  "q": "Q642856",
+  "arw": "برمت",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Lumi_Vjoses._Permet._Mali_Nemerckes.jpg/960px-Lumi_Vjoses._Permet._Mali_Nemerckes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Lumi_Vjoses._Permet._Mali_Nemerckes.jpg"
+  ],
+  "imgt": "File:Lumi Vjoses. Permet. Mali Nemerckes.jpg",
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "albania_himare",
+  "n": "هيمارا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.1019,
+   19.7447
+  ],
+  "f": [
+   "شاطئ ليفادي",
+   "شاطئ جيبي",
+   "قلعة هيمارا"
+  ],
+  "v": "شواطئ صافية بين الجبال والبحر، أهدأ من ساراندا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Rapos Resort Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Solive",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Himarë old town",
+    "ll": [
+     40.11761,
+     19.7317
+    ]
+   },
+   {
+    "n": "Porto Palermo Castle",
+    "ll": [
+     40.0625,
+     19.792
+    ]
+   },
+   {
+    "n": "Porto Palermo Cave",
+    "ll": [
+     40.0717,
+     19.7688
+    ]
+   },
+   {
+    "n": "Kukum Castle",
+    "ll": [
+     40.054,
+     19.829
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Himarë"
+  ],
+  "auto": 1,
+  "q": "Q622764",
+  "arw": "هيمارا",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Himara_2021.jpg/960px-Himara_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Himara_2021.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "albania_theth",
+  "n": "ثيث",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   42.3958,
+   19.7744
+  ],
+  "f": [
+   "شلال غروناس",
+   "العين الزرقاء في ثيث",
+   "مسار فالبونا"
+  ],
+  "v": "قرية جبلية بين القمم والشلالات، للصيف فقط وللي يحب المشي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Bujtina Polia",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.3875,
+     19.7842
+    ]
+   },
+   {
+    "n": "Thethi Paradise",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.3977,
+     19.7659
+    ]
+   },
+   {
+    "n": "Bujtina Polia",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.38848,
+     19.78079
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Lock-in Tower",
+    "ll": [
+     42.38564,
+     19.78253
+    ]
+   },
+   {
+    "n": "Grunas Waterfall and Canyon",
+    "ll": [
+     42.3774,
+     19.79523
+    ]
+   },
+   {
+    "n": "Thethi Ethnographic Museum",
+    "ll": [
+     42.38734,
+     19.78523
+    ]
+   },
+   {
+    "n": "Theth National Park",
+    "ll": [
+     42.3946,
+     19.7756
+    ]
+   },
+   {
+    "n": "Blue Eye Waterfall",
+    "ll": [
+     42.36431,
+     19.7462
+    ]
+   },
+   {
+    "n": "Black River bed flow",
+    "ll": [
+     42.3829,
+     19.7856
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Thethi"
+  ],
+  "auto": 1,
+  "q": "Q919200",
+  "arw": "",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Theth%2C_Grunas_%E2%80%93_Grunas_Waterfall_03.jpg/960px-Theth%2C_Grunas_%E2%80%93_Grunas_Waterfall_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Theth%2C_Grunas_%E2%80%93_Grunas_Waterfall_03.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "File:Theth, Grunas – Grunas Waterfall 03.jpg"
+ },
+ {
+  "k": "albania_valbona",
+  "n": "وادي فالبونا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   42.4534,
+   19.8933
+  ],
+  "f": [
+   "نهر فالبونا",
+   "عبّارة بحيرة كومان",
+   "مسارات الجبال"
+  ],
+  "v": "وادٍ أخضر ونهر صافٍ في الألب الألبانية، تصله بعبّارة بحيرة كومان.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Relax Restaurant",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.45733,
+     19.93766
+    ]
+   },
+   {
+    "n": "Rezidenca",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Rilindja",
+    "tier": 2,
+    "p": "Rooms typically cost including breakfast for two people.",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Dragobi Cave",
+    "ll": [
+     42.44508,
+     19.94017
+    ]
+   },
+   {
+    "n": "Jame's Lake",
+    "ll": [
+     42.45975,
+     19.91908
+    ]
+   },
+   {
+    "n": "Begaj Water Canal hike",
+    "ll": [
+     42.3863,
+     20.107
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Valbona_Valley_National_Park"
+  ],
+  "auto": 1,
+  "q": "Q1725911",
+  "arw": "",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2013-10-05_Valbona%2C_Albania_8265.jpg/960px-2013-10-05_Valbona%2C_Albania_8265.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:2013-10-05_Valbona%2C_Albania_8265.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ }
+]

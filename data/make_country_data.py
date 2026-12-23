@@ -13,7 +13,7 @@ REG=regions.load();SLUG={c:s for s,c in regions.index()}
 O=rd("osm.json");P=rd("prices.json");A=rd("airports.json");F=rd("flights.json");CL=rd("climate.json")
 import re
 AUTO={r["k"] for L in REG.values() for r in L if r.get("auto")}  # المناطق الآلية: بلا دور عبادة ولا أحداث
-HIDE=re.compile(r"mosque|mar elias|mausoleums of aghbil|slaughterhouse|trinity column|holy land|terreiro|disaster|collapse of|holocaust|victims of communism|hurricane center|republic of hawaii|d[óo]m square|wet .n wild|honeymoon bridge|miếu|martyr|capsiz|air ?crash|aviation accident|friendly fire|fall of saigon|plane crash|shipwreck|religious complex|cheikh al|sufi|zawiya|(mausoleum|tomb|shrine) of (s[iy]di|sheikh|imam)|church|cathedral|monaster|temple|shrine|synagogue|bah[aá]|earthquake|reformation|mahalle|administrative|neighbou?rhood|directorate|archive|former municipality|quarter (of|in)|village|settlement|iron-steel|observatory|certosa|notre-dame|diocesan|venus|\bvins?\b|wine|\(DO\)|statue|genocide|necropolis|hebrew|jewish|abbey|convent|priory|bullring|toros|cemetery|crematori|memorial to|masonic|\bgay\b|^sanctuary|christ the|sacred|f[üu]hrer|igreja|bishop|ossuary|pagoda|buddh|hindu|brewery|beer|whisky|distiller|casino|nightclub|prison|massacre|chapel|basilica|greece|greek",re.I)
+HIDE=re.compile(r"tekke|teqe|khalwati|daniyar|prophet daniel|doniyor|doniyar|danial|mausoleum of daniel|chor-bakr|chashma|hovendi|hafs kabir|saif ed-din|pahlavon|qaffol|kulol|turki jandi|abdolbobo|xalfa|khoja gaukushan|rukhabad|uc avlija|modar-i-khan|dorus saodat|dorut tilavat|crypt of|shah-i-zinda|kwan im|kapllan|salltëku|iconographic|onufri|dervish|grand prix|tank man|tiananmen square protests|zhongnanhai|love land|hong kong(?! disney)|maca[uo]|sai van bridge|comintern|red army|mosque|mar elias|mausoleums of aghbil|slaughterhouse|trinity column|holy land|terreiro|disaster|collapse of|holocaust|victims of communism|hurricane center|republic of hawaii|d[óo]m square|wet .n wild|honeymoon bridge|miếu|martyr|capsiz|air ?crash|aviation accident|friendly fire|fall of saigon|plane crash|shipwreck|religious complex|cheikh al|sufi|zawiya|(mausoleum|tomb|shrine) of (s[iy]di|sheikh|imam)|church|cathedral|monaster|temple|shrine|synagogue|bah[aá]|earthquake|reformation|mahalle|administrative|neighbou?rhood|directorate|archive|former municipality|quarter (of|in)|village|settlement|iron-steel|observatory|certosa|notre-dame|diocesan|venus|\bvins?\b|wine|\(DO\)|statue|genocide|necropolis|hebrew|jewish|abbey|convent|priory|bullring|toros|cemetery|crematori|memorial to|masonic|\bgay\b|^sanctuary|christ the|sacred|f[üu]hrer|igreja|bishop|ossuary|pagoda|buddh|hindu|brewery|beer|whisky|distiller|casino|nightclub|prison|massacre|chapel|basilica|greece|greek",re.I)
 # لا مساجد ضمن المعالم في أي منطقة (ساحة جامع الفنا ليست مسجدًا)
 MOSQ=re.compile(r"mosque|masjid|minaret|mezquita|hagia sophia|آيا صوفيا|\bcamii?\b|مسجد|جامع(?!ة| الفنا)|مئذنة",re.I)
 for L in REG.values():
@@ -21,9 +21,11 @@ for L in REG.values():
     if r.get("s"):r["s"]=[x for x in r["s"] if not MOSQ.search(x["n"])]
 W={k:[{kk:x[kk] for kk in("id","ar","en","ll","img","arw") if x.get(kk) and not(kk=="ar" and re.search("[a-z]",x[kk]) and re.search("[ء-ي]",x[kk]))} for x in v if not MOSQ.search(" ".join(x.get(q) or "" for q in("ar","en","d"))) and not(k in AUTO and HIDE.search(x.get("d","")+" "+x.get("en","")))] for k,v in rd("wikidata.json").items() if k!="_date"}
 # صور بديلة لمعالم صورتها في ويكيبيديا خريطة وليست صورة (تبقى بعد كل تحديث أسبوعي)
+ARFIX={"Q3861073":"جبل تيانمن"}  # تسمية عربية خاطئة في ويكي بيانات
 IMGFIX={"Q129296":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Oia%2C_Santorini_HDR_sunset.jpg/500px-Oia%2C_Santorini_HDR_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"}
 for v in W.values():
   for x in v:
+    if x.get("id") in ARFIX:x["ar"]=ARFIX[x["id"]]
     if x.get("id") in IMGFIX:x["img"]=IMGFIX[x["id"]]
 def climate(r):
   """يكمل الناقص فقط من Open-Meteo: المناخ كاملًا لمنطقة بلا جدول، أو أيام المطر وحدها"""

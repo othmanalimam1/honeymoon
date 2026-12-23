@@ -3746,5 +3746,490 @@ null
 "Budapest Liszt Ferenc International Airport",
 null
 ]
+],
+"سمرقند": [
+[
+"SKD",
+"Samarkand International Airport",
+5
+]
+],
+"سنغافورة": [
+[
+"SIN",
+"Singapore Changi Airport",
+17
+]
+],
+"ألماتي": [
+[
+"ALA",
+"Almaty International Airport",
+18
+]
+],
+"شنغهاي": [
+[
+"SHA",
+"Shanghai Hongqiao International Airport",
+13
+],
+[
+"PVG",
+"Shanghai Pudong International Airport",
+33
+]
+],
+"ساراندا": [
+[
+"CFU",
+"Corfu Ioannis Kapodistrias International Airport",
+31
+]
+],
+"uzbekistan_samarkand": [
+[
+"SKD",
+"Samarkand Airport",
+null
+],
+[
+"TAS",
+"Tashkent International Airport",
+null
+]
+],
+"uzbekistan_tashkent": [
+[
+"TAS",
+"Tashkent International Airport",
+6
+]
+],
+"uzbekistan_bukhara": [
+[
+"BHK",
+"Bukhara International Airport",
+null
+],
+[
+"TAS",
+"Tashkent International Airport",
+null
+]
+],
+"uzbekistan_khiva": [
+[
+"UGC",
+"Urgench Airport",
+null
+],
+[
+"TAS",
+"Tashkent International Airport",
+null
+]
+],
+"uzbekistan_shakhrisabz": [
+[
+"SKD",
+"Samarkand Airport",
+null
+],
+[
+"TAS",
+"Tashkent International Airport",
+null
+]
+],
+"uzbekistan_nukus": [
+[
+"NCU",
+"Nukus International Airport",
+3
+]
+],
+"uzbekistan_kokand": [
+[
+"TAS",
+"Tashkent International Airport",
+null
+],
+[
+"NMA",
+"Namangan Airport",
+null
+]
+],
+"uzbekistan_ferghana": [
+[
+"FEG",
+"Fergana International Airport",
+null
+],
+[
+"NMA",
+"Namangan Airport",
+null
+]
+],
+"singapore_singapore": [
+[
+"SIN",
+"Singapore Changi Airport",
+null
+]
+],
+"singapore_sentosa": [
+[
+"SIN",
+"Singapore Changi Airport",
+null
+]
+],
+"singapore_marinabay": [
+[
+"SIN",
+"Singapore Changi Airport",
+null
+]
+],
+"kazakhstan_almaty": [
+[
+"ALA",
+"Almaty International Airport",
+15
+]
+],
+"kazakhstan_astana": [
+[
+"NQZ",
+"Nursultan Nazarbayev International Airport",
+16
+]
+],
+"kazakhstan_shymkent": [
+[
+"CIT",
+"Shymkent International Airport",
+11
+]
+],
+"kazakhstan_ustkamenogorsk": [
+[
+"UKK",
+"Oskemen International Airport",
+13
+]
+],
+"kazakhstan_aktau": [
+[
+"SCO",
+"Aktau International Airport",
+24
+]
+],
+"kazakhstan_charyncanyon": [
+[
+"ALA",
+"Almaty International Airport",
+null
+]
+],
+"kazakhstan_burabay": [
+[
+"NQZ",
+"Nursultan Nazarbayev International Airport",
+null
+]
+],
+"china_shanghai": [
+[
+"PVG",
+"Shanghai Pudong International Airport",
+null
+]
+],
+"china_nanjing": [
+[
+"NKG",
+"Nanjing Lukou International Airport",
+36
+]
+],
+"china_xian": [
+[
+"XIY",
+"Xi'an Xianyang International Airport",
+26
+]
+],
+"china_chengdu": [
+[
+"TFU",
+"Chengdu Tianfu International Airport",
+null
+]
+],
+"china_harbin": [
+[
+"HRB",
+"Harbin Taiping International Airport",
+33
+]
+],
+"china_hangzhou": [
+[
+"HGH",
+"Hangzhou Xiaoshan International Airport",
+25
+]
+],
+"china_kunming": [
+[
+"KMG",
+"Kunming Changshui International Airport",
+24
+]
+],
+"china_guilin": [
+[
+"KWL",
+"Guilin Liangjiang International Airport",
+null
+]
+],
+"china_qingdao": [
+[
+"TAO",
+"Qingdao Jiaodong International Airport",
+42
+]
+],
+"china_zhuhai": [
+[
+"ZUH",
+"Zhuhai Jinwan Airport",
+null
+],
+[
+"CAN",
+"Guangzhou Baiyun International Airport",
+null
+]
+],
+"china_guangzhou": [
+[
+"CAN",
+"Guangzhou Baiyun International Airport",
+null
+]
+],
+"china_sanya": [
+[
+"SYX",
+"Sanya Phoenix International Airport",
+11
+]
+],
+"china_beijing": [
+[
+"PEK",
+"Beijing Capital International Airport",
+null
+],
+[
+"PKX",
+"Beijing Daxing International Airport",
+null
+]
+],
+"china_dali": [
+[
+"DLU",
+"Dali Airport",
+null
+],
+[
+"KMG",
+"Kunming Changshui International Airport",
+null
+]
+],
+"china_jiuzhaigounaturereserve": [
+[
+"JZH",
+"Jiuzhai Huanglong Airport",
+null
+],
+[
+"TFU",
+"Chengdu Tianfu International Airport",
+null
+]
+],
+"china_huangshan": [
+[
+"TXN",
+"Huangshan Tunxi International Airport",
+null
+],
+[
+"HGH",
+"Hangzhou Xiaoshan International Airport",
+null
+]
+],
+"china_lijiang": [
+[
+"LJG",
+"Lijiang Sanyi International Airport",
+21
+]
+],
+"china_yangshuo": [
+[
+"KWL",
+"Guilin Liangjiang International Airport",
+null
+]
+],
+"china_zhangjiajie": [
+[
+"DYG",
+"Zhangjiajie Hehua International Airport",
+null
+]
+],
+"china_chongqing": [
+[
+"CKG",
+"Chongqing Jiangbei International Airport",
+19
+]
+],
+"china_xiamen": [
+[
+"XMN",
+"Xiamen Gaoqi International Airport",
+8
+]
+],
+"china_shenzhen": [
+[
+"SZX",
+"Shenzhen Bao'an International Airport",
+null
+],
+[
+"CAN",
+"Guangzhou Baiyun International Airport",
+null
+]
+],
+"china_suzhou": [
+[
+"PVG",
+"Shanghai Pudong International Airport",
+null
+]
+],
+"albania_sarande": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
+],
+"albania_tirana": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
+],
+"albania_durres": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
+],
+"albania_vlore": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
+],
+"albania_berat": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
+],
+"albania_shkoder": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
+],
+"albania_gjirokaster": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
+],
+"albania_korce": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
+],
+"albania_kruje": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
+],
+"albania_pogradec": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
+],
+"albania_permet": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
+],
+"albania_himare": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
+],
+"albania_theth": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
+],
+"albania_valbona": [
+[
+"TIA",
+"Tirana International Airport Mother Teresa",
+null
+]
 ]
 }

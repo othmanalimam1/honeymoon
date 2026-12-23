@@ -1,0 +1,1068 @@
+[
+ {
+  "k": "uzbekistan_samarkand",
+  "n": "سمرقند",
+  "tx": 1,
+  "city": "سمرقند",
+  "ll": [
+   39.6542,
+   66.9597
+  ],
+  "f": [
+   "ساحة ريجستان",
+   "بازار سياب",
+   "مرصد أولوغ بيك"
+  ],
+  "v": "مدينة طريق الحرير بقباب زرقاء وساحة ريجستان المضيئة ليلًا، أجمل محطات أوزبكستان.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Jahongir Hotel",
+    "tier": 1,
+    "p": "B&B double US$50",
+    "u": "",
+    "su": "",
+    "ll": [
+     39.6501,
+     66.9779
+    ]
+   },
+   {
+    "n": "Uyut Hotel",
+    "tier": 1,
+    "p": "B&B double US$50",
+    "u": "",
+    "su": "",
+    "ll": [
+     39.6597,
+     66.9658
+    ]
+   },
+   {
+    "n": "Zarafshon Parkside Hotel",
+    "tier": 1,
+    "p": "B&B double US$150",
+    "u": "https://www.zarafshonparkside.com/en/home/",
+    "su": "",
+    "ll": [
+     39.6482,
+     66.9579
+    ]
+   },
+   {
+    "n": "Konstantin Plaza",
+    "tier": 2,
+    "p": "B&B double US$150",
+    "u": "https://konstantinplaza.com/",
+    "su": "",
+    "ll": [
+     39.6822,
+     66.9268
+    ]
+   },
+   {
+    "n": "Mövenpick Hotel",
+    "tier": 2,
+    "p": "B&B double US$200",
+    "u": "https://all.accor.com/hotel/C076/index.en.shtml",
+    "su": "",
+    "ll": [
+     39.65,
+     66.9629
+    ]
+   },
+   {
+    "n": "Hotel Malika Classic",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.malika-samarkand.com",
+    "su": "",
+    "ll": [
+     39.6396,
+     66.9475
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Registan",
+    "ll": [
+     39.6547,
+     66.9756
+    ]
+   },
+   {
+    "n": "Afrosiab",
+    "ll": [
+     39.6693,
+     66.9934
+    ]
+   },
+   {
+    "n": "Gur-e-Emir Mausoleum",
+    "ll": [
+     39.6486,
+     66.9692
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Samarkand"
+  ],
+  "auto": 1,
+  "q": "Q5753",
+  "arw": "سمرقند",
+  "t": [
+   7,
+   10,
+   15,
+   21,
+   27,
+   32,
+   35,
+   33,
+   29,
+   22,
+   14,
+   9
+  ],
+  "r": [
+   14,
+   13,
+   15,
+   13,
+   11,
+   5,
+   2,
+   2,
+   2,
+   6,
+   10,
+   12
+  ],
+  "st": "Samarkand (1991–2020, extremes 1891–present) — Pogoda.ru.net",
+  "u": "https://en.wikipedia.org/wiki/Samarkand#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/RegistanSquare_Samarkand.jpg/960px-RegistanSquare_Samarkand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:RegistanSquare_Samarkand.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "uzbekistan_tashkent",
+  "n": "طشقند",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.3119,
+   69.2788
+  ],
+  "f": [
+   "بازار تشورسو",
+   "محطات المترو المزخرفة",
+   "حدائق وسط المدينة"
+  ],
+  "v": "عاصمة خضراء واسعة، محطات مترو مزخرفة وأسواق كبيرة، وبداية أغلب الرحلات.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Gulnara Guesthouse",
+    "tier": 1,
+    "p": "B&B double $40",
+    "u": "",
+    "su": "",
+    "ll": [
+     41.3277,
+     69.2298
+    ]
+   },
+   {
+    "n": "Jahongir B&B",
+    "tier": 1,
+    "p": "B&B double US$45",
+    "u": "",
+    "su": "",
+    "ll": [
+     41.3356,
+     69.2224
+    ]
+   },
+   {
+    "n": "Orzu Hotel",
+    "tier": 1,
+    "p": "B&B double US$70",
+    "u": "https://orzu.hotelrunner.com/",
+    "su": "",
+    "ll": [
+     41.2919,
+     69.2642
+    ]
+   },
+   {
+    "n": "Asia Tashkent Hotel",
+    "tier": 2,
+    "p": "B&B double US$70",
+    "u": "https://tashkent.asiahotels.uz/",
+    "su": "",
+    "ll": [
+     41.2625,
+     69.2292
+    ]
+   },
+   {
+    "n": "Oasis Asaka Hotel",
+    "tier": 2,
+    "p": "B&B double US$75",
+    "u": "https://www.advantour.com/uzbekistan/hotels/tashkent/oazis-asaka.htm",
+    "su": "",
+    "ll": [
+     41.2878,
+     69.3108
+    ]
+   },
+   {
+    "n": "Retro Palace",
+    "tier": 2,
+    "p": "B&B double US$55",
+    "u": "https://retropalace.uz/",
+    "su": "",
+    "ll": [
+     41.2962,
+     69.2645
+    ]
+   },
+   {
+    "n": "Wyndham Hotel",
+    "tier": 3,
+    "p": "B&B double US$160",
+    "u": "https://wyndhamtashkent.com/",
+    "su": "",
+    "ll": [
+     41.3175,
+     69.2801
+    ]
+   },
+   {
+    "n": "Grand Mir Hotel",
+    "tier": 3,
+    "p": "B&B double US$130",
+    "u": "https://grandmirhotel.uz/",
+    "su": "",
+    "ll": [
+     41.2962,
+     69.2678
+    ]
+   },
+   {
+    "n": "Le Grande Plaza Hotel",
+    "tier": 3,
+    "p": "B&B double US$150",
+    "u": "https://www.legrandeplaza.com/",
+    "su": "",
+    "ll": [
+     41.3109,
+     69.2859
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Kukeldash Madrasah",
+    "ll": [
+     41.3233,
+     69.2361
+    ]
+   },
+   {
+    "n": "Abdulkasim Madrassa",
+    "ll": [
+     41.3068,
+     69.2402
+    ]
+   },
+   {
+    "n": "State Museum of the Temurids",
+    "ll": [
+     41.3136,
+     69.2789
+    ]
+   },
+   {
+    "n": "Museum of Applied Arts",
+    "ll": [
+     41.3011,
+     69.2595
+    ]
+   },
+   {
+    "n": "Art Gallery of Uzbekistan",
+    "ll": [
+     41.3157,
+     69.2711
+    ]
+   },
+   {
+    "n": "State Museum of Arts",
+    "ll": [
+     41.3026,
+     69.2778
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Tashkent"
+  ],
+  "auto": 1,
+  "q": "Q269",
+  "arw": "طشقند",
+  "t": [
+   7,
+   10,
+   16,
+   22,
+   28,
+   34,
+   36,
+   35,
+   30,
+   22,
+   14,
+   9
+  ],
+  "r": [
+   14,
+   14,
+   14,
+   13,
+   11,
+   8,
+   4,
+   3,
+   4,
+   8,
+   11,
+   13
+  ],
+  "st": "Tashkent (1991–2020 normals, extremes 1867–present) — Pogoda.ru.net",
+  "u": "https://en.wikipedia.org/wiki/Tashkent#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f6/Nest_One_Tashkent.jpg/960px-Nest_One_Tashkent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Nest_One_Tashkent.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "uzbekistan_bukhara",
+  "n": "بخارى",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   39.7674,
+   64.4237
+  ],
+  "f": [
+   "قلعة الأرك",
+   "الأسواق المسقوفة",
+   "ساحة لبي حوض"
+  ],
+  "v": "بلدة قديمة تمشيها على القدمين بين الأسواق المسقوفة والبيوت التراثية الصغيرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Amulet",
+    "tier": 2,
+    "p": "B&B double US$100, cash only",
+    "u": "http://amulet-hotel.com",
+    "su": "",
+    "ll": [
+     39.7734,
+     64.425
+    ]
+   },
+   {
+    "n": "Komil Hotel",
+    "tier": 2,
+    "p": "B&B double US$80",
+    "u": "https://komiltravel.com/",
+    "su": "",
+    "ll": [
+     39.7699,
+     64.4199
+    ]
+   },
+   {
+    "n": "Wyndham Bukhara",
+    "tier": 2,
+    "p": "B&B double US$150",
+    "u": "https://www.wyndhamhotels.com/wyndham/bukhara-uzbekistan/wyndham-bukhara/",
+    "su": "",
+    "ll": [
+     39.7646,
+     64.4215
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Chor Minor",
+    "ll": [
+     39.7747,
+     64.4275
+    ]
+   },
+   {
+    "n": "Ark Citadel",
+    "ll": [
+     39.7778,
+     64.4108
+    ]
+   },
+   {
+    "n": "Ismail Samani Mausoleum",
+    "ll": [
+     39.777,
+     64.4006
+    ]
+   },
+   {
+    "n": "Qosh Madrassah",
+    "ll": [
+     39.7745,
+     64.4059
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bukhara"
+  ],
+  "auto": 1,
+  "q": "Q5764",
+  "arw": "بخارى",
+  "t": [
+   7,
+   10,
+   17,
+   24,
+   31,
+   36,
+   37,
+   36,
+   30,
+   23,
+   15,
+   8
+  ],
+  "r": [
+   10,
+   10,
+   10,
+   8,
+   7,
+   3,
+   1,
+   1,
+   1,
+   4,
+   8,
+   9
+  ],
+  "st": "Bukhara (1991–2020, extremes since 2000) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Bukhara#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ark_of_Bukhara_2023.9.jpg/960px-Ark_of_Bukhara_2023.9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ark_of_Bukhara_2023.9.jpg"
+  ],
+  "imgt": "Ark of Bukhara",
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "uzbekistan_khiva",
+  "n": "خيوة",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.3833,
+   60.3667
+  ],
+  "f": [
+   "إيتشان قلعة",
+   "أسوار المدينة",
+   "قصر طاش حولي"
+  ],
+  "v": "مدينة داخل سور طيني تبدو كأنها متحف مفتوح، والمبيت داخلها تجربة هادئة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Khiva Khan",
+    "tier": 1,
+    "p": "US$27 for one person (with breakfast)",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "B&B Meros",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "B&B Mirzaboshi",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Malika Khiva",
+    "tier": 2,
+    "p": "~64,000 som single, ~85,000 som double",
+    "u": "http://www.malika-khiva.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Malika Khorezm",
+    "tier": 2,
+    "p": "~64,000 som (single) ~85 000 som (double)",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Schachrizofa",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Asia Khiva",
+    "tier": 3,
+    "p": "~67,000 som single, ~105,000 som double",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Malika Kheivak",
+    "tier": 3,
+    "p": "~71,000 som single, ~100,000 som double",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Orient Star Khiva",
+    "tier": 3,
+    "p": "~64,000 som single, ~107,000 som double",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Kutli Murad Inak Medressa",
+    "ll": [
+     41.37762,
+     60.36125
+    ]
+   },
+   {
+    "n": "Khan Anush Mohammed's Bath",
+    "ll": [
+     41.37715,
+     60.36171
+    ]
+   },
+   {
+    "n": "Tash Chauli",
+    "ll": [
+     41.37823,
+     60.36151
+    ]
+   },
+   {
+    "n": "Khan Allakuli Medressah",
+    "ll": [
+     41.37743,
+     60.36222
+    ]
+   },
+   {
+    "n": "Tim",
+    "ll": [
+     41.37813,
+     60.36243
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Khiva"
+  ],
+  "auto": 1,
+  "q": "Q486195",
+  "arw": "خيوة",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ota_Darvaza_aka_West_Gates%2C_Khiva_%28Ota_Darvaza%2C_%D0%90%D1%82%D0%B0-%D0%B4%D0%B0%D1%80%D0%B2%D0%B0%D0%B7%D0%B0%29.jpg/960px-Ota_Darvaza_aka_West_Gates%2C_Khiva_%28Ota_Darvaza%2C_%D0%90%D1%82%D0%B0-%D0%B4%D0%B0%D1%80%D0%B2%D0%B0%D0%B7%D0%B0%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ota_Darvaza_aka_West_Gates%2C_Khiva_%28Ota_Darvaza%2C_%D0%90%D1%82%D0%B0-%D0%B4%D0%B0%D1%80%D0%B2%D0%B0%D0%B7%D0%B0%29.jpg"
+  ],
+  "imgt": "File:Ota Darvaza aka West Gates, Khiva (Ota Darvaza, Ата-дарваза).jpg",
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "uzbekistan_shakhrisabz",
+  "n": "شهرسبز",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   39.05,
+   66.8333
+  ],
+  "f": [
+   "بوابة قصر آق سراي",
+   "طريق الجبال من سمرقند"
+  ],
+  "v": "بقايا قصر تيمور بين الجبال، وتصلح رحلة يوم من سمرقند.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Schachrisabz Orient Star Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     39.05762,
+     66.82793
+    ]
+   },
+   {
+    "n": "Hotel Bek",
+    "tier": 2,
+    "p": "140,000 som for a double room, breakfast included",
+    "u": "",
+    "su": "",
+    "ll": [
+     39.05052,
+     66.8517
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Ak Saray Palace",
+    "ll": [
+     39.06078,
+     66.82948
+    ]
+   },
+   {
+    "n": "Chorsu Bazaar and Baths",
+    "ll": [
+     39.05354,
+     66.82766
+    ]
+   },
+   {
+    "n": "Amir Temur Museum",
+    "ll": [
+     39.05685,
+     66.8302
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Shakhrisabz"
+  ],
+  "auto": 1,
+  "q": "Q569766",
+  "arw": "شهرسبز",
+  "t": [
+   9,
+   11,
+   17,
+   23,
+   29,
+   35,
+   37,
+   36,
+   31,
+   24,
+   16,
+   11
+  ],
+  "r": [
+   14,
+   13,
+   15,
+   12,
+   9,
+   4,
+   1,
+   1,
+   2,
+   6,
+   10,
+   12
+  ],
+  "st": "Shahrisabz (1991–2020) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Shahrisabz#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ak_Serai_Palace%2C_Shakhrisabz_%28490496%29.jpg/960px-Ak_Serai_Palace%2C_Shakhrisabz_%28490496%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ak_Serai_Palace%2C_Shakhrisabz_%28490496%29.jpg"
+  ],
+  "imgt": "Ak-Saray Palace",
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "تسوق"
+  ]
+ },
+ {
+  "k": "uzbekistan_nukus",
+  "n": "نكوص",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   42.4667,
+   59.6
+  ],
+  "f": [
+   "متحف سافيتسكي",
+   "رحلة بحر آرال",
+   "قلاع خوارزم القديمة"
+  ],
+  "v": "بوابة بحر آرال وقلاع الصحراء، لمحبي الرحلات المختلفة والطويلة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Jipek Jolly Hotel",
+    "tier": 2,
+    "p": "US$15 single room, $20 double room",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.4667,
+     59.6121
+    ]
+   },
+   {
+    "n": "Nukus Hotel",
+    "tier": 2,
+    "p": "About US$12 for a bed in a double or triple room",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.4605,
+     59.6146
+    ]
+   },
+   {
+    "n": "Hotel Tashkent",
+    "tier": 2,
+    "p": "US$40",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.4577,
+     59.6044
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Karakalpak Museum of Arts",
+    "ll": [
+     42.4658,
+     59.6125
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Nukus"
+  ],
+  "auto": 1,
+  "q": "Q489898",
+  "arw": "نكوص (مدينة)",
+  "t": [
+   1,
+   4,
+   13,
+   22,
+   30,
+   35,
+   36,
+   35,
+   28,
+   20,
+   10,
+   3
+  ],
+  "r": [
+   11,
+   9,
+   9,
+   8,
+   8,
+   5,
+   3,
+   2,
+   3,
+   5,
+   8,
+   10
+  ],
+  "st": "Nukus (1991–2020) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Nukus#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/The_Karakalpakstan_State_Museum_of_Art_named_after_I.V._Savitsky_%28cropped%29.jpg/960px-The_Karakalpakstan_State_Museum_of_Art_named_after_I.V._Savitsky_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:The_Karakalpakstan_State_Museum_of_Art_named_after_I.V._Savitsky_%28cropped%29.jpg"
+  ],
+  "imgt": "Nukus Museum of Art",
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "uzbekistan_kokand",
+  "n": "قوقند",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.536,
+   70.946
+  ],
+  "f": [
+   "قصر خدايار خان",
+   "ورش الحرف في الوادي"
+  ],
+  "v": "مدينة في وادي فرغانة يميزها قصر الخان المزخرف وورش الحرف.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Istiqlol",
+    "tier": 2,
+    "p": "Singles from 280,000 som, negotiable",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.5358,
+     70.9326
+    ]
+   },
+   {
+    "n": "Hotel Khan",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.5358,
+     70.9303
+    ]
+   },
+   {
+    "n": "Reikartz Kokand",
+    "tier": 2,
+    "p": "Singles from 610,000 som",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.5363,
+     70.9267
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Palace of Khudáyár Khán",
+    "ll": [
+     40.53833,
+     70.9375
+    ]
+   },
+   {
+    "n": "Khamza Museum",
+    "ll": [
+     40.5322,
+     70.9446
+    ]
+   },
+   {
+    "n": "Amin Bag Madrassah",
+    "ll": [
+     40.5321,
+     70.9436
+    ]
+   },
+   {
+    "n": "Dasturkhanci Madrassah",
+    "ll": [
+     40.5397,
+     70.9498
+    ]
+   },
+   {
+    "n": "Narbutabey Madrassah",
+    "ll": [
+     40.5386,
+     70.9523
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kokand"
+  ],
+  "auto": 1,
+  "q": "Q489890",
+  "arw": "قوقند",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Palace_of_Khudayar_Khan.jpg/960px-Palace_of_Khudayar_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Palace_of_Khudayar_Khan.jpg"
+  ],
+  "imgt": "Palace of Khudáyár Khán",
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "uzbekistan_ferghana",
+  "n": "فرغانة",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.3864,
+   71.7864
+  ],
+  "f": [
+   "ورش الحرير في مرغيلان",
+   "فخار ريشتان",
+   "بساتين الوادي"
+  ],
+  "v": "وادٍ أخضر مشهور بالحرير والفخار، قاعدة لزيارة ورش مرغيلان وريشتان.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Asia Hotel",
+    "tier": 2,
+    "p": "575090 som",
+    "u": "http://asiahotels.uz/en/Asia-Fergana.html",
+    "su": "",
+    "ll": [
+     40.37833,
+     71.78725
+    ]
+   },
+   {
+    "n": "Cozy Apartment in City Center",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.airbnb.com/rooms/1380379626064083144",
+    "su": "",
+    "ll": [
+     40.38635,
+     71.78673
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Palace of Arts Park",
+    "ll": [
+     40.3755,
+     71.8008
+    ]
+   },
+   {
+    "n": "Central Park",
+    "ll": [
+     40.3881,
+     71.7814
+    ]
+   },
+   {
+    "n": "Fergana Regional History Museum",
+    "ll": [
+     40.39126,
+     71.78313
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ferghana"
+  ],
+  "auto": 1,
+  "q": "Q486329",
+  "arw": "فرغانة",
+  "t": [
+   5,
+   8,
+   15,
+   23,
+   28,
+   33,
+   35,
+   34,
+   29,
+   21,
+   13,
+   6
+  ],
+  "r": [
+   9,
+   10,
+   10,
+   11,
+   14,
+   12,
+   9,
+   6,
+   4,
+   6,
+   7,
+   9
+  ],
+  "st": "Fergana (1991-2020, extremes 1881-present) — Pogoda.ru.net",
+  "u": "https://en.wikipedia.org/wiki/Fergana#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ferghana0234-Urinboev.jpg/960px-Ferghana0234-Urinboev.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ferghana0234-Urinboev.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ }
+]

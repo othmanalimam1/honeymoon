@@ -1,0 +1,38 @@
+[
+ {
+  "k": "singapore_singapore",
+  "q": "Q334",
+  "wv": "Singapore",
+  "ar": "سنغافورة",
+  "arw": "سنغافورة",
+  "enw": "Singapore",
+  "ll": [
+   1.29,
+   103.85
+  ]
+ },
+ {
+  "k": "singapore_sentosa",
+  "q": "Q870844",
+  "wv": "Singapore/Sentosa and Harbourfront",
+  "ar": "سنتوسا",
+  "arw": "سينتوسا",
+  "enw": "Sentosa",
+  "ll": [
+   1.2494,
+   103.8303
+  ]
+ },
+ {
+  "k": "singapore_marinabay",
+  "q": "Q40129",
+  "wv": "Singapore/Marina Bay",
+  "ar": "مارينا باي",
+  "arw": "خليج مارينا (سنغافورة)",
+  "enw": "Marina Bay, Singapore",
+  "ll": [
+   1.2829,
+   103.859
+  ]
+ }
+]

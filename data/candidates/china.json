@@ -1,0 +1,1426 @@
+[
+ {
+  "q": "Q16666",
+  "wv": "Nanjing",
+  "ar": "نانجينغ",
+  "arw": "نانجينغ",
+  "enw": "Nanjing",
+  "ll": [
+   32.0484,
+   118.769
+  ],
+  "see": 43,
+  "bed": 11,
+  "lang": 129,
+  "lvl": "guide",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q5826",
+  "wv": "Xi'an",
+  "ar": "شيان",
+  "arw": "شيان",
+  "enw": "Xi'an",
+  "ll": [
+   34.261,
+   108.9423
+  ],
+  "see": 35,
+  "bed": 18,
+  "lang": 123,
+  "lvl": "guide",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 34.3
+ },
+ {
+  "q": "Q30002",
+  "wv": "Chengdu",
+  "ar": "تشنغدو",
+  "arw": "تشنغدو",
+  "enw": "Chengdu",
+  "ll": [
+   30.6586,
+   104.0647
+  ],
+  "see": 44,
+  "bed": 25,
+  "lang": 117,
+  "lvl": "guide",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 34.1
+ },
+ {
+  "q": "Q42956",
+  "wv": "Harbin",
+  "ar": "هاربن",
+  "arw": "هاربن",
+  "enw": "Harbin",
+  "ll": [
+   45.75,
+   126.6333
+  ],
+  "see": 28,
+  "bed": 14,
+  "lang": 114,
+  "lvl": "guide",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 33.8
+ },
+ {
+  "q": "Q4970",
+  "wv": "Hangzhou",
+  "ar": "هانغتشو",
+  "arw": "هانغتشو",
+  "enw": "Hangzhou",
+  "ll": [
+   30.25,
+   120.1667
+  ],
+  "see": 53,
+  "bed": 28,
+  "lang": 116,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 31.0
+ },
+ {
+  "q": "Q11720",
+  "wv": "Shenyang",
+  "ar": "شنيانغ",
+  "arw": "شنيانغ",
+  "enw": "Shenyang",
+  "ll": [
+   41.806,
+   123.428
+  ],
+  "see": 25,
+  "bed": 11,
+  "lang": 107,
+  "lvl": "guide",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 28.2
+ },
+ {
+  "q": "Q182852",
+  "wv": "Kunming",
+  "ar": "كونمينغ",
+  "arw": "كونمينغ",
+  "enw": "Kunming",
+  "ll": [
+   25.038,
+   102.712
+  ],
+  "see": 41,
+  "bed": 37,
+  "lang": 97,
+  "lvl": "guide",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 27.4
+ },
+ {
+  "q": "Q189633",
+  "wv": "Guilin",
+  "ar": "غويلين",
+  "arw": "غويلين",
+  "enw": "Guilin",
+  "ll": [
+   25.2667,
+   110.2833
+  ],
+  "see": 38,
+  "bed": 17,
+  "lang": 65,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 26.8
+ },
+ {
+  "q": "Q170322",
+  "wv": "Qingdao",
+  "ar": "تشينغداو",
+  "arw": "تشينغداو",
+  "enw": "Qingdao",
+  "ll": [
+   36.066,
+   120.383
+  ],
+  "see": 37,
+  "bed": 13,
+  "lang": 100,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 24.7
+ },
+ {
+  "q": "Q68481",
+  "wv": "Fuzhou",
+  "ar": "فوزهو",
+  "arw": "فوزهو",
+  "enw": "Fuzhou",
+  "ll": [
+   26.06,
+   119.3
+  ],
+  "see": 28,
+  "bed": 12,
+  "lang": 96,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 24.3
+ },
+ {
+  "q": "Q170247",
+  "wv": "Jinan",
+  "ar": "جينان",
+  "arw": "جينان",
+  "enw": "Jinan",
+  "ll": [
+   36.6459,
+   117.0128
+  ],
+  "see": 69,
+  "bed": 9,
+  "lang": 97,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 24.1
+ },
+ {
+  "q": "Q30340",
+  "wv": "Zhengzhou",
+  "ar": "تشنغتشو",
+  "arw": "تشنغتشو",
+  "enw": "Zhengzhou",
+  "ll": [
+   34.7667,
+   113.65
+  ],
+  "see": 20,
+  "bed": 9,
+  "lang": 130,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 24.0
+ },
+ {
+  "q": "Q59095",
+  "wv": "Zhuhai",
+  "ar": "زوهاي",
+  "arw": "زوهاي",
+  "enw": "Zhuhai",
+  "ll": [
+   22.261,
+   113.551
+  ],
+  "see": 23,
+  "bed": 24,
+  "lang": 65,
+  "lvl": "guide",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 23.9
+ },
+ {
+  "q": "Q179608",
+  "wv": "Nanning",
+  "ar": "ناننينغ",
+  "arw": "ناننينغ",
+  "enw": "Nanning",
+  "ll": [
+   22.8167,
+   108.3167
+  ],
+  "see": 27,
+  "bed": 11,
+  "lang": 87,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 23.6
+ },
+ {
+  "q": "Q185684",
+  "wv": "Hefei",
+  "ar": "خفي",
+  "arw": "خفي",
+  "enw": "Hefei",
+  "ll": [
+   31.8667,
+   117.2833
+  ],
+  "see": 35,
+  "bed": 9,
+  "lang": 90,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 23.5
+ },
+ {
+  "q": "Q72778",
+  "wv": "Taiyuan",
+  "ar": "تاي يوان",
+  "arw": "تاي يوان",
+  "enw": "Taiyuan",
+  "ll": [
+   37.8694,
+   112.5603
+  ],
+  "see": 29,
+  "bed": 9,
+  "lang": 88,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 23.3
+ },
+ {
+  "q": "Q42635",
+  "wv": "Wenzhou",
+  "ar": "ونجو",
+  "arw": "ونجو",
+  "enw": "Wenzhou",
+  "ll": [
+   28,
+   120.7
+  ],
+  "see": 22,
+  "bed": 11,
+  "lang": 62,
+  "lvl": "guide",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 23.3
+ },
+ {
+  "q": "Q92161",
+  "wv": "Changchun",
+  "ar": "تشانغتشون",
+  "arw": "تشانغتشون",
+  "enw": "Changchun",
+  "ll": [
+   43.9,
+   125.2
+  ],
+  "see": 33,
+  "bed": 5,
+  "lang": 101,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 23.1
+ },
+ {
+  "q": "Q174091",
+  "wv": "Changsha",
+  "ar": "تشانغشا",
+  "arw": "تشانغشا",
+  "enw": "Changsha",
+  "ll": [
+   28.1961,
+   112.9722
+  ],
+  "see": 33,
+  "bed": 5,
+  "lang": 98,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 22.8
+ },
+ {
+  "q": "Q42780",
+  "wv": "Ningbo",
+  "ar": "نينغبو",
+  "arw": "نينغبو",
+  "enw": "Ningbo",
+  "ll": [
+   29.8667,
+   121.55
+  ],
+  "see": 31,
+  "bed": 16,
+  "lang": 74,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 22.5
+ },
+ {
+  "q": "Q170521",
+  "wv": "Kashgar",
+  "ar": "كاشغر",
+  "arw": "كاشغر",
+  "enw": "Kashgar",
+  "ll": [
+   39.4667,
+   75.9833
+  ],
+  "see": 10,
+  "bed": 11,
+  "lang": 84,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 22.3
+ },
+ {
+  "q": "Q189823",
+  "wv": "Haikou",
+  "ar": "هايكو",
+  "arw": "هايكو (الصين)",
+  "enw": "Haikou",
+  "ll": [
+   20.0428,
+   110.3417
+  ],
+  "see": 37,
+  "bed": 7,
+  "lang": 84,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 22.3
+ },
+ {
+  "q": "Q74957",
+  "wv": "Anshan",
+  "ar": "آنشان",
+  "arw": "آنشان",
+  "enw": "Anshan",
+  "ll": [
+   41.1104,
+   122.9909
+  ],
+  "see": 31,
+  "bed": 13,
+  "lang": 61,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 21.4
+ },
+ {
+  "q": "Q5869",
+  "wv": "Lhasa",
+  "ar": "لاسا",
+  "arw": "لاسا",
+  "enw": "Lhasa (prefecture-level city)",
+  "ll": [
+   29.65,
+   91.1
+  ],
+  "see": 12,
+  "bed": 15,
+  "lang": 121,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 21.1
+ },
+ {
+  "q": "Q16572",
+  "wv": "Guangzhou",
+  "ar": "غوانزو",
+  "arw": "غوانغجو",
+  "enw": "Guangzhou",
+  "ll": [
+   23.133,
+   113.267
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 149,
+  "lvl": "guide",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 21.0
+ },
+ {
+  "q": "Q8686",
+  "wv": "Shanghai",
+  "ar": "شانغهاي",
+  "arw": "شانغهاي",
+  "enw": "Shanghai",
+  "ll": [
+   31.2,
+   121.5
+  ],
+  "see": 7,
+  "bed": 0,
+  "lang": 213,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 20.8
+ },
+ {
+  "q": "Q42200",
+  "wv": "Hainan",
+  "ar": "هاينان",
+  "arw": "هاينان",
+  "enw": "Hainan",
+  "ll": [
+   19.2,
+   109.7
+  ],
+  "see": 5,
+  "bed": 0,
+  "lang": 121,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 20.0
+ },
+ {
+  "q": "Q319804",
+  "wv": "Sanya",
+  "ar": "سانيا",
+  "arw": "سانيا",
+  "enw": "Sanya",
+  "ll": [
+   18.257,
+   109.5028
+  ],
+  "see": 22,
+  "bed": 12,
+  "lang": 58,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 20.0
+ },
+ {
+  "q": "Q16959",
+  "wv": "Urumqi",
+  "ar": "أورومتشي",
+  "arw": "أورومتشي",
+  "enw": "Ürümqi",
+  "ll": [
+   43.825,
+   87.6
+  ],
+  "see": 9,
+  "bed": 13,
+  "lang": 109,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 19.0
+ },
+ {
+  "q": "Q183584",
+  "wv": "Lanzhou",
+  "ar": "لانتشو",
+  "arw": "لانتشو",
+  "enw": "Lanzhou",
+  "ll": [
+   36.0617,
+   103.8318
+  ],
+  "see": 12,
+  "bed": 10,
+  "lang": 93,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 18.9
+ },
+ {
+  "q": "Q1025339",
+  "wv": "Xiamen/Gulangyu",
+  "ar": "جزيرة قولانغيو",
+  "arw": "جزيرة قولانغيو",
+  "enw": "Gulangyu",
+  "ll": [
+   24.4476,
+   118.0625
+  ],
+  "see": 19,
+  "bed": 6,
+  "lang": 38,
+  "lvl": "guide",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 18.8
+ },
+ {
+  "q": "Q956",
+  "wv": "Beijing",
+  "ar": "بكين",
+  "arw": "بكين",
+  "enw": "Beijing",
+  "ll": [
+   39.913,
+   116.391
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 262,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 18.0
+ },
+ {
+  "q": "Q535534",
+  "wv": "Hohhot",
+  "ar": "هوهوت",
+  "arw": "هوهوت",
+  "enw": "Hohhot",
+  "ll": [
+   40.815,
+   111.662
+  ],
+  "see": 14,
+  "bed": 7,
+  "lang": 80,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 17.6
+ },
+ {
+  "q": "Q75091",
+  "wv": "Benxi",
+  "ar": "بنشي",
+  "arw": "بنشي",
+  "enw": "Benxi",
+  "ll": [
+   41.3039,
+   123.7649
+  ],
+  "see": 23,
+  "bed": 4,
+  "lang": 49,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 17.6
+ },
+ {
+  "q": "Q17269",
+  "wv": "Tibet",
+  "ar": "منطقة التبت ذاتية الحكم",
+  "arw": "منطقة التبت ذاتية الحكم",
+  "enw": "Tibet Autonomous Region",
+  "ll": [
+   31.7056,
+   86.9403
+  ],
+  "see": 0,
+  "bed": 0,
+  "lang": 113,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 17.4
+ },
+ {
+  "q": "Q855228",
+  "wv": "Dali",
+  "ar": "دالي",
+  "arw": "دالي (الصين)",
+  "enw": "Dali City",
+  "ll": [
+   25.7003,
+   100.1564
+  ],
+  "see": 19,
+  "bed": 28,
+  "lang": 42,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 17.4
+ },
+ {
+  "q": "Q69060",
+  "wv": "Xining",
+  "ar": "شينينغ",
+  "arw": "شينينغ",
+  "enw": "Xining",
+  "ll": [
+   36.6333,
+   101.7667
+  ],
+  "see": 11,
+  "bed": 9,
+  "lang": 83,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 17.3
+ },
+ {
+  "q": "Q208471",
+  "wv": "Kaifeng",
+  "ar": "كايفنغ",
+  "arw": "كايفنغ",
+  "enw": "Kaifeng",
+  "ll": [
+   34.8,
+   114.3
+  ],
+  "see": 16,
+  "bed": 6,
+  "lang": 62,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 16.6
+ },
+ {
+  "q": "Q211243",
+  "wv": "Yinchuan",
+  "ar": "ينشوان",
+  "arw": "ينشوان",
+  "enw": "Yinchuan",
+  "ll": [
+   38.4667,
+   106.2667
+  ],
+  "see": 12,
+  "bed": 5,
+  "lang": 77,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 15.9
+ },
+ {
+  "q": "Q207692",
+  "wv": "Mount Wuyi",
+  "ar": "جبال وويي",
+  "arw": "جبال وويي",
+  "enw": "Wuyi Mountains",
+  "ll": [
+   27.75,
+   118.02
+  ],
+  "see": 17,
+  "bed": 4,
+  "lang": 52,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 15.5
+ },
+ {
+  "q": "Q12501",
+  "wv": "Great Wall of China",
+  "ar": "سور الصين العظيم",
+  "arw": "سور الصين العظيم",
+  "enw": "Great Wall of China",
+  "ll": [
+   40.6769,
+   117.2319
+  ],
+  "see": 1,
+  "bed": 0,
+  "lang": 178,
+  "lvl": "outline",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 15.4
+ },
+ {
+  "q": "Q58401",
+  "wv": "Shijiazhuang",
+  "ar": "شيجياتشوانغ",
+  "arw": "شيجياتشوانغ",
+  "enw": "Shijiazhuang",
+  "ll": [
+   38.043,
+   114.5
+  ],
+  "see": 10,
+  "bed": 2,
+  "lang": 93,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 15.4
+ },
+ {
+  "q": "Q319114",
+  "wv": "Dunhuang",
+  "ar": "دونهوانغ",
+  "arw": "دونهوانغ",
+  "enw": "Dunhuang",
+  "ll": [
+   40.15,
+   94.6667
+  ],
+  "see": 10,
+  "bed": 9,
+  "lang": 60,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 15.0
+ },
+ {
+  "q": "Q426868",
+  "wv": "Leshan",
+  "ar": "ليشان",
+  "arw": "ليشان",
+  "enw": "Leshan",
+  "ll": [
+   29.5667,
+   103.7667
+  ],
+  "see": 14,
+  "bed": 2,
+  "lang": 43,
+  "lvl": "outline",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 14.8
+ },
+ {
+  "q": "Q500061",
+  "wv": "Pingyao",
+  "ar": "بينغياو",
+  "arw": "بينغياو",
+  "enw": "Pingyao",
+  "ll": [
+   37.1989,
+   112.1767
+  ],
+  "see": 13,
+  "bed": 8,
+  "lang": 43,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 14.4
+ },
+ {
+  "q": "Q11736",
+  "wv": "Tianjin",
+  "ar": "تيانجين",
+  "arw": "تيانجين",
+  "enw": "Tianjin",
+  "ll": [
+   39.433,
+   117.183
+  ],
+  "see": 3,
+  "bed": 0,
+  "lang": 136,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 14.2
+ },
+ {
+  "q": "Q192271",
+  "wv": "Guiyang",
+  "ar": "غوييانغ",
+  "arw": "غوييانغ",
+  "enw": "Guiyang",
+  "ll": [
+   26.5794,
+   106.7079
+  ],
+  "see": 15,
+  "bed": 3,
+  "lang": 87,
+  "lvl": "outline",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 14.2
+ },
+ {
+  "q": "Q868527",
+  "wv": "Turpan",
+  "ar": "توربان",
+  "arw": "توربان",
+  "enw": "Turpan",
+  "ll": [
+   42.9833,
+   89.1833
+  ],
+  "see": 9,
+  "bed": 7,
+  "lang": 60,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 13.9
+ },
+ {
+  "q": "Q92277",
+  "wv": "Jilin (city)",
+  "ar": "مدينة جيلين",
+  "arw": "مدينة جيلين",
+  "enw": "Jilin City",
+  "ll": [
+   43.8461,
+   126.5616
+  ],
+  "see": 12,
+  "bed": 3,
+  "lang": 60,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 13.8
+ },
+ {
+  "q": "Q216059",
+  "wv": "Mount Tai",
+  "ar": "جبل تاي",
+  "arw": "جبل تاي",
+  "enw": "Mount Tai",
+  "ll": [
+   36.2558,
+   117.1075
+  ],
+  "see": 1,
+  "bed": 0,
+  "lang": 64,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 13.7
+ },
+ {
+  "q": "Q34405",
+  "wv": "Jingdezhen",
+  "ar": "جينغدتشن",
+  "arw": "جينغدتشن",
+  "enw": "Jingdezhen",
+  "ll": [
+   29.3,
+   117.2
+  ],
+  "see": 9,
+  "bed": 9,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 13.6
+ },
+ {
+  "q": "Q1012620",
+  "wv": "Jinghong",
+  "ar": "جينغهونغ",
+  "arw": "جينغهونغ",
+  "enw": "Jinghong",
+  "ll": [
+   22,
+   100.8
+  ],
+  "see": 12,
+  "bed": 10,
+  "lang": 28,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 13.5
+ },
+ {
+  "q": "Q72877",
+  "wv": "Datong",
+  "ar": "داتونغ",
+  "arw": "داتونغ",
+  "enw": "Datong",
+  "ll": [
+   40.0908,
+   113.2888
+  ],
+  "see": 13,
+  "bed": 1,
+  "lang": 56,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 13.2
+ },
+ {
+  "q": "Q4111",
+  "wv": "Jiuzhaigou Nature Reserve",
+  "ar": "وادي جيوتشاي",
+  "arw": "وادي جيوتشاي",
+  "enw": "Jiuzhaigou",
+  "ll": [
+   33.44,
+   104
+  ],
+  "see": 0,
+  "bed": 2,
+  "lang": 55,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 13.2
+ },
+ {
+  "q": "Q58178",
+  "wv": "Jiaxing",
+  "ar": "جياشينغ",
+  "arw": "جياشينغ",
+  "enw": "Jiaxing",
+  "ll": [
+   30.7667,
+   120.75
+  ],
+  "see": 11,
+  "bed": 4,
+  "lang": 48,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 12.7
+ },
+ {
+  "q": "Q171943",
+  "wv": "Nanchang",
+  "ar": "نانتشانغ",
+  "arw": "نانتشانغ",
+  "enw": "Nanchang",
+  "ll": [
+   28.6842,
+   115.8872
+  ],
+  "see": 10,
+  "bed": 3,
+  "lang": 90,
+  "lvl": "outline",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 12.5
+ },
+ {
+  "q": "Q59100",
+  "wv": "Shantou",
+  "ar": "شانتو",
+  "arw": "شانتو",
+  "enw": "Shantou",
+  "ll": [
+   23.35,
+   116.6667
+  ],
+  "see": 15,
+  "bed": 1,
+  "lang": 72,
+  "lvl": "outline",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 12.3
+ },
+ {
+  "q": "Q71266",
+  "wv": "Yichang",
+  "ar": "ييتشانغ",
+  "arw": "ييتشانغ",
+  "enw": "Yichang",
+  "ll": [
+   30.7083,
+   111.2803
+  ],
+  "see": 13,
+  "bed": 6,
+  "lang": 51,
+  "lvl": "outline",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 11.4
+ },
+ {
+  "q": "Q599514",
+  "wv": "Kaiping",
+  "ar": "كيانبينغ",
+  "arw": "كيانبينغ",
+  "enw": "Kaiping",
+  "ll": [
+   22.3762,
+   112.6877
+  ],
+  "see": 10,
+  "bed": 4,
+  "lang": 36,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 11.3
+ },
+ {
+  "q": "Q36034",
+  "wv": "Huangshan",
+  "ar": "جبل هوانغشان",
+  "arw": "جبل هوانغشان",
+  "enw": "Huangshan",
+  "ll": [
+   30.1341,
+   118.1638
+  ],
+  "see": 2,
+  "bed": 6,
+  "lang": 61,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 10.9
+ },
+ {
+  "q": "Q718001",
+  "wv": "Fujian Tulou",
+  "ar": "فوجيان تولو",
+  "arw": "تولو فوجيان",
+  "enw": "Fujian tulou",
+  "ll": [
+   24.65,
+   116.95
+  ],
+  "see": 9,
+  "bed": 3,
+  "lang": 38,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 10.8
+ },
+ {
+  "q": "Q42666",
+  "wv": "Shaoxing",
+  "ar": "شاوكسينج",
+  "arw": "شاوكسينج",
+  "enw": "Shaoxing",
+  "ll": [
+   30,
+   120.6
+  ],
+  "see": 10,
+  "bed": 6,
+  "lang": 51,
+  "lvl": "outline",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 10.2
+ },
+ {
+  "q": "Q57719",
+  "wv": "Xuzhou",
+  "ar": "شوزهو",
+  "arw": "شوتشو (مدينة)",
+  "enw": "Xuzhou",
+  "ll": [
+   34.26,
+   117.21
+  ],
+  "see": 10,
+  "bed": 3,
+  "lang": 60,
+  "lvl": "outline",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 10.0
+ },
+ {
+  "q": "Q4187",
+  "wv": "Wulingyuan",
+  "ar": "ولينغيوان",
+  "arw": "ولينغيوان",
+  "enw": "Wulingyuan",
+  "ll": [
+   29.35,
+   110.55
+  ],
+  "see": 4,
+  "bed": 0,
+  "lang": 53,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 9.0
+ },
+ {
+  "q": "Q1165197",
+  "wv": "Danxiashan",
+  "ar": "جبال دانكسيا",
+  "arw": "جبال دانكسيا",
+  "enw": "Mount Danxia",
+  "ll": [
+   25.03,
+   113.74
+  ],
+  "see": 9,
+  "bed": 1,
+  "lang": 21,
+  "lvl": "usable",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 8.7
+ },
+ {
+  "q": "Q134927",
+  "wv": "Emeishan National Park",
+  "ar": "جبل آماي",
+  "arw": "جبل آماي",
+  "enw": "Mount Emei",
+  "ll": [
+   29.5197,
+   103.3325
+  ],
+  "see": 4,
+  "bed": 2,
+  "lang": 52,
+  "lvl": "outline",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 6.6
+ },
+ {
+  "q": "Q1351120",
+  "wv": "Lugu Lake",
+  "ar": "بحيرة لوغو",
+  "arw": "بحيرة لوغو",
+  "enw": "Lugu Lake",
+  "ll": [
+   27.7014,
+   100.7975
+  ],
+  "see": 6,
+  "bed": 1,
+  "lang": 27,
+  "lvl": "outline",
+  "near": [
+   999,
+   ""
+  ],
+  "score": 5.0
+ },
+ {
+  "k": "china_lijiang",
+  "q": "Q205914",
+  "wv": "Lijiang",
+  "ar": "ليجيانغ",
+  "arw": "ليجيانج",
+  "enw": "Lijiang",
+  "ll": [
+   26.8702,
+   100.2344
+  ]
+ },
+ {
+  "k": "china_yangshuo",
+  "q": "Q31358",
+  "wv": "Yangshuo",
+  "ar": "يانغشو",
+  "arw": "",
+  "enw": "Yangshuo County",
+  "ll": [
+   24.7811,
+   110.4903
+  ]
+ },
+ {
+  "k": "china_zhangjiajie",
+  "q": "Q197379",
+  "wv": "Zhangjiajie",
+  "ar": "تشانغجياجيه",
+  "arw": "تشانغجياجيه",
+  "enw": "Zhangjiajie",
+  "ll": [
+   29.1232,
+   110.4837
+  ]
+ },
+ {
+  "k": "china_chongqing",
+  "q": "Q11725",
+  "wv": "Chongqing",
+  "ar": "تشونغتشينغ",
+  "arw": "تشونغتشينغ",
+  "enw": "Chongqing",
+  "ll": [
+   29.5583,
+   106.5667
+  ]
+ },
+ {
+  "k": "china_xiamen",
+  "q": "Q68744",
+  "wv": "Xiamen",
+  "ar": "شيامن",
+  "arw": "شيامن",
+  "enw": "Xiamen",
+  "ll": [
+   24.4798,
+   118.0894
+  ]
+ },
+ {
+  "k": "china_shenzhen",
+  "q": "Q15174",
+  "wv": "Shenzhen",
+  "ar": "شنجن",
+  "arw": "شنجن (الصين)",
+  "enw": "Shenzhen",
+  "ll": [
+   22.55,
+   114.1
+  ]
+ },
+ {
+  "k": "china_suzhou",
+  "q": "Q42622",
+  "wv": "Suzhou",
+  "ar": "سوجو",
+  "arw": "سوجو (مدينة)",
+  "enw": "Suzhou",
+  "ll": [
+   31.3023,
+   120.6215
+  ]
+ }
+]

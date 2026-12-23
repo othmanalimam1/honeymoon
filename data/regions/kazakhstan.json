@@ -1,0 +1,837 @@
+[
+ {
+  "k": "kazakhstan_almaty",
+  "n": "ألماتي",
+  "tx": 1,
+  "city": "ألماتي",
+  "ll": [
+   43.2775,
+   76.8958
+  ],
+  "f": [
+   "تلفريك كوك توبي",
+   "منتجع شيمبولاك",
+   "بحيرة ألماتي الكبرى"
+  ],
+  "v": "مدينة تحت جبال ثلجية: تلفريك وبحيرات قريبة صيفًا وتزلج شتاءً.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Astra Hotel",
+    "tier": 2,
+    "p": "B&B double US$80",
+    "u": "https://astra-hotel.kz/",
+    "su": "",
+    "ll": [
+     43.2719,
+     76.9379
+    ]
+   },
+   {
+    "n": "Hotel Berkana",
+    "tier": 2,
+    "p": "B&B double US$60",
+    "u": "",
+    "su": "",
+    "ll": [
+     43.2579,
+     76.9368
+    ]
+   },
+   {
+    "n": "Kazakhstan Hotel",
+    "tier": 2,
+    "p": "B&B double US$100",
+    "u": "https://www.kazakhstanhotel.kz/",
+    "su": "",
+    "ll": [
+     43.2449,
+     76.9577
+    ]
+   },
+   {
+    "n": "Holiday Inn Almaty",
+    "tier": 3,
+    "p": "B&B double US$150",
+    "u": "https://holidayalmaty.com/",
+    "su": "",
+    "ll": [
+     43.2333,
+     76.9392
+    ]
+   },
+   {
+    "n": "Intercontinental Almaty",
+    "tier": 3,
+    "p": "B&B double US$300",
+    "u": "https://www.ihg.com/intercontinental/hotels/gb/en/almaty/alaha/hoteldetail",
+    "su": "",
+    "ll": [
+     43.2358,
+     76.9401
+    ]
+   },
+   {
+    "n": "Rahat Palace Hotel",
+    "tier": 3,
+    "p": "B&B double US$150",
+    "u": "https://rahatpalace.com/",
+    "su": "",
+    "ll": [
+     43.2372,
+     76.9165
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Medeu",
+    "ll": [
+     43.1575,
+     77.05861
+    ]
+   },
+   {
+    "n": "Shymbulak",
+    "ll": [
+     43.12806,
+     77.08083
+    ]
+   },
+   {
+    "n": "Big Almaty Lake",
+    "ll": [
+     43.0506,
+     76.985
+    ]
+   },
+   {
+    "n": "Central State Museum of Kazakhstan",
+    "ll": [
+     43.23583,
+     76.95083
+    ]
+   },
+   {
+    "n": "Park of 28 Panfilov Guardsmen",
+    "ll": [
+     43.25889,
+     76.95306
+    ]
+   },
+   {
+    "n": "Museum of Archeology",
+    "ll": [
+     43.2463,
+     76.9531
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Almaty"
+  ],
+  "auto": 1,
+  "q": "Q35493",
+  "arw": "ألماتي",
+  "t": [
+   1,
+   3,
+   10,
+   18,
+   23,
+   28,
+   31,
+   30,
+   25,
+   17,
+   8,
+   2
+  ],
+  "r": [
+   6,
+   7,
+   9,
+   10,
+   9,
+   7,
+   7,
+   5,
+   3,
+   6,
+   7,
+   7
+  ],
+  "st": "Almaty (1991–2020, extremes 1879–present) — Pogoda.ru",
+  "u": "https://en.wikipedia.org/wiki/Almaty#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Almaty_K%C3%B6k_T%C3%B6be.jpg/960px-Almaty_K%C3%B6k_T%C3%B6be.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Almaty_K%C3%B6k_T%C3%B6be.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "kazakhstan_astana",
+  "n": "أستانا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   51.1667,
+   71.4167
+  ],
+  "f": [
+   "برج بايتيريك",
+   "خيمة خان شاتير",
+   "ممشى نهر إيشيم"
+  ],
+  "v": "عاصمة حديثة بعمارة لافتة ومراكز تسوق، وشتاؤها شديد البرودة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Ibis Astana Hotel",
+    "tier": 1,
+    "p": "US$35",
+    "u": "https://all.accor.com/hotel/8474/index.en.shtml",
+    "su": "",
+    "ll": [
+     51.13657,
+     71.4681
+    ]
+   },
+   {
+    "n": "Absolute Hotel",
+    "tier": 2,
+    "p": "B&B double US$43",
+    "u": "https://absolutehotel.kz/",
+    "su": "",
+    "ll": [
+     51.18,
+     71.417
+    ]
+   },
+   {
+    "n": "Hotel Altyn Dala",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     51.16481,
+     71.41232
+    ]
+   },
+   {
+    "n": "Uyutnaya",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     51.17362,
+     71.44775
+    ]
+   },
+   {
+    "n": "Hotel Duman",
+    "tier": 3,
+    "p": "B&B double from US$44",
+    "u": "http://en.hoteldumanastana.com",
+    "su": "",
+    "ll": [
+     51.149,
+     71.516
+    ]
+   },
+   {
+    "n": "Rixos President Astana Hotel",
+    "tier": 3,
+    "p": "B&B double from US$118",
+    "u": "https://allinclusive-collection.com/en/hotel/rixos-president-astana/",
+    "su": "",
+    "ll": [
+     51.1335,
+     71.42126
+    ]
+   },
+   {
+    "n": "Radisson Hotel Astana",
+    "tier": 3,
+    "p": "B&B double from US$78",
+    "u": "https://www.radissonhotels.com/en-us/hotels/radisson-astana",
+    "su": "",
+    "ll": [
+     51.15954,
+     71.41169
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Palace of Peace and Reconciliation",
+    "ll": [
+     51.12306,
+     71.46361
+    ]
+   },
+   {
+    "n": "KazMunayGas Palace",
+    "ll": [
+     51.13124,
+     71.41217
+    ]
+   },
+   {
+    "n": "The Triumph of Astana",
+    "ll": [
+     51.14022,
+     71.41495
+    ]
+   },
+   {
+    "n": "Shabyt palace",
+    "ll": [
+     51.1227,
+     71.47275
+    ]
+   },
+   {
+    "n": "Palace of Independence",
+    "ll": [
+     51.12222,
+     71.47083
+    ]
+   },
+   {
+    "n": "Ak Orda presidential palace",
+    "ll": [
+     51.12583,
+     71.44639
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Astana"
+  ],
+  "auto": 1,
+  "q": "Q1520",
+  "arw": "آستانا",
+  "t": [
+   -10,
+   -9,
+   -1,
+   12,
+   21,
+   26,
+   27,
+   26,
+   19,
+   10,
+   -1,
+   -8
+  ],
+  "r": [
+   6,
+   5,
+   5,
+   5,
+   7,
+   7,
+   8,
+   5,
+   4,
+   6,
+   7,
+   7
+  ],
+  "st": "Astana (1991–2020, extremes 1881–present) — Pogoda.ru.net,NOAA",
+  "u": "https://en.wikipedia.org/wiki/Astana#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/en/thumb/6/66/Central_Downtown_Astana_2.jpg/960px-Central_Downtown_Astana_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Central_Downtown_Astana_2.jpg"
+  ],
+  "imgt": "Bayterek Tower",
+  "tg": [
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "kazakhstan_shymkent",
+  "n": "شيمكنت",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   42.3167,
+   69.5958
+  ],
+  "f": [
+   "محمية أكسو جاباغلي",
+   "حدائق المدينة",
+   "الأسواق"
+  ],
+  "v": "مدينة جنوبية دافئة وقريبة من محمية أكسو جاباغلي الجبلية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Nurotau",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.31501,
+     69.61265
+    ]
+   },
+   {
+    "n": "Hotel Ordabasy",
+    "tier": 2,
+    "p": "Double 6400&nbsp;tenge/night",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.31031,
+     69.60005
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Shymkent hillfort Shym-Qala",
+    "ll": [
+     42.30626,
+     69.59511
+    ]
+   },
+   {
+    "n": "Museum of Turkestan Region",
+    "ll": [
+     42.38299,
+     69.62801
+    ]
+   },
+   {
+    "n": "Art museum",
+    "ll": [
+     42.33203,
+     69.59208
+    ]
+   },
+   {
+    "n": "Private Carpet Museum",
+    "ll": [
+     42.32028,
+     69.59922
+    ]
+   },
+   {
+    "n": "Shymkent Zoo",
+    "ll": [
+     42.37699,
+     69.62809
+    ]
+   },
+   {
+    "n": "Park Ken-Baba",
+    "ll": [
+     42.31884,
+     69.60541
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Shymkent"
+  ],
+  "auto": 1,
+  "q": "Q485496",
+  "arw": "شيمكنت",
+  "t": [
+   5,
+   7,
+   14,
+   21,
+   26,
+   32,
+   34,
+   33,
+   28,
+   20,
+   12,
+   7
+  ],
+  "r": [
+   10,
+   10,
+   9,
+   9,
+   7,
+   4,
+   2,
+   1,
+   1,
+   4,
+   7,
+   9
+  ],
+  "st": "Shymkent (1991–2020, extremes 1939–present) — Pogoda.ru.net",
+  "u": "https://en.wikipedia.org/wiki/Shymkent#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Shymkent_independence_square_in_2023.jpg/960px-Shymkent_independence_square_in_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Shymkent_independence_square_in_2023.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "kazakhstan_ustkamenogorsk",
+  "n": "أوسكمان",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   49.95,
+   82.6167
+  ],
+  "f": [
+   "جبال ألتاي",
+   "بحيرة ماركاكول",
+   "بحيرات سيبين"
+  ],
+  "v": "بوابة جبال ألتاي وبحيراتها في الشرق، لمحبي الطبيعة البعيدة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Mereke Hotel",
+    "tier": 2,
+    "p": "15,081 tenge",
+    "u": "https://merekehotel.kz/",
+    "su": "",
+    "ll": [
+     49.97744,
+     82.60658
+    ]
+   },
+   {
+    "n": "Dedeman Oskemen Tavros Hotel",
+    "tier": 2,
+    "p": "33,095 tenge",
+    "u": "https://www.dedeman.com/EN/7-Hotels-Resorts/291-Dedeman-Oskemen-Tavros/",
+    "su": "",
+    "ll": [
+     49.94184,
+     82.62776
+    ]
+   },
+   {
+    "n": "Shiny River Hotel",
+    "tier": 2,
+    "p": "33,932 tenge",
+    "u": "http://shinyriverhotel.kz/placement-ru/",
+    "su": "",
+    "ll": [
+     49.95462,
+     82.61028
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Vostochno-Kazakhstanskiy \"Museum of Art\"",
+    "ll": [
+     49.9492,
+     82.6188
+    ]
+   },
+   {
+    "n": "Museum of Local Lore",
+    "ll": [
+     49.9466,
+     82.6215
+    ]
+   },
+   {
+    "n": "Ethnography Museum",
+    "ll": [
+     49.9471,
+     82.6192
+    ]
+   },
+   {
+    "n": "Zhastar park",
+    "ll": [
+     49.9478,
+     82.6212
+    ]
+   },
+   {
+    "n": "Etno Park",
+    "ll": [
+     49.933,
+     82.6159
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ust-Kamenogorsk"
+  ],
+  "auto": 1,
+  "q": "Q162548",
+  "arw": "أوسكمان",
+  "t": [
+   -10,
+   -7,
+   0,
+   14,
+   22,
+   26,
+   28,
+   27,
+   21,
+   12,
+   1,
+   -7
+  ],
+  "r": [
+   7,
+   6,
+   7,
+   7,
+   7,
+   8,
+   9,
+   6,
+   6,
+   8,
+   9,
+   8
+  ],
+  "st": "Oskemen (1991-2020, extremes 1895-present) — Pogoda.ru.net",
+  "u": "https://en.wikipedia.org/wiki/Oskemen#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0_%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA.jpg/960px-%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0_%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0_%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA.jpg"
+  ],
+  "tg": [
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "kazakhstan_aktau",
+  "n": "أكتاو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.65,
+   51.15
+  ],
+  "f": [
+   "ممشى بحر قزوين",
+   "تكوينات بوزجيرا",
+   "صحراء مانغيستاو"
+  ],
+  "v": "مدينة على بحر قزوين وبوابة تكوينات مانغيستاو الصحراوية البيضاء.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Renaissance Aktau Hotel",
+    "tier": 3,
+    "p": "17013 tenge",
+    "u": "https://www.marriott.com/hotels/travel/scobr-renaissance-aktau-hotel/",
+    "su": "",
+    "ll": [
+     43.64545,
+     51.15144
+    ]
+   },
+   {
+    "n": "Grand Victory Hotel",
+    "tier": 3,
+    "p": "25726 tenge",
+    "u": "https://grandhotelvictory.kz/",
+    "su": "",
+    "ll": [
+     43.66341,
+     51.14058
+    ]
+   },
+   {
+    "n": "Chagala Aktau Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://cocrealty.kz/en",
+    "su": "",
+    "ll": [
+     43.63059,
+     51.18289
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Karagiye",
+    "ll": [
+     43.4,
+     51.79
+    ]
+   },
+   {
+    "n": "Ustyurt Nature Reserve",
+    "ll": [
+     43.22889,
+     54.65389
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Aktau"
+  ],
+  "auto": 1,
+  "q": "Q198989",
+  "arw": "أكتاو",
+  "t": [
+   2,
+   4,
+   10,
+   17,
+   24,
+   29,
+   32,
+   31,
+   25,
+   18,
+   9,
+   4
+  ],
+  "r": [
+   5,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   1,
+   2,
+   2,
+   4,
+   5
+  ],
+  "st": "Aktau (1991–2020, extremes 1960–present) — Pogoda.ru.net",
+  "u": "https://en.wikipedia.org/wiki/Aktau#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Aktau_panorama_at_day.jpg/960px-Aktau_panorama_at_day.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Aktau_panorama_at_day.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "kazakhstan_charyncanyon",
+  "n": "وادي تشارين",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.36,
+   79.09
+  ],
+  "f": [
+   "وادي القلاع",
+   "نهر تشارين",
+   "بحيرات كولساي القريبة"
+  ],
+  "v": "وادٍ صخري أحمر شرق ألماتي، يُزار في يوم طويل أو مع بحيرات كولساي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [],
+  "s": [
+   {
+    "n": "Valley of Castles",
+    "ll": [
+     43.35304,
+     79.06783
+    ]
+   },
+   {
+    "n": "Yellow canyon lookout",
+    "ll": [
+     43.35406,
+     79.07122
+    ]
+   },
+   {
+    "n": "Viewpoint from the other side",
+    "ll": [
+     43.36658,
+     79.11342
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Charyn_Canyon"
+  ],
+  "auto": 1,
+  "q": "Q4507523",
+  "arw": "",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Charyn_Canyon_-_3.jpg/960px-Charyn_Canyon_-_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Charyn_Canyon_-_3.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "kazakhstan_burabay",
+  "n": "بوراباي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   53.08,
+   70.31
+  ],
+  "f": [
+   "بحيرة بوراباي",
+   "صخرة جومباكتاس",
+   "مسارات الغابة"
+  ],
+  "v": "بحيرات وصخور وغابات صنوبر شمال أستانا، منتجع صيفي معروف.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [],
+  "s": [
+   {
+    "n": "Burabay National Park",
+    "ll": [
+     53.08333,
+     70.3
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Burabay_National_Park"
+  ],
+  "auto": 1,
+  "q": "Q4099294",
+  "arw": "",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/%D0%9E%D0%BA%D0%B6%D0%B5%D1%82%D0%BF%D0%B5%D1%81_%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B5.jpg/960px-%D0%9E%D0%BA%D0%B6%D0%B5%D1%82%D0%BF%D0%B5%D1%81_%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BA%D0%B6%D0%B5%D1%82%D0%BF%D0%B5%D1%81_%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B5.jpg"
+  ],
+  "tg": []
+ }
+]
