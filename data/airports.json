@@ -2437,5 +2437,303 @@ null
 "Inverness Airport",
 null
 ]
+],
+"georgia_kutaisi": [
+[
+"KUT",
+"David the Builder Kutaisi International Airport",
+19
+]
+],
+"azerbaijan_lankaran": [
+[
+"GYD",
+"Heydar Aliyev International Airport",
+217
+]
+],
+"azerbaijan_quba": [
+[
+"GYD",
+"Heydar Aliyev International Airport",
+163
+]
+],
+"uae_liwaoasis": [
+[
+"AUH",
+"Zayed International Airport",
+170
+]
+],
+"saudi_dammam": [
+[
+"DMM",
+"King Fahd International Airport",
+45
+]
+],
+"saudi_hofuf": [
+[
+"HOF",
+"Al-Ahsa International Airport",
+15
+]
+],
+"oman_sur": [
+[
+"MCT",
+"Muscat International Airport",
+171
+]
+],
+"jordan_jerash": [
+[
+"AMM",
+"Queen Alia International Airport",
+null
+]
+],
+"jordan_dananaturereserve": [
+[
+"AMM",
+"Queen Alia International Airport",
+121
+]
+],
+"jordan_ajlun": [
+[
+"AMM",
+"Queen Alia International Airport",
+null
+]
+],
+"egypt_alexandria": [
+[
+"HBE",
+"Alexandria International Airport",
+36
+]
+],
+"egypt_elgouna": [
+[
+"HRG",
+"Hurghada International Airport",
+26
+]
+],
+"egypt_portghalib": [
+[
+"RMF",
+"Marsa Alam International Airport",
+5
+]
+],
+"morocco_tangier": [
+[
+"TNG",
+"Tangier Ibn Battuta Airport",
+11
+]
+],
+"morocco_rabat": [
+[
+"RBA",
+"Rabat-Salé Airport",
+11
+]
+],
+"morocco_casablanca": [
+[
+"CMN",
+"Mohammed V International Airport",
+31
+]
+],
+"morocco_meknes": [
+[
+"FEZ",
+"Fes Saïss International Airport",
+53
+]
+],
+"morocco_agadir": [
+[
+"AGA",
+"Al Massira Airport",
+22
+]
+],
+"morocco_ouarzazate": [
+[
+"OZZ",
+"Ouarzazate International Airport",
+3
+]
+],
+"morocco_ifrane": [
+[
+"FEZ",
+"Fes Saïss International Airport",
+46
+]
+],
+"bosnia_konjic": [
+[
+"SJJ",
+"Sarajevo International Airport",
+35
+]
+],
+"georgia_borjomi": [
+[
+"TBS",
+"Tbilisi International Airport",
+null
+],
+[
+"KUT",
+"David the Builder Kutaisi International Airport",
+83
+]
+],
+"azerbaijan_ganja": [
+[
+"GYD",
+"Heydar Aliyev International Airport",
+null
+],
+[
+"GNJ",
+"Ganja International Airport",
+7
+]
+],
+"uae_sharjah": [
+[
+"SHJ",
+"Sharjah International Airport",
+null
+],
+[
+"DXB",
+"Dubai International Airport",
+12
+]
+],
+"uae_alain": [
+[
+"DXB",
+"Dubai International Airport",
+null
+],
+[
+"AAN",
+"Al Ain International Airport",
+15
+]
+],
+"uae_fujairah": [
+[
+"DXB",
+"Dubai International Airport",
+null
+],
+[
+"FJR",
+"Fujairah International Airport",
+18
+]
+],
+"uae_hatta": [
+[
+"DXB",
+"Dubai International Airport",
+null
+]
+],
+"oman_khasab": [
+[
+"MCT",
+"Muscat International Airport",
+null
+],
+[
+"KHS",
+"Khasab Airport",
+2
+]
+],
+"egypt_elalamein": [
+[
+"HBE",
+"Alexandria International Airport",
+null
+],
+[
+"DBB",
+"El Alamein International Airport",
+48
+]
+],
+"morocco_tetouan": [
+[
+"TNG",
+"Tangier Ibn Battuta Airport",
+null
+],
+[
+"TTU",
+"Sania Ramel Airport",
+5
+]
+],
+"morocco_merzouga": [
+[
+"FEZ",
+"Fes Saïss International Airport",
+null
+],
+[
+"ERH",
+"Moulay Ali Cherif Airport",
+null
+]
+],
+"bosnia_bihac": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+],
+[
+"BNX",
+"Banja Luka International Airport",
+114
+]
+],
+"bosnia_jajce": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+],
+[
+"BNX",
+"Banja Luka International Airport",
+67
+]
+],
+"bosnia_trebinje": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+],
+[
+"OMO",
+"Mostar International Airport",
+76
+]
 ]
 }

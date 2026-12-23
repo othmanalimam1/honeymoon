@@ -508,5 +508,311 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sighnagi_2009.jpg/960px-Sighnagi_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "https://commons.wikimedia.org/wiki/File:Sighnagi_2009.jpg"
   ]
+ },
+ {
+  "k": "georgia_kutaisi",
+  "n": "كوتايسي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   42.25,
+   42.7
+  ],
+  "f": [
+   "كهف بروميثيوس",
+   "وادي مارتفيلي والقوارب",
+   "محمية ساتابليا"
+  ],
+  "v": "ثاني أشهر مدن جورجيا، قاعدة هادئة لكهوف وشلالات غرب البلاد وأسعارها أقل من تبليسي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Medico & Suliko Guest House",
+    "tier": 1,
+    "p": "Dorm: 15 lari. Double room: 20 lari. Dinner: 10 lari. Breakf",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.26773,
+     42.71585
+    ]
+   },
+   {
+    "n": "Gelati Guest House",
+    "tier": 1,
+    "p": "incl. breakfast 35 lari (2013?)",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Guesthouse Zelimkhani",
+    "tier": 1,
+    "p": "50 lari per night incl. breakfast",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Kolkha",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.2439,
+     42.7122
+    ]
+   },
+   {
+    "n": "Hotel Oazis",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.27297,
+     42.70543
+    ]
+   },
+   {
+    "n": "Hotel Tirifiholiday",
+    "tier": 2,
+    "p": "20-120 lari",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.2555,
+     42.664
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Uqimerioni Fortress",
+    "ll": [
+     42.27734,
+     42.70546
+    ]
+   },
+   {
+    "n": "Parliament of Georgia",
+    "ll": [
+     42.26467,
+     42.65948
+    ]
+   },
+   {
+    "n": "White Bridge",
+    "ll": [
+     42.26873,
+     42.70039
+    ]
+   },
+   {
+    "n": "Soviet Mural",
+    "ll": [
+     42.25834,
+     42.66864
+    ]
+   },
+   {
+    "n": "Small Local History museum",
+    "ll": [
+     42.2716,
+     42.70607
+    ]
+   },
+   {
+    "n": "Geguti Palace",
+    "ll": [
+     42.17194,
+     42.68111
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kutaisi"
+  ],
+  "auto": 1,
+  "q": "Q172415",
+  "arw": "كوتايسي",
+  "t": [
+   10,
+   11,
+   15,
+   20,
+   25,
+   28,
+   29,
+   30,
+   27,
+   22,
+   16,
+   12
+  ],
+  "r": [
+   13,
+   11,
+   13,
+   10,
+   9,
+   9,
+   9,
+   7,
+   8,
+   10,
+   10,
+   11
+  ],
+  "st": "Kutaisi (normals 1991–2020 extremes 1981-2020) — NOAA NCEI",
+  "u": "https://en.wikipedia.org/wiki/Kutaisi#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Downtown_Kutaisi_%26_White_Bridge_as_seen_from_Mt_Gora_%28August_2011%29-cropped.jpg/960px-Downtown_Kutaisi_%26_White_Bridge_as_seen_from_Mt_Gora_%28August_2011%29-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Downtown_Kutaisi_%26_White_Bridge_as_seen_from_Mt_Gora_%28August_2011%29-cropped.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "georgia_borjomi",
+  "n": "بورجومي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.8333,
+   43.3833
+  ],
+  "f": [
+   "حديقة بورجومي المركزية",
+   "متنزه بورجومي خاراغاولي الوطني",
+   "منتجع باكورياني القريب للثلج"
+  ],
+  "v": "بلدة جبلية هادئة بين الغابات، معروفة بالمياه المعدنية والهواء النقي، وقريبة من منتجع باكورياني.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Green Rose Guest House",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     41.84278,
+     43.38018
+    ]
+   },
+   {
+    "n": "Tamarioni",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     41.84286,
+     43.38068
+    ]
+   },
+   {
+    "n": "Fridon",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     41.84199,
+     43.38044
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Romanov Palace",
+    "ll": [
+     41.82796,
+     43.36427
+    ]
+   },
+   {
+    "n": "Blue Palace \"Firuza\"",
+    "ll": [
+     41.83655,
+     43.39006
+    ]
+   },
+   {
+    "n": "Borjomi Central Park",
+    "ll": [
+     41.83632,
+     43.39135
+    ]
+   },
+   {
+    "n": "Natural Hot Pools",
+    "ll": [
+     41.81605,
+     43.40375
+    ]
+   },
+   {
+    "n": "Borjomi Cable Car",
+    "ll": [
+     41.83607,
+     43.39054
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Borjomi"
+  ],
+  "auto": 1,
+  "q": "Q208352",
+  "arw": "بورجومي",
+  "t": [
+   5,
+   7,
+   12,
+   17,
+   22,
+   26,
+   28,
+   30,
+   25,
+   19,
+   11,
+   6
+  ],
+  "r": [
+   8,
+   7,
+   10,
+   10,
+   13,
+   10,
+   7,
+   7,
+   7,
+   9,
+   8,
+   7
+  ],
+  "st": "Borjomi (elev. 794m ASL) (1991–2020) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Borjomi#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Panorama_of_Borjomi_from_the_cable_car.jpg/960px-Panorama_of_Borjomi_from_the_cable_car.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Panorama_of_Borjomi_from_the_cable_car.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
  }
 ]

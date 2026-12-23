@@ -716,5 +716,292 @@
     "q": "Taybet Zaman Hotel and Resort Petra"
    }
   ]
+ },
+ {
+  "k": "jordan_jerash",
+  "n": "جرش",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   32.2723,
+   35.8914
+  ],
+  "f": [
+   "شارع الأعمدة",
+   "الساحة البيضاوية",
+   "المسرح الجنوبي"
+  ],
+  "v": "من أكمل المدن الرومانية الباقية، رحلة سهلة من عمّان لنصف يوم أو يوم.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hadrian's Gate Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     32.27232,
+     35.89225
+    ]
+   },
+   {
+    "n": "The Olive Branch",
+    "tier": 2,
+    "p": "5&nbsp;JD for the campground",
+    "u": "",
+    "su": "",
+    "ll": [
+     32.29617,
+     35.85504
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Jerash Archaeological Museum",
+    "ll": [
+     32.27196,
+     35.89017
+    ]
+   },
+   {
+    "n": "Hadrian's Arch",
+    "ll": [
+     32.27226,
+     35.89131
+    ]
+   },
+   {
+    "n": "Hippodrome",
+    "ll": [
+     32.27359,
+     35.89068
+    ]
+   },
+   {
+    "n": "Oval Plaza",
+    "ll": [
+     32.27759,
+     35.89077
+    ]
+   },
+   {
+    "n": "South Theater",
+    "ll": [
+     32.2767,
+     35.88928
+    ]
+   },
+   {
+    "n": "The Cardo (Maximus)",
+    "ll": [
+     32.27932,
+     35.8917
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Jerash"
+  ],
+  "auto": 1,
+  "q": "Q31565",
+  "arw": "جرش",
+  "t": [
+   13,
+   14,
+   17,
+   22,
+   27,
+   30,
+   31,
+   31,
+   30,
+   27,
+   21,
+   15
+  ],
+  "r": null,
+  "st": "Jerash, Jordan (648M) — climate Data",
+  "u": "https://en.wikipedia.org/wiki/Jerash#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Oval_Plaza_%28Forum_Romanum%2C_Gerasa_-_Jerash%2C_Jordan%29_-_%D8%B3%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9%2C_%D8%AC%D8%B1%D8%B4.jpg/960px-Oval_Plaza_%28Forum_Romanum%2C_Gerasa_-_Jerash%2C_Jordan%29_-_%D8%B3%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9%2C_%D8%AC%D8%B1%D8%B4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Oval_Plaza_%28Forum_Romanum%2C_Gerasa_-_Jerash%2C_Jordan%29_-_%D8%B3%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9%2C_%D8%AC%D8%B1%D8%B4.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "jordan_dananaturereserve",
+  "n": "محمية ضانا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   30.6836,
+   35.6169
+  ],
+  "f": [
+   "قرية ضانا الحجرية",
+   "مسارات مشي في الوادي",
+   "إطلالات على وادي عربة"
+  ],
+  "v": "محمية جبلية بين عمّان والبتراء، للمشي والهدوء والمبيت في نزل بيئي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Dana Tower Hotel",
+    "tier": 2,
+    "p": "8/12/22&nbsp;JD simple/single/double +3&nbsp;JD breakfast, a",
+    "u": "http://dana-tower-hotel.com/en/index.html",
+    "su": "",
+    "ll": [
+     30.67567,
+     35.60932
+    ]
+   },
+   {
+    "n": "Dana Moon Hotel",
+    "tier": 2,
+    "p": "From 10&nbsp;JD for a double in low-season",
+    "u": "https://www.facebook.com/Dana-Moon-Hotel-232804757122069/",
+    "su": "",
+    "ll": [
+     30.67474,
+     35.61055
+    ]
+   },
+   {
+    "n": "Dana Hotel",
+    "tier": 2,
+    "p": "From 10-15&nbsp;JD",
+    "u": "https://www.facebook.com/Dana.Hotel.Jordan",
+    "su": "",
+    "ll": [
+     30.67515,
+     35.61011
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Dana_Nature_Reserve"
+  ],
+  "auto": 1,
+  "q": "Q864750",
+  "arw": "محمية ضانا للمحيط الحيوي",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Dana_Reserve_02.jpg/960px-Dana_Reserve_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Dana_Reserve_02.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "jordan_ajlun",
+  "n": "عجلون",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   32.3336,
+   35.7522
+  ],
+  "f": [
+   "قلعة عجلون",
+   "تلفريك عجلون",
+   "محمية غابات عجلون"
+  ],
+  "v": "تلال خضراء وغابات شمال الأردن، جوها ألطف من عمّان في الصيف.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Qalet Al Jabal Hotel",
+    "tier": 2,
+    "p": "28/38&nbsp;JD single/double",
+    "u": "",
+    "su": "",
+    "ll": [
+     32.33102,
+     35.738
+    ]
+   },
+   {
+    "n": "Aljun Hotel",
+    "tier": 2,
+    "p": "28&nbsp;JD",
+    "u": "",
+    "su": "",
+    "ll": [
+     32.32974,
+     35.73445
+    ]
+   },
+   {
+    "n": "Aljun Forest Reserve Cabins",
+    "tier": 2,
+    "p": "Campground 15-20&nbsp;JD/person, double from 70&nbsp;JD",
+    "u": "http://www.wildjordan.com/eco-tourism-section/ajloun-forest-reserve",
+    "su": "",
+    "ll": [
+     32.38105,
+     35.76417
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Ajlun Castle",
+    "ll": [
+     32.32521,
+     35.72728
+    ]
+   },
+   {
+    "n": "Ajlun Nature Reserve",
+    "ll": [
+     32.38465,
+     35.75837
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ajlun"
+  ],
+  "auto": 1,
+  "q": "Q1141858",
+  "arw": "عجلون",
+  "t": [
+   12,
+   13,
+   16,
+   21,
+   26,
+   29,
+   30,
+   30,
+   29,
+   26,
+   20,
+   14
+  ],
+  "r": null,
+  "st": "Ajloun — ",
+  "u": "https://en.wikipedia.org/wiki/Ajloun#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Ajlun_from_Ajlun_Castle.jpg/960px-Ajlun_from_Ajlun_Castle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ajlun_from_Ajlun_Castle.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ]
  }
 ]

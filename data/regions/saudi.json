@@ -904,5 +904,198 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Riyadh_Region_-_Ad_Diriyah.svg/960px-Riyadh_Region_-_Ad_Diriyah.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "https://commons.wikimedia.org/wiki/File:Riyadh_Region_-_Ad_Diriyah.svg"
   ]
+ },
+ {
+  "k": "saudi_dammam",
+  "n": "الدمام والخبر",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   26.2833,
+   50.2
+  ],
+  "f": [
+   "كورنيش الخبر",
+   "مركز إثراء في الظهران",
+   "شاطئ نصف القمر"
+  ],
+  "v": "واجهات بحرية ومولات وكافيهات على الخليج، وجسر الملك فهد إلى البحرين قريب.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Sheraton Dammam Hotel And Towers Hotel",
+    "tier": 2,
+    "p": "Prices from 500 SR (130 USD)",
+    "u": "http://www.sheratondammam.com",
+    "su": "",
+    "ll": [
+     26.45262,
+     50.12024
+    ]
+   },
+   {
+    "n": "Swiss Spirit Hotel & Suites Corniche Dammam",
+    "tier": 2,
+    "p": "From SR 311 per night",
+    "u": "https://swissinternationalhotels.com/alhamra-dammam",
+    "su": "",
+    "ll": [
+     26.43867,
+     50.10364
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Dammam Corniche",
+    "ll": [
+     26.4657,
+     50.1108
+    ]
+   },
+   {
+    "n": "Al Morjan island",
+    "ll": [
+     26.48382,
+     50.10557
+    ]
+   },
+   {
+    "n": "Prince Mohammed Bin Fadh Stadium",
+    "ll": [
+     26.4272,
+     50.1141
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Dammam"
+  ],
+  "auto": 1,
+  "q": "Q160320",
+  "arw": "الدمام",
+  "t": [
+   22,
+   24,
+   29,
+   35,
+   41,
+   44,
+   45,
+   45,
+   42,
+   37,
+   29,
+   23
+  ],
+  "r": [
+   2,
+   2,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ],
+  "st": "Dammam (1991–2020) — World Meteorological Organization,",
+  "u": "https://en.wikipedia.org/wiki/Dammam#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/%D9%88%D8%B3%D8%B7_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85.jpg/960px-%D9%88%D8%B3%D8%B7_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:%D9%88%D8%B3%D8%B7_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85.jpg"
+  ],
+  "tg": [
+   "بحر"
+  ]
+ },
+ {
+  "k": "saudi_hofuf",
+  "n": "الأحساء",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   25.3833,
+   49.5833
+  ],
+  "f": [
+   "جبل القارة وكهوفه",
+   "سوق القيصرية",
+   "واحة النخيل والعيون"
+  ],
+  "v": "أكبر واحات النخيل، على قائمة اليونسكو، بعيون ماء وأسواق شعبية وجبل بكهوف باردة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Al Ahsa InterContinental",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.ihg.com/intercontinental/hotels/gb/en/al-ahsa/hofha/hoteldetail",
+    "su": "",
+    "ll": [
+     25.38753,
+     49.58155
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Qasr Ibrahim",
+    "ll": [
+     25.37891,
+     49.58683
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Hofuf"
+  ],
+  "auto": 1,
+  "q": "Q27136",
+  "arw": "الهفوف",
+  "t": [
+   22,
+   25,
+   30,
+   36,
+   42,
+   45,
+   46,
+   46,
+   43,
+   38,
+   29,
+   24
+  ],
+  "r": [
+   2,
+   2,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ],
+  "st": "Al Ahsa (1991–2020) — World Meteorological Organization,",
+  "u": "https://en.wikipedia.org/wiki/Hofuf#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Qasr_Sahoud_%284185899050%29.jpg/960px-Qasr_Sahoud_%284185899050%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Qasr_Sahoud_%284185899050%29.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
  }
 ]

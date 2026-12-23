@@ -303,5 +303,380 @@
     "q": "Villa Sara Mostar"
    }
   ]
+ },
+ {
+  "k": "bosnia_bihac",
+  "n": "بيهاتش ونهر أونا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   44.8167,
+   15.8667
+  ],
+  "f": [
+   "متنزه أونا الوطني",
+   "شلالات شترباتشكي بوك",
+   "ممشى نهر أونا"
+  ],
+  "v": "مدينة خضراء على نهر أونا، قاعدة لشلالات المتنزه الوطني ورحلات القوارب.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Accommodation Hanka",
+    "tier": 1,
+    "p": "14 KM double, 8 KM single",
+    "u": "",
+    "su": "",
+    "ll": [
+     44.81631,
+     15.88133
+    ]
+   },
+   {
+    "n": "Hotel Park",
+    "tier": 2,
+    "p": "60 double, 35 single",
+    "u": "http://www.aduna.ba/index.php/hotel-park",
+    "su": "",
+    "ll": [
+     44.81242,
+     15.86938
+    ]
+   },
+   {
+    "n": "Hotel Sedra",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     44.89892,
+     15.93611
+    ]
+   },
+   {
+    "n": "Hotel Opal Exclusive",
+    "tier": 3,
+    "p": "76 double, 51 single",
+    "u": "http://www.opalhoteli.com/en/hotel/bihac/opal-exclusive/2",
+    "su": "",
+    "ll": [
+     44.81919,
+     15.87041
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bihać"
+  ],
+  "auto": 1,
+  "q": "Q204434",
+  "arw": "بيخاتش",
+  "t": [
+   4,
+   7,
+   11,
+   16,
+   21,
+   24,
+   27,
+   26,
+   23,
+   17,
+   11,
+   5
+  ],
+  "r": [
+   14,
+   14,
+   15,
+   15,
+   14,
+   14,
+   10,
+   11,
+   10,
+   12,
+   14,
+   15
+  ],
+  "st": "Bihać (1961–1990, extremes 1949–present) — Meteorological Institute of Bosnia and Herzegovina",
+  "u": "https://en.wikipedia.org/wiki/Bihać#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Biha%C4%87_%E2%80%93_Kapetanova_kula.jpg/960px-Biha%C4%87_%E2%80%93_Kapetanova_kula.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Biha%C4%87_%E2%80%93_Kapetanova_kula.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "bosnia_jajce",
+  "n": "يايتسي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   44.3403,
+   17.2572
+  ],
+  "f": [
+   "شلال بليفا وسط البلدة",
+   "قلعة يايتسي",
+   "بحيرات بليفا والطواحين"
+  ],
+  "v": "بلدة قديمة بشلال كبير في وسطها وقلعة فوقها، محطة جميلة بين سراييفو والشمال.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [],
+  "s": [
+   {
+    "n": "Fortress",
+    "ll": [
+     44.34084,
+     17.2691
+    ]
+   },
+   {
+    "n": "Pliva Waterfall",
+    "ll": [
+     44.33754,
+     17.27065
+    ]
+   },
+   {
+    "n": "Ethno museum",
+    "ll": [
+     44.3395,
+     17.2695
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Jajce"
+  ],
+  "auto": 1,
+  "q": "Q258429",
+  "arw": "يايتسي",
+  "t": [
+   3,
+   6,
+   11,
+   16,
+   21,
+   24,
+   26,
+   26,
+   23,
+   17,
+   11,
+   4
+  ],
+  "r": [
+   12,
+   11,
+   13,
+   14,
+   15,
+   14,
+   10,
+   10,
+   10,
+   10,
+   12,
+   13
+  ],
+  "st": "Jajce (1961–1990) — Meteorological Institute of Bosnia and Herzegovina",
+  "u": "https://en.wikipedia.org/wiki/Jajce#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Waterfall_in_Jajce_Bosnia.JPG/960px-Waterfall_in_Jajce_Bosnia.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Waterfall_in_Jajce_Bosnia.JPG"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "Pliva Waterfall"
+ },
+ {
+  "k": "bosnia_trebinje",
+  "n": "تريبيني",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   42.71,
+   18.3471
+  ],
+  "f": [
+   "جسر أرسلاناغيتش",
+   "البلدة القديمة على النهر",
+   "ممشى نهر تريبيشنيتسا"
+  ],
+  "v": "مدينة جنوبية مشمسة على نهر هادئ، بلدتها القديمة صغيرة ومريحة وقريبة من دوبروفنيك.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Platani",
+    "tier": 2,
+    "p": "Double room 85 KM",
+    "u": "http://hotel-platani-trebinje.com/",
+    "su": "",
+    "ll": [
+     42.71133,
+     18.34564
+    ]
+   },
+   {
+    "n": "Vila Perla",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.7125,
+     18.3537
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Arslanagića most",
+    "ll": [
+     42.7147,
+     18.3541
+    ]
+   },
+   {
+    "n": "Morning market",
+    "ll": [
+     42.71146,
+     18.34466
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Trebinje"
+  ],
+  "auto": 1,
+  "q": "Q690052",
+  "arw": "تريبينيي",
+  "t": [
+   11,
+   12,
+   15,
+   19,
+   24,
+   29,
+   32,
+   32,
+   26,
+   21,
+   16,
+   12
+  ],
+  "r": null,
+  "st": "Trebinje (1991–2020) — ",
+  "u": "https://en.wikipedia.org/wiki/Trebinje#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/5/56/Trebinje_Altstadt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Trebinje_Altstadt.jpg"
+  ],
+  "tg": [
+   "تسوق"
+  ]
+ },
+ {
+  "k": "bosnia_konjic",
+  "n": "كونيتس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.65,
+   17.967
+  ],
+  "f": [
+   "الجسر الحجري القديم",
+   "تجديف نهر نيريتفا",
+   "بحيرة يابلانيتسا"
+  ],
+  "v": "بلدة على نهر نيريتفا بين سراييفو وموستار، بجسر عثماني وطبيعة جبلية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Džajića Buk Rooms",
+    "tier": 3,
+    "p": "20 KM",
+    "u": "http://neretvarafting.ba/",
+    "su": "",
+    "ll": [
+     43.61495,
+     18.01384
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Lukomir Village",
+    "ll": [
+     43.63713,
+     18.18316
+    ]
+   },
+   {
+    "n": "Tito's Bunker",
+    "ll": [
+     43.6343,
+     17.9949
+    ]
+   },
+   {
+    "n": "Džajica buk",
+    "ll": [
+     43.60997,
+     18.01565
+    ]
+   },
+   {
+    "n": "RaftKor",
+    "ll": [
+     43.6536,
+     17.95829
+    ]
+   },
+   {
+    "n": "Canyoning Rakitnica river",
+    "ll": [
+     43.65093,
+     17.9635
+    ]
+   },
+   {
+    "n": "Canoeing Neretva river",
+    "ll": [
+     43.65093,
+     17.9635
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Konjic"
+  ],
+  "auto": 1,
+  "q": "Q974745",
+  "arw": "كونييتش",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ostro%C5%BEac%2C_Jablanicko_jezero_i_most_20070603_113.jpg/960px-Ostro%C5%BEac%2C_Jablanicko_jezero_i_most_20070603_113.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ostro%C5%BEac%2C_Jablanicko_jezero_i_most_20070603_113.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ],
+  "imgt": "Jablanica lake"
  }
 ]

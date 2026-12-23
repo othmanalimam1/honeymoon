@@ -14,6 +14,7 @@ import regions;REG=regions.load()
 LL=dict(re.findall(r'"([^"]+)":\[([-\d.]+),([-\d.]+)\]',s[s.find("const LL="):s.find("const LL=")+8000]) and [(a,(float(b),float(c))) for a,b,c in re.findall(r'"([^"]+)":\[([-\d.]+),([-\d.]+)\]',s[s.find("const LL="):s.find("const LL=")+8000])])
 out=json.load(open(OUT,encoding="utf-8")) if os.path.exists(OUT) else {}
 ONLY_MISSING="--missing" in sys.argv
+import zlib;PART="--part" in sys.argv;WEEK=int(time.time()//604800)  # --part: ربع المناطق كل أسبوع حتى لا يتجاوز وقت التشغيل
 ok=fail=0
 EP=["https://overpass.kumi.systems/api/interpreter","https://overpass-api.de/api/interpreter","https://overpass.private.coffee/api/interpreter"]
 FIX={"venice":(45.4371,12.3326),"seychelles":(-4.6191,55.4513)}
@@ -32,6 +33,7 @@ for c,L in REG.items():
   for r in L:
     k=r["k"]
     if ONLY_MISSING and k in out:continue
+    if PART and k in out and zlib.crc32(k.encode())%4!=WEEK%4:continue
     ce=center(r)
     if not ce:print("nocenter",k);continue
     a=f"(around:10000,{ce[0]},{ce[1]})"

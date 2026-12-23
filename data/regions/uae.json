@@ -451,5 +451,480 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/View_from_Jebel_Jais_-_panoramio.jpg/960px-View_from_Jebel_Jais_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "https://commons.wikimedia.org/wiki/File:View_from_Jebel_Jais_-_panoramio.jpg"
   ]
+ },
+ {
+  "k": "uae_sharjah",
+  "n": "الشارقة",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   25.3575,
+   55.3919
+  ],
+  "f": [
+   "القصباء والواجهة المائية",
+   "قلب الشارقة التراثي",
+   "مربى الشارقة للأحياء المائية"
+  ],
+  "v": "إمارة عائلية هادئة بجنب دبي، بمتاحف وواجهات مائية وأسواق تراثية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Holiday Inn Sharjah",
+    "tier": 2,
+    "p": "Single or double 270-430&nbsp;dirham",
+    "u": "http://www.holidayinn.com/hotels/us/en/shjsj/hoteldetail?#Directions",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Lou' Lou'a Beach Resort",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.loulouabeach.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Al Reem Suites, Sharjah",
+    "tier": 2,
+    "p": "180 to 350",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Holiday International Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.holidayinternational.com/",
+    "su": "",
+    "ll": [
+     25.33982,
+     55.3841
+    ]
+   },
+   {
+    "n": "Radisson Blu Resort, Sharjah",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-sharjah",
+    "su": "",
+    "ll": [
+     25.37124,
+     55.39129
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Sharjah Aquarium",
+    "ll": [
+     25.33152,
+     55.35921
+    ]
+   },
+   {
+    "n": "Sharjah Cricket Stadium",
+    "ll": [
+     25.3309,
+     55.4188
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sharjah"
+  ],
+  "auto": 1,
+  "q": "Q289693",
+  "arw": "الشارقة",
+  "t": [
+   25,
+   27,
+   30,
+   35,
+   40,
+   42,
+   43,
+   43,
+   41,
+   37,
+   31,
+   27
+  ],
+  "r": [
+   3,
+   3,
+   4,
+   2,
+   2,
+   1,
+   2,
+   0,
+   2,
+   1,
+   2,
+   3
+  ],
+  "st": "Sharjah (Sharjah International Airport) 1991-2020 — NOAA (humidity 1981–2010)",
+  "u": "https://en.wikipedia.org/wiki/Sharjah#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Al_Qasba.jpg/960px-Al_Qasba.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Al_Qasba.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "uae_alain",
+  "n": "العين",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   24.2227,
+   55.7518
+  ],
+  "f": [
+   "واحة العين",
+   "جبل حفيت",
+   "حديقة حيوان العين"
+  ],
+  "v": "مدينة الواحات في إمارة أبوظبي، خضراء وهادئة تحت جبل حفيت.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Danat Resort Al Ain",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.danathotels.com/alain/danatalainresort",
+    "su": "",
+    "ll": [
+     24.20832,
+     55.80419
+    ]
+   },
+   {
+    "n": "Al ain Rotana",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     24.21866,
+     55.74893
+    ]
+   },
+   {
+    "n": "Radisson Blu Al Ain",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-al-ain",
+    "su": "",
+    "ll": [
+     24.20741,
+     55.78497
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Jebel Hafeet",
+    "ll": [
+     24.05949,
+     55.77868
+    ]
+   },
+   {
+    "n": "Al Ain Museum and Fort",
+    "ll": [
+     24.2163,
+     55.77419
+    ]
+   },
+   {
+    "n": "Al Ain Oasis",
+    "ll": [
+     24.21647,
+     55.77127
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Al_Ain"
+  ],
+  "auto": 1,
+  "q": "Q234600",
+  "arw": "العين (أبوظبي)",
+  "t": [
+   25,
+   28,
+   31,
+   37,
+   42,
+   45,
+   45,
+   45,
+   42,
+   38,
+   31,
+   27
+  ],
+  "r": [
+   3,
+   2,
+   3,
+   2,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "st": "Al Ain International Airport (1991–2020) — NOAA (humidity 1995-2017)",
+  "u": "https://en.wikipedia.org/wiki/Al_Ain#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/5/55/Jabal_hafeet_shahin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Jabal_hafeet_shahin.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "uae_fujairah",
+  "n": "الفجيرة",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   25.2667,
+   56.3333
+  ],
+  "f": [
+   "شواطئ العقة والغوص",
+   "قلعة الفجيرة",
+   "جبال وأودية الحجر"
+  ],
+  "v": "الساحل الشرقي للإمارات على خليج عُمان، شواطئ وجبال ومنتجعات بعيدة عن الزحام.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [],
+  "s": [
+   {
+    "n": "Wadi Wurayah",
+    "ll": [
+     25.431,
+     56.263
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Fujairah"
+  ],
+  "auto": 1,
+  "q": "Q4091",
+  "arw": "إمارة الفجيرة",
+  "t": [
+   25,
+   26,
+   29,
+   34,
+   38,
+   39,
+   38,
+   36,
+   36,
+   34,
+   30,
+   27
+  ],
+  "r": null,
+  "st": "Fujairah International Airport (1990-2016) — National Center of Meteorology&Seismology",
+  "u": "https://en.wikipedia.org/wiki/Emirate_of_Fujairah#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Fujairah_Fort_Side_View%2C_Fujairah%2C_UAE.jpg/960px-Fujairah_Fort_Side_View%2C_Fujairah%2C_UAE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Fujairah_Fort_Side_View%2C_Fujairah%2C_UAE.jpg"
+  ],
+  "tg": [],
+  "imgt": "Fujairah Fort"
+ },
+ {
+  "k": "uae_hatta",
+  "n": "حتا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   24.8225,
+   56.1042
+  ],
+  "f": [
+   "سد حتا والكاياك",
+   "قرية حتا التراثية",
+   "مسارات جبلية للمشي والدراجات"
+  ],
+  "v": "منطقة جبلية تابعة لدبي بسد وقوارب ومخيمات، مناسبة لليلة هادئة في الشتاء.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hatta Guest House",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     24.81635,
+     56.13712
+    ]
+   },
+   {
+    "n": "Sedr Trailers Resort",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     24.77911,
+     56.11636
+    ]
+   },
+   {
+    "n": "JA Hatta Fort Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     24.82048,
+     56.13566
+    ]
+   },
+   {
+    "n": "Ivory House Resort",
+    "tier": 3,
+    "p": "",
+    "u": "https://ophiolite.com/ivory-house-resort/about-us/",
+    "su": "",
+    "ll": [
+     24.81293,
+     56.16751
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Hatta Heritage Village",
+    "ll": [
+     24.79641,
+     56.11875
+    ]
+   },
+   {
+    "n": "Hatta Dam",
+    "ll": [
+     24.78467,
+     56.11329
+    ]
+   },
+   {
+    "n": "Hatta Hill Park",
+    "ll": [
+     24.80115,
+     56.12935
+    ]
+   },
+   {
+    "n": "Swan Lake",
+    "ll": [
+     24.80081,
+     56.12266
+    ]
+   },
+   {
+    "n": "Hatta Falaj",
+    "ll": [
+     24.79724,
+     56.11904
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Hatta"
+  ],
+  "auto": 1,
+  "q": "Q770233",
+  "arw": "حتا (دبي)",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Hatta_Sign.jpg/960px-Hatta_Sign.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Hatta_Sign.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "uae_liwaoasis",
+  "n": "واحة ليوا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   23.1333,
+   53.7833
+  ],
+  "f": [
+   "كثبان الربع الخالي",
+   "تل مرعب",
+   "منتجعات صحراوية"
+  ],
+  "v": "واحة على أطراف الربع الخالي، كثبان عالية وليالٍ هادئة في منتجعات صحراوية. الأفضل شتاءً.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Liwa Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Liwa Rest House",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Liwa_Oasis"
+  ],
+  "auto": 1,
+  "q": "Q615949",
+  "arw": "واحة ليوا",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Moreeb_dunes.jpg/960px-Moreeb_dunes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Moreeb_dunes.jpg"
+  ],
+  "tg": [],
+  "imgt": "Moreeb Dune"
  }
 ]

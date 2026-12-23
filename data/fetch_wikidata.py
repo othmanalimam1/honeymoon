@@ -14,6 +14,7 @@ import regions;REG=regions.load()
 OSM=json.load(open(os.path.join(ROOT,"data","osm.json"),encoding="utf-8"))
 old=json.load(open(OUT,encoding="utf-8")) if os.path.exists(OUT) else {}
 ONLY_MISSING="--missing" in sys.argv
+import zlib;PART="--part" in sys.argv;WEEK=int(time.time()//604800)  # --part: ربع المناطق كل أسبوع حتى لا يتجاوز وقت التشغيل
 ONLY=[a.split("=",1)[1].split(",") for a in sys.argv if a.startswith("--only=")];ONLY=ONLY[0] if ONLY else None
 KEEP=re.compile(r"\b(?:museum|castle|palace|fort|citadel|park|garden|beach|bay|lagoon|waterfall|falls|mountain|peak|hill|volcano|crater|island|atoll|reef|lake|river|gorge|canyon|valley|cave|desert|dune|national|reserve|sanctuary|nature|zoo|aquarium|tower|bridge|square|plaza|market|bazaar|souk|mosque|mausoleum|tomb|monument|memorial|landmark|archaeolog|ancient|ruin|historic|heritage|old town|quarter|promenade|corniche|pier|harbou?r|marina|lighthouse|spring|spa|thermal|bath|hammam|gallery|theatre|opera|observatory|amusement|cable car|viewpoint|temple|shrine|pagoda|statue|fountain|gate|waterfront)",re.I)
 DROP=re.compile(r"mosque|hagia sophia|masjid|minaret|\bcamii?\b|church|cathedral|chapel|basilica|synagogue|abbey|monastery|convent|parish|diocese|station|airport|school|university|college|hospital|company|stadium|arena|hotel|cemetery|embassy|consulate|ministry|municipality|commune|village|district|neighbou?rhood|suburb|borough|\bward\b|human settlement|town in|city in|capital of|province|county|constituency|electoral|street in|road in|highway|motorway|railway|metro|tram|football|club|team|album|film|novel|politician|footballer|\bship\b|battle|company|brand|restaurant|shopping (centre|center|mall)|office|bank|prison|military|barracks|factory|power station|\bdam\b|skyscraper|apartment|residential|flight|attack|bombing|olymp|games|siege|kingdom|empire|dynasty|caliphate|riot|massacre|war\b|confederation|federation|organi[sz]ation|corporation|conglomerate|institute|academy|library|parliament|assembly|legislat|agency|authority|statistic|exchange|association|union|championship|tournament|season|journal|newspaper|television|radio|software|game\b|ancient city|historical (state|region|country)|polity|sculpture|painting|artwork|tablet|palette|stele|manuscript|governing|\bstate\b(?! park)|ancient [a-z ]*city|tower block|baseball|ballpark|venue|seaport|thoroughfare",re.I)
@@ -59,6 +60,7 @@ for c,L in REG.items():
   for r in L:
     k=r["k"]
     if ONLY_MISSING and k in old:continue
+    if PART and k in old and zlib.crc32(k.encode())%4!=WEEK%4:continue
     if ONLY and k not in ONLY:continue
     ll=center(r)
     if not ll:print("no center",k);continue

@@ -383,5 +383,339 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Interior_of_Consultation_Room_in_Khan%27s_Palace_of_Shaki.JPG/960px-Interior_of_Consultation_Room_in_Khan%27s_Palace_of_Shaki.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "https://commons.wikimedia.org/wiki/File:Interior_of_Consultation_Room_in_Khan%27s_Palace_of_Shaki.JPG"
   ]
+ },
+ {
+  "k": "azerbaijan_ganja",
+  "n": "كنجة",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   40.6828,
+   46.3606
+  ],
+  "f": [
+   "بحيرة غويغول",
+   "بيت الزجاجات",
+   "حديقة خان"
+  ],
+  "v": "ثاني مدن أذربيجان، شوارعها واسعة وحدائقها كثيرة، وقاعدة لبحيرة غويغول الجبلية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Ganja Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.gancahotel.com/",
+    "su": "",
+    "ll": [
+     40.67977,
+     46.36032
+    ]
+   },
+   {
+    "n": "Ramada Plaza",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     40.68755,
+     46.33775
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Xatirə parkı",
+    "ll": [
+     40.6865,
+     46.3268
+    ]
+   },
+   {
+    "n": "World War II memorial and grave of unknown soldier",
+    "ll": [
+     40.68853,
+     46.33966
+    ]
+   },
+   {
+    "n": "City Hall Square with Museum of Heydar Aliyev",
+    "ll": [
+     40.68019,
+     46.35994
+    ]
+   },
+   {
+    "n": "Gəncə Filarmoniyası",
+    "ll": [
+     40.6767,
+     46.35824
+    ]
+   },
+   {
+    "n": "Bottle House",
+    "ll": [
+     40.68168,
+     46.35566
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ganja"
+  ],
+  "auto": 1,
+  "q": "Q131290",
+  "arw": "كنجه",
+  "t": [
+   8,
+   9,
+   14,
+   19,
+   25,
+   30,
+   32,
+   32,
+   27,
+   20,
+   13,
+   9
+  ],
+  "r": [
+   7,
+   7,
+   8,
+   8,
+   9,
+   7,
+   4,
+   3,
+   4,
+   6,
+   7,
+   6
+  ],
+  "st": "Ganja (1991–2020 normals, extremes 1890–present) — Deutscher Wetterdienst (precipitation days 1981–2010, sun 1961–1990)",
+  "u": "https://en.wikipedia.org/wiki/Ganja,_Azerbaijan#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Khans_garden_in_Ganja_2.JPG/960px-Khans_garden_in_Ganja_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Khans_garden_in_Ganja_2.JPG"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "Khan's Garden"
+ },
+ {
+  "k": "azerbaijan_lankaran",
+  "n": "لنكران",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   38.7536,
+   48.8511
+  ],
+  "f": [
+   "مزارع الشاي",
+   "متنزه هيركان الوطني",
+   "ساحل بحر قزوين"
+  ],
+  "v": "مدينة خضراء جنوب أذربيجان بين بحر قزوين وجبال تاليش، مشهورة بمزارع الشاي وجوها الرطب.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Palmalife Lankaran Resort",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     38.73559,
+     48.86017
+    ]
+   },
+   {
+    "n": "Gala Hotel",
+    "tier": 2,
+    "p": "(single 40 manat, double 50 manat, twin 70 manat, and lux 12",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Xazar",
+    "tier": 2,
+    "p": "31-104 manat/night",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Beaches",
+    "ll": [
+     38.70347,
+     48.86883
+    ]
+   },
+   {
+    "n": "Istisu Hot Springs",
+    "ll": [
+     38.7655,
+     48.7422
+    ]
+   },
+   {
+    "n": "Heydar Aliyev Park",
+    "ll": [
+     38.75288,
+     48.84753
+    ]
+   },
+   {
+    "n": "Xanbulan Lake / Khanbulan Reservoir",
+    "ll": [
+     38.65827,
+     48.77161
+    ]
+   },
+   {
+    "n": "Ballabur Castle",
+    "ll": [
+     38.71081,
+     48.77578
+    ]
+   },
+   {
+    "n": "Khazar (Caspian) Lankaran Football Stadium",
+    "ll": [
+     38.74706,
+     48.85728
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lankaran"
+  ],
+  "auto": 1,
+  "q": "Q228811",
+  "arw": "لنكران",
+  "t": [
+   9,
+   9,
+   12,
+   17,
+   23,
+   28,
+   31,
+   31,
+   26,
+   21,
+   14,
+   10
+  ],
+  "r": [
+   10,
+   9,
+   10,
+   8,
+   7,
+   4,
+   2,
+   4,
+   8,
+   13,
+   10,
+   8
+  ],
+  "st": "Lankaran (1991–2020 normals) — NOAA (Precipitation 1971–1990) Climi e viaggi",
+  "u": "https://en.wikipedia.org/wiki/Lankaran#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lankaran.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Lankaran.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "azerbaijan_quba",
+  "n": "قوبا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.3597,
+   48.5125
+  ],
+  "f": [
+   "وادي تنغي",
+   "غابات قجرش",
+   "قرية خينالوق الجبلية"
+  ],
+  "v": "مدينة جبلية شمال باكو، بوابة قرى القوقاز ومنتجع شاهداغ، صيفها ألطف من العاصمة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Xınalıq",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Olympic Center",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Turkish Bath House",
+    "ll": [
+     41.36239,
+     48.50744
+    ]
+   },
+   {
+    "n": "Carpet Factory",
+    "ll": [
+     41.36035,
+     48.50956
+    ]
+   },
+   {
+    "n": "Krasnaya Sloboda",
+    "ll": [
+     41.37141,
+     48.51805
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Quba"
+  ],
+  "auto": 1,
+  "q": "Q647982",
+  "arw": "مدينة قوبا",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Quba_385.jpg/960px-Quba_385.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Quba_385.jpg"
+  ],
+  "tg": []
  }
 ]

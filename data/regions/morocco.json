@@ -626,5 +626,1471 @@
     "q": "Villa Maroc Essaouira"
    }
   ]
+ },
+ {
+  "k": "morocco_tangier",
+  "n": "طنجة",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   35.8,
+   -5.8333
+  ],
+  "f": [
+   "القصبة والمدينة القديمة",
+   "رأس سبارتل",
+   "مغارة هرقل"
+  ],
+  "v": "مدينة على مضيق جبل طارق يلتقي فيها المتوسط بالأطلسي، ويربطها بالدار البيضاء قطار سريع.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Magellan Hotel",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     35.78086,
+     -5.80819
+    ]
+   },
+   {
+    "n": "Hotel Royal",
+    "tier": 1,
+    "p": "",
+    "u": "http://hotel-royal-tanger.blogspot.com/",
+    "su": "",
+    "ll": [
+     35.78256,
+     -5.80944
+    ]
+   },
+   {
+    "n": "Villa Muniria",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     35.7807,
+     -5.8075
+    ]
+   },
+   {
+    "n": "Hotel Continental",
+    "tier": 2,
+    "p": "365-420 dirham for a double.",
+    "u": "http://www.hotel-tanger.com/lhotel-continental-tanger-034",
+    "su": "",
+    "ll": [
+     35.7874,
+     -5.8095
+    ]
+   },
+   {
+    "n": "Hotel Shehezerade",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     35.7778,
+     -5.8005
+    ]
+   },
+   {
+    "n": "Hotel Solazure",
+    "tier": 2,
+    "p": "",
+    "u": "https://fr-fr.facebook.com/HusaSolazurBusinessSpaHotelTangier",
+    "su": "",
+    "ll": [
+     35.77652,
+     -5.79746
+    ]
+   },
+   {
+    "n": "Hotel Ramada Encore Tanger",
+    "tier": 3,
+    "p": "€80–100",
+    "u": "http://www.ramadaencoretanger.com/",
+    "su": "",
+    "ll": [
+     35.7737,
+     -5.7792
+    ]
+   },
+   {
+    "n": "Hotel Mövenpick",
+    "tier": 3,
+    "p": "€160-180",
+    "u": "http://www.moevenpick-hotels.com/en/africa/morocco/tangier/hotel-tangier/overview/",
+    "su": "",
+    "ll": [
+     35.7847,
+     -5.7635
+    ]
+   },
+   {
+    "n": "Hotel El Minzah",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.leroyal.com/morocco/",
+    "su": "",
+    "ll": [
+     35.78187,
+     -5.8122
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Petit souq",
+    "ll": [
+     35.78551,
+     -5.81054
+    ]
+   },
+   {
+    "n": "Kasbah",
+    "ll": [
+     35.7885,
+     -5.8128
+    ]
+   },
+   {
+    "n": "The tomb of Ibn Battouta",
+    "ll": [
+     35.7873,
+     -5.8138
+    ]
+   },
+   {
+    "n": "The American Legation Museum (TALM)",
+    "ll": [
+     35.78391,
+     -5.81089
+    ]
+   },
+   {
+    "n": "Fondation Lorin",
+    "ll": [
+     35.78443,
+     -5.8117
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Tangier"
+  ],
+  "auto": 1,
+  "q": "Q126148",
+  "arw": "طنجة",
+  "t": [
+   16,
+   17,
+   18,
+   19,
+   22,
+   25,
+   28,
+   29,
+   27,
+   24,
+   20,
+   17
+  ],
+  "r": [
+   11,
+   11,
+   10,
+   9,
+   6,
+   4,
+   1,
+   1,
+   3,
+   8,
+   11,
+   12
+  ],
+  "st": "Tangier (Tangier Airport) 1961–1990, extremes 1940–now — National Oceanic and Atmospheric Administration (NOAA) and other weather data sources",
+  "u": "https://en.wikipedia.org/wiki/Tangier#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/a/a4/Tanger_cor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Tanger_cor.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "morocco_rabat",
+  "n": "الرباط",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   33.9966,
+   -6.8443
+  ],
+  "f": [
+   "قصبة الأوداية",
+   "شالة الأثرية",
+   "ممشى نهر أبي رقراق"
+  ],
+  "v": "عاصمة هادئة ونظيفة على الأطلسي، بقصبة تاريخية وحدائق وواجهة على النهر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Splendide",
+    "tier": 1,
+    "p": "100 dirham",
+    "u": "",
+    "su": "",
+    "ll": [
+     34.02099,
+     -6.83702
+    ]
+   },
+   {
+    "n": "Hotel de la Paix",
+    "tier": 1,
+    "p": "150 dirham",
+    "u": "",
+    "su": "",
+    "ll": [
+     34.02111,
+     -6.83886
+    ]
+   },
+   {
+    "n": "Hotel Central",
+    "tier": 1,
+    "p": "120 dirham single",
+    "u": "",
+    "su": "",
+    "ll": [
+     34.02111,
+     -6.83886
+    ]
+   },
+   {
+    "n": "Hôtel Balima",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     34.02111,
+     -6.83886
+    ]
+   },
+   {
+    "n": "Hôtel Majliss",
+    "tier": 2,
+    "p": "From €70",
+    "u": "http://www.majlisshotel.ma",
+    "su": "",
+    "ll": [
+     34.02111,
+     -6.83886
+    ]
+   },
+   {
+    "n": "Hotel Sofitel Jardin Des Roses",
+    "tier": 3,
+    "p": "",
+    "u": "https://all.accor.com/hotel/6813/index.en.shtml",
+    "su": "",
+    "ll": [
+     33.99046,
+     -6.83708
+    ]
+   },
+   {
+    "n": "Golden Tulip Farah Rabat",
+    "tier": 3,
+    "p": "From 1796 dirham",
+    "u": "",
+    "su": "",
+    "ll": [
+     34.02572,
+     -6.82607
+    ]
+   },
+   {
+    "n": "Villa Mandarine",
+    "tier": 3,
+    "p": "From €150",
+    "u": "http://www.villamandarine.com/",
+    "su": "",
+    "ll": [
+     34.02111,
+     -6.83886
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Kasbah of the Oudaias",
+    "ll": [
+     34.0318,
+     -6.83582
+    ]
+   },
+   {
+    "n": "Old Medina",
+    "ll": [
+     34.02617,
+     -6.83625
+    ]
+   },
+   {
+    "n": "The Beach",
+    "ll": [
+     34.0335,
+     -6.8375
+    ]
+   },
+   {
+    "n": "National Archaeological Museum",
+    "ll": [
+     34.01379,
+     -6.8315
+    ]
+   },
+   {
+    "n": "The Currency Museum of the Bank Al-Maghrib",
+    "ll": [
+     34.01953,
+     -6.8357
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Rabat"
+  ],
+  "auto": 1,
+  "q": "Q3551",
+  "arw": "الرباط",
+  "t": [
+   17,
+   18,
+   20,
+   21,
+   24,
+   26,
+   27,
+   28,
+   27,
+   25,
+   21,
+   19
+  ],
+  "r": [
+   8,
+   6,
+   6,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   7,
+   8
+  ],
+  "st": "Rabat (Rabat–Salé Airport) 1991–2020, extremes 1943–present — NOAA (sun 1961–1990)",
+  "u": "https://en.wikipedia.org/wiki/Rabat#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%22Eine_beeindruckende_Festung%22._09.jpg/960px-%22Eine_beeindruckende_Festung%22._09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:%22Eine_beeindruckende_Festung%22._09.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "morocco_casablanca",
+  "n": "الدار البيضاء",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   33.65,
+   -7.5833
+  ],
+  "f": [
+   "كورنيش عين الذياب",
+   "موروكو مول",
+   "حي الأحباس وأسواقه"
+  ],
+  "v": "أكبر مدن المغرب وبوابة الرحلات من السعودية، كورنيش ومولات ومبانٍ من القرن الماضي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Terminus",
+    "tier": 1,
+    "p": "200 dirham",
+    "u": "",
+    "su": "",
+    "ll": [
+     33.58953,
+     -7.59222
+    ]
+   },
+   {
+    "n": "Hotel Central",
+    "tier": 1,
+    "p": "350 dirham",
+    "u": "",
+    "su": "",
+    "ll": [
+     33.59998,
+     -7.61733
+    ]
+   },
+   {
+    "n": "Hotel Guynemer",
+    "tier": 1,
+    "p": "starting at 380 dirham for a single room, breakfast included",
+    "u": "",
+    "su": "",
+    "ll": [
+     33.5928,
+     -7.6155
+    ]
+   },
+   {
+    "n": "Hôtel Ibis Casa Voyageurs",
+    "tier": 2,
+    "p": "600 dirham",
+    "u": "https://all.accor.com/hotel/A0G4/index.en.shtml",
+    "su": "",
+    "ll": [
+     33.58896,
+     -7.59178
+    ]
+   },
+   {
+    "n": "Hotel Ajiad Casablanca",
+    "tier": 2,
+    "p": "800 dirham",
+    "u": "",
+    "su": "",
+    "ll": [
+     33.59662,
+     -7.61517
+    ]
+   },
+   {
+    "n": "Hyatt Regency Casablanca",
+    "tier": 3,
+    "p": "3300 dirham",
+    "u": "https://casablanca.regency.hyatt.com",
+    "su": "",
+    "ll": [
+     33.59611,
+     -7.61899
+    ]
+   },
+   {
+    "n": "Novotel Casablanca City Center",
+    "tier": 3,
+    "p": "1000 dirham",
+    "u": "https://all.accor.com/hotel/6572/index.en.shtml",
+    "su": "",
+    "ll": [
+     33.59825,
+     -7.61335
+    ]
+   },
+   {
+    "n": "Sheraton Casablanca Hotel & Towers",
+    "tier": 3,
+    "p": "2,700 dirham",
+    "u": "",
+    "su": "",
+    "ll": [
+     33.5962,
+     -7.61227
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Old Medina",
+    "ll": [
+     33.60031,
+     -7.61953
+    ]
+   },
+   {
+    "n": "The Corniche",
+    "ll": [
+     33.59472,
+     -7.67668
+    ]
+   },
+   {
+    "n": "Museum of Moroccan Judaism",
+    "ll": [
+     33.55214,
+     -7.63902
+    ]
+   },
+   {
+    "n": "Villa des Arts",
+    "ll": [
+     33.5862,
+     -7.6293
+    ]
+   },
+   {
+    "n": "Galérie d'art l'Atelier 21",
+    "ll": [
+     33.58607,
+     -7.64313
+    ]
+   },
+   {
+    "n": "Galerie Shart",
+    "ll": [
+     33.5871,
+     -7.63676
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Casablanca"
+  ],
+  "auto": 1,
+  "q": "Q7903",
+  "arw": "الدار البيضاء",
+  "t": [
+   18,
+   18,
+   20,
+   21,
+   23,
+   25,
+   26,
+   27,
+   26,
+   24,
+   21,
+   19
+  ],
+  "r": [
+   7,
+   6,
+   6,
+   5,
+   2,
+   1,
+   0,
+   0,
+   2,
+   5,
+   7,
+   7
+  ],
+  "st": "Casablanca (1991–2020 normals, extremes 1941–present) — NOAA (sun 1981–2010),",
+  "u": "https://en.wikipedia.org/wiki/Casablanca#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Casa_finance_city_6_%28cropped%29.jpg/960px-Casa_finance_city_6_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Casa_finance_city_6_%28cropped%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "morocco_meknes",
+  "n": "مكناس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   33.895,
+   -5.5547
+  ],
+  "f": [
+   "باب المنصور",
+   "ساحة الهديم",
+   "آثار وليلي الرومانية القريبة"
+  ],
+  "v": "مدينة إمبراطورية أهدأ من فاس وقريبة منها، بأبواب ضخمة وأسوار طويلة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Majestic",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     33.89895,
+     -5.54609
+    ]
+   },
+   {
+    "n": "Riad ma Bohème Chez Amal et David",
+    "tier": 1,
+    "p": "249 dirham",
+    "u": "",
+    "su": "",
+    "ll": [
+     33.89433,
+     -5.56611
+    ]
+   },
+   {
+    "n": "Riad Yanis",
+    "tier": 1,
+    "p": "212 dirham",
+    "u": "",
+    "su": "",
+    "ll": [
+     33.89397,
+     -5.56342
+    ]
+   },
+   {
+    "n": "Ryad Bahia",
+    "tier": 2,
+    "p": "650 dirham per single or double",
+    "u": "http://www.ryad-bahia.com/",
+    "su": "",
+    "ll": [
+     33.8943,
+     -5.56623
+    ]
+   },
+   {
+    "n": "Hotel Malta",
+    "tier": 2,
+    "p": "360-580 dirham",
+    "u": "http://hotel-malta.ma/",
+    "su": "",
+    "ll": [
+     33.90067,
+     -5.54988
+    ]
+   },
+   {
+    "n": "Riad Lahboul",
+    "tier": 2,
+    "p": "",
+    "u": "http://riadlahboul.com",
+    "su": "",
+    "ll": [
+     33.8958,
+     -5.5612
+    ]
+   },
+   {
+    "n": "Zaki Hotel",
+    "tier": 3,
+    "p": "Single €73, double €84",
+    "u": "http://www.hotelzaki.ma/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Lahdim Square",
+    "ll": [
+     33.89319,
+     -5.56551
+    ]
+   },
+   {
+    "n": "Meknes Royal Golf Course",
+    "ll": [
+     33.8884,
+     -5.5603
+    ]
+   },
+   {
+    "n": "Palais Al-Mansour",
+    "ll": [
+     33.86849,
+     -5.55934
+    ]
+   },
+   {
+    "n": "Agdal Basin",
+    "ll": [
+     33.88165,
+     -5.56013
+    ]
+   },
+   {
+    "n": "Meknes Museum",
+    "ll": [
+     33.8939,
+     -5.5626
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Meknes"
+  ],
+  "auto": 1,
+  "q": "Q178663",
+  "arw": "مكناس",
+  "t": [
+   16,
+   17,
+   20,
+   22,
+   26,
+   30,
+   34,
+   34,
+   30,
+   26,
+   20,
+   17
+  ],
+  "r": [
+   7,
+   7,
+   7,
+   6,
+   4,
+   1,
+   0,
+   1,
+   2,
+   5,
+   6,
+   7
+  ],
+  "st": "Meknes (Bassatine Air Base) (1991–2020, extremes 1919–present) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Meknes#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Bab_Mansour_in_Meknes1732_%28cropped%29.jpg/960px-Bab_Mansour_in_Meknes1732_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Bab_Mansour_in_Meknes1732_%28cropped%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "morocco_agadir",
+  "n": "أغادير",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   30.4333,
+   -9.6
+  ],
+  "f": [
+   "شاطئ أغادير وكورنيشه",
+   "أغادير أوفلا والتلفريك",
+   "وادي الجنة"
+  ],
+  "v": "أشهر مدن الشواطئ في المغرب، شاطئ رملي طويل ومنتجعات وجو معتدل أغلب السنة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Diaf",
+    "tier": 1,
+    "p": "130 dirham for a single room without bathroom, 150 dirham wi",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.39468,
+     -9.59979
+    ]
+   },
+   {
+    "n": "Hotel Petit Suede",
+    "tier": 1,
+    "p": "Low/high season: single 190/215 dirham, double 320/350 dirha",
+    "u": "http://www.petitesuede.com/EN/index.php",
+    "su": "",
+    "ll": [
+     30.39468,
+     -9.59979
+    ]
+   },
+   {
+    "n": "Hotel Tamri",
+    "tier": 1,
+    "p": "100 dirham for a single room",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.42334,
+     -9.5954
+    ]
+   },
+   {
+    "n": "Hotel Sud Bahia",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.39457,
+     -9.59758
+    ]
+   },
+   {
+    "n": "Anezi Hotel Agadir",
+    "tier": 2,
+    "p": "From 700 dirham",
+    "u": "http://www.hotelanezi.com",
+    "su": "",
+    "ll": [
+     30.4169,
+     -9.6012
+    ]
+   },
+   {
+    "n": "Atlas Kasbah Ecolodge",
+    "tier": 2,
+    "p": "From 700 dirham",
+    "u": "http://www.atlaskasbah.com",
+    "su": "",
+    "ll": [
+     30.39468,
+     -9.59979
+    ]
+   },
+   {
+    "n": "Hotel Sofitel Agadir Thalassa Sea & Spa",
+    "tier": 3,
+    "p": "",
+    "u": "https://all.accor.com/hotel/5242/index.en.shtml",
+    "su": "",
+    "ll": [
+     30.3917,
+     -9.59866
+    ]
+   },
+   {
+    "n": "Hôtel Timoulay & Spa Agadir",
+    "tier": 3,
+    "p": "US$100-200",
+    "u": "http://www.timoulayhotel.com/",
+    "su": "",
+    "ll": [
+     30.39672,
+     -9.59396
+    ]
+   },
+   {
+    "n": "M&H Pressing",
+    "tier": 3,
+    "p": "Laundry by the basket 70 DH (small) or 100 DH (large)",
+    "u": "https://pressingagadir.ma/en/",
+    "su": "",
+    "ll": [
+     30.40143,
+     -9.5805
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Museum Municipal du Patrimoine Amazigh",
+    "ll": [
+     30.41607,
+     -9.59716
+    ]
+   },
+   {
+    "n": "Memory of Agadir Museum",
+    "ll": [
+     30.42484,
+     -9.59799
+    ]
+   },
+   {
+    "n": "Coco Polizzi's Medina",
+    "ll": [
+     30.37878,
+     -9.57446
+    ]
+   },
+   {
+    "n": "Fortress",
+    "ll": [
+     30.42931,
+     -9.62522
+    ]
+   },
+   {
+    "n": "Beach",
+    "ll": [
+     30.4153,
+     -9.6059
+    ]
+   },
+   {
+    "n": "Zoo",
+    "ll": [
+     30.4199,
+     -9.6017
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Agadir"
+  ],
+  "auto": 1,
+  "q": "Q170525",
+  "arw": "أكادير",
+  "t": [
+   21,
+   22,
+   23,
+   23,
+   24,
+   26,
+   27,
+   27,
+   26,
+   26,
+   24,
+   22
+  ],
+  "r": [
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "st": "Agadir (Inezgane) (1991–2020) — National Oceanic and Atmospheric Administration (NOAA) — Climate Normals; — Historical Nor",
+  "u": "https://en.wikipedia.org/wiki/Agadir#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/South_view_sea_side_from_Kasbah_of_Agadir_Oufella_%28cropped%29.jpg/960px-South_view_sea_side_from_Kasbah_of_Agadir_Oufella_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:South_view_sea_side_from_Kasbah_of_Agadir_Oufella_%28cropped%29.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "morocco_tetouan",
+  "n": "تطوان",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   35.5667,
+   -5.3667
+  ],
+  "f": [
+   "المدينة القديمة على قائمة اليونسكو",
+   "شواطئ مرتيل والمضيق",
+   "أسواق الحرف"
+  ],
+  "v": "المدينة البيضاء في الشمال، أثرها الأندلسي واضح وشواطئ المضيق ومرتيل قريبة منها.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Panorama Vista",
+    "tier": 1,
+    "p": "300 dirham, breakfast included",
+    "u": "",
+    "su": "",
+    "ll": [
+     35.56865,
+     -5.37366
+    ]
+   },
+   {
+    "n": "Hotel Principe",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     35.56945,
+     -5.37346
+    ]
+   },
+   {
+    "n": "Pension Iberia",
+    "tier": 1,
+    "p": "From 100 dirham",
+    "u": "https://web.facebook.com/PensionIberia",
+    "su": "",
+    "ll": [
+     35.56977,
+     -5.37401
+    ]
+   },
+   {
+    "n": "Blanco Riad",
+    "tier": 2,
+    "p": "Small double rooms 600 dirham, larger ones 900-1600 dirham",
+    "u": "http://www.blancoriad.com/en/",
+    "su": "",
+    "ll": [
+     35.57034,
+     -5.3701
+    ]
+   },
+   {
+    "n": "Hotel El Reducto",
+    "tier": 2,
+    "p": "From 600 dirham",
+    "u": "http://www.elreducto.com/",
+    "su": "",
+    "ll": [
+     35.57049,
+     -5.37008
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Bab El Okla",
+    "ll": [
+     35.57058,
+     -5.36352
+    ]
+   },
+   {
+    "n": "Bab Jiaf",
+    "ll": [
+     35.5738,
+     -5.36523
+    ]
+   },
+   {
+    "n": "Bab Mkaber",
+    "ll": [
+     35.57333,
+     -5.36809
+    ]
+   },
+   {
+    "n": "Bab Saida",
+    "ll": [
+     35.57325,
+     -5.36334
+    ]
+   },
+   {
+    "n": "Dar El Oddi Museum",
+    "ll": [
+     35.57069,
+     -5.3653
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Tétouan"
+  ],
+  "auto": 1,
+  "q": "Q185157",
+  "arw": "تطوان",
+  "t": [
+   17,
+   18,
+   19,
+   21,
+   23,
+   27,
+   30,
+   30,
+   28,
+   24,
+   21,
+   18
+  ],
+  "r": [
+   8,
+   7,
+   7,
+   7,
+   4,
+   1,
+   0,
+   1,
+   3,
+   7,
+   8,
+   9
+  ],
+  "st": "Tétouan 1991–2020 normals, 1961–present extremes — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Tétouan#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Tetouan_Morocco_%C2%A9_03.jpg/960px-Tetouan_Morocco_%C2%A9_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Tetouan_Morocco_%C2%A9_03.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ],
+  "imgt": "Royal Palace of Tétouan"
+ },
+ {
+  "k": "morocco_merzouga",
+  "n": "مرزوكة",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   31.0992,
+   -4.0117
+  ],
+  "f": [
+   "كثبان عرق الشبي",
+   "مخيمات صحراوية",
+   "ركوب الجمال وقت الغروب"
+  ],
+  "v": "بوابة كثبان عرق الشبي، للمبيت في مخيم صحراوي ومشاهدة النجوم. الأفضل من أكتوبر إلى أبريل.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Dar Gamra",
+    "tier": 2,
+    "p": "Double from 170 dirham",
+    "u": "",
+    "su": "",
+    "ll": [
+     31.09368,
+     -4.0068
+    ]
+   },
+   {
+    "n": "Les pyramides hotel",
+    "tier": 2,
+    "p": "€20 per person, breakfast and dinner included",
+    "u": "",
+    "su": "",
+    "ll": [
+     31.08868,
+     -4.00722
+    ]
+   },
+   {
+    "n": "Ksar Bicha",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     31.1073,
+     -4.01058
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Grand Dune",
+    "ll": [
+     31.07766,
+     -3.99029
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Merzouga"
+  ],
+  "auto": 1,
+  "q": "Q1922278",
+  "arw": "مرزوكة (مدينة)",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Merzouga_2024.jpg/960px-Merzouga_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Merzouga_2024.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "morocco_ouarzazate",
+  "n": "ورزازات",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   30.9167,
+   -6.9167
+  ],
+  "f": [
+   "قصر آيت بن حدو",
+   "قصبة تاوريرت",
+   "أستوديوهات أطلس"
+  ],
+  "v": "بوابة الصحراء ووديان الجنوب، قصبات طينية وأستوديوهات سينما.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "La Palmeraie",
+    "tier": 1,
+    "p": "340 dirham for a double",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.92485,
+     -6.91004
+    ]
+   },
+   {
+    "n": "Zaghro Hotel",
+    "tier": 1,
+    "p": "€7-20 per person with breakfast included",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.90977,
+     -6.90753
+    ]
+   },
+   {
+    "n": "Hotel Marmar",
+    "tier": 1,
+    "p": "€15-25",
+    "u": "http://www.hotel-marmar.com/",
+    "su": "",
+    "ll": [
+     30.92843,
+     -6.92442
+    ]
+   },
+   {
+    "n": "Hotel Yasmina",
+    "tier": 2,
+    "p": "300 dirham",
+    "u": "https://m.facebook.com/pages/Yasmina-Gorges-De-Todra-Hotel-Tinghir/544782046043247",
+    "su": "",
+    "ll": [
+     30.9097,
+     -6.8963
+    ]
+   },
+   {
+    "n": "Riad Ksar Ighnda",
+    "tier": 2,
+    "p": "~€100-240",
+    "u": "http://www.ksar.ighnda.net",
+    "su": "",
+    "ll": [
+     31.06615,
+     -7.143
+    ]
+   },
+   {
+    "n": "Dar Rita",
+    "tier": 2,
+    "p": "Double room w. half board: €70",
+    "u": "https://www.darrita.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Kasbah Taourirt",
+    "ll": [
+     30.92012,
+     -6.89943
+    ]
+   },
+   {
+    "n": "Musée du Cinéma",
+    "ll": [
+     30.92125,
+     -6.89962
+    ]
+   },
+   {
+    "n": "Oasis de Fint",
+    "ll": [
+     30.82096,
+     -6.94974
+    ]
+   },
+   {
+    "n": "Solar Park",
+    "ll": [
+     31.0415,
+     -6.8679
+    ]
+   },
+   {
+    "n": "Atlas Studios",
+    "ll": [
+     30.94167,
+     -6.96667
+    ]
+   },
+   {
+    "n": "CLA Studios",
+    "ll": [
+     30.9424,
+     -6.9862
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ouarzazate"
+  ],
+  "auto": 1,
+  "q": "Q505208",
+  "arw": "ورزازات",
+  "t": [
+   17,
+   19,
+   23,
+   27,
+   31,
+   36,
+   39,
+   38,
+   33,
+   28,
+   22,
+   18
+  ],
+  "r": [
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   3,
+   2,
+   2,
+   1,
+   2
+  ],
+  "st": "Ouarzazate (Ouarzazate Airport) (1991–2020, extremes 1941–1963 and 1965–present) — NOAA (sun 1981–2010)",
+  "u": "https://en.wikipedia.org/wiki/Ouarzazate#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kasbah_Taourirt_in_Ouarzazate_2011.jpg/960px-Kasbah_Taourirt_in_Ouarzazate_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Kasbah_Taourirt_in_Ouarzazate_2011.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "morocco_ifrane",
+  "n": "إفران",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   33.5333,
+   -5.1167
+  ],
+  "f": [
+   "غابات الأرز",
+   "عين فيتال",
+   "منتجع ميشليفن للثلج"
+  ],
+  "v": "بلدة جبلية بأسقف مائلة وغابات أرز، صيفها لطيف وشتاؤها فيه ثلج.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Grand Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Michliffen",
+    "tier": 2,
+    "p": "From 2500 dirham",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ifrane"
+  ],
+  "auto": 1,
+  "q": "Q1001887",
+  "arw": "إفران",
+  "t": [
+   9,
+   11,
+   13,
+   15,
+   20,
+   25,
+   30,
+   30,
+   25,
+   19,
+   13,
+   11
+  ],
+  "r": [
+   8,
+   8,
+   9,
+   7,
+   6,
+   3,
+   2,
+   3,
+   5,
+   6,
+   8,
+   8
+  ],
+  "st": "Ifrane (1991–2020) — NOAA (1991–2020 climate normals),",
+  "u": "https://en.wikipedia.org/wiki/Ifrane#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Ifrane_National_Park_From_Above.jpg/960px-Ifrane_National_Park_From_Above.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ifrane_National_Park_From_Above.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ],
+  "imgt": "Ifrane National Park"
  }
 ]

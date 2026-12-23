@@ -30,11 +30,11 @@ jobs:
         run: python data/fetch_prices.py
 
       - name: مطاعم الحلال من OpenStreetMap
-        run: python data/fetch_osm.py
+        run: python data/fetch_osm.py --part
         continue-on-error: true
 
       - name: أشهر المعالم من Wikidata وويكيبيديا
-        run: python data/fetch_wikidata.py
+        run: python data/fetch_wikidata.py --part
         continue-on-error: true
 
       - name: بناء الصفحة

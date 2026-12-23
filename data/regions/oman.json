@@ -552,5 +552,301 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Wadi_Bani_Khalid%2C_Om%C3%A1n%2C_2024-08-17%2C_DD_51.jpg/960px-Wadi_Bani_Khalid%2C_Om%C3%A1n%2C_2024-08-17%2C_DD_51.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "https://commons.wikimedia.org/wiki/File:Wadi_Bani_Khalid%2C_Om%C3%A1n%2C_2024-08-17%2C_DD_51.jpg"
   ]
+ },
+ {
+  "k": "oman_khasab",
+  "n": "خصب ومسندم",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   26.1833,
+   56.25
+  ],
+  "f": [
+   "رحلة قارب في خور شم",
+   "مشاهدة الدلافين",
+   "حصن خصب"
+  ],
+  "v": "مضايق بحرية بين جبال صخرية شمال عُمان، رحلات القوارب فيها هي التجربة الأساسية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Esra Hotel Apartments",
+    "tier": 1,
+    "p": "RO 25+",
+    "u": "",
+    "su": "",
+    "ll": [
+     26.16465,
+     56.24282
+    ]
+   },
+   {
+    "n": "Lake Hotel",
+    "tier": 1,
+    "p": "Doubles RO 27+",
+    "u": "",
+    "su": "",
+    "ll": [
+     26.19944,
+     56.2463
+    ]
+   },
+   {
+    "n": "Khasab Hotel",
+    "tier": 1,
+    "p": "Doubles RO 28+ including breakfast, more expensive on weeken",
+    "u": "http://www.khasabhotel.net/",
+    "su": "",
+    "ll": [
+     26.17566,
+     56.24668
+    ]
+   },
+   {
+    "n": "Diwan Al Amir",
+    "tier": 2,
+    "p": "Doubles RO 45+ including breakfast",
+    "u": "",
+    "su": "",
+    "ll": [
+     26.20073,
+     56.24494
+    ]
+   },
+   {
+    "n": "Atana Khasab",
+    "tier": 2,
+    "p": "Doubles RO 51+ including breakfast, more expensive on weeken",
+    "u": "http://www.atanahotels.com/our-hotels/atana-khasab",
+    "su": "",
+    "ll": [
+     26.21362,
+     56.23372
+    ]
+   },
+   {
+    "n": "Atana Musandam Resort",
+    "tier": 3,
+    "p": "Doubles RO 103+ including breakfast, more expensive on weeke",
+    "u": "http://www.atanahotels.com/our-hotels/atana-musandam",
+    "su": "",
+    "ll": [
+     26.2024,
+     56.2511
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Khasab Dhow Port",
+    "ll": [
+     26.2086,
+     56.24435
+    ]
+   },
+   {
+    "n": "Khasab Castle",
+    "ll": [
+     26.19821,
+     56.24916
+    ]
+   },
+   {
+    "n": "Al Khmazera Castle",
+    "ll": [
+     26.19414,
+     56.2524
+    ]
+   },
+   {
+    "n": "Khasab palm groves",
+    "ll": [
+     26.19873,
+     56.24493
+    ]
+   },
+   {
+    "n": "Musandam Discovery Diving",
+    "ll": [
+     26.20022,
+     56.24419
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Khasab"
+  ],
+  "auto": 1,
+  "q": "Q426646",
+  "arw": "ولاية خصب",
+  "t": [
+   24,
+   26,
+   30,
+   36,
+   40,
+   41,
+   41,
+   41,
+   39,
+   36,
+   31,
+   26
+  ],
+  "r": null,
+  "st": "(Khasab Airport) (1991–2020 normals and extremes 2005–2022) — NOAA (precipitation and humidity 1961–1990)",
+  "u": "https://en.wikipedia.org/wiki/Khasab#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Khasab_%2826467361548%29.jpg/960px-Khasab_%2826467361548%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Khasab_%2826467361548%29.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "oman_sur",
+  "n": "صور",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   22.5667,
+   59.5289
+  ],
+  "f": [
+   "مصنع السفن الخشبية",
+   "سلاحف رأس الجنز",
+   "وادي شاب ووادي طيوي"
+  ],
+  "v": "مدينة بحرية هادئة مشهورة بصناعة السفن، قريبة من وادي شاب ورأس الجنز.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Al Ayjah Plaza Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     22.56117,
+     59.54099
+    ]
+   },
+   {
+    "n": "Resort Sur Beach Holiday",
+    "tier": 2,
+    "p": "RO 35+/night",
+    "u": "http://surhotelsoman.com/sur.html",
+    "su": "",
+    "ll": [
+     22.59578,
+     59.49321
+    ]
+   },
+   {
+    "n": "Sur Hotel",
+    "tier": 2,
+    "p": "RO 24+/night",
+    "u": "http://www.surhotel.net/",
+    "su": "",
+    "ll": [
+     22.56836,
+     59.52648
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Dhow shipyard",
+    "ll": [
+     22.56179,
+     59.53687
+    ]
+   },
+   {
+    "n": "Fatih Al-Khair",
+    "ll": [
+     22.56118,
+     59.5312
+    ]
+   },
+   {
+    "n": "Sunaysilah Fort",
+    "ll": [
+     22.5794,
+     59.50406
+    ]
+   },
+   {
+    "n": "Bilad Sur Fort",
+    "ll": [
+     22.55393,
+     59.48877
+    ]
+   },
+   {
+    "n": "Al Hamooda Fort",
+    "ll": [
+     22.56518,
+     59.54317
+    ]
+   },
+   {
+    "n": "Al Ayjah Lighthouse",
+    "ll": [
+     22.56902,
+     59.53968
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sur"
+  ],
+  "auto": 1,
+  "q": "Q737270",
+  "arw": "ولاية صور",
+  "t": [
+   26,
+   29,
+   32,
+   37,
+   41,
+   42,
+   41,
+   40,
+   39,
+   36,
+   31,
+   27
+  ],
+  "r": [
+   2,
+   2,
+   3,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   2
+  ],
+  "st": "Sur, Oman (1991–2020 normals, extremes 1977–2023) — World Meteorological Organisation (UN)",
+  "u": "https://en.wikipedia.org/wiki/Sur,_Oman#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Oman%2C_Sur_%28city_view%29.jpg/960px-Oman%2C_Sur_%28city_view%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Oman%2C_Sur_%28city_view%29.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
  }
 ]

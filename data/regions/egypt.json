@@ -746,5 +746,600 @@
     "q": "Sheikh Ali Resort Dahab"
    }
   ]
+ },
+ {
+  "k": "egypt_alexandria",
+  "n": "الإسكندرية",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   31.1993,
+   29.9093
+  ],
+  "f": [
+   "قلعة قايتباي",
+   "مكتبة الإسكندرية",
+   "قصر المنتزه وحدائقه"
+  ],
+  "v": "مدينة بحرية عريقة على المتوسط، كورنيش طويل وأكل بحري وجو أخف من القاهرة صيفًا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Triomphe Hotel",
+    "tier": 1,
+    "p": "Single from",
+    "u": "https://www.facebook.com/triomphe.hotel.alexandria",
+    "su": "",
+    "ll": [
+     31.20028,
+     29.89824
+    ]
+   },
+   {
+    "n": "Normandy Hotel",
+    "tier": 1,
+    "p": "Single from",
+    "u": "",
+    "su": "",
+    "ll": [
+     31.20063,
+     29.89809
+    ]
+   },
+   {
+    "n": "Union Hotel",
+    "tier": 1,
+    "p": "Single from",
+    "u": "",
+    "su": "",
+    "ll": [
+     31.20065,
+     29.89764
+    ]
+   },
+   {
+    "n": "Holiday Manshya Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     31.19876,
+     29.8929
+    ]
+   },
+   {
+    "n": "Hotel Delta",
+    "tier": 2,
+    "p": "B&B double",
+    "u": "http://www.hoteldeltaalex.com/en/",
+    "su": "",
+    "ll": [
+     31.204,
+     29.907
+    ]
+   },
+   {
+    "n": "San Giovanni Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://sangiovannistanly.com/home-en/",
+    "su": "",
+    "ll": [
+     31.234,
+     29.948
+    ]
+   },
+   {
+    "n": "Four Seasons San Stefano",
+    "tier": 3,
+    "p": "B&B double",
+    "u": "http://www.fourseasons.com/alexandria/",
+    "su": "",
+    "ll": [
+     31.24577,
+     29.96566
+    ]
+   },
+   {
+    "n": "Helnan Palestine",
+    "tier": 3,
+    "p": "B&B double",
+    "u": "http://www.helnan.com/en/Hotels/Index/5",
+    "su": "",
+    "ll": [
+     31.28863,
+     30.01805
+    ]
+   },
+   {
+    "n": "Hilton Alexandria Green Plaza",
+    "tier": 3,
+    "p": "B&B double",
+    "u": "http://www.hilton.com/en/hi/hotels/index.jhtml",
+    "su": "",
+    "ll": [
+     31.20586,
+     29.96566
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Citadel of Qaitbay",
+    "ll": [
+     31.213,
+     29.8852
+    ]
+   },
+   {
+    "n": "Pompey's Pillar",
+    "ll": [
+     31.18249,
+     29.89645
+    ]
+   },
+   {
+    "n": "Kom el-Dikka",
+    "ll": [
+     31.19461,
+     29.9041
+    ]
+   },
+   {
+    "n": "Montaza Palace",
+    "ll": [
+     31.2886,
+     30.0159
+    ]
+   },
+   {
+    "n": "Alexandria Naval Unknown Soldier Memorial",
+    "ll": [
+     31.19996,
+     29.89367
+    ]
+   },
+   {
+    "n": "Ras el-Tin Palace",
+    "ll": [
+     31.19919,
+     29.86864
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Alexandria"
+  ],
+  "auto": 1,
+  "q": "Q87",
+  "arw": "الإسكندرية",
+  "t": [
+   18,
+   19,
+   21,
+   24,
+   27,
+   29,
+   31,
+   31,
+   30,
+   28,
+   24,
+   20
+  ],
+  "r": [
+   8,
+   5,
+   3,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   4,
+   6
+  ],
+  "st": "Alexandria (El Nouzha Airport), 1991–2020 normals, extremes 1957–present — NOAA (humidity, dew point, sun 1961–1990)",
+  "u": "https://en.wikipedia.org/wiki/Alexandria#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/San_Stefano_Grand_Plaza.JPG/960px-San_Stefano_Grand_Plaza.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:San_Stefano_Grand_Plaza.JPG"
+  ],
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "egypt_elgouna",
+  "n": "الجونة",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   27.385,
+   33.6792
+  ],
+  "f": [
+   "بحيرات وقنوات المدينة",
+   "رياضة الكايت سيرف",
+   "أبو تيج مارينا"
+  ],
+  "v": "مدينة منتجعات هادئة شمال الغردقة، قنوات مائية وشواطئ وفنادق راقية تناسب الأزواج.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Captain’s Inn",
+    "tier": 1,
+    "p": "",
+    "u": "https://hotels.elgouna.com/hotel/captains-inn/",
+    "su": "",
+    "ll": [
+     27.4087,
+     33.6742
+    ]
+   },
+   {
+    "n": "Cook’s Club El Gouna",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.cooksclub.com/en/cooks-club-el-gouna-egypt",
+    "su": "",
+    "ll": [
+     27.3941,
+     33.6755
+    ]
+   },
+   {
+    "n": "Turtle’s Inn",
+    "tier": 1,
+    "p": "",
+    "u": "https://hotels.elgouna.com/hotel/turtles-inn/",
+    "su": "",
+    "ll": [
+     27.4077,
+     33.6739
+    ]
+   },
+   {
+    "n": "Ali Pasha Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://hotels.elgouna.com/hotel/ali-pasha-hotel/",
+    "su": "",
+    "ll": [
+     27.4065,
+     33.6741
+    ]
+   },
+   {
+    "n": "Dawar El Omda Boutique Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://hotels.elgouna.com/hotel/dawar-el-omda-hotel/",
+    "su": "",
+    "ll": [
+     27.39691,
+     33.677
+    ]
+   },
+   {
+    "n": "Fanadir Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://hotels.elgouna.com/hotel/fanadir-hotel/",
+    "su": "",
+    "ll": [
+     27.41146,
+     33.6731
+    ]
+   },
+   {
+    "n": "Ancient Sands Golf Resort",
+    "tier": 3,
+    "p": "",
+    "u": "https://hotels.elgouna.com/hotel/ancient-sands/",
+    "su": "",
+    "ll": [
+     27.41307,
+     33.66218
+    ]
+   },
+   {
+    "n": "Casa Cook El Gouna",
+    "tier": 3,
+    "p": "",
+    "u": "https://casacook.com/casa-cook-el-gouna",
+    "su": "",
+    "ll": [
+     27.4247,
+     33.6674
+    ]
+   },
+   {
+    "n": "The Chedi El Gouna",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.chedielgouna.com",
+    "su": "",
+    "ll": [
+     27.39795,
+     33.68187
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Aquarium",
+    "ll": [
+     27.3963,
+     33.67743
+    ]
+   },
+   {
+    "n": "Mangrove island",
+    "ll": [
+     27.40569,
+     33.68042
+    ]
+   },
+   {
+    "n": "Element Beach",
+    "ll": [
+     27.43584,
+     33.65804
+    ]
+   },
+   {
+    "n": "Buzzha Beach",
+    "ll": [
+     27.42038,
+     33.67384
+    ]
+   },
+   {
+    "n": "Mangroovy Beach",
+    "ll": [
+     27.41498,
+     33.67787
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/El_Gouna"
+  ],
+  "auto": 1,
+  "q": "Q286510",
+  "arw": "الجونة",
+  "t": [
+   21,
+   23,
+   25,
+   29,
+   32,
+   34,
+   35,
+   35,
+   33,
+   30,
+   27,
+   23
+  ],
+  "r": null,
+  "st": "El Gouna — Climate-Data.org",
+  "u": "https://en.wikipedia.org/wiki/El_Gouna#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/El_Gouna_%2C_Egypt.jpg/960px-El_Gouna_%2C_Egypt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:El_Gouna_%2C_Egypt.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "egypt_elalamein",
+  "n": "العلمين والساحل الشمالي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   30.83,
+   28.95
+  ],
+  "f": [
+   "شواطئ الساحل الشمالي",
+   "ممشى العلمين الجديدة",
+   "متحف العلمين العسكري"
+  ],
+  "v": "شواطئ فيروزية على المتوسط ومنتجعات حديثة، موسمها الصيف.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Porto Marina Resort & Spa",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.82535,
+     29.00414
+    ]
+   },
+   {
+    "n": "Marina Plaza Resort",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     30.81945,
+     29.04627
+    ]
+   },
+   {
+    "n": "Golden Ocean Marina",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.goldenoceanmarina.com/",
+    "su": "",
+    "ll": [
+     30.83585,
+     28.99061
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Greek Memorial",
+    "ll": [
+     30.83556,
+     28.95778
+    ]
+   },
+   {
+    "n": "South African Memorial",
+    "ll": [
+     30.83862,
+     28.94975
+    ]
+   },
+   {
+    "n": "Australian Memorial",
+    "ll": [
+     30.83921,
+     28.94614
+    ]
+   },
+   {
+    "n": "El Alamein Military museum",
+    "ll": [
+     30.84137,
+     28.94316
+    ]
+   },
+   {
+    "n": "Town Hall",
+    "ll": [
+     30.84946,
+     28.90497
+    ]
+   },
+   {
+    "n": "Presidential palace",
+    "ll": [
+     30.89037,
+     28.88915
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/El_Alamein"
+  ],
+  "auto": 1,
+  "q": "Q204439",
+  "arw": "العلمين",
+  "t": [
+   18,
+   19,
+   20,
+   24,
+   26,
+   29,
+   30,
+   31,
+   29,
+   28,
+   24,
+   20
+  ],
+  "r": null,
+  "st": "El Alamein — climate-data.org",
+  "u": "https://en.wikipedia.org/wiki/El_Alamein#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Porto_marina_resort_and_spa.jpg/960px-Porto_marina_resort_and_spa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Porto_marina_resort_and_spa.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "egypt_portghalib",
+  "n": "بورتو غالب ومرسى علم",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   25.5342,
+   34.6372
+  ],
+  "f": [
+   "شعاب مرجانية وسنوركل",
+   "خليج أبو دباب والسلاحف",
+   "مارينا بورتو غالب"
+  ],
+  "v": "ساحل هادئ جنوب البحر الأحمر، من أجمل أماكن الغوص والسنوركل في مصر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "The Marina Lodge",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.radissonhotels.com/en-us/hotels/radisson-individuals-marina-resort-port-ghalib",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Intercontinental The Palace",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.ichotelsgroup.com/intercontinental/en/gb/locations/port-ghalib",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Crowne Plaza Sahara Oasis",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.ichotelsgroup.com/h/d/cp/1/en/hotel/PTGSO?hotelCode=PTGSO",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Crowne Plaza Sahara Sands",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.ichotelsgroup.com/h/d/cp/1/en/hotel/PTGSS?hotelCode=PTGSS",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Port_Ghalib"
+  ],
+  "auto": 1,
+  "q": "Q12199863",
+  "arw": "بورت غالب",
+  "tg": [],
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Carnelia_Beach%2C_Marsa_Alam_%282232052889%29.jpg/960px-Carnelia_Beach%2C_Marsa_Alam_%282232052889%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Carnelia_Beach%2C_Marsa_Alam_%282232052889%29.jpg"
+  ],
+  "imgt": "Marsa Alam"
  }
 ]
