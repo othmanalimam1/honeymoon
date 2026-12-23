@@ -45,6 +45,7 @@ def extra(c,L):
   if not os.path.exists(p):return None
   with open(p,encoding="utf-8") as f:x=json.load(f)
   by={r["k"]:r for r in L}
+  for k in x.pop("nv",[]):by[k]["nv"]=1  # وصفها غير موثق بمصدر، فيظهر تنبيه في صفحتها
   for e in x.get("ev",[]):
     r=by.get(e.get("k"))
     if r is not None:r["ev"]=[v for v in r.get("ev") or [] if v[1]!=e["n"]]+[[e["m"],e["n"],e["d"],e["src"][0]]]
