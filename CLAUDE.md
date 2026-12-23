@@ -16,6 +16,7 @@
 1. `gen_regions.py find <slug> <عنوان Wikivoyage>` ثم اختر رموز Q من الجدول، واكتب نصوصها وتصنيفها (check يفشل إذا نقص التصنيف).
 2. `gen_regions.py add <slug> Q1,Q2`، ثم `fetch_osm.py` و`fetch_wikidata.py` و`airports.py` بخيار `--missing`، و`fetch_climate.py`. تعمل معًا في الخلفية، لكن مهمة واحدة لكل موقع. عند 429 أعد التشغيل لاحقًا، والمحفوظ باقٍ.
 3. `gen_regions.py finish <slug>` ثم `fetch_prices.py` ثم `tools/check.mjs`.
+   - خريطة الدولة (`map_addon.html`): بعد `check.mjs` شغّل `tools/make_maps.mjs <geojson> <mapshaper> <slug>` (الاستخدام في رأس الملف) ثم `check.mjs` ثانية، وإلا تظهر المنطقة نقطة بلا مساحة ملوّنة. دولة جديدة: أضف عاصمتها إلى `data/capitals.json` أولًا، وإلا يفشل البناء.
 4. راجع قبل النشر: الصور (أعلام وخرائط وصور مجمّعة ودور عبادة)، والمعالم، والمطار (الأقرب ليس دائمًا الأنسب للمسافر).
 - مطار غير مناسب: أضفه إلى `FIX` في `airports.py`، واحذف مفتاح المنطقة من `airports.json`، ثم `--missing`.
 - معلم مخالف للثوابت: `BAD` في `gen_regions.py` لقائمة `s` (يعمل عند التوليد فقط، فللمناطق الموجودة أعد `add <slug>` بلا رموز ثم `finish`، أو احذف المعلم من ملفها)، و`HIDE` و`MOSQ` في `make_country_data.py` لمعالم Wikidata (يعمل عند كل بناء، فلا يرجعه التحديث الأسبوعي).

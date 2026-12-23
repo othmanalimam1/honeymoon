@@ -39,7 +39,7 @@ def out(name,o):
   t=dump(o);keep.add(name)
   with open(os.path.join(OUT,name),"w",encoding="utf-8",newline="\n") as f:f.write(t)
   return hashlib.sha256(t.encode()).hexdigest()[:10]
-LIGHT={};DV={}
+LIGHT={};DV={};CAP=rd("capitals.json")
 def extra(c,L):
   """بحث يدوي لكل دولة (data/extra/<slug>.json): الفعاليات تُضاف لمناطقها، والآراء للمناطق التي بلا آراء، والباقي يُعرض في صفحة الدولة"""
   p=os.path.join(ROOT,"data","extra",SLUG[c]+".json")
@@ -69,7 +69,7 @@ for c,L in REG.items():
   pick=lambda S:{k:S[k] for k in ks if k in S}
   hot={h["n"]+"|"+r["k"]:P["hotel"][h["n"]+"|"+r["k"]] for r in L for h in r["h"] if h["n"]+"|"+r["k"] in P.get("hotel",{})}
   air=pick(A);dst={a[0] for v in air.values() for a in v}
-  DV[c]=[s,out(s+".json",{"r":L,"o":pick(O),"od":O.get("_date",""),"w":pick(W),"p":hot,"a":air,**({"x":X} if X else {})}),
+  DV[c]=[s,out(s+".json",{"r":L,"o":pick(O),"od":O.get("_date",""),"w":pick(W),"p":hot,"a":air,"m":{"c":CAP[s][:3],**rd(f"maps/{s}.json")},**({"x":X} if X else {})}),
          out(s+".fl.json",{"date":F.get("_date",""),"f":{k:v for k,v in F.items() if k[0]!="_" and k.split("-")[1] in dst}})]
   # الفهرس: ما تحتاجه الرئيسية والمفضلة قبل فتح الدولة (من الفعاليات: الشهر فقط)
   LIGHT[c]=[{k:v for k,v in(("k",r["k"]),("n",r["n"]),("city",r.get("city")),("ct",r.get("ct")),("img",r["img"][:1] if r.get("img") else None),("ev",[[e[0]] for e in r.get("ev",[])])) if v} for r in L]

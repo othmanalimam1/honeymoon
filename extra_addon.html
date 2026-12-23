@@ -32,7 +32,7 @@ function extraBox(c){const x=XT[c];if(!x)return"";let h="";
  if(x.pl&&x.pl.length)h+=`<h3 class="sec">${ic("palm")}أماكن مميزة</h3>${xList(x.pl,xPlace(c,1),8)}`;
  return h;}
 const _cpX=countryPage;countryPage=function(c){_cpX(c);const h=extraBox(c);if(!h)return;
- const m=[...document.querySelectorAll("#pbody h3.sec")].find(e=>e.textContent.includes("الخريطة"));if(m)m.insertAdjacentHTML("beforebegin",h);};
+ const m=[...document.querySelectorAll("#pbody h3.sec")].find(e=>e.textContent.includes("المطاعم الحلال"));if(m)m.insertAdjacentHTML("beforebegin",h);};
 const _orX=openRegion;openRegion=function(c,i){_orX(c,i);const x=XT[c],r=REG[c][i];
  if(r.nv){const f=document.querySelector("#dbody h3.sec");if(f)f.insertAdjacentHTML("beforebegin",'<p class="srcn nv">وصف المنطقة ومميزاتها غير مؤكدة بمصدر، تأكد قبل الاعتماد عليها</p>');}
  const A=x&&x.pl?x.pl.filter(p=>p.k===r.k):[];if(!A.length)return;

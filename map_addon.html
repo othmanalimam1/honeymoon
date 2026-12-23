@@ -1,0 +1,147 @@
+<style>
+/* ===== خريطة الدولة: العاصمة مربوطة بكل منطقة، ولكل منطقة لونها ===== */
+#cmap{height:380px;border-radius:16px;z-index:1;background:#dceaf0;font-family:inherit}
+#cmap .leaflet-control-attribution{font-size:10px}
+#cmap path{transition:fill-opacity var(--t-med),stroke-opacity var(--t-med)}
+.mpk{display:grid;place-items:center}
+.mpk i{width:14px;height:14px;border-radius:50%;background:var(--c);border:2px solid #fff;box-shadow:0 1px 4px #0006;transition:transform var(--t-med) var(--ease)}
+.mpk.on i{transform:scale(1.6);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 35%,transparent),0 1px 4px #0006}
+.mpk.cap svg{width:26px;height:26px;filter:drop-shadow(0 1px 2px #0006)}
+.mpk b{position:absolute;top:calc(50% + 11px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12px;font-weight:700;line-height:1.3;color:#3a2530;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;pointer-events:none}
+.mpk.on b{background:var(--c);color:#fff;text-shadow:none;border-radius:8px;padding:1px 8px;top:calc(50% + 15px)}
+.mpk b.off{visibility:hidden}
+.mpk:hover b.off{visibility:visible;background:#fff;border-radius:8px;padding:1px 8px}.mpk:hover{z-index:2000!important}
+.mline.on{stroke-dasharray:1;animation:mdraw .5s var(--ease)}
+@keyframes mdraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.mchips{display:flex;gap:8px;overflow-x:auto;padding:10px 2px;scrollbar-width:none;position:relative}.mchips::-webkit-scrollbar{display:none}
+.mchips button{flex:none;display:flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid #e6dccb;background:#fff;color:inherit;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap}
+.mchips i{width:11px;height:11px;border-radius:50%;background:var(--c);flex:none}
+.mchips button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff;font-weight:700}.mchips button[aria-pressed=true] i{background:#fff}
+.mcard{background:#fff;border-radius:16px;box-shadow:0 2px 10px #3a253012;border:2px solid var(--c,transparent);padding:12px;min-height:148px;box-sizing:border-box}
+.mcard .r{display:flex;gap:12px}.mcard .im{flex:none;width:92px;height:92px;border-radius:12px;background:var(--soft) center/cover}
+.mcard h3{margin:0 0 4px;font-size:17px;line-height:1.4}.mcard p{margin:0 0 4px;font-size:14px;line-height:1.6}
+.mcard .bt{display:flex;gap:8px;margin-top:10px}
+.mcard .bt button{flex:1;min-height:44px;border-radius:12px;border:1px solid var(--pri);background:#fff;color:var(--pri);font:inherit;font-weight:700;cursor:pointer}
+.mcard .bt .go{background:var(--pri);color:#fff}
+.mf{display:flex;gap:6px;overflow-x:auto;margin:10px 0 0;scrollbar-width:none}
+.mf label{flex:none;display:flex;align-items:center;gap:6px;min-height:44px;font-size:13px;cursor:pointer;padding-inline-end:10px}
+.mf .sw{width:10px;height:10px;border-radius:50%}
+.rgrid .card[data-mc]{border-top:5px solid var(--c)}
+.planbtn.alt{background:#fff;color:var(--pri);border:1px solid var(--pri);box-shadow:none;margin:14px 0 6px;padding:12px}
+@media (max-width:600px){#cmap{height:320px}}
+</style>
+<script>
+/* الشكل من j.m في d/<slug>.json (يولّده tools/make_maps.mjs): c العاصمة، g مساحة كل منطقة و"_" بقية الدولة، i مناطق لا يصلها بر.
+   المساحات تقريبية وليست حدودًا رسمية. الخريطة ترسم الدولة وحدها، وتظهر الشوارع عند التقريب. */
+const MAPD={},MSEL={},CTAB={},_hydM=hydrate;hydrate=function(c,j){_hydM(c,j);if(j.m)MAPD[c]=j.m;};
+const LAY=[["halal","مطاعم حلال","#2e9e6a"],["sight","معالم","#e07b30"],["hotel","فنادق","#7a5cc2"],["ev","فعاليات","#d0453f"]];
+let CMAP=null,MV=null;
+const calm=()=>matchMedia("(prefers-reduced-motion:reduce)").matches;
+// ألوان متباعدة، وكلها داكنة بما يكفي ليُقرأ عليها النص الأبيض (4.5:1)
+const mCol=(()=>{const M=[];return i=>{if(M[i])return M[i];const h=(i*137.5+8)%360,s=i%2?.62:.8;let l=i%3?.46:.38,x;
+ const rgb=l=>[0,8,4].map(n=>{const k=(n+h/30)%12;return l-s*Math.min(l,1-l)*Math.max(-1,Math.min(k-3,9-k,1));});
+ const lum=v=>v.map(u=>u<=.03928?u/12.92:((u+.055)/1.055)**2.4).reduce((a,u,k)=>a+u*[.2126,.7152,.0722][k],0);
+ while(1.05/(lum(x=rgb(l))+.05)<4.6)l-=.01;return M[i]="#"+x.map(u=>Math.round(u*255).toString(16).padStart(2,"0")).join("");};})();
+function mPolys(m){if(m._p)return m._p;const A=(m.a||[]).map(a=>{let x=0,y=0;return a.map(d=>[(y+=d[1])*m.s[1]+m.t[1],(x+=d[0])*m.s[0]+m.t[0]]);});
+ const ring=r=>r.flatMap((i,k)=>{const a=i<0?A[~i].slice().reverse():A[i];return k?a.slice(1):a;}),P={};
+ for(const k in m.g||{})P[k]=m.g[k].map(p=>p.map(ring));return m._p=P;}
+const mArc=(a,b)=>{const dy=b[0]-a[0],dx=b[1]-a[1],c=[(a[0]+b[0])/2+Math.abs(dx)*.16,(a[1]+b[1])/2-dy*.1],o=[];
+ for(let i=0;i<=24;i++){const t=i/24,u=1-t;o.push([u*u*a[0]+2*u*t*c[0]+t*t*b[0],u*u*a[1]+2*u*t*c[1]+t*t*b[1]]);}return o;};
+function mRoute(c,u){const m=MAPD[c],cap=m.c[0],d=km([m.c[1],m.c[2]],u.ll);
+ if(d<15)return`في العاصمة ${cap}`;
+ const isl=(m.i||[]).includes(u.id),w=[];
+ if(!isl&&d<=700)w.push(`بالسيارة ${hm(d*1.25/75)}`);if(d>350)w.push(`بالطيران ${hm(d/700+2.5)} مع وقت المطار`);
+ return`تبعد عن ${cap} نحو ${d<100?Math.round(d):Math.round(d/10)*10} كم`+(w.length?`<br><small>تقديرًا: ${w.join("، أو ")}</small>`:isl?"<br><small>جزيرة، والوصول لها بحرًا أو جوًا</small>":"");}
+function mCard(c){const el=$("#mcard"),U=units(c),i=REG[c].findIndex(r=>r.k===MSEL[c]);
+ if(i<0){el.style.removeProperty("--c");el.innerHTML=`<h3>اختر منطقة من الخريطة أو من القائمة</h3><p>كل خط يربط العاصمة ${MAPD[c].c[0]} بمنطقة سياحية. اختر منطقة لترى موقعها بلونها وبعدها عن العاصمة.</p><p class="srcn">المساحات الملوّنة والخطوط تقريبية، وليست حدودًا رسمية ولا طرقًا.</p>`;return;}
+ const r=REG[c][i],g=regData(r);el.style.setProperty("--c",mCol(i));
+ el.innerHTML=`<div class="r"><div class="im" style="background-image:url('${(g.img||[""])[0]}')"></div><div><h3>${r.n}</h3><p>${mRoute(c,U[i])}</p><p><small>⭐ ${g.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</small></p></div></div>
+ <div class="bt"><button class="go" onclick="openPage('region','${c}',${i})">افتح المنطقة</button>${CMAP?`<button id="mzoom" onclick="mZoom('${c}')">${MV.near?"اعرض كامل الدولة":"قرّب الخريطة عليها"}</button>`:""}</div>`;}
+function mPick(c,k,from){MSEL[c]=MSEL[c]===k&&from!=="zoom"?null:k;const s=MSEL[c];
+ document.querySelectorAll(".mchips button").forEach(b=>{const on=b.dataset.k===s;b.setAttribute("aria-pressed",on);
+  if(on){const p=b.parentElement,x=b.getBoundingClientRect(),y=p.getBoundingClientRect();p.scrollBy({left:x.left+x.width/2-y.left-y.width/2,behavior:calm()?"auto":"smooth"});}});
+ if(MV&&MV.near){mFit();}
+ mPaint(c);mCard(c);}
+function mPaint(c){if(!MV)return;const s=MSEL[c],close=MV.close;
+ for(const k in MV.reg){const v=MV.reg[k],on=k===s;
+  if(v.poly)v.poly.setStyle({fillOpacity:close?0:on?.85:s?.1:.4,opacity:close?0:1,color:on?v.col:"#fff",weight:on?2:1});
+  if(v.line){v.line.setStyle({opacity:on?1:s?.18:.7,weight:on?3.5:1.6,dashArray:on?null:"4 5"});const e=v.line.getElement();if(e){e.setAttribute("pathLength",on?1:"");if(!on)e.removeAttribute("pathLength");e.classList.toggle("on",on);}if(on)v.line.bringToFront();}
+  const e=v.mk.getElement();if(e)e.classList.toggle("on",on);v.mk.setZIndexOffset(on?900:0);}
+ mLabels(c);}
+// الأسماء: المختارة ثم العاصمة ثم البقية، وما يتداخل منها يُخفى حتى التقريب
+function mLabels(c){const box=$("#cmap").getBoundingClientRect(),P=[],s=MSEL[c],q=[];
+ if(s&&MV.reg[s])q.push(MV.reg[s].mk);q.push(MV.cap);for(const k in MV.reg)if(k!==s)q.push(MV.reg[k].mk);
+ const dots=Object.values(MV.reg).map(v=>CMAP.latLngToContainerPoint(v.mk.getLatLng()));
+ q.forEach((m,n)=>{const b=m.getElement()&&m.getElement().querySelector("b");if(!b)return;b.style.marginLeft="";let r=b.getBoundingClientRect();
+  const out=r.left<box.left+4?box.left+4-r.left:r.right>box.right-4?box.right-4-r.right:0;if(out&&Math.abs(out)<r.width/2){b.style.marginLeft=out+"px";r={left:r.left+out,right:r.right+out,top:r.top,bottom:r.bottom};}
+  const hit=P.some(o=>r.left<o.right+3&&r.right>o.left-3&&r.top<o.bottom&&r.bottom>o.top)||(n>1&&dots.some(d=>{const x=d.x+box.left,y=d.y+box.top;return x>r.left-4&&x<r.right+4&&y>r.top-3&&y<r.bottom+3;}))||r.bottom>box.bottom;
+  const keep=!hit||m===MV.cap&&!s||n===0;b.classList.toggle("off",!keep);if(keep)P.push(r);});}
+function mFit(anim){MV.near=false;CMAP.fitBounds(MV.fit,{padding:[14,14],maxZoom:12,animate:anim!==false&&!calm()});}
+function mZoom(c){const k=MSEL[c],v=MV.reg[k];if(MV.near){mFit();mCard(c);return;}
+ MV.near=true;CMAP.fitBounds(v.pts.length>1?L.latLngBounds(v.pts).pad(.1):L.latLng(v.ll).toBounds(9000),{maxZoom:14,animate:!calm()});
+ document.querySelectorAll(".mf input").forEach(x=>{if(!x.checked){x.checked=true;MV.G[x.value].addTo(CMAP);}});mCard(c);}
+function cMap(c){if(CMAP){CMAP.stop();CMAP._animatingZoom=false;CMAP.remove();CMAP=null;MV=null;}const el=$("#cmap"),m=MAPD[c];if(!el)return;
+ if(!window.L){el.innerHTML='<p style="padding:20px;margin:0">تعذّر تحميل الخريطة لأنها تحتاج اتصالًا بالإنترنت. تقدر تختار المناطق من القائمة تحت.</p>';el.style.height="auto";return;}
+ const R=REG[c],U=units(c),P=mPolys(m),capLL=[m.c[1],m.c[2]],G={};
+ CMAP=L.map(el,{scrollWheelZoom:false,zoomControl:!L.Browser.mobile,dragging:!L.Browser.mobile,zoomSnap:.25,zoomDelta:1,maxZoom:18,attributionControl:false});
+ L.control.attribution({prefix:false}).addTo(CMAP);
+ const tiles=L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
+ MV={reg:{},G,near:false};const geo=L.latLngBounds([]),pts=L.latLngBounds([capLL,...U.map(u=>u.ll)]);
+ for(const k in P)geo.extend(L.polygon(P[k]).getBounds());
+ // الإطار: كل المناطق والعاصمة، ومعها ما حولها من شكل الدولة
+ MV.fit=L.latLngBounds(pts.getSouthWest(),pts.getNorthEast()).pad(.04);
+ if(geo.isValid()){const w=pts.pad(.6),a=geo.getSouthWest(),b=geo.getNorthEast();
+  MV.fit.extend([Math.max(a.lat,w.getSouth()),Math.max(a.lng,w.getWest())]).extend([Math.min(b.lat,w.getNorth()),Math.min(b.lng,w.getEast())]);}
+ // ارتفاع الخريطة حسب شكل الدولة، حتى لا يبقى فراغ كبير حول الدول العريضة
+ const nw=CMAP.project(MV.fit.getNorthWest(),6),se=CMAP.project(MV.fit.getSouthEast(),6);
+ el.style.height=Math.round(Math.max(240,Math.min(innerWidth>600?460:360,(el.clientWidth-28)*(se.y-nw.y)/(se.x-nw.x)+44)))+"px";CMAP.invalidateSize({animate:false,pan:false});
+ mFit(false);
+ const ground=P._?L.polygon(P._,{color:"#d8cbb5",weight:1,fillColor:"#fbf6ec",fillOpacity:1,interactive:false}).addTo(CMAP):null;
+ const hub=U.map(u=>km(capLL,u.ll)<15);
+ R.forEach((r,i)=>{const u=U[i],col=mCol(i),v=MV.reg[r.k]={col,ll:u.ll,pts:[u.ll]},pick=e=>{L.DomEvent.stopPropagation(e);mPick(c,r.k);};
+  if(P[r.k])v.poly=L.polygon(P[r.k],{color:"#fff",weight:1,fillColor:col,fillOpacity:.4}).on("click",pick).addTo(CMAP);
+  if(!hub[i])v.line=L.polyline(mArc(capLL,u.ll),{color:col,weight:1.6,className:"mline",interactive:false}).addTo(CMAP);});
+ const nm=r=>r.n.split(" — ")[0].replace(/\s*\(.*\)/,"");
+ R.forEach((r,i)=>{const v=MV.reg[r.k];
+  v.mk=L.marker(v.ll,{title:nm(r),alt:nm(r),icon:L.divIcon({className:"mpk",iconSize:[36,36],html:`<i></i><b>${nm(r)}</b>`})}).on("click",e=>{L.DomEvent.stopPropagation(e);mPick(c,r.k);}).addTo(CMAP);
+  v.mk.getElement().style.setProperty("--c",v.col);});
+ MV.cap=L.marker(capLL,{interactive:false,keyboard:false,zIndexOffset:500,icon:L.divIcon({className:"mpk cap",iconSize:[26,26],html:`<svg viewBox="0 0 24 24" fill="#3a2530" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><b>${m.c[0]}</b>`})}).addTo(CMAP);
+ // طبقات التفاصيل: مطفأة حتى يطلبها المستخدم أو يقرّب على منطقة
+ LAY.forEach(([k])=>G[k]=L.layerGroup());
+ R.forEach((r,i)=>{const o=OSM[r.k],city=nm(r),v=MV.reg[r.k];
+  const dot=(ll,g,z,txt)=>{if(!ll||ll.some(x=>typeof x!=="number"))return;if(km(ll,v.ll)<40)v.pts.push(ll);L.circleMarker(ll,{radius:z,color:"#fff",weight:2,fillColor:LAY.find(x=>x[0]===g)[2],fillOpacity:.95}).bindPopup(txt).addTo(G[g]);};
+  const rate=n=>`<a href="${gmap(n+" "+city)}" target="_blank" rel="noopener">التقييمات</a>`;
+  (r.s||[]).forEach(s=>dot(s.ll,"sight",6,`<b>${s.n}</b><br><a href="${gmap(s.n+" "+city)}" target="_blank" rel="noopener">في خرائط قوقل</a>`));
+  r.h.forEach(h=>{const p=PR.hotel[h.n+"|"+r.k];dot(h.ll,"hotel",6,`<b>${h.n}</b> · ${TIER[h.tier]}${p?`<br>~${p} ريال لليلة`:""}<br>${rate(h.n)}`);});
+  if(o)o.h.forEach(x=>dot(x.ll,"halal",5,`<b>${x.n}</b> · حلال<br>${rate(x.n)}${x.u?` · <a href="${x.u}" target="_blank" rel="noopener">الموقع</a>`:""}`));
+  const ev=U[i].ev;if(ev.length)L.marker(v.ll,{icon:L.divIcon({className:"",iconSize:[0,0],html:`<div style="position:absolute;bottom:14px;transform:translateX(-50%);background:#d0453f;color:#fff;border-radius:10px;padding:2px 8px;font-size:12px;white-space:nowrap">الفعاليات: ${ev.length}</div>`})}).bindPopup(ev.map(e=>`<b>${e[1]}</b> (${GM[e[0]-1]})`).join("<br>")).addTo(G.ev);});
+ document.querySelectorAll(".mf input").forEach(x=>x.onchange=()=>x.checked?G[x.value].addTo(CMAP):CMAP.removeLayer(G[x.value]));
+ const sync=()=>{if(!CMAP)return;const z=CMAP.getZoom(),fz=CMAP.getBoundsZoom(MV.fit),small=!P._&&Object.keys(P).length<R.length;
+  // الشوارع بعد تقريب واضح، وعندها يختفي التلوين لأن حدوده مبسّطة
+  MV.close=z>=Math.max(9,fz+1.5);if(MV.close||small)tiles.addTo(CMAP);else tiles.remove();if(ground)ground.setStyle({fillOpacity:MV.close?0:1,opacity:MV.close?0:1});
+  // في الجوال: سحب إصبع واحد يمرر الصفحة، ويحرّك الخريطة فقط بعد التقريب
+  if(L.Browser.mobile)z>fz+.3?CMAP.dragging.enable():CMAP.dragging.disable();
+  mPaint(c);};
+ CMAP.on("zoomend moveend",sync);CMAP.on("click",()=>{if(MSEL[c])mPick(c,MSEL[c]);});
+ sync();mCard(c);
+ setTimeout(()=>{if(CMAP&&el.isConnected){CMAP.invalidateSize();if(!MV.near)mFit(false);sync();}},300);}
+// تنسيق الصفحة: الملخص ← الخريطة ← خطة الرحلة ← تبويبات
+const CTABS=[["rg",ic("pin")+"المناطق",/المناطق السياحية|الوجهات/],["go",ic("star")+"قبل السفر",/الإيجابيات|أفضل وقت|التكلفة|الجديد/],["pr",ic("party")+"برامج وأماكن",/برامج|الفعاليات|أماكن/],["hl",ic("leaf")+"مطاعم حلال",/الحلال/]];
+const _cpM=countryPage;countryPage=function(c){_cpM(c);const m=MAPD[c],pb=$("#pbody"),R=REG[c];if(!m||!R)return;
+ if(MSEL[c]&&!R.some(r=>r.k===MSEL[c]))MSEL[c]=null;
+ const parts={rg:[],go:[],pr:[],hl:[]},plan=pb.querySelector(".planbtn");let cur=null;
+ [...pb.children].forEach(e=>{if(e.matches("h3.sec"))cur=(CTABS.find(t=>t[2].test(e.textContent))||["go"])[0];
+  if(e===plan||!cur)return;parts[e.matches("details.info")?"go":cur].push(e);});
+ plan.classList.add("alt");
+ plan.insertAdjacentHTML("beforebegin",`<div id="cmap" role="region" aria-label="خريطة ${c}"></div>
+ <div class="mchips" role="group" aria-label="اختر منطقة على الخريطة">${R.map((r,i)=>`<button type="button" data-k="${r.k}" aria-pressed="${MSEL[c]===r.k}" style="--c:${mCol(i)}" onclick="mPick('${c}','${r.k}')"><i></i>${r.n.split(" — ")[0]}</button>`).join("")}</div>
+ <div class="mcard" id="mcard" aria-live="polite"></div>
+ <div class="mf" role="group" aria-label="أظهر على الخريطة">${LAY.map(([k,n,col])=>`<label><input type="checkbox" value="${k}"><span class="sw" style="background:${col}"></span>${n}</label>`).join("")}</div>`);
+ const tabs=CTABS.filter(t=>parts[t[0]].length),on=tabs.some(t=>t[0]===CTAB[c])?CTAB[c]:tabs[0][0];
+ plan.insertAdjacentHTML("afterend",`<div class="tabs">${tabs.map(([k,l])=>`<button class="${k===on?"on":""}" onclick="CTAB['${c}']='${k}';showTab('${k}',this);mStrip()">${l}</button>`).join("")}</div>`+tabs.map(([k])=>`<div class="tp" data-t="${k}" style="display:${k===on?"block":"none"}"></div>`).join(""));
+ tabs.forEach(([k])=>pb.querySelector(`.tp[data-t="${k}"]`).append(...parts[k]));
+ pb.querySelectorAll(".rgrid .card").forEach((e,i)=>{e.dataset.mc=1;e.style.setProperty("--c",mCol(i));});
+ mCard(c);setTimeout(()=>{if($("#cmap"))cMap(c);mStrip();},30);
+ if(MSEL[c]){const b=pb.querySelector(`.mchips [aria-pressed=true]`),p=b.parentElement,x=b.getBoundingClientRect(),y=p.getBoundingClientRect();p.scrollLeft+=x.left+x.width/2-y.left-y.width/2;}};
+function mStrip(){const e=$("#pbody .strip .cur");if(!e||!e.offsetParent)return;const p=e.parentElement,x=e.getBoundingClientRect(),y=p.getBoundingClientRect();p.scrollLeft+=x.left+x.width/2-y.left-y.width/2;}
+</script>
