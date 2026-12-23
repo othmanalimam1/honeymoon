@@ -852,5 +852,1142 @@
     "q": "Shangri-La Tanjung Aru Resort Kota Kinabalu"
    }
   ]
+ },
+ {
+  "k": "malaysia_johorbahru",
+  "n": "جوهور بهرو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   1.4833,
+   103.7333
+  ],
+  "f": [
+   "مدينة ألعاب ليغولاند",
+   "مولات وأوتلت جوهور",
+   "الجسر إلى سنغافورة"
+  ],
+  "v": "مدينة جنوبية مقابل سنغافورة، للتسوق والألعاب العائلية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "CIQ Hotel",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.facebook.com/Hotel-CIQ-287835314723749/",
+    "su": "",
+    "ll": [
+     1.45825,
+     103.76592
+    ]
+   },
+   {
+    "n": "Dragon Inn Hotel",
+    "tier": 1,
+    "p": "Double/triple/quadruple room - RM98/108/128 net per room per",
+    "u": "http://dragonhotelsgroup.com/",
+    "su": "",
+    "ll": [
+     1.45876,
+     103.76574
+    ]
+   },
+   {
+    "n": "EG Hotel",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.oyorooms.com/my/44761-oyo-hotels-oyo-494-eg-hotel-johor-bahru",
+    "su": "",
+    "ll": [
+     1.54445,
+     103.71038
+    ]
+   },
+   {
+    "n": "Austin Park Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.austinparkhotel.my/hotels/austin-park-hotel",
+    "su": "",
+    "ll": [
+     1.56197,
+     103.776
+    ]
+   },
+   {
+    "n": "Citrus Hotel",
+    "tier": 2,
+    "p": "From RM120",
+    "u": "http://www.citrushoteljb.com/en",
+    "su": "",
+    "ll": [
+     1.46048,
+     103.76455
+    ]
+   },
+   {
+    "n": "Grand Hallmark Hotel",
+    "tier": 2,
+    "p": "RM108-248",
+    "u": "http://www.hotelhallmark.com/web/property/28",
+    "su": "",
+    "ll": [
+     1.52863,
+     103.79168
+    ]
+   },
+   {
+    "n": "Berjaya Waterfront Hotel",
+    "tier": 3,
+    "p": "From RM190 with buffet breakfast",
+    "u": "https://www.berjayahotel.com/johorbahru",
+    "su": "",
+    "ll": [
+     1.471,
+     103.78303
+    ]
+   },
+   {
+    "n": "Crystal Crown Hotel Johor Bahru",
+    "tier": 3,
+    "p": "Double from RM240",
+    "u": "https://www.crystalcrownjb.com/",
+    "su": "",
+    "ll": [
+     1.48678,
+     103.7657
+    ]
+   },
+   {
+    "n": "GBW Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.gbwhotel.com.my/",
+    "su": "",
+    "ll": [
+     1.46103,
+     103.76889
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Chinatown",
+    "ll": [
+     1.45661,
+     103.76408
+    ]
+   },
+   {
+    "n": "Little India",
+    "ll": [
+     1.45902,
+     103.76392
+    ]
+   },
+   {
+    "n": "Majidee Malay Village",
+    "ll": [
+     1.51331,
+     103.75578
+    ]
+   },
+   {
+    "n": "JLand Tower",
+    "ll": [
+     1.46458,
+     103.76239
+    ]
+   },
+   {
+    "n": "Johor Bahru City Square",
+    "ll": [
+     1.46005,
+     103.74133
+    ]
+   },
+   {
+    "n": "Johor Public Library",
+    "ll": [
+     1.46733,
+     103.75133
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Johor_Bahru"
+  ],
+  "auto": 1,
+  "q": "Q231318",
+  "arw": "جوهر بهرو",
+  "t": [
+   31,
+   31,
+   32,
+   32,
+   32,
+   32,
+   31,
+   31,
+   32,
+   32,
+   31,
+   31
+  ],
+  "r": [
+   11,
+   9,
+   13,
+   15,
+   15,
+   12,
+   13,
+   13,
+   13,
+   16,
+   17,
+   15
+  ],
+  "st": "Johor Bahru (Senai International Airport) (2006–2020 normals, extremes 2015–pres — IEM",
+  "u": "https://en.wikipedia.org/wiki/Johor_Bahru#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/%E5%AF%8C%E5%8A%9B%E5%85%AC%E4%B8%BB%E6%B9%BE_R%26F_Princess_Cove_%28cropped%29.jpg/960px-%E5%AF%8C%E5%8A%9B%E5%85%AC%E4%B8%BB%E6%B9%BE_R%26F_Princess_Cove_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E5%8A%9B%E5%85%AC%E4%B8%BB%E6%B9%BE_R%26F_Princess_Cove_%28cropped%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "malaysia_malacca",
+  "n": "ملقا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   2.2058,
+   102.2563
+  ],
+  "f": [
+   "جولة نهر ملقا",
+   "الساحة الهولندية الحمراء",
+   "سوق شارع جونكر"
+  ],
+  "v": "مدينة تاريخية على قائمة اليونسكو بين كوالالمبور وسنغافورة، نهر وبيوت ملونة وأسواق ليلية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Chong Hoe Hotel",
+    "tier": 2,
+    "p": "A/C room w/ TV RM30, A/C w/ bathroom RM50+",
+    "u": "https://www.facebook.com/chonghoehotel",
+    "su": "",
+    "ll": [
+     2.19708,
+     102.24749
+    ]
+   },
+   {
+    "n": "Discovery Cafe & Guesthouse",
+    "tier": 2,
+    "p": "RM40/night or RM30/person, also mixed or female dormitory RM",
+    "u": "https://www.facebook.com/discoverymalacca/",
+    "su": "",
+    "ll": [
+     2.19628,
+     102.25095
+    ]
+   },
+   {
+    "n": "L'Armada Guesthouse",
+    "tier": 2,
+    "p": "Seasonal pricing from RM34",
+    "u": "https://www.facebook.com/larmadaguesthouse",
+    "su": "",
+    "ll": [
+     2.1991,
+     102.24792
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Dutch Square",
+    "ll": [
+     2.19445,
+     102.24925
+    ]
+   },
+   {
+    "n": "Jonker, Heeren and adjacent streets",
+    "ll": [
+     2.195,
+     102.24829
+    ]
+   },
+   {
+    "n": "Porta de Santiago",
+    "ll": [
+     2.19179,
+     102.25037
+    ]
+   },
+   {
+    "n": "Baba Nyonya Heritage Museum",
+    "ll": [
+     2.19602,
+     102.2457
+    ]
+   },
+   {
+    "n": "Malay and Islamic World Museum",
+    "ll": [
+     2.19165,
+     102.2499
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Malacca"
+  ],
+  "auto": 1,
+  "q": "Q61089",
+  "arw": "مدينة ملقا",
+  "t": [
+   32,
+   33,
+   33,
+   33,
+   33,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   31
+  ],
+  "r": [
+   8,
+   7,
+   10,
+   12,
+   11,
+   9,
+   12,
+   12,
+   11,
+   12,
+   16,
+   13
+  ],
+  "st": "Malacca (1991–2020 normals, extremes 1930–present) — World Meteorological Organization",
+  "u": "https://en.wikipedia.org/wiki/Malacca_City#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Melaka_View.jpg/960px-Melaka_View.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Melaka_View.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "بحر",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "malaysia_ipoh",
+  "n": "إيبوه",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   4.6,
+   101.07
+  ],
+  "f": [
+   "البلدة القديمة وجدارياتها",
+   "كهف تمبورونغ",
+   "مدينة ألعاب لوست وورلد"
+  ],
+  "v": "مدينة هادئة بين جبال كلسية، مبانيها قديمة وكافيهاتها كثيرة، ومحطة جيدة قبل مرتفعات كاميرون.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Abby By The River",
+    "tier": 1,
+    "p": "Dorms from RM30, rooms from RM90",
+    "u": "http://www.abbyhotel.my/by-the-river.html",
+    "su": "",
+    "ll": [
+     4.5943,
+     101.0809
+    ]
+   },
+   {
+    "n": "D Eastern Hotel",
+    "tier": 1,
+    "p": "Rooms from RM100",
+    "u": "",
+    "su": "",
+    "ll": [
+     4.5939,
+     101.0823
+    ]
+   },
+   {
+    "n": "Grand Park Hotel",
+    "tier": 1,
+    "p": "Rooms from RM50",
+    "u": "",
+    "su": "",
+    "ll": [
+     4.59,
+     101.0815
+    ]
+   },
+   {
+    "n": "Hotel Excelsior",
+    "tier": 2,
+    "p": "RM150-300",
+    "u": "http://www.hotelexcelsior.com.my",
+    "su": "",
+    "ll": [
+     4.59745,
+     101.08649
+    ]
+   },
+   {
+    "n": "M Boutique Hotel",
+    "tier": 2,
+    "p": "RM170 and up",
+    "u": "http://ipoh.mboutiquehotels.com/",
+    "su": "",
+    "ll": [
+     4.5885,
+     101.0775
+    ]
+   },
+   {
+    "n": "MH Hotels Ipoh",
+    "tier": 2,
+    "p": "RM180-300",
+    "u": "http://www.mhhotels.com.my/",
+    "su": "",
+    "ll": [
+     4.6218,
+     101.1169
+    ]
+   },
+   {
+    "n": "The Banjaran Hotsprings Retreat",
+    "tier": 3,
+    "p": "RM1000-1500",
+    "u": "http://www.thebanjaran.com/",
+    "su": "",
+    "ll": [
+     4.6307,
+     101.156
+    ]
+   },
+   {
+    "n": "Happy 8 Retreat @ Old Town",
+    "tier": 3,
+    "p": "RM220-400",
+    "u": "http://thehappy8.com.my/",
+    "su": "",
+    "ll": [
+     4.5956,
+     101.0784
+    ]
+   },
+   {
+    "n": "Indulgence Living",
+    "tier": 3,
+    "p": "RM420 and upwards",
+    "u": "http://www.indulgencerestaurant.com/",
+    "su": "",
+    "ll": [
+     4.5939,
+     101.0938
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Birch Memorial Clocktower",
+    "ll": [
+     4.59688,
+     101.07631
+    ]
+   },
+   {
+    "n": "Ipoh Railway Station",
+    "ll": [
+     4.59741,
+     101.07329
+    ]
+   },
+   {
+    "n": "Ipoh Town Hall and Law Courts",
+    "ll": [
+     4.59785,
+     101.07485
+    ]
+   },
+   {
+    "n": "Muzium Darul Ridzuan",
+    "ll": [
+     4.6044,
+     101.078
+    ]
+   },
+   {
+    "n": "Padang Ipoh",
+    "ll": [
+     4.5991,
+     101.0765
+    ]
+   },
+   {
+    "n": "Han Chin Pet Soo",
+    "ll": [
+     4.5963,
+     101.0791
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ipoh"
+  ],
+  "auto": 1,
+  "q": "Q271619",
+  "arw": "إيبوه",
+  "t": [
+   32,
+   33,
+   33,
+   33,
+   33,
+   33,
+   33,
+   33,
+   32,
+   32,
+   31,
+   31
+  ],
+  "r": [
+   9,
+   10,
+   12,
+   14,
+   14,
+   10,
+   10,
+   12,
+   15,
+   18,
+   18,
+   15
+  ],
+  "st": "Ipoh (Sultan Azlan Shah Airport) (2007–2020 normals, extremes 2015–present) — IEM (humidity 2012–2023)",
+  "u": "https://en.wikipedia.org/wiki/Ipoh#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ipoh_skyline_24-2.jpg/960px-Ipoh_skyline_24-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ipoh_skyline_24-2.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "malaysia_kuching",
+  "n": "كوتشينغ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   1.56,
+   110.345
+  ],
+  "f": [
+   "واجهة نهر ساراواك",
+   "مركز سمنغوه لإنسان الغاب",
+   "متنزه باكو الوطني"
+  ],
+  "v": "أهدأ مدن ساراواك في بورنيو، واجهة نهر وغابات قريبة فيها إنسان الغاب.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Threehouse Bed&Breakfast",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.threehousebnb.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Tune Hotel - Waterfront Kuching",
+    "tier": 1,
+    "p": "From RM50",
+    "u": "https://tune-hotel-waterfront-kuching.business.site/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Grand Continental",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.grandconkuching.com/",
+    "su": "",
+    "ll": [
+     1.55262,
+     110.35358
+    ]
+   },
+   {
+    "n": "Citadines Uplands Kuching",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.citadines.com/en/malaysia/kuching/citadines-uplands-kuching/index.html",
+    "su": "",
+    "ll": [
+     1.5361,
+     110.35607
+    ]
+   },
+   {
+    "n": "Damai Beach Resort",
+    "tier": 2,
+    "p": "Prices start from RM206",
+    "u": "http://www.damaibeachresort.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hock Lee Hotel & Residences",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hockleehotel.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Grand Margerita Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.ichotelsgroup.com/h/d/6c/1/en/hd/kchmy",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hilton Kuching",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hilton.com/en/hi/hotels/index.jhtml?ctyhocn=KUCHITW",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Sarawak Museum",
+    "ll": [
+     1.55493,
+     110.34353
+    ]
+   },
+   {
+    "n": "Kampung Budaya Sarawak",
+    "ll": [
+     1.7501,
+     110.3159
+    ]
+   },
+   {
+    "n": "Fort Margherita",
+    "ll": [
+     1.56056,
+     110.34944
+    ]
+   },
+   {
+    "n": "The Cat Museum",
+    "ll": [
+     1.58661,
+     110.334
+    ]
+   },
+   {
+    "n": "Santubong rainforest",
+    "ll": [
+     1.7434,
+     110.3177
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kuching"
+  ],
+  "auto": 1,
+  "q": "Q220445",
+  "arw": "كوتشينغ",
+  "t": [
+   30,
+   30,
+   31,
+   32,
+   33,
+   33,
+   33,
+   33,
+   32,
+   32,
+   32,
+   31
+  ],
+  "r": [
+   21,
+   17,
+   18,
+   17,
+   16,
+   15,
+   13,
+   15,
+   16,
+   19,
+   21,
+   23
+  ],
+  "st": "Kuching (1991–2020 normals, extremes 1876–present) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Kuching#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/9/96/Kuching_Skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Kuching_Skyline.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "malaysia_tamannegara",
+  "n": "تامان نيغارا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   4.7,
+   102.4667
+  ],
+  "f": [
+   "ممشى معلّق بين الأشجار",
+   "رحلات قوارب نهرية",
+   "مشي في الغابة المطرية"
+  ],
+  "v": "غابة مطرية قديمة وسط ماليزيا، تجربة طبيعة ليومين لمن يحب المشي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Agoh Chalet",
+    "tier": 2,
+    "p": "Twin room RM50, quad room RM80, family room RM100",
+    "u": "http://agoh.com.my/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Durian Chalet",
+    "tier": 2,
+    "p": "chalet: RM30-50",
+    "u": "http://www.tahan.com.my/tamannegara/durianchalet.asp",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Ekoton Chalet & Dorms",
+    "tier": 2,
+    "p": "RM20-100",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Lata Berkoh & Waterfall Cascades",
+    "ll": [
+     4.4431,
+     102.3848
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Taman_Negara"
+  ],
+  "auto": 1,
+  "q": "Q728141",
+  "arw": "تامان نيجارا",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Taman_Negara_Sungai_Tembeling.JPG/960px-Taman_Negara_Sungai_Tembeling.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Taman_Negara_Sungai_Tembeling.JPG"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "malaysia_perhentianislands",
+  "n": "جزر برهنتيان",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   5.9167,
+   102.7333
+  ],
+  "f": [
+   "سنوركل مع السلاحف",
+   "شواطئ بيضاء",
+   "قوارب بين الخلجان"
+  ],
+  "v": "جزيرتان بمياه صافية وسنوركل سهل، تفتحان عادةً من مارس إلى أكتوبر بسبب الأمطار الموسمية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Symphony Chalet",
+    "tier": 2,
+    "p": "RM40 wooden hut, RM60 stone hut",
+    "u": "",
+    "su": "",
+    "ll": [
+     5.91918,
+     102.7218
+    ]
+   },
+   {
+    "n": "Keranji Beach Resort",
+    "tier": 2,
+    "p": "From RM50",
+    "u": "http://www.keranjibeach.com/",
+    "su": "",
+    "ll": [
+     5.89964,
+     102.7151
+    ]
+   },
+   {
+    "n": "Alunan Resort",
+    "tier": 2,
+    "p": "From RM999",
+    "u": "https://alunanresort.com/",
+    "su": "",
+    "ll": [
+     5.89495,
+     102.72255
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Panorama Divers",
+    "ll": [
+     5.91967,
+     102.72195
+    ]
+   },
+   {
+    "n": "Turtle Bay Divers",
+    "ll": [
+     5.91888,
+     102.72194
+    ]
+   },
+   {
+    "n": "Quiver Dive Team",
+    "ll": [
+     5.9152,
+     102.71663
+    ]
+   },
+   {
+    "n": "Perhentian Island Divers",
+    "ll": [
+     5.90209,
+     102.74185
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Perhentian_Islands"
+  ],
+  "auto": 1,
+  "q": "Q2070782",
+  "arw": "جزر فرهنتين",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Perhentian_Islands%2C_Malaysia%2C_Beach.jpg/960px-Perhentian_Islands%2C_Malaysia%2C_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Perhentian_Islands%2C_Malaysia%2C_Beach.jpg"
+  ],
+  "tg": [
+   "بحر"
+  ],
+  "imgt": "File:Perhentian Islands, Malaysia, Beach.jpg"
+ },
+ {
+  "k": "malaysia_redang",
+  "n": "جزيرة ريدانغ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   5.775,
+   103.015
+  ],
+  "f": [
+   "شاطئ باسير بانجانغ",
+   "محمية بحرية",
+   "منتجعات على الشاطئ"
+  ],
+  "v": "جزيرة منتجعات بشواطئ بيضاء ومحمية بحرية، موسمها عادةً من مارس إلى أكتوبر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Redang Pelangi Resort",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.redangpelangi.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Redang Lagoon Chalet",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.redanglagoon.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Redang Bay Resort",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.redangbay.com.my",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Berjaya Redang Beach Resort",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.berjayahotel.com/hotels-and-resorts/malaysia/redang.html",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Coral Redang Island Resort",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.coralredang.com.my",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Laguna Redang Resort",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.lagunaredang.com.my",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Redang"
+  ],
+  "auto": 1,
+  "q": "Q1897123",
+  "arw": "جزيرة رداغ",
+  "t": [
+   30,
+   31,
+   32,
+   33,
+   33,
+   33,
+   32,
+   32,
+   32,
+   32,
+   30,
+   29
+  ],
+  "r": [
+   16,
+   8,
+   10,
+   9,
+   10,
+   11,
+   10,
+   13,
+   15,
+   19,
+   23,
+   22
+  ],
+  "st": "Pulau Redang — Malaysian Meteorological Department",
+  "u": "https://en.wikipedia.org/wiki/Redang_Island#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Pulau_Redang_-_White_sandy_beach.jpg/960px-Pulau_Redang_-_White_sandy_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Pulau_Redang_-_White_sandy_beach.jpg"
+  ],
+  "tg": [
+   "بحر"
+  ],
+  "imgt": "File:Pulau Redang - White sandy beach.jpg"
+ },
+ {
+  "k": "malaysia_pangkor",
+  "n": "جزيرة بانكور",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   4.22,
+   100.555
+  ],
+  "f": [
+   "شاطئ تيلوك نيباه",
+   "منتجعات هادئة",
+   "عبّارة قصيرة من لوموت"
+  ],
+  "v": "جزيرة هادئة على الساحل الغربي، عبّارتها قصيرة وفيها منتجعات خاصة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Best Stay Hotel Pangkor Island",
+    "tier": 1,
+    "p": "from RM75",
+    "u": "http://www.pangkorbeststay.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Budget Beach Resort",
+    "tier": 1,
+    "p": "from RM75",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Purnama Beach Resort",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.purnama.com.my/v2/rooms.html",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Anjungan Resort Pangkor",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.anjunganresortpangkor.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Pangkor Bay View Resort",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.pangkorbayview.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Coral Bay Resort",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.facebook.com/pangkorcoralbay.com.my/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Pangkor Laut",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.pangkorlautresort.com",
+    "su": "",
+    "ll": [
+     4.19083,
+     100.54
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Pangkor Fishing Villages",
+    "ll": [
+     4.2266,
+     100.5749
+    ]
+   },
+   {
+    "n": "Pangkor Town",
+    "ll": [
+     4.21248,
+     100.57513
+    ]
+   },
+   {
+    "n": "Dutch Fort",
+    "ll": [
+     4.20053,
+     100.57601
+    ]
+   },
+   {
+    "n": "Pulau Sembilan",
+    "ll": [
+     4.0287,
+     100.54821
+    ]
+   },
+   {
+    "n": "Marina Island Pangkor",
+    "ll": [
+     4.2125,
+     100.6023
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Pangkor"
+  ],
+  "auto": 1,
+  "q": "Q1545708",
+  "arw": "جزيرة بانكور",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Cmglee_Malaysia_Pangkor_Island_and_Lumut.jpg/960px-Cmglee_Malaysia_Pangkor_Island_and_Lumut.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Cmglee_Malaysia_Pangkor_Island_and_Lumut.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ"
+  ]
  }
 ]

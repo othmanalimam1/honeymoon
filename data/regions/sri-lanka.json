@@ -643,5 +643,363 @@
     "q": "Villa 700 Bentota"
    }
   ]
+ },
+ {
+  "k": "srilanka_sigiriya",
+  "n": "سيغيريا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   7.9569,
+   80.7597
+  ],
+  "f": [
+   "صخرة سيغيريا",
+   "إطلالة صخرة بيدورانغالا",
+   "سفاري الأفيال في مينيريا"
+  ],
+  "v": "صخرة الأسد العالية وسط الغابات، وحولها محميات أفيال وفنادق طبيعة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Aliya Resort and Spa",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.theme-resorts.com/aliyaresort/",
+    "su": "",
+    "ll": [
+     7.99872,
+     80.73542
+    ]
+   },
+   {
+    "n": "Cinnamon Lodge Habarana",
+    "tier": 2,
+    "p": "Starting at US$86",
+    "u": "https://www.cinnamonhotels.com/cinnamonlodgehabarana",
+    "su": "",
+    "ll": [
+     8.03479,
+     80.74886
+    ]
+   },
+   {
+    "n": "Hotel Sigiriya",
+    "tier": 2,
+    "p": "USD 80",
+    "u": "http://www.serendibleisure.com/hotelsigiriya/",
+    "su": "",
+    "ll": [
+     7.9507,
+     80.7626
+    ]
+   },
+   {
+    "n": "The Elephant Corridor Hotel",
+    "tier": 3,
+    "p": "From USD 280",
+    "u": "http://www.elephantcorridor.com",
+    "su": "",
+    "ll": [
+     7.94356,
+     80.7594
+    ]
+   },
+   {
+    "n": "Jetwing Vil Uyana Sigiriya",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.jetwinghotels.com/jetwingviluyana/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Sigiriya Lion Rock Fortress",
+    "ll": [
+     7.95694,
+     80.75972
+    ]
+   },
+   {
+    "n": "Water Gardens",
+    "ll": [
+     7.95682,
+     80.75559
+    ]
+   },
+   {
+    "n": "Boulder Gardens",
+    "ll": [
+     7.95856,
+     80.7592
+    ]
+   },
+   {
+    "n": "Cobra Hood Cave",
+    "ll": [
+     7.95596,
+     80.7584
+    ]
+   },
+   {
+    "n": "Fountain Gardens",
+    "ll": [
+     7.95753,
+     80.75475
+    ]
+   },
+   {
+    "n": "Sigiriya Museum",
+    "ll": [
+     7.95693,
+     80.75181
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sigiriya"
+  ],
+  "auto": 1,
+  "q": "Q272153",
+  "arw": "سيجيريا",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sigiriya_%28141688197%29.jpeg/960px-Sigiriya_%28141688197%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Sigiriya_%28141688197%29.jpeg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "srilanka_trincomalee",
+  "n": "ترينكومالي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   8.5667,
+   81.2333
+  ],
+  "f": [
+   "شاطئ نيلافيلي",
+   "سنوركل جزيرة بيجون",
+   "مشاهدة الحيتان"
+  ],
+  "v": "ساحل شرقي بشواطئ هادئة، موسمها من مايو إلى سبتمبر عكس الجنوب.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Pragash Beach Hotel",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     8.61063,
+     81.21907
+    ]
+   },
+   {
+    "n": "Trinco Blu by Cinnamon",
+    "tier": 3,
+    "p": "Starting from US$87",
+    "u": "https://www.cinnamonhotels.com/trincoblucinnamon",
+    "su": "",
+    "ll": [
+     8.61813,
+     81.21756
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Fort Fredrick",
+    "ll": [
+     8.57528,
+     81.24139
+    ]
+   },
+   {
+    "n": "Uppuveli beach",
+    "ll": [
+     8.60296,
+     81.22124
+    ]
+   },
+   {
+    "n": "Marble Beach",
+    "ll": [
+     8.51232,
+     81.21054
+    ]
+   },
+   {
+    "n": "Nilaveli beach",
+    "ll": [
+     8.69363,
+     81.19474
+    ]
+   },
+   {
+    "n": "Trincomalee Beach",
+    "ll": [
+     8.57335,
+     81.23929
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Trincomalee"
+  ],
+  "auto": 1,
+  "q": "Q323873",
+  "arw": "ترينكومالي",
+  "t": [
+   29,
+   30,
+   32,
+   33,
+   35,
+   35,
+   35,
+   35,
+   35,
+   32,
+   30,
+   29
+  ],
+  "r": [
+   8,
+   5,
+   4,
+   4,
+   4,
+   2,
+   3,
+   4,
+   6,
+   13,
+   18,
+   15
+  ],
+  "st": "Trincomalee (1991–2020) — NOAA (humidity, 1961–1990)",
+  "u": "https://en.wikipedia.org/wiki/Trincomalee#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Bay_of_Trincomalee.jpg/960px-Bay_of_Trincomalee.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Bay_of_Trincomalee.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "srilanka_negombo",
+  "n": "نيغومبو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   7.2111,
+   79.8386
+  ],
+  "f": [
+   "شاطئ نيغومبو",
+   "سوق السمك",
+   "قوارب القناة الهولندية"
+  ],
+  "v": "مدينة شاطئية قريبة من مطار كولومبو، مناسبة لأول ليلة أو آخر ليلة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "St. Lachlan Hotel & Suites",
+    "tier": 2,
+    "p": "Rates on official website start at US$176",
+    "u": "https://www.stlachlanhotelnegombo.com/",
+    "su": "",
+    "ll": [
+     7.2399,
+     79.8427
+    ]
+   },
+   {
+    "n": "Star Beach Hotel",
+    "tier": 2,
+    "p": "Non-air conditioned room ground floor Rs 800, worn and old r",
+    "u": "",
+    "su": "",
+    "ll": [
+     7.22771,
+     79.83988
+    ]
+   },
+   {
+    "n": "Club Hotel Dolphin",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.serendibleisure.com/clubhoteldolphin/",
+    "su": "",
+    "ll": [
+     7.2926,
+     79.8398
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Dutch Fort",
+    "ll": [
+     7.20856,
+     79.83116
+    ]
+   },
+   {
+    "n": "Negombo fish market",
+    "ll": [
+     7.21033,
+     79.83126
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Negombo"
+  ],
+  "auto": 1,
+  "q": "Q668616",
+  "arw": "نغومبو",
+  "t": [
+   30,
+   31,
+   31,
+   31,
+   31,
+   29,
+   29,
+   29,
+   29,
+   29,
+   29,
+   29
+  ],
+  "r": null,
+  "st": "Negombo, Sri Lanka — Wikipedia",
+  "u": "https://en.wikipedia.org/wiki/Negombo#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Negombo_Beach_resort_pool_%28Unsplash%29.jpg/960px-Negombo_Beach_resort_pool_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Negombo_Beach_resort_pool_%28Unsplash%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "تسوق"
+  ]
  }
 ]

@@ -85,6 +85,10 @@ def climate(title):
             "u":"https://en.wikipedia.org/wiki/"+title.replace(" ","_")+"#Climate"}
   return None
 def image(title):
+  if title.startswith("File:"):  # ملف محدد من ويكيميديا كومنز
+    q=urllib.parse.urlencode({"action":"query","format":"json","prop":"imageinfo","iiprop":"url","iiurlwidth":640,"titles":title})
+    try:p=next(iter(json.loads(get("https://commons.wikimedia.org/w/api.php?"+q))["query"]["pages"].values()));return[p["imageinfo"][0]["thumburl"],"https://commons.wikimedia.org/wiki/File:"+urllib.parse.quote(title[5:].replace(" ","_"))]
+    except Exception:return None
   q=urllib.parse.urlencode({"action":"query","format":"json","redirects":1,"prop":"pageimages","piprop":"thumbnail|name","pithumbsize":640,"pilicense":"free","titles":title})
   try:d=json.loads(get("https://en.wikipedia.org/w/api.php?"+q))
   except:return None

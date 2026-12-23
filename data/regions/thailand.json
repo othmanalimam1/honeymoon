@@ -784,5 +784,556 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Koh_Samui_Lipa_Noi2.jpg/960px-Koh_Samui_Lipa_Noi2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "https://commons.wikimedia.org/wiki/File:Koh_Samui_Lipa_Noi2.jpg"
   ]
+ },
+ {
+  "k": "thailand_kosamet",
+  "n": "كو ساميت",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   12.5678,
+   101.4547
+  ],
+  "f": [
+   "شاطئ ساي كايو",
+   "خلجان هادئة في الجنوب",
+   "عبّارة قصيرة من بان في"
+  ],
+  "v": "جزيرة قريبة من بانكوك بشواطئ رمل أبيض، مناسبة لليلتين بدون طيران.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "The Lost Resort",
+    "tier": 1,
+    "p": "From 800 baht",
+    "u": "",
+    "su": "",
+    "ll": [
+     12.5653,
+     101.45633
+    ]
+   },
+   {
+    "n": "White Sand Resort",
+    "tier": 1,
+    "p": "Lots of fan rooms with hot showers for 500 baht",
+    "u": "",
+    "su": "",
+    "ll": [
+     12.56698,
+     101.46211
+    ]
+   },
+   {
+    "n": "Lung Dam Bungalow",
+    "tier": 1,
+    "p": "300-500 baht",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Sai Kaew Villa",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     12.56775,
+     101.46458
+    ]
+   },
+   {
+    "n": "Samed Sand Sea Resort",
+    "tier": 2,
+    "p": "2,700-7,000 baht (air-con wooden room)",
+    "u": "http://www.samedbeachhotels.com/",
+    "su": "",
+    "ll": [
+     12.56733,
+     101.46514
+    ]
+   },
+   {
+    "n": "Tonsak Resort",
+    "tier": 2,
+    "p": "2,000-4,000 baht",
+    "u": "http://www.tonsakresort.com",
+    "su": "",
+    "ll": [
+     12.56762,
+     101.46567
+    ]
+   },
+   {
+    "n": "Ao Prao Resort",
+    "tier": 3,
+    "p": "",
+    "u": "https://aopraoresort.net/",
+    "su": "",
+    "ll": [
+     12.57139,
+     101.44911
+    ]
+   },
+   {
+    "n": "Samed Villa Resort",
+    "tier": 3,
+    "p": "From 1,700 baht",
+    "u": "http://www.samedvilla.com",
+    "su": "",
+    "ll": [
+     12.56331,
+     101.45683
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Hat Sai Kaew",
+    "ll": [
+     12.56722,
+     101.46544
+    ]
+   },
+   {
+    "n": "Ao Hin Khok",
+    "ll": [
+     12.56539,
+     101.4599
+    ]
+   },
+   {
+    "n": "Ao Pai",
+    "ll": [
+     12.56395,
+     101.45765
+    ]
+   },
+   {
+    "n": "Ao Put Sa",
+    "ll": [
+     12.56155,
+     101.45594
+    ]
+   },
+   {
+    "n": "Ao Nuan",
+    "ll": [
+     12.55932,
+     101.45529
+    ]
+   },
+   {
+    "n": "Ao Chor",
+    "ll": [
+     12.55658,
+     101.45325
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ko_Samet"
+  ],
+  "auto": 1,
+  "q": "Q1073840",
+  "arw": "جزيرة كوه سميت",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/A_beach_on_Koh_Samet_on_a_sunny_day.jpg/960px-A_beach_on_Koh_Samet_on_a_sunny_day.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:A_beach_on_Koh_Samet_on_a_sunny_day.jpg"
+  ],
+  "tg": [
+   "بحر"
+  ]
+ },
+ {
+  "k": "thailand_kolipe",
+  "n": "كو ليبي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   6.49,
+   99.3
+  ],
+  "f": [
+   "شاطئ سانرايز",
+   "سنوركل في متنزه تاروتاو",
+   "شارع المشي"
+  ],
+  "v": "جزيرة صغيرة قرب حدود ماليزيا، بحرها صافٍ جدًا وموسمها من نوفمبر إلى أبريل.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Lipe Village",
+    "tier": 1,
+    "p": "Double room: ฿1,200",
+    "u": "https://www.facebook.com/lipevillage.kohlipe",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Gipsy Resort",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     6.48838,
+     99.30993
+    ]
+   },
+   {
+    "n": "Koh Lipe Beach Resort",
+    "tier": 2,
+    "p": "From US$60",
+    "u": "http://www.lipebeachresort.com/",
+    "su": "",
+    "ll": [
+     6.49301,
+     99.3089
+    ]
+   },
+   {
+    "n": "Adang Sea Divers",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.adangseadivers.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Ten Moons Lipe Resort",
+    "tier": 3,
+    "p": "From ฿6,000",
+    "u": "https://tenmoonsliperesort.com/",
+    "su": "",
+    "ll": [
+     6.4841,
+     99.3111
+    ]
+   },
+   {
+    "n": "Akira",
+    "tier": 3,
+    "p": "From ฿6,800",
+    "u": "https://akiralipe.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Ananya Lipe Resort",
+    "tier": 3,
+    "p": "฿10,000-฿15,000",
+    "u": "https://ananyalipe.com/home.php?lang=en",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Sunset Beach",
+    "ll": [
+     6.49225,
+     99.3004
+    ]
+   },
+   {
+    "n": "Pattaya Beach",
+    "ll": [
+     6.48634,
+     99.30405
+    ]
+   },
+   {
+    "n": "Davy Jones Locker",
+    "ll": [
+     6.48742,
+     99.3001
+    ]
+   },
+   {
+    "n": "Ko Lipe Diving",
+    "ll": [
+     6.48731,
+     99.30582
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ko_Lipe"
+  ],
+  "auto": 1,
+  "q": "Q498252",
+  "arw": "جزيرة كوه ليبي",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Koh_Lipe_island_coast.jpg/960px-Koh_Lipe_island_coast.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Koh_Lipe_island_coast.jpg"
+  ],
+  "tg": [
+   "بحر"
+  ]
+ },
+ {
+  "k": "thailand_kophiphi",
+  "n": "جزر في في",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   7.739,
+   98.7703
+  ],
+  "f": [
+   "خليج مايا",
+   "إطلالة في في",
+   "سنوركل ورحلات قوارب"
+  ],
+  "v": "جزر بجبال صخرية وبحر فيروزي بين فوكيت وكرابي. اختاروا منتجعات الشمال للهدوء.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Coco's",
+    "tier": 1,
+    "p": "500-3,000 baht",
+    "u": "http://ppcocos.com/",
+    "su": "",
+    "ll": [
+     7.74068,
+     98.77676
+    ]
+   },
+   {
+    "n": "Oasis Guesthouse",
+    "tier": 1,
+    "p": "500 baht",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Phi Phi Hill Resort",
+    "tier": 1,
+    "p": "700-2,000 baht",
+    "u": "https://www.facebook.com/pages/biz/resort/Phi-Phi-Sea-and-Hill-Resort-126599898053513/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Chao Koh Phi Phi Hotel & Resort",
+    "tier": 2,
+    "p": "1,200-3,500 baht",
+    "u": "https://www.chaokohphiphihotel.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Holiday Inn Resort",
+    "tier": 2,
+    "p": "1,800-4,200 baht",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Kinnaree House",
+    "tier": 2,
+    "p": "1,000-2,000 baht",
+    "u": "http://www.kinnareehouse.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Phi Phi Erawan Palms Resort",
+    "tier": 3,
+    "p": "3,000-9,000 baht",
+    "u": "http://phiphierawanpalmsresort.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Phi Phi Island Cabana",
+    "tier": 3,
+    "p": "2,800-20,000 baht",
+    "u": "http://ppislandcabana.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Phi Phi Island Resort",
+    "tier": 3,
+    "p": "From 4,700 baht",
+    "u": "http://www.ppisland.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Maya Bay",
+    "ll": [
+     7.67688,
+     98.76617
+    ]
+   },
+   {
+    "n": "Pi Ley",
+    "ll": [
+     7.68625,
+     98.75682
+    ]
+   },
+   {
+    "n": "Ko Yung",
+    "ll": [
+     7.81674,
+     98.77312
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ko_Phi_Phi"
+  ],
+  "auto": 1,
+  "q": "Q511957",
+  "arw": "جزر في في",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/KohPhiPhi.JPG/960px-KohPhiPhi.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:KohPhiPhi.JPG"
+  ],
+  "tg": [
+   "بحر"
+  ]
+ },
+ {
+  "k": "thailand_maehongson",
+  "n": "ماي هونغ سون",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   19.3011,
+   97.97
+  ],
+  "f": [
+   "طريق الحلقة الجبلي",
+   "بحيرة بانغ أونغ",
+   "كهوف وينابيع حارة"
+  ],
+  "v": "بلدة جبلية هادئة شمال تايلاند، ضباب صباحي وطرق ملتفة بين الجبال.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Look Tai Guesthouse",
+    "tier": 1,
+    "p": "100-300 baht",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Friend House",
+    "tier": 1,
+    "p": "100-350 baht",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Johnnie Guest House",
+    "tier": 1,
+    "p": "100-250 baht",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "JongKam Palace",
+    "tier": 2,
+    "p": "600 baht",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Pana Huts",
+    "tier": 2,
+    "p": "600-750 baht",
+    "u": "http://www.panahuts.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Piya Guest House",
+    "tier": 2,
+    "p": "800 baht",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Fern Resort",
+    "tier": 3,
+    "p": "2,500-3,500 baht, includes breakfast",
+    "u": "http://www.fernresort.info/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Rooks Holiday Hotel & Resort",
+    "tier": 3,
+    "p": "3,400-9,000 baht, web discount available",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Mae_Hong_Son"
+  ],
+  "auto": 1,
+  "q": "Q743005",
+  "arw": "ماي هونغ سون",
+  "t": [
+   30,
+   33,
+   37,
+   39,
+   36,
+   34,
+   32,
+   32,
+   33,
+   33,
+   31,
+   29
+  ],
+  "r": [
+   1,
+   1,
+   1,
+   4,
+   14,
+   17,
+   20,
+   21,
+   16,
+   10,
+   3,
+   1
+  ],
+  "st": "Mae Hong Son (1991–2020, extremes 1951-present) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Mae_Hong_Son#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mae_Hong_Son_%282007-02-473%29.jpg/960px-Mae_Hong_Son_%282007-02-473%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Mae_Hong_Son_%282007-02-473%29.jpg"
+  ],
+  "tg": []
  }
 ]

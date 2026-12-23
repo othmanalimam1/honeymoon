@@ -2735,5 +2735,550 @@ null
 "Mostar International Airport",
 76
 ]
+],
+"malaysia_kuching": [
+[
+"KCH",
+"Kuching International Airport",
+8
+]
+],
+"indonesia_nusalembongan": [
+[
+"DPS",
+"Denpasar I Gusti Ngurah Rai International Airport",
+32
+]
+],
+"japan_nara": [
+[
+"KIX",
+"Kansai International Airport",
+null
+]
+],
+"japan_fukuoka": [
+[
+"FUK",
+"Fukuoka Airport",
+5
+]
+],
+"japan_kanazawa": [
+[
+"KMQ",
+"Komatsu Airport / JASDF Komatsu Air Base",
+29
+]
+],
+"japan_yokohama": [
+[
+"HND",
+"Tokyo Haneda International Airport",
+18
+]
+],
+"japan_kobe": [
+[
+"KIX",
+"Kansai International Airport",
+null
+]
+],
+"japan_hakodate": [
+[
+"HKD",
+"Hakodate Airport",
+7
+]
+],
+"southkorea_incheon": [
+[
+"ICN",
+"Incheon International Airport",
+16
+]
+],
+"southkorea_suwon": [
+[
+"ICN",
+"Incheon International Airport",
+null
+]
+],
+"srilanka_sigiriya": [
+[
+"CMB",
+"Bandaranaike International Colombo Airport",
+129
+]
+],
+"srilanka_negombo": [
+[
+"CMB",
+"Bandaranaike International Colombo Airport",
+6
+]
+],
+"vietnam_hochiminhcity": [
+[
+"SGN",
+"Tan Son Nhat International Airport",
+6
+]
+],
+"vietnam_nhatrang": [
+[
+"CXR",
+"Cam Ranh International Airport / Cam Ranh Air Base",
+28
+]
+],
+"vietnam_hue": [
+[
+"HUI",
+"Phu Bai International Airport",
+16
+]
+],
+"vietnam_hoian": [
+[
+"DAD",
+"Da Nang International Airport",
+23
+]
+],
+"vietnam_phongnhakebang": [
+[
+"VDH",
+"Dong Hoi Airport",
+47
+],
+[
+"HUI",
+"Phu Bai International Airport",
+208
+]
+],
+"vietnam_sapa": [
+[
+"HAN",
+"Noi Bai International Airport",
+236
+]
+],
+"malaysia_johorbahru": [
+[
+"JHB",
+"Senai International Airport",
+null
+],
+[
+"KUL",
+"Kuala Lumpur International Airport",
+null
+]
+],
+"malaysia_malacca": [
+[
+"KUL",
+"Kuala Lumpur International Airport",
+null
+]
+],
+"malaysia_ipoh": [
+[
+"KUL",
+"Kuala Lumpur International Airport",
+null
+],
+[
+"IPH",
+"Sultan Azlan Shah Airport",
+null
+]
+],
+"malaysia_tamannegara": [
+[
+"KUL",
+"Kuala Lumpur International Airport",
+null
+]
+],
+"malaysia_perhentianislands": [
+[
+"KBR",
+"Sultan Ismail Petra Airport",
+null
+],
+[
+"KUL",
+"Kuala Lumpur International Airport",
+null
+]
+],
+"malaysia_redang": [
+[
+"TGG",
+"Sultan Mahmud Airport",
+null
+],
+[
+"KUL",
+"Kuala Lumpur International Airport",
+null
+]
+],
+"malaysia_pangkor": [
+[
+"KUL",
+"Kuala Lumpur International Airport",
+null
+],
+[
+"IPH",
+"Sultan Azlan Shah Airport",
+null
+]
+],
+"indonesia_yogyakarta": [
+[
+"YIA",
+"Yogyakarta International Airport",
+null
+]
+],
+"indonesia_jakarta": [
+[
+"CGK",
+"Soekarno–Hatta International Airport",
+null
+]
+],
+"indonesia_bromotenggersemerunationalpark": [
+[
+"SUB",
+"Juanda International Airport",
+null
+],
+[
+"MLG",
+"Abdul Rachman Saleh Airport",
+null
+]
+],
+"indonesia_bogor": [
+[
+"CGK",
+"Soekarno–Hatta International Airport",
+null
+]
+],
+"indonesia_malang": [
+[
+"SUB",
+"Juanda International Airport",
+null
+],
+[
+"MLG",
+"Abdul Rachman Saleh Airport",
+null
+]
+],
+"indonesia_laketoba": [
+[
+"KNO",
+"Kualanamu International Airport",
+null
+]
+],
+"thailand_kosamet": [
+[
+"BKK",
+"Suvarnabhumi Airport",
+null
+]
+],
+"thailand_kolipe": [
+[
+"HKT",
+"Phuket International Airport",
+null
+]
+],
+"thailand_kophiphi": [
+[
+"HKT",
+"Phuket International Airport",
+null
+],
+[
+"KBV",
+"Krabi International Airport",
+null
+]
+],
+"thailand_maehongson": [
+[
+"CNX",
+"Chiang Mai International Airport",
+null
+],
+[
+"HGN",
+"Mae Hong Son Airport",
+null
+]
+],
+"japan_hiroshima": [
+[
+"HIJ",
+"Hiroshima Airport",
+null
+],
+[
+"KIX",
+"Kansai International Airport",
+null
+]
+],
+"japan_nagoya": [
+[
+"NGO",
+"Chubu Centrair International Airport",
+null
+]
+],
+"japan_nagasaki": [
+[
+"NGS",
+"Nagasaki Airport",
+null
+],
+[
+"FUK",
+"Fukuoka Airport",
+null
+]
+],
+"japan_beppu": [
+[
+"OIT",
+"Oita Airport",
+null
+],
+[
+"FUK",
+"Fukuoka Airport",
+null
+]
+],
+"japan_naoshima": [
+[
+"TAK",
+"Takamatsu Airport",
+null
+],
+[
+"KIX",
+"Kansai International Airport",
+null
+]
+],
+"japan_mountfuji": [
+[
+"HND",
+"Tokyo Haneda International Airport",
+null
+],
+[
+"NRT",
+"Narita International Airport",
+null
+]
+],
+"japan_kumamoto": [
+[
+"KMJ",
+"Kumamoto Airport",
+null
+],
+[
+"FUK",
+"Fukuoka Airport",
+null
+]
+],
+"japan_nikko": [
+[
+"NRT",
+"Narita International Airport",
+null
+],
+[
+"HND",
+"Tokyo Haneda International Airport",
+null
+]
+],
+"japan_takayama": [
+[
+"NGO",
+"Chubu Centrair International Airport",
+null
+]
+],
+"japan_matsumoto": [
+[
+"HND",
+"Tokyo Haneda International Airport",
+null
+],
+[
+"NGO",
+"Chubu Centrair International Airport",
+null
+]
+],
+"japan_odawara": [
+[
+"HND",
+"Tokyo Haneda International Airport",
+null
+],
+[
+"NRT",
+"Narita International Airport",
+null
+]
+],
+"southkorea_gyeongju": [
+[
+"PUS",
+"Gimhae International Airport",
+null
+]
+],
+"southkorea_chuncheon": [
+[
+"ICN",
+"Incheon International Airport",
+null
+]
+],
+"southkorea_pyeongchang": [
+[
+"ICN",
+"Incheon International Airport",
+null
+]
+],
+"southkorea_gangneung": [
+[
+"ICN",
+"Incheon International Airport",
+null
+]
+],
+"southkorea_jeonju": [
+[
+"ICN",
+"Incheon International Airport",
+null
+]
+],
+"southkorea_yeosu": [
+[
+"ICN",
+"Incheon International Airport",
+null
+],
+[
+"RSU",
+"Yeosu Airport",
+null
+]
+],
+"southkorea_tongyeong": [
+[
+"PUS",
+"Gimhae International Airport",
+null
+]
+],
+"southkorea_sokcho": [
+[
+"ICN",
+"Incheon International Airport",
+null
+]
+],
+"srilanka_trincomalee": [
+[
+"CMB",
+"Bandaranaike International Airport",
+null
+],
+[
+"TRR",
+"China Bay Airport",
+null
+]
+],
+"vietnam_dalat": [
+[
+"DLI",
+"Lien Khuong Airport",
+null
+],
+[
+"SGN",
+"Tan Son Nhat International Airport",
+null
+]
+],
+"vietnam_vungtau": [
+[
+"SGN",
+"Tan Son Nhat International Airport",
+null
+]
+],
+"vietnam_cantho": [
+[
+"SGN",
+"Tan Son Nhat International Airport",
+null
+],
+[
+"VCA",
+"Can Tho International Airport",
+null
+]
+],
+"vietnam_halongbay": [
+[
+"HAN",
+"Noi Bai International Airport",
+null
+],
+[
+"HPH",
+"Cat Bi International Airport",
+null
+]
+],
+"indonesia_labuanbajo": [
+[
+"LBJ",
+"Komodo Airport",
+null
+],
+[
+"DPS",
+"I Gusti Ngurah Rai International Airport",
+null
+]
 ]
 }

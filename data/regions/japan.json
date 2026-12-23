@@ -559,5 +559,2679 @@
     "q": "Auto Resort Takino Sapporo"
    }
   ]
+ },
+ {
+  "k": "japan_hiroshima",
+  "n": "هيروشيما",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   34.3853,
+   132.4553
+  ],
+  "f": [
+   "حديقة السلام ومتحفها",
+   "جزيرة مياجيما",
+   "قلعة هيروشيما"
+  ],
+  "v": "مدينة أنهار وحدائق، وقربها جزيرة مياجيما الهادئة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "JMS Aster Plaza",
+    "tier": 1,
+    "p": "¥5760 adults, ¥3620 minors (or event-related discount)",
+    "u": "https://hiyh.pr.arena.ne.jp/stay/",
+    "su": "",
+    "ll": [
+     34.3877,
+     132.448
+    ]
+   },
+   {
+    "n": "Hiroshima Town Hotel 24",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.townhotel24.co.jp/hotel/hiroshima",
+    "su": "",
+    "ll": [
+     34.3896,
+     132.4668
+    ]
+   },
+   {
+    "n": "Minshuku Ikedaya",
+    "tier": 1,
+    "p": "Single rooms with/without bath from &yen;4200 to &yen;5775; ",
+    "u": "",
+    "su": "",
+    "ll": [
+     34.3928,
+     132.4483
+    ]
+   },
+   {
+    "n": "Mitsui Garden Hotel Hiroshima",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.gardenhotels.co.jp/hiroshima/eng/",
+    "su": "",
+    "ll": [
+     34.38944,
+     132.45919
+    ]
+   },
+   {
+    "n": "Chisun Hotel Hiroshima",
+    "tier": 2,
+    "p": "Economy to deluxe single rooms for one person range from &ye",
+    "u": "https://www.solarehotels.com/hotel/hiroshima/chisunhotel-hiroshima/",
+    "su": "",
+    "ll": [
+     34.3937,
+     132.4669
+    ]
+   },
+   {
+    "n": "Hotel S-Plus Hiroshima Peace Park",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.greens.co.jp/hshiroshima/",
+    "su": "",
+    "ll": [
+     34.3889,
+     132.4559
+    ]
+   },
+   {
+    "n": "Aioi Ryokan",
+    "tier": 3,
+    "p": "Rooms with private baths from &yen;21,000 single, &yen;37,80",
+    "u": "http://www.hiroshima-aioi.com/",
+    "su": "",
+    "ll": [
+     34.3955,
+     132.4545
+    ]
+   },
+   {
+    "n": "ANA Crowne Plaza Hiroshima",
+    "tier": 3,
+    "p": "Rooms &yen;16-20,000 single, &yen;24-33,000 twin",
+    "u": "http://www.anacrowneplaza-hiroshima.jp/language/english/index.html",
+    "su": "",
+    "ll": [
+     34.3904,
+     132.4569
+    ]
+   },
+   {
+    "n": "Hotel Granvia",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hgh.co.jp/english/",
+    "su": "",
+    "ll": [
+     34.3992,
+     132.4755
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "A-Bomb Dome",
+    "ll": [
+     34.39547,
+     132.45353
+    ]
+   },
+   {
+    "n": "Hypocenter",
+    "ll": [
+     34.39479,
+     132.45472
+    ]
+   },
+   {
+    "n": "Children's Peace Monument",
+    "ll": [
+     34.39414,
+     132.45278
+    ]
+   },
+   {
+    "n": "Memorial Tower to the Mobilized Students",
+    "ll": [
+     34.3949,
+     132.4539
+    ]
+   },
+   {
+    "n": "Hiroshima National Peace Memorial Hall for the Atomic Bomb Victims",
+    "ll": [
+     34.39333,
+     132.45349
+    ]
+   },
+   {
+    "n": "Peace Memorial Museum",
+    "ll": [
+     34.39182,
+     132.45209
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Hiroshima"
+  ],
+  "auto": 1,
+  "q": "Q34664",
+  "arw": "هيروشيما",
+  "t": [
+   10,
+   11,
+   15,
+   20,
+   24,
+   27,
+   31,
+   33,
+   29,
+   24,
+   18,
+   12
+  ],
+  "r": [
+   7,
+   8,
+   11,
+   10,
+   10,
+   12,
+   12,
+   9,
+   10,
+   7,
+   7,
+   8
+  ],
+  "st": "Hiroshima (1991–2020 normals, extremes 1879–present) — Japan Meteorological Agency",
+  "u": "https://en.wikipedia.org/wiki/Hiroshima#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Atomic_Bomb_Dome_and_Motoyaso_River%2C_Hiroshima%2C_Northwest_view_20190417_1.jpg/960px-Atomic_Bomb_Dome_and_Motoyaso_River%2C_Hiroshima%2C_Northwest_view_20190417_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Atomic_Bomb_Dome_and_Motoyaso_River%2C_Hiroshima%2C_Northwest_view_20190417_1.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "japan_nara",
+  "n": "نارا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   34.6833,
+   135.8
+  ],
+  "f": [
+   "حديقة نارا وغزلانها",
+   "حديقة إيسويين",
+   "حي ناراماتشي القديم"
+  ],
+  "v": "مدينة صغيرة بغزلان طليقة وحدائق، رحلة سهلة من أوساكا وكيوتو.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Ryokan Matsumae",
+    "tier": 1,
+    "p": "Single with shared bath ¥5,000, single with private bath ¥10",
+    "u": "http://www.matsumae.co.jp/",
+    "su": "",
+    "ll": [
+     34.67976,
+     135.83079
+    ]
+   },
+   {
+    "n": "Nara Washington Hotel Plaza",
+    "tier": 2,
+    "p": "Singles &yen;6900",
+    "u": "https://washington.jp/nara/",
+    "su": "",
+    "ll": [
+     34.68224,
+     135.8231
+    ]
+   },
+   {
+    "n": "Tempyō Ryokan",
+    "tier": 2,
+    "p": "&yen;6500-8000",
+    "u": "https://tenpyo.com/en/",
+    "su": "",
+    "ll": [
+     34.68368,
+     135.82894
+    ]
+   },
+   {
+    "n": "Kikusuirō",
+    "tier": 3,
+    "p": "&yen;40,000 depending on days and season",
+    "u": "",
+    "su": "",
+    "ll": [
+     34.68176,
+     135.83425
+    ]
+   },
+   {
+    "n": "Nara Hotel",
+    "tier": 3,
+    "p": "Room for &yen;22,000-90,000",
+    "u": "http://www.narahotel.co.jp/eng/",
+    "su": "",
+    "ll": [
+     34.67995,
+     135.83354
+    ]
+   },
+   {
+    "n": "Hotel Nikko Nara",
+    "tier": 3,
+    "p": "&yen;10,500-27,000/room",
+    "u": "https://www.okura-nikko.com/japan/nara/hotel-nikko-nara/",
+    "su": "",
+    "ll": [
+     34.68157,
+     135.81839
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Sarusawa Pond",
+    "ll": [
+     34.68146,
+     135.83097
+    ]
+   },
+   {
+    "n": "Nara National Museum",
+    "ll": [
+     34.6837,
+     135.8364
+    ]
+   },
+   {
+    "n": "Ukimidō",
+    "ll": [
+     34.68015,
+     135.83864
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Nara"
+  ],
+  "auto": 1,
+  "q": "Q169134",
+  "arw": "نارا (مدينة)",
+  "t": [
+   9,
+   10,
+   14,
+   20,
+   25,
+   27,
+   31,
+   33,
+   29,
+   23,
+   17,
+   11
+  ],
+  "r": [
+   8,
+   8,
+   11,
+   11,
+   11,
+   13,
+   12,
+   9,
+   11,
+   10,
+   8,
+   8
+  ],
+  "st": "Nara (1991–2020 normals, extremes 1953–present) — Japan Meteorological Agency",
+  "u": "https://en.wikipedia.org/wiki/Nara_(city)#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Nara_Park_-_panoramio_%282%29.jpg/960px-Nara_Park_-_panoramio_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Nara_Park_-_panoramio_%282%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "Nara Park"
+ },
+ {
+  "k": "japan_fukuoka",
+  "n": "فوكوكا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   33.5833,
+   130.4
+  ],
+  "f": [
+   "كانال سيتي",
+   "حديقة أوهوري",
+   "شاطئ موموتشي"
+  ],
+  "v": "مدينة ساحلية مريحة وبوابة جزيرة كيوشو، تسوق وأكل وشاطئ.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Cabinas Fukuoka",
+    "tier": 1,
+    "p": "",
+    "u": "http://cabinas.jp/",
+    "su": "",
+    "ll": [
+     33.59124,
+     130.4177
+    ]
+   },
+   {
+    "n": "Media Cafe Popeye",
+    "tier": 1,
+    "p": "5-hr stay will cost ¥1,200 where as 10-hr stay is ¥2,600",
+    "u": "http://www.media-cafe.net/nakasuhp.htm",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Fukuoka Floral Inn Nishinakasu",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.floral-nishinakasu.com/en/",
+    "su": "",
+    "ll": [
+     33.59106,
+     130.40476
+    ]
+   },
+   {
+    "n": "Comfort Hotel Hakata",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.choice-hotels.jp/hotel/hakata/",
+    "su": "",
+    "ll": [
+     33.59071,
+     130.41831
+    ]
+   },
+   {
+    "n": "S-Peria Hotel Hakata",
+    "tier": 2,
+    "p": "7000¥ ~",
+    "u": "https://www.s-peria.com/hakata/",
+    "su": "",
+    "ll": [
+     33.59149,
+     130.41633
+    ]
+   },
+   {
+    "n": "With The Style",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.withthestyle.com/",
+    "su": "",
+    "ll": [
+     33.58494,
+     130.42178
+    ]
+   },
+   {
+    "n": "Grand Hyatt Fukuoka",
+    "tier": 3,
+    "p": "",
+    "u": "https://fukuoka.grand.hyatt.com",
+    "su": "",
+    "ll": [
+     33.5898,
+     130.4103
+    ]
+   },
+   {
+    "n": "ANA Crowne Plaza Fukuoka",
+    "tier": 3,
+    "p": "from ¥9,975",
+    "u": "http://www.ihg.com/crowneplaza/hotels/us/en/fukuoka/hakja/hoteldetail",
+    "su": "",
+    "ll": [
+     33.58734,
+     130.41774
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Gion",
+    "ll": [
+     33.59381,
+     130.41359
+    ]
+   },
+   {
+    "n": "ACROS rooftop garden",
+    "ll": [
+     33.59159,
+     130.40235
+    ]
+   },
+   {
+    "n": "Fukuoka Tower",
+    "ll": [
+     33.59325,
+     130.35147
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Fukuoka"
+  ],
+  "auto": 1,
+  "q": "Q26600",
+  "arw": "فوكوكا",
+  "t": [
+   10,
+   12,
+   15,
+   20,
+   24,
+   27,
+   31,
+   33,
+   29,
+   24,
+   18,
+   13
+  ],
+  "r": [
+   11,
+   11,
+   11,
+   11,
+   10,
+   13,
+   12,
+   11,
+   11,
+   8,
+   10,
+   10
+  ],
+  "st": "Fukuoka (1991−2020 normals, extremes 1890−present) — Japan Meteorological Agency and Weather Atlas",
+  "u": "https://en.wikipedia.org/wiki/Fukuoka#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Fukuoka_Skyline_of_Seaside_Momochi.jpg/960px-Fukuoka_Skyline_of_Seaside_Momochi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Fukuoka_Skyline_of_Seaside_Momochi.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "japan_nagoya",
+  "n": "ناغويا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   35.1814,
+   136.9061
+  ],
+  "f": [
+   "قلعة ناغويا",
+   "متحف القطارات",
+   "متنزه غيبلي"
+  ],
+  "v": "مدينة كبيرة بين طوكيو وأوساكا، متاحف سيارات وقطارات وقلعة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Nagoya Marunouchi",
+    "tier": 1,
+    "p": "Singles &yen;5800-6300, doubles &yen;6800-7800, twins &yen;7",
+    "u": "http://www.toyoko-inn.com/e_hotel/00025/index.html",
+    "su": "",
+    "ll": [
+     35.17645,
+     136.89577
+    ]
+   },
+   {
+    "n": "Nagoya Nishiki",
+    "tier": 1,
+    "p": "Singles &yen;6000, doubles/twins &yen;8000",
+    "u": "http://www.toyoko-inn.com/e_hotel/00013/index.html",
+    "su": "",
+    "ll": [
+     35.17224,
+     136.90342
+    ]
+   },
+   {
+    "n": "Nagoya-eki Sakuradori-guchi Honkan",
+    "tier": 1,
+    "p": "Singles &yen;5900-6300, doubles/twins &yen;8300",
+    "u": "http://www.toyoko-inn.com/e_hotel/00022/index.html",
+    "su": "",
+    "ll": [
+     35.17365,
+     136.88559
+    ]
+   },
+   {
+    "n": "APA Hotel Nagoya Nishiki",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.apahotel.com/hotel/toukai/01_nagoyanishiki/",
+    "su": "",
+    "ll": [
+     35.17128,
+     136.90735
+    ]
+   },
+   {
+    "n": "Daiichi Fuji Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     35.16893,
+     136.87965
+    ]
+   },
+   {
+    "n": "Meitetsu Inn Nagoya Kanayama",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.m-inn.com/en/hotel/",
+    "su": "",
+    "ll": [
+     35.14527,
+     136.90076
+    ]
+   },
+   {
+    "n": "Marriott Associa Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.marriott.com/hotels/travel/ngodt-nagoya-marriott-associa-hotel/",
+    "su": "",
+    "ll": [
+     35.17084,
+     136.88293
+    ]
+   },
+   {
+    "n": "Nagoya Kanko Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.nagoyakankohotel.co.jp/en/",
+    "su": "",
+    "ll": [
+     35.16878,
+     136.89552
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Port of Nagoya Aquarium",
+    "ll": [
+     35.0906,
+     136.8782
+    ]
+   },
+   {
+    "n": "Toyota Commemorative Museum of Industry and Technology",
+    "ll": [
+     35.1832,
+     136.876
+    ]
+   },
+   {
+    "n": "Nagoya City Art Museum",
+    "ll": [
+     35.16389,
+     136.90111
+    ]
+   },
+   {
+    "n": "Nagoya Castle",
+    "ll": [
+     35.18556,
+     136.89861
+    ]
+   },
+   {
+    "n": "Shirotori Garden",
+    "ll": [
+     35.12588,
+     136.9009
+    ]
+   },
+   {
+    "n": "Shirakawa Park",
+    "ll": [
+     35.16399,
+     136.90002
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Nagoya"
+  ],
+  "auto": 1,
+  "q": "Q11751",
+  "arw": "ناغويا",
+  "t": [
+   9,
+   11,
+   15,
+   20,
+   25,
+   28,
+   31,
+   33,
+   29,
+   23,
+   17,
+   12
+  ],
+  "r": [
+   6,
+   7,
+   10,
+   10,
+   11,
+   13,
+   13,
+   9,
+   12,
+   10,
+   7,
+   8
+  ],
+  "st": "Nagoya (1991–2020 normals, extremes 1890–present) — Japan Meteorological Agency",
+  "u": "https://en.wikipedia.org/wiki/Nagoya#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Nagoya_Station_-_View_from_the_Main_Building_in_Nagoya_Campus_of_Aichi_University_2022-6-29.jpg/960px-Nagoya_Station_-_View_from_the_Main_Building_in_Nagoya_Campus_of_Aichi_University_2022-6-29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Nagoya_Station_-_View_from_the_Main_Building_in_Nagoya_Campus_of_Aichi_University_2022-6-29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "japan_kanazawa",
+  "n": "كانازاوا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   36.566,
+   136.65
+  ],
+  "f": [
+   "حديقة كينروكوين",
+   "أحياء الساموراي",
+   "متحف القرن الحادي والعشرين"
+  ],
+  "v": "مدينة هادئة على بحر اليابان، بحديقة من أجمل حدائق البلاد وأحياء قديمة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Guest House Pongyi",
+    "tier": 1,
+    "p": "",
+    "u": "https://pongyi.com/en/",
+    "su": "",
+    "ll": [
+     36.57341,
+     136.6474
+    ]
+   },
+   {
+    "n": "Kikunoya Ryokan",
+    "tier": 1,
+    "p": "",
+    "u": "http://kikunoya.ninja-web.net/",
+    "su": "",
+    "ll": [
+     36.57122,
+     136.66074
+    ]
+   },
+   {
+    "n": "Murataya Ryokan",
+    "tier": 1,
+    "p": "Rates are from ¥4500-5000 per person, with 1-, 2- and 3-pers",
+    "u": "http://murataya-ryokan.com/eng/",
+    "su": "",
+    "ll": [
+     36.5599,
+     136.6532
+    ]
+   },
+   {
+    "n": "Daiwa Roynet Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.daiwaroynet.jp",
+    "su": "",
+    "ll": [
+     36.57897,
+     136.65035
+    ]
+   },
+   {
+    "n": "Dormy Inn Kanazawa",
+    "tier": 2,
+    "p": "",
+    "u": "https://dormy-hotels.com/dormyinn/hotels/kanazawa/",
+    "su": "",
+    "ll": [
+     36.5792,
+     136.65061
+    ]
+   },
+   {
+    "n": "Garden Hotel Kanazawa",
+    "tier": 2,
+    "p": "Single rooms for ¥5000. Twin and Double rooms for ¥10,000 (¥",
+    "u": "http://www.gardenhotel-kanazawa.co.jp/",
+    "su": "",
+    "ll": [
+     36.57723,
+     136.64975
+    ]
+   },
+   {
+    "n": "Hotel Nikko Kanazawa",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.hnkanazawa.jp/",
+    "su": "",
+    "ll": [
+     36.57596,
+     136.64931
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Kenroku-en Garden",
+    "ll": [
+     36.564,
+     136.662
+    ]
+   },
+   {
+    "n": "Kanazawa Castle",
+    "ll": [
+     36.5658,
+     136.6596
+    ]
+   },
+   {
+    "n": "Nagamachi Samurai District",
+    "ll": [
+     36.56365,
+     136.65065
+    ]
+   },
+   {
+    "n": "Kazuemachi",
+    "ll": [
+     36.5721,
+     136.6636
+    ]
+   },
+   {
+    "n": "Higashi-Chayagai",
+    "ll": [
+     36.5723,
+     136.6665
+    ]
+   },
+   {
+    "n": "Nishi-Chayagai",
+    "ll": [
+     36.5568,
+     136.6472
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kanazawa"
+  ],
+  "auto": 1,
+  "q": "Q191130",
+  "arw": "كانازاوا (إيشيكاوا)",
+  "t": [
+   7,
+   8,
+   12,
+   17,
+   22,
+   26,
+   30,
+   31,
+   27,
+   22,
+   16,
+   10
+  ],
+  "r": [
+   25,
+   20,
+   18,
+   13,
+   12,
+   12,
+   14,
+   10,
+   13,
+   14,
+   18,
+   24
+  ],
+  "st": "Kanazawa (1991−2020 normals, extremes 1882−present) — Japan Meteorological Agency",
+  "u": "https://en.wikipedia.org/wiki/Kanazawa#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Stone_lantern_Kenrokuen.jpg/960px-Stone_lantern_Kenrokuen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Stone_lantern_Kenrokuen.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "ترفيه وحدائق"
+  ],
+  "imgt": "Kenroku-en"
+ },
+ {
+  "k": "japan_nagasaki",
+  "n": "ناغازاكي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   32.7833,
+   129.8667
+  ],
+  "f": [
+   "إطلالة جبل إيناسا",
+   "حديقة غلوفر",
+   "جزيرة ديجيما"
+  ],
+  "v": "مدينة ميناء بين التلال، إطلالتها الليلية مشهورة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Casa Noda",
+    "tier": 1,
+    "p": "Dormitory ¥2400, mixed or female-only. Private twin rooms ≈¥",
+    "u": "https://www.casanoda.jp/en",
+    "su": "",
+    "ll": [
+     32.74864,
+     129.87212
+    ]
+   },
+   {
+    "n": "Nagasaki Kagamiya",
+    "tier": 1,
+    "p": "Mixed dormitory ¥2300 (Western or Japanese style), Japanese-",
+    "u": "http://www.n-kagamiya.com/en/",
+    "su": "",
+    "ll": [
+     32.7514,
+     129.8961
+    ]
+   },
+   {
+    "n": "Casa Blanca Guesthouse",
+    "tier": 1,
+    "p": "¥2600",
+    "u": "http://cb716.jp/en/",
+    "su": "",
+    "ll": [
+     32.74216,
+     129.87672
+    ]
+   },
+   {
+    "n": "Victoria Inn Nagasaki",
+    "tier": 2,
+    "p": "Double ¥6500-7000",
+    "u": "http://www.victoria-inn.jp/",
+    "su": "",
+    "ll": [
+     32.743,
+     129.8772
+    ]
+   },
+   {
+    "n": "Richmond Hotel",
+    "tier": 2,
+    "p": "Double ≈ ¥7000",
+    "u": "https://www.richmondhotel.jp/nagasaki/",
+    "su": "",
+    "ll": [
+     32.7418,
+     129.88
+    ]
+   },
+   {
+    "n": "Minato Sauna",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     32.74601,
+     129.87271
+    ]
+   },
+   {
+    "n": "ANA Crowne Plaza Nagasaki Gloverhill",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.ihg.com/crowneplaza/hotels/de/de/nagasaki/ngsgh/hoteldetail",
+    "su": "",
+    "ll": [
+     32.73565,
+     129.87004
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Atomic Bomb Museum",
+    "ll": [
+     32.77281,
+     129.86449
+    ]
+   },
+   {
+    "n": "Nagasaki Peace Park",
+    "ll": [
+     32.77558,
+     129.86312
+    ]
+   },
+   {
+    "n": "Glover Garden",
+    "ll": [
+     32.7334,
+     129.86939
+    ]
+   },
+   {
+    "n": "Inasayama",
+    "ll": [
+     32.75401,
+     129.84923
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Nagasaki"
+  ],
+  "auto": 1,
+  "q": "Q38234",
+  "arw": "ناغاساكي (مدينة)",
+  "t": [
+   11,
+   12,
+   15,
+   20,
+   24,
+   27,
+   30,
+   32,
+   29,
+   24,
+   19,
+   13
+  ],
+  "r": [
+   10,
+   10,
+   11,
+   10,
+   10,
+   14,
+   12,
+   11,
+   10,
+   7,
+   10,
+   10
+  ],
+  "st": "Nagasaki (1991−2020 normals, extremes 1878−present) — Japan Meteorological Agency",
+  "u": "https://en.wikipedia.org/wiki/Nagasaki#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Nagasaki_City_View_from_Glover_Garden%2C_Nagasaki_2014.jpg/960px-Nagasaki_City_View_from_Glover_Garden%2C_Nagasaki_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Nagasaki_City_View_from_Glover_Garden%2C_Nagasaki_2014.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "japan_yokohama",
+  "n": "يوكوهاما",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   35.4442,
+   139.6381
+  ],
+  "f": [
+   "ميناتو ميراي",
+   "متحف النودلز",
+   "حديقة سانكيين"
+  ],
+  "v": "مدينة بحرية بجنب طوكيو، ممشى واسع وعجلة ألعاب وإطلالات ليلية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Guest House Kanalian",
+    "tier": 1,
+    "p": "Dormitory rooms 1 night ¥2500 per person, 1 week ¥17,000 per",
+    "u": "http://www.kanalian.com/",
+    "su": "",
+    "ll": [
+     35.46946,
+     139.6181
+    ]
+   },
+   {
+    "n": "Shin-Yokohama Prince Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.princehotels.com/en/shinyokohama/",
+    "su": "",
+    "ll": [
+     35.51,
+     139.61952
+    ]
+   },
+   {
+    "n": "Hotel Associa Shin-yokohama",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.associa.com/syh/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Monterey Yokohama",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotelmonterey.co.jp/yokohama/index.html",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "InterContinental Yokohama Grand",
+    "tier": 3,
+    "p": "Singles for &yen;35,000, doubles for &yen;43,000",
+    "u": "https://www.ihg.com/intercontinental/hotels/us/en/yokohama/yokha/hoteldetail",
+    "su": "",
+    "ll": [
+     35.4574,
+     139.637
+    ]
+   },
+   {
+    "n": "Hotel New Grand",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hotel-newgrand.co.jp/english/",
+    "su": "",
+    "ll": [
+     35.4451,
+     139.6495
+    ]
+   },
+   {
+    "n": "Yokohama Bay Sheraton Hotel & Towers",
+    "tier": 3,
+    "p": "Singles for &yen;26,000, doubles for &yen;36,000",
+    "u": "https://www.marriott.com/hotels/travel/tyoys-yokohama-bay-sheraton-hotel-and-towers/",
+    "su": "",
+    "ll": [
+     35.4667,
+     139.62
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Marine Tower",
+    "ll": [
+     35.44393,
+     139.6509
+    ]
+   },
+   {
+    "n": "Hikawa Maru",
+    "ll": [
+     35.44668,
+     139.65125
+    ]
+   },
+   {
+    "n": "Landmark Tower",
+    "ll": [
+     35.45472,
+     139.63167
+    ]
+   },
+   {
+    "n": "Ōsanbashi Pier",
+    "ll": [
+     35.4517,
+     139.648
+    ]
+   },
+   {
+    "n": "Keiō University - Hiyoshi Campus",
+    "ll": [
+     35.55414,
+     139.64818
+    ]
+   },
+   {
+    "n": "Yokohama Bay Bridge",
+    "ll": [
+     35.45438,
+     139.67391
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Yokohama"
+  ],
+  "auto": 1,
+  "q": "Q38283",
+  "arw": "يوكوهاما",
+  "t": [
+   10,
+   11,
+   14,
+   19,
+   23,
+   26,
+   29,
+   31,
+   27,
+   22,
+   17,
+   13
+  ],
+  "r": [
+   6,
+   6,
+   11,
+   11,
+   11,
+   14,
+   12,
+   9,
+   13,
+   12,
+   9,
+   6
+  ],
+  "st": "Yokohama (1991–2020 normals, extremes 1896–present) — Japan Meteorological Agency",
+  "u": "https://en.wikipedia.org/wiki/Yokohama#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Minato_Mirai.jpg/960px-Minato_Mirai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Minato_Mirai.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "japan_kobe",
+  "n": "كوبي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   34.69,
+   135.1956
+  ],
+  "f": [
+   "ميناء هاربورلاند",
+   "تلفريك حدائق نونوبيكي",
+   "ينابيع أريما الحارة"
+  ],
+  "v": "ميناء أنيق بين البحر والجبل، قريب من أوساكا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Kobe Kua House",
+    "tier": 1,
+    "p": "¥3,300 to ¥4,600",
+    "u": "https://kobe-kua-house.com/",
+    "su": "",
+    "ll": [
+     34.69959,
+     135.19619
+    ]
+   },
+   {
+    "n": "Ninomiya Ryokan",
+    "tier": 1,
+    "p": "Single room ¥4,000",
+    "u": "https://ninomiyaryokan.moo.jp/p/2/",
+    "su": "",
+    "ll": [
+     34.69851,
+     135.19772
+    ]
+   },
+   {
+    "n": "Hotel Crown Palais Kobe",
+    "tier": 2,
+    "p": "¥10,000",
+    "u": "http://www.crownpalais.jp/kobe/",
+    "su": "",
+    "ll": [
+     34.67849,
+     135.17962
+    ]
+   },
+   {
+    "n": "Hotel Tor Road",
+    "tier": 2,
+    "p": "Singles ¥7500-9000, doubles/twins ¥15,000-19,000",
+    "u": "",
+    "su": "",
+    "ll": [
+     34.6937,
+     135.1884
+    ]
+   },
+   {
+    "n": "Kobe Portopia Hotel",
+    "tier": 2,
+    "p": "¥12,000–15,000",
+    "u": "http://www.portopia.co.jp/en",
+    "su": "",
+    "ll": [
+     34.6653,
+     135.2138
+    ]
+   },
+   {
+    "n": "Kobe Bay Sheraton",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.sheraton-kobe.co.jp/",
+    "su": "",
+    "ll": [
+     34.68834,
+     135.27028
+    ]
+   },
+   {
+    "n": "Kobe Kitano hotel",
+    "tier": 3,
+    "p": "Twin rooms from ¥26,250",
+    "u": "https://www.kobe-kitanohotel.co.jp/",
+    "su": "",
+    "ll": [
+     34.6969,
+     135.187
+    ]
+   },
+   {
+    "n": "Oriental Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     34.6878,
+     135.1929
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Kitano Ijinkan",
+    "ll": [
+     34.69884,
+     135.18924
+    ]
+   },
+   {
+    "n": "Kyu-kyoryuchi",
+    "ll": [
+     34.68694,
+     135.19245
+    ]
+   },
+   {
+    "n": "Chinatown",
+    "ll": [
+     34.68801,
+     135.18792
+    ]
+   },
+   {
+    "n": "Kobe Overseas Chinese History Museum",
+    "ll": [
+     34.68599,
+     135.18716
+    ]
+   },
+   {
+    "n": "Takenaka Carpentry Tools Museum",
+    "ll": [
+     34.7069,
+     135.1974
+    ]
+   },
+   {
+    "n": "Tetsujin 28 statue",
+    "ll": [
+     34.6562,
+     135.1441
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kobe"
+  ],
+  "auto": 1,
+  "q": "Q48320",
+  "arw": "كوبه",
+  "t": [
+   9,
+   10,
+   14,
+   19,
+   24,
+   27,
+   30,
+   32,
+   29,
+   23,
+   18,
+   12
+  ],
+  "r": [
+   6,
+   7,
+   10,
+   10,
+   10,
+   12,
+   11,
+   7,
+   10,
+   9,
+   6,
+   7
+  ],
+  "st": "Kobe (1991−2020 normals, extremes 1896−present) — Japan Meteorological Agency",
+  "u": "https://en.wikipedia.org/wiki/Kobe#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/20190901_Kobe_harbor-1.jpg/960px-20190901_Kobe_harbor-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:20190901_Kobe_harbor-1.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "japan_beppu",
+  "n": "بيبو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   33.2847,
+   131.4911
+  ],
+  "f": [
+   "جولة الينابيع الملونة",
+   "حمّامات خاصة",
+   "حمّام الرمل الساخن"
+  ],
+  "v": "مدينة ينابيع حارة في كيوشو، ويمكن حجز حمّام خاص للزوجين.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Beppu Guest House",
+    "tier": 1,
+    "p": "Dorm room ¥2,000, single room ¥2,800",
+    "u": "http://beppu-e.cloud-line.com/",
+    "su": "",
+    "ll": [
+     33.2777,
+     131.50153
+    ]
+   },
+   {
+    "n": "Happy Neko",
+    "tier": 1,
+    "p": "Apartment - single: ¥3100, double: ¥4300, Private Tatami Roo",
+    "u": "http://stay.happyneko.com",
+    "su": "",
+    "ll": [
+     33.31419,
+     131.47733
+    ]
+   },
+   {
+    "n": "Cabosu House Beppu Hamayu",
+    "tier": 1,
+    "p": "Dorm room ¥2500, single room ¥3500, twin room ¥2800p/p, trip",
+    "u": "",
+    "su": "",
+    "ll": [
+     33.28239,
+     131.5036
+    ]
+   },
+   {
+    "n": "Minshuku Kokage",
+    "tier": 2,
+    "p": "Japanese and Western style rooms ¥4350 for one, ¥7650 for tw",
+    "u": "http://ww6.tiki.ne.jp/~kokage/",
+    "su": "",
+    "ll": [
+     33.27884,
+     131.50221
+    ]
+   },
+   {
+    "n": "Nogamihonkan Ryokan",
+    "tier": 2,
+    "p": "Double tatami room between ¥6480 and ¥16200, Double bed room",
+    "u": "https://www.yukemuri.net/home",
+    "su": "",
+    "ll": [
+     33.27813,
+     131.50565
+    ]
+   },
+   {
+    "n": "Suginoi Hotel",
+    "tier": 3,
+    "p": "Rates range from ¥15,900 (per person) in Japanese or Western",
+    "u": "https://www.suginoi-hotel.com/",
+    "su": "",
+    "ll": [
+     33.28314,
+     131.47569
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Umi-Jigoku",
+    "ll": [
+     33.31685,
+     131.46884
+    ]
+   },
+   {
+    "n": "Oniishibozu-Jigoku",
+    "ll": [
+     33.31508,
+     131.46921
+    ]
+   },
+   {
+    "n": "Yama-Jigoku (permanently closed)",
+    "ll": [
+     33.31567,
+     131.47079
+    ]
+   },
+   {
+    "n": "Kamado-Jigoku",
+    "ll": [
+     33.31626,
+     131.47238
+    ]
+   },
+   {
+    "n": "Oniyama-Jigoku",
+    "ll": [
+     33.31611,
+     131.47347
+    ]
+   },
+   {
+    "n": "Shiraike-Jigoku",
+    "ll": [
+     33.31529,
+     131.47416
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Beppu"
+  ],
+  "auto": 1,
+  "q": "Q273880",
+  "arw": "بيبو (أويتا)",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Beppu_Tower02s4s3200.jpg/960px-Beppu_Tower02s4s3200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Beppu_Tower02s4s3200.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ],
+  "imgt": "Beppu Onsen"
+ },
+ {
+  "k": "japan_naoshima",
+  "n": "ناوشيما",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   34.4667,
+   134
+  ],
+  "f": [
+   "متحف تشيتشو",
+   "منحوتة اليقطينة",
+   "متاحف بيت بينيسه"
+  ],
+  "v": "جزيرة فنون هادئة بمتاحف معمارية ومنحوتات على البحر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Guest House Roji to Akari",
+    "tier": 1,
+    "p": "Dormitory: ¥3,200-¥4,000; Private: ¥3,500-4,300",
+    "u": "https://guesthouse-rojitoakari.tumblr.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Little Plum Cafe & Guesthouse",
+    "tier": 1,
+    "p": "Dormitory bed: ¥3,000",
+    "u": "http://www.littleplum.net/rooms/english/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Mukaejima Guesthouse",
+    "tier": 1,
+    "p": "Dormitory: ¥3,000; Private: ¥4,000, meals at additional cost",
+    "u": "http://mukae-jima.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Cin.na.mon Curry Cafe & Guesthouse",
+    "tier": 2,
+    "p": "¥4,000, including breakfast",
+    "u": "http://www.cin-na-mon.jp/en/guesthouse/index.html",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Oomiyake Guesthouse & Cafe",
+    "tier": 2,
+    "p": "¥12,000-20,000",
+    "u": "http://oomiyake.jp/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Oyajino Umi",
+    "tier": 2,
+    "p": "Room: ¥4,200; room with breakfast: ¥4,700",
+    "u": "http://travel.rakuten.com/hotel/Japan-Kagawa_Prefecture-Naoshima-Naoshima_Guesthouse_Oyaji_no_Umi/109394/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Benesse House",
+    "tier": 3,
+    "p": "¥30,000-100,000",
+    "u": "http://benesse-artsite.jp/en/stay/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Chichu Art Museum",
+    "ll": [
+     34.44976,
+     133.9858
+    ]
+   },
+   {
+    "n": "Benesse House Museum",
+    "ll": [
+     34.445,
+     133.99089
+    ]
+   },
+   {
+    "n": "Lee Ufan Museum",
+    "ll": [
+     34.44889,
+     133.98889
+    ]
+   },
+   {
+    "n": "Kadoya",
+    "ll": [
+     34.4601,
+     133.9975
+    ]
+   },
+   {
+    "n": "Ishibashi",
+    "ll": [
+     34.4619,
+     133.9952
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Naoshima"
+  ],
+  "auto": 1,
+  "q": "Q1350060",
+  "arw": "ناوشيما",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/150505_Chichu_Art_Museum_Naoshima_Island_Kagawa_pref_Japan01s3.jpg/960px-150505_Chichu_Art_Museum_Naoshima_Island_Kagawa_pref_Japan01s3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:150505_Chichu_Art_Museum_Naoshima_Island_Kagawa_pref_Japan01s3.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ],
+  "imgt": "Chichu Art Museum"
+ },
+ {
+  "k": "japan_mountfuji",
+  "n": "جبل فوجي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   35.3606,
+   138.7274
+  ],
+  "f": [
+   "بحيرة كاواغوتشي",
+   "إطلالات الجبل صباحًا",
+   "ألعاب فوجي كيو هايلاند"
+  ],
+  "v": "أشهر جبال اليابان، والمبيت عند بحيرة كاواغوتشي يعطي أجمل إطلالة عليه.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hinode-kan",
+    "tier": 2,
+    "p": "A stay costs ¥5250 per person, and there is space for about ",
+    "u": "http://www10.plala.or.jp/hinodekan/hinodekan.html",
+    "su": "",
+    "ll": [
+     35.37874,
+     138.74429
+    ]
+   },
+   {
+    "n": "Fujisan Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.fujisanhotel.com/",
+    "su": "",
+    "ll": [
+     35.36923,
+     138.73895
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Mount_Fuji"
+  ],
+  "auto": 1,
+  "q": "Q39231",
+  "arw": "جبل فوجي",
+  "t": [
+   -15,
+   -14,
+   -11,
+   -6,
+   -1,
+   4,
+   8,
+   10,
+   7,
+   1,
+   -6,
+   -12
+  ],
+  "r": null,
+  "st": "Mt. Fuji (1991–2020 normals, extremes 1932–present) — Japan Meteorological Agency",
+  "u": "https://en.wikipedia.org/wiki/Mount_Fuji#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "japan_kumamoto",
+  "n": "كوماموتو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   32.8,
+   130.7
+  ],
+  "f": [
+   "قلعة كوماموتو",
+   "حديقة سويزنجي",
+   "جبل آسو القريب"
+  ],
+  "v": "مدينة قلعة في كيوشو، وبوابة بركان آسو.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Media Cafe Popeye",
+    "tier": 1,
+    "p": "12-hour night pack for &yen;1980",
+    "u": "http://www.media-cafe.jp",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Toyoko Inn",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.toyoko-inn.com/eng/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "New Sky Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.ichotelsgroup.com/h/d/6c/1/en/hd/kmjja",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Kumamoto Castle",
+    "ll": [
+     32.80606,
+     130.70597
+    ]
+   },
+   {
+    "n": "Lake Ezu",
+    "ll": [
+     32.77454,
+     130.7419
+    ]
+   },
+   {
+    "n": "Suizenji Gardens",
+    "ll": [
+     32.79075,
+     130.7348
+    ]
+   },
+   {
+    "n": "Hosokawa Gyōbutei",
+    "ll": [
+     32.8097,
+     130.6997
+    ]
+   },
+   {
+    "n": "Mt. Kinpō",
+    "ll": [
+     32.81406,
+     130.63911
+    ]
+   },
+   {
+    "n": "Reigando (Miyamoto Musashi's cave)",
+    "ll": [
+     32.82,
+     130.62139
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kumamoto"
+  ],
+  "auto": 1,
+  "q": "Q199889",
+  "arw": "كوماموتو (كوماموتو)",
+  "t": [
+   11,
+   12,
+   16,
+   21,
+   26,
+   28,
+   32,
+   33,
+   30,
+   25,
+   19,
+   13
+  ],
+  "r": [
+   8,
+   9,
+   11,
+   11,
+   10,
+   15,
+   13,
+   11,
+   10,
+   7,
+   8,
+   8
+  ],
+  "st": "Kumamoto (1991−2020 normals, extremes 1890−present) — Japan Meteorological Agency",
+  "u": "https://en.wikipedia.org/wiki/Kumamoto#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kumamoto_Castle_Keep_Tower_20221022-3.jpg/960px-Kumamoto_Castle_Keep_Tower_20221022-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_Keep_Tower_20221022-3.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "ترفيه وحدائق"
+  ],
+  "imgt": "Kumamoto Castle"
+ },
+ {
+  "k": "japan_hakodate",
+  "n": "هاكوداته",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   41.7667,
+   140.7333
+  ],
+  "f": [
+   "إطلالة جبل هاكوداته",
+   "سوق الصباح",
+   "حصن غوريوكاكو"
+  ],
+  "v": "مدينة ميناء جنوب هوكايدو، إطلالتها الليلية من الجبل مشهورة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Oyado Aozora Inn",
+    "tier": 2,
+    "p": "",
+    "u": "http://www10.plala.or.jp/aozora-inn",
+    "su": "",
+    "ll": [
+     41.77459,
+     140.72859
+    ]
+   },
+   {
+    "n": "Minshuku Sumitomo",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     41.77023,
+     140.73402
+    ]
+   },
+   {
+    "n": "Tōyoko Inn",
+    "tier": 2,
+    "p": "¥5000 - 6000",
+    "u": "http://www.toyoko-inn.com/eng",
+    "su": "",
+    "ll": [
+     41.77129,
+     140.72475
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Mount Hakodate",
+    "ll": [
+     41.75923,
+     140.70442
+    ]
+   },
+   {
+    "n": "Fort Goryōkaku",
+    "ll": [
+     41.7971,
+     140.75684
+    ]
+   },
+   {
+    "n": "Goryōkaku Tower",
+    "ll": [
+     41.79461,
+     140.75385
+    ]
+   },
+   {
+    "n": "Motomachi",
+    "ll": [
+     41.76241,
+     140.71555
+    ]
+   },
+   {
+    "n": "Kanemori Red Brick Warehouses",
+    "ll": [
+     41.76614,
+     140.71757
+    ]
+   },
+   {
+    "n": "Hakodate Museum of Northern Peoples",
+    "ll": [
+     41.76703,
+     140.71207
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Hakodate"
+  ],
+  "auto": 1,
+  "q": "Q26418",
+  "arw": "هاكوداته (هوكايدو)",
+  "t": [
+   1,
+   2,
+   6,
+   12,
+   17,
+   20,
+   24,
+   26,
+   23,
+   17,
+   10,
+   3
+  ],
+  "r": [
+   20,
+   18,
+   17,
+   12,
+   11,
+   9,
+   10,
+   10,
+   12,
+   13,
+   17,
+   19
+  ],
+  "st": "Hakodate (elevation 35 m, 1991–2020 normals, extremes 1872–present) — Japan Meteorological Agency (1991–2020 normals, 1872–present extremes)",
+  "u": "https://en.wikipedia.org/wiki/Hakodate#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg/960px-Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "Mount Hakodate"
+ },
+ {
+  "k": "japan_nikko",
+  "n": "نيكو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   36.75,
+   139.6
+  ],
+  "f": [
+   "شلال كيغون",
+   "بحيرة تشوزنجي",
+   "طريق إيروهازاكا الجبلي"
+  ],
+  "v": "جبال وشلالات وبحيرة شمال طوكيو، ألوان الخريف فيها مميزة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Nikko Minshuku Narusawa Lodge",
+    "tier": 1,
+    "p": "&yen;3,675",
+    "u": "",
+    "su": "",
+    "ll": [
+     36.7559,
+     139.61882
+    ]
+   },
+   {
+    "n": "Nikko Guesthouse Sumica",
+    "tier": 1,
+    "p": "¥2,600-3,800",
+    "u": "http://nikko-guesthouse.com/index.html",
+    "su": "",
+    "ll": [
+     36.74727,
+     139.62033
+    ]
+   },
+   {
+    "n": "Nikko Tokanso",
+    "tier": 1,
+    "p": "¥3600 per person",
+    "u": "http://www.tokanso.com/en/index.shtml",
+    "su": "",
+    "ll": [
+     36.75678,
+     139.60342
+    ]
+   },
+   {
+    "n": "Annex Turtle Hotori-An",
+    "tier": 2,
+    "p": "Japanese-style rooms &yen;6,500 for one person, &yen;12,400 ",
+    "u": "http://www.turtle-nikko.com/hotori-an/",
+    "su": "",
+    "ll": [
+     36.75036,
+     139.59231
+    ]
+   },
+   {
+    "n": "Nikko Park Lodge",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.nikkoparklodge.com",
+    "su": "",
+    "ll": [
+     36.75652,
+     139.61593
+    ]
+   },
+   {
+    "n": "Turtle Inn Nikko",
+    "tier": 2,
+    "p": "Japanese and Western-style rooms &yen;4,880 for one person, ",
+    "u": "http://www.turtle-nikko.com",
+    "su": "",
+    "ll": [
+     36.7513,
+     139.59604
+    ]
+   },
+   {
+    "n": "Senhime Monogatari",
+    "tier": 3,
+    "p": "&yen;15,000",
+    "u": "http://www.senhime.co.jp/",
+    "su": "",
+    "ll": [
+     36.75314,
+     139.59705
+    ]
+   },
+   {
+    "n": "Okunoin Hotel Tokugawa",
+    "tier": 3,
+    "p": "From ¥25000/person",
+    "u": "https://www.hotel-tokugawa.com/e/",
+    "su": "",
+    "ll": [
+     36.7561,
+     139.5848
+    ]
+   },
+   {
+    "n": "Nikko Kanaya Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.kanayahotel.co.jp/en/nkh/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Shinkyō Bridge",
+    "ll": [
+     36.75336,
+     139.60399
+    ]
+   },
+   {
+    "n": "Kanmangafuchi Abyss",
+    "ll": [
+     36.74996,
+     139.59185
+    ]
+   },
+   {
+    "n": "Tamozawa Imperial Villa Memorial Park",
+    "ll": [
+     36.7525,
+     139.59139
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Nikko"
+  ],
+  "auto": 1,
+  "q": "Q235753",
+  "arw": "نيكو (اليابان)",
+  "t": [
+   0,
+   1,
+   4,
+   10,
+   15,
+   18,
+   22,
+   23,
+   19,
+   14,
+   9,
+   3
+  ],
+  "r": [
+   8,
+   9,
+   11,
+   12,
+   13,
+   16,
+   18,
+   18,
+   16,
+   13,
+   8,
+   8
+  ],
+  "st": "Oku-Nikkō, Nikkō (1991–2020 normals, extremes 1944–present) — Japan Meteorological Agency (1991–2020 normals, extremes 1944–present)",
+  "u": "https://en.wikipedia.org/wiki/Nikkō#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Mount_nantai_and_lake_chuzenji.jpg/960px-Mount_nantai_and_lake_chuzenji.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Mount_nantai_and_lake_chuzenji.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "ترفيه وحدائق"
+  ],
+  "imgt": "Lake Chūzenji"
+ },
+ {
+  "k": "japan_takayama",
+  "n": "تاكاياما",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   36.1458,
+   137.2522
+  ],
+  "f": [
+   "شوارع سانماتشي القديمة",
+   "قرية شيراكاواغو القريبة",
+   "تلفريك شينهوتاكا"
+  ],
+  "v": "بلدة خشبية في جبال الألب اليابانية، قريبة من قرية شيراكاواغو.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Best Western Takayama",
+    "tier": 2,
+    "p": "",
+    "u": "http://bestwestern.worldexecutive.com/directory/japan/takayama/hotels/78503.html",
+    "su": "",
+    "ll": [
+     36.14173,
+     137.2529
+    ]
+   },
+   {
+    "n": "Takayama Green Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.takayama-gh.com/",
+    "su": "",
+    "ll": [
+     36.13738,
+     137.24803
+    ]
+   },
+   {
+    "n": "Hida Hotel Plaza",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hida-hotelplaza.co.jp/english/",
+    "su": "",
+    "ll": [
+     36.14511,
+     137.25239
+    ]
+   },
+   {
+    "n": "Oyado Koto No Yume",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.kotoyume.com/",
+    "su": "",
+    "ll": [
+     36.14212,
+     137.25277
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Hida Folk Village",
+    "ll": [
+     36.13266,
+     137.23517
+    ]
+   },
+   {
+    "n": "Hida Takayama Museum of History and Art",
+    "ll": [
+     36.1422,
+     137.26137
+    ]
+   },
+   {
+    "n": "Karakuri Museum",
+    "ll": [
+     36.14744,
+     137.26032
+    ]
+   },
+   {
+    "n": "Kusakabe Mingei-kan",
+    "ll": [
+     36.14648,
+     137.25839
+    ]
+   },
+   {
+    "n": "Matsuri no Mori",
+    "ll": [
+     36.07065,
+     137.14541
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Takayama"
+  ],
+  "auto": 1,
+  "q": "Q622594",
+  "arw": "تاكاياما (غيفو)",
+  "t": [
+   3,
+   5,
+   10,
+   17,
+   23,
+   26,
+   30,
+   31,
+   26,
+   20,
+   13,
+   6
+  ],
+  "r": [
+   18,
+   14,
+   15,
+   13,
+   12,
+   13,
+   16,
+   13,
+   13,
+   12,
+   12,
+   17
+  ],
+  "st": "Takayama (1991–2020 normals, extremes 1899–present) — Japan Meteorological Agency",
+  "u": "https://en.wikipedia.org/wiki/Takayama,_Gifu#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Takayama%27s_Early_Winter_Welcome_%28NE%29.jpg/960px-Takayama%27s_Early_Winter_Welcome_%28NE%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Takayama%27s_Early_Winter_Welcome_%28NE%29.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "japan_matsumoto",
+  "n": "ماتسوموتو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   36.2333,
+   137.9667
+  ],
+  "f": [
+   "قلعة ماتسوموتو",
+   "وادي كاميكوتشي",
+   "مزرعة وسابي دايو"
+  ],
+  "v": "مدينة قلعة سوداء تحت جبال الألب اليابانية، قاعدة لوادي كاميكوتشي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Marumo Ryokan",
+    "tier": 2,
+    "p": "¥6,300 with breakfast, cash only",
+    "u": "http://www.avis.ne.jp/~marumo/",
+    "su": "",
+    "ll": [
+     36.23425,
+     137.97239
+    ]
+   },
+   {
+    "n": "Ryokan Matsukaze",
+    "tier": 2,
+    "p": "¥3,500 per person without breakfast",
+    "u": "",
+    "su": "",
+    "ll": [
+     36.22481,
+     137.96558
+    ]
+   },
+   {
+    "n": "Ryokan Seifu-so",
+    "tier": 2,
+    "p": "¥4,800",
+    "u": "http://ryokanseifuso.jp/english/",
+    "su": "",
+    "ll": [
+     36.25108,
+     137.98213
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Matsumoto Castle",
+    "ll": [
+     36.23868,
+     137.9695
+    ]
+   },
+   {
+    "n": "Matsumoto Folkcraft Museum",
+    "ll": [
+     36.24246,
+     137.99484
+    ]
+   },
+   {
+    "n": "Japan Ukiyo-e Museum",
+    "ll": [
+     36.23183,
+     137.93462
+    ]
+   },
+   {
+    "n": "Uchibuse River French Waterfall",
+    "ll": [
+     36.16143,
+     138.02343
+    ]
+   },
+   {
+    "n": "Matsumoto City Timepiece Museum",
+    "ll": [
+     36.23389,
+     137.96873
+    ]
+   },
+   {
+    "n": "Matsumoto City Museum of Art",
+    "ll": [
+     36.23161,
+     137.97651
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Matsumoto"
+  ],
+  "auto": 1,
+  "q": "Q213324",
+  "arw": "ماتسوموتو (ناغانو)",
+  "t": [
+   5,
+   7,
+   11,
+   18,
+   24,
+   26,
+   30,
+   31,
+   26,
+   20,
+   14,
+   8
+  ],
+  "r": [
+   6,
+   6,
+   9,
+   9,
+   9,
+   11,
+   13,
+   10,
+   11,
+   9,
+   7,
+   7
+  ],
+  "st": "Matsumoto (1991–2020 normals, extremes 1898–present) — Japan Meteorological Agency (1991–2020 normals, extremes 1898–present)",
+  "u": "https://en.wikipedia.org/wiki/Matsumoto,_Nagano#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Matsumoto_Castle_Keep_Tower.jpg/960px-Matsumoto_Castle_Keep_Tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Matsumoto_Castle_Keep_Tower.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "Matsumoto Castle"
+ },
+ {
+  "k": "japan_odawara",
+  "n": "أوداوارا وهاكوني",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   35.2647,
+   139.1522
+  ],
+  "f": [
+   "بحيرة آشي",
+   "تلفريك أواكوداني",
+   "قلعة أوداوارا"
+  ],
+  "v": "بوابة ينابيع هاكوني وبحيرة آشي، رحلة استرخاء قريبة من طوكيو.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Toyoko Inn Odawara Station Higashi-guchi",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.toyoko-inn.com/index.php/search/detail/00285/",
+    "su": "",
+    "ll": [
+     35.25369,
+     139.15568
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Odawara Castle",
+    "ll": [
+     35.25083,
+     139.15361
+    ]
+   },
+   {
+    "n": "Kanagawa Prefectural Museum of Natural History",
+    "ll": [
+     35.23922,
+     139.12125
+    ]
+   },
+   {
+    "n": "Chinriu Honten",
+    "ll": [
+     35.25528,
+     139.15661
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Odawara"
+  ],
+  "auto": 1,
+  "q": "Q267258",
+  "arw": "أوداوارا (كاناغاوا)",
+  "t": [
+   11,
+   11,
+   14,
+   19,
+   23,
+   25,
+   29,
+   31,
+   27,
+   22,
+   17,
+   13
+  ],
+  "r": [
+   6,
+   7,
+   11,
+   10,
+   11,
+   13,
+   12,
+   9,
+   12,
+   11,
+   8,
+   6
+  ],
+  "st": "Odawara (1991−2020 normals, extremes 1978−present) — Japan Meteorological Agency",
+  "u": "https://en.wikipedia.org/wiki/Odawara#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Odawara-jo.jpg/960px-Odawara-jo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Odawara-jo.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "Odawara Castle"
  }
 ]

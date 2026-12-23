@@ -493,5 +493,1374 @@
     "q": "Saigon Tourist Phu Quoc Resort Phu Quoc"
    }
   ]
+ },
+ {
+  "k": "vietnam_hochiminhcity",
+  "n": "هو تشي منه",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   10.7694,
+   106.6819
+  ],
+  "f": [
+   "سوق بن ثانه",
+   "مكتب البريد المركزي",
+   "إطلالة برج بيتيكسكو"
+  ],
+  "v": "أكبر مدن فيتنام، حركة وأسواق ومبانٍ فرنسية قديمة، ومنها رحلات دلتا الميكونغ.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Mai Guest House",
+    "tier": 1,
+    "p": "Doubles USD12, doubles with balcony USD15",
+    "u": "",
+    "su": "",
+    "ll": [
+     10.76756,
+     106.69278
+    ]
+   },
+   {
+    "n": "Nguyen Khang Hotel",
+    "tier": 1,
+    "p": "USD10-20",
+    "u": "http://nguyenkhanghotel.com/",
+    "su": "",
+    "ll": [
+     10.76734,
+     106.69118
+    ]
+   },
+   {
+    "n": "An Phuong 2",
+    "tier": 1,
+    "p": "USD15",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Somerset Vista Ho Chi Minh City",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.somerset.com/en/vietnam/ho-chi-minh-city/somerset-vista-ho-chi-minh-city/index.html",
+    "su": "",
+    "ll": [
+     10.80542,
+     106.75177
+    ]
+   },
+   {
+    "n": "Continental Hotel",
+    "tier": 2,
+    "p": "USD60 plus (breakfast included)",
+    "u": "http://continentalsaigon.com/",
+    "su": "",
+    "ll": [
+     10.77694,
+     106.7025
+    ]
+   },
+   {
+    "n": "Rex Hotel",
+    "tier": 2,
+    "p": "From USD70",
+    "u": "https://www.rexhotelsaigon.com/",
+    "su": "",
+    "ll": [
+     10.77583,
+     106.7015
+    ]
+   },
+   {
+    "n": "Hotel Majestic",
+    "tier": 3,
+    "p": "From USD122",
+    "u": "http://www.majesticsaigon.com",
+    "su": "",
+    "ll": [
+     10.77293,
+     106.70606
+    ]
+   },
+   {
+    "n": "Mövenpick Hotel Saigon",
+    "tier": 3,
+    "p": "From USD120",
+    "u": "http://www.moevenpick-saigon.com/",
+    "su": "",
+    "ll": [
+     10.79608,
+     106.6729
+    ]
+   },
+   {
+    "n": "The Reverie Saigon",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.thereveriesaigon.com",
+    "su": "",
+    "ll": [
+     10.7739,
+     106.70482
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "People's Committee Hall",
+    "ll": [
+     10.77688,
+     106.70119
+    ]
+   },
+   {
+    "n": "Ho Chi Minh Museum",
+    "ll": [
+     10.77611,
+     106.69972
+    ]
+   },
+   {
+    "n": "Museum of Vietnamese History",
+    "ll": [
+     10.7875,
+     106.7051
+    ]
+   },
+   {
+    "n": "Independence Palace",
+    "ll": [
+     10.7771,
+     106.69551
+    ]
+   },
+   {
+    "n": "War Remnants Museum",
+    "ll": [
+     10.7795,
+     106.692
+    ]
+   },
+   {
+    "n": "Southern Women’s Museum",
+    "ll": [
+     10.78371,
+     106.68761
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+  ],
+  "auto": 1,
+  "q": "Q1854",
+  "arw": "مدينة هو تشي منه",
+  "t": [
+   32,
+   33,
+   34,
+   35,
+   35,
+   34,
+   33,
+   33,
+   33,
+   32,
+   32,
+   32
+  ],
+  "r": [
+   2,
+   1,
+   1,
+   4,
+   13,
+   16,
+   19,
+   17,
+   18,
+   16,
+   9,
+   5
+  ],
+  "st": "Ho Chi Minh City (Tan Son Nhat International Airport) — Vietnam Institute for Building Science and Technology",
+  "u": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ho_Chi_Minh_City%2C_City_Hall%2C_2020-01_CN-03.jpg/960px-Ho_Chi_Minh_City%2C_City_Hall%2C_2020-01_CN-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City%2C_City_Hall%2C_2020-01_CN-03.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "vietnam_nhatrang",
+  "n": "نها ترانغ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   12.25,
+   109.1833
+  ],
+  "f": [
+   "شاطئ نها ترانغ",
+   "جزيرة هون تري وألعابها",
+   "رحلات الجزر والسنوركل"
+  ],
+  "v": "مدينة شاطئية بخليج واسع وجزر ومنتجعات وألعاب عائلية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Azura Gold Hotel",
+    "tier": 1,
+    "p": "$20-25",
+    "u": "http://azuragold.com/",
+    "su": "",
+    "ll": [
+     12.23535,
+     109.1967
+    ]
+   },
+   {
+    "n": "Blue Star Hotel",
+    "tier": 1,
+    "p": "US",
+    "u": "",
+    "su": "",
+    "ll": [
+     12.23584,
+     109.19639
+    ]
+   },
+   {
+    "n": "Ha Tram Hotel",
+    "tier": 1,
+    "p": "US",
+    "u": "http://hatramhotel.weebly.com",
+    "su": "",
+    "ll": [
+     12.23532,
+     109.19648
+    ]
+   },
+   {
+    "n": "Cozy Condos and Apartments",
+    "tier": 2,
+    "p": "",
+    "u": "http://cozycondos-nhatrang.com/",
+    "su": "",
+    "ll": [
+     12.23011,
+     109.1955
+    ]
+   },
+   {
+    "n": "Nha Trang Lodge Hotel",
+    "tier": 2,
+    "p": "US",
+    "u": "http://www.vnbooking.com/hotel/khach-san-nha-trang-lodge.html",
+    "su": "",
+    "ll": [
+     12.24172,
+     109.19628
+    ]
+   },
+   {
+    "n": "Que Huong Hotel",
+    "tier": 2,
+    "p": "US",
+    "u": "",
+    "su": "",
+    "ll": [
+     12.24,
+     109.19621
+    ]
+   },
+   {
+    "n": "Evason Ana Mandara & Six Senses Spa",
+    "tier": 3,
+    "p": "US",
+    "u": "http://www.sixsenses.com/Evason-Ana-Mandara-Nha-Trang",
+    "su": "",
+    "ll": [
+     12.2237,
+     109.1998
+    ]
+   },
+   {
+    "n": "Diamond Bay Resort & Spa Nha Trang",
+    "tier": 3,
+    "p": "US",
+    "u": "https://www.diamondbayresort.vn/",
+    "su": "",
+    "ll": [
+     12.16605,
+     109.19538
+    ]
+   },
+   {
+    "n": "Novotel",
+    "tier": 3,
+    "p": "US",
+    "u": "https://all.accor.com/hotel/6033/index.en.shtml",
+    "su": "",
+    "ll": [
+     12.2378,
+     109.1964
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Alexandre Yersin Museum",
+    "ll": [
+     12.251,
+     109.196
+    ]
+   },
+   {
+    "n": "Khánh Hòa Museum",
+    "ll": [
+     12.2497,
+     109.196
+    ]
+   },
+   {
+    "n": "National Oceanographic Museum of Vietnam",
+    "ll": [
+     12.2079,
+     109.2144
+    ]
+   },
+   {
+    "n": "Impressions Museum",
+    "ll": [
+     12.21845,
+     109.19209
+    ]
+   },
+   {
+    "n": "Diên Khánh Citadel",
+    "ll": [
+     12.2556,
+     109.09521
+    ]
+   },
+   {
+    "n": "Fairy Spring waterfalls",
+    "ll": [
+     12.167,
+     109.054
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Nha_Trang"
+  ],
+  "auto": 1,
+  "q": "Q19491",
+  "arw": "نها ترانج",
+  "t": [
+   27,
+   28,
+   29,
+   31,
+   32,
+   33,
+   33,
+   33,
+   32,
+   30,
+   29,
+   27
+  ],
+  "r": [
+   9,
+   4,
+   4,
+   5,
+   9,
+   8,
+   8,
+   10,
+   14,
+   18,
+   18,
+   14
+  ],
+  "st": "Nha Trang — Vietnam Institute for Building Science and Technology",
+  "u": "https://en.wikipedia.org/wiki/Nha_Trang_(city)#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Nha_Trang%2C_Kh%C3%A1nh_H%C3%B2a.png/960px-Nha_Trang%2C_Kh%C3%A1nh_H%C3%B2a.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Nha_Trang%2C_Kh%C3%A1nh_H%C3%B2a.png"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "vietnam_hue",
+  "n": "هوي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   16.4728,
+   107.5786
+  ],
+  "f": [
+   "القلعة الإمبراطورية",
+   "قارب على نهر العطور",
+   "ممر هاي فان الجبلي"
+  ],
+  "v": "عاصمة فيتنام القديمة على نهر العطور، قلعة وقصور وهدوء.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Homeland Hotel",
+    "tier": 1,
+    "p": "325,000 dong as of May 2015",
+    "u": "",
+    "su": "",
+    "ll": [
+     16.46974,
+     107.59709
+    ]
+   },
+   {
+    "n": "Amigo Hotel",
+    "tier": 1,
+    "p": "US$13-25",
+    "u": "http://amigohotelhue.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hue Amazing Homestay",
+    "tier": 1,
+    "p": "Dorm US$5",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Asia Hotel",
+    "tier": 2,
+    "p": "US$30",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Holiday (Diamond) Hotel",
+    "tier": 2,
+    "p": "US$20-35",
+    "u": "http://jadehotelhue.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Jade Hotel",
+    "tier": 2,
+    "p": "US$15-20",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "La Residence",
+    "tier": 3,
+    "p": "From US$136",
+    "u": "http://www.la-residence-hue.com",
+    "su": "",
+    "ll": [
+     16.45912,
+     107.58016
+    ]
+   },
+   {
+    "n": "Saigon Morin",
+    "tier": 3,
+    "p": "From US$100",
+    "u": "http://www.morinhotel.com.vn/",
+    "su": "",
+    "ll": [
+     16.46666,
+     107.59
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Ho Chi Minh Museum",
+    "ll": [
+     16.4597,
+     107.58109
+    ]
+   },
+   {
+    "n": "Cầu Trường Tiền (Bridge)",
+    "ll": [
+     16.46889,
+     107.58886
+    ]
+   },
+   {
+    "n": "Phủ Văn Lâu",
+    "ll": [
+     16.4655,
+     107.58089
+    ]
+   },
+   {
+    "n": "Ho Thuy Tien Abandoned Waterpark",
+    "ll": [
+     16.40903,
+     107.57621
+    ]
+   },
+   {
+    "n": "Vong Canh Hill",
+    "ll": [
+     16.45355,
+     107.54461
+    ]
+   },
+   {
+    "n": "Imperial City of Hue",
+    "ll": [
+     16.46955,
+     107.57782
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Hue"
+  ],
+  "auto": 1,
+  "q": "Q36399",
+  "arw": "هوي (مدينة)",
+  "t": [
+   24,
+   25,
+   28,
+   31,
+   34,
+   35,
+   35,
+   34,
+   32,
+   29,
+   27,
+   24
+  ],
+  "r": [
+   16,
+   12,
+   10,
+   9,
+   12,
+   9,
+   9,
+   11,
+   16,
+   21,
+   21,
+   20
+  ],
+  "st": "Huế — Vietnam Institute for Building Science and Technology",
+  "u": "https://en.wikipedia.org/wiki/Huế#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Th%C3%A0nh_ph%E1%BB%91_Hu%E1%BA%BF_nh%C3%ACn_t%E1%BB%AB_tr%C3%AAn_cao_%282%29.jpg/960px-Th%C3%A0nh_ph%E1%BB%91_Hu%E1%BA%BF_nh%C3%ACn_t%E1%BB%AB_tr%C3%AAn_cao_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Th%C3%A0nh_ph%E1%BB%91_Hu%E1%BA%BF_nh%C3%ACn_t%E1%BB%AB_tr%C3%AAn_cao_%282%29.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "vietnam_hoian",
+  "n": "هوي آن",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   15.8833,
+   108.3333
+  ],
+  "f": [
+   "البلدة القديمة وفوانيسها",
+   "شاطئ آن بانغ",
+   "تفصيل الملابس عند الخياطين"
+  ],
+  "v": "بلدة قديمة بفوانيس ملونة على النهر، من أكثر أماكن فيتنام رومانسية وقريبة من دانانغ.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Melody Boutique Villa",
+    "tier": 1,
+    "p": "Dorm from 90,000 dong",
+    "u": "",
+    "su": "",
+    "ll": [
+     15.89505,
+     108.31773
+    ]
+   },
+   {
+    "n": "Hoang Trinh Hotel",
+    "tier": 1,
+    "p": "500,000 dong",
+    "u": "http://hoangtrinhhotelhoian.com/English/index.php",
+    "su": "",
+    "ll": [
+     15.87975,
+     108.32362
+    ]
+   },
+   {
+    "n": "Quynh Long Villa",
+    "tier": 1,
+    "p": "400-500,000 dong",
+    "u": "",
+    "su": "",
+    "ll": [
+     15.8843,
+     108.32963
+    ]
+   },
+   {
+    "n": "Betel Garden Homestay",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.betelgardenhomestay.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hoi An Pho Library Hotel",
+    "tier": 2,
+    "p": "700,000 dong",
+    "u": "https://hoianpholibraryhotel.com/en/home/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Nhi Nhi Hotel",
+    "tier": 2,
+    "p": "Standard/superior room: Single 680,000/795,000 dong, double ",
+    "u": "http://www.nhinhihotel.com.vn/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Palm Garden Beach Resort and Spa Hoi An",
+    "tier": 3,
+    "p": "From US$180",
+    "u": "http://palmgardenresort.com.vn/",
+    "su": "",
+    "ll": [
+     15.90069,
+     108.35886
+    ]
+   },
+   {
+    "n": "Vinh Hung Riverside Resort & Spa",
+    "tier": 3,
+    "p": "US$70–110",
+    "u": "http://www.vinhhungresort.com",
+    "su": "",
+    "ll": [
+     15.87369,
+     108.32487
+    ]
+   },
+   {
+    "n": "Hotel Royal Hoi An",
+    "tier": 3,
+    "p": "US$127–220",
+    "u": "https://hotelroyal-hoian.com",
+    "su": "",
+    "ll": [
+     15.87673,
+     108.31978
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Japanese Covered Bridge",
+    "ll": [
+     15.87713,
+     108.32605
+    ]
+   },
+   {
+    "n": "Museum of Hoi An History and Culture",
+    "ll": [
+     15.87771,
+     108.33142
+    ]
+   },
+   {
+    "n": "Museum of Folk Culture",
+    "ll": [
+     15.87647,
+     108.32838
+    ]
+   },
+   {
+    "n": "Museum of Sa Huynh Culture",
+    "ll": [
+     15.87701,
+     108.32641
+    ]
+   },
+   {
+    "n": "Museum of Trade Ceramics",
+    "ll": [
+     15.87735,
+     108.32944
+    ]
+   },
+   {
+    "n": "Old house of Phung Hung",
+    "ll": [
+     15.87722,
+     108.32581
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Hoi_An"
+  ],
+  "auto": 1,
+  "q": "Q36160",
+  "arw": "هوي أن",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hoi_An_%28I%29.jpg/960px-Hoi_An_%28I%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Hoi_An_%28I%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "vietnam_dalat",
+  "n": "دا لات",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   11.9417,
+   108.4383
+  ],
+  "f": [
+   "شلال داتانلا",
+   "حدائق الزهور",
+   "بحيرة شوان هوونغ"
+  ],
+  "v": "مدينة جبلية باردة بين الصنوبر والزهور، يقصدها الأزواج الفيتناميون لشهر العسل.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Villa Vista Dalat",
+    "tier": 1,
+    "p": "from USD30",
+    "u": "https://www.facebook.com/villavistadalat",
+    "su": "",
+    "ll": [
+     11.9312,
+     108.42439
+    ]
+   },
+   {
+    "n": "Bon Mua Guesthouse",
+    "tier": 1,
+    "p": "From USD5",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Dalat Hotel",
+    "tier": 1,
+    "p": "",
+    "u": "https://dalat-info.vn/khach-san-da-lat/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Dalat Du Parc Heritage Boutique Hotel",
+    "tier": 3,
+    "p": "800,000 - 2,100,000 dong",
+    "u": "http://www.dalatresorts.com/index.php/en/duparchoteldalat",
+    "su": "",
+    "ll": [
+     11.93686,
+     108.439
+    ]
+   },
+   {
+    "n": "Ana Mandara Villas",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Dalat Edensee Lake Resort & Spa",
+    "tier": 3,
+    "p": "From USD139",
+    "u": "http://www.dalatedensee.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Dalat Train Station",
+    "ll": [
+     11.942,
+     108.455
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Da_Lat"
+  ],
+  "auto": 1,
+  "q": "Q25281",
+  "arw": "دا لات",
+  "t": [
+   22,
+   24,
+   25,
+   25,
+   25,
+   24,
+   23,
+   23,
+   23,
+   23,
+   22,
+   21
+  ],
+  "r": [
+   2,
+   3,
+   6,
+   13,
+   21,
+   21,
+   24,
+   23,
+   24,
+   20,
+   12,
+   6
+  ],
+  "st": "Da Lat, elevation — Địa chí Đà Lạt (extremes 1918–1940, and 1964–1998)",
+  "u": "https://en.wikipedia.org/wiki/Da_Lat#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Xuan_Huong_Lake_11.jpg/960px-Xuan_Huong_Lake_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Xuan_Huong_Lake_11.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "vietnam_phongnhakebang",
+  "n": "فونغ نها",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   17.5333,
+   106.15
+  ],
+  "f": [
+   "كهف الجنة",
+   "كهف فونغ نها بالقارب",
+   "جبال كلسية وغابات"
+  ],
+  "v": "متنزه كهوف ضخمة وأنهار بين جبال كلسية، لمحبي الطبيعة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Phong Nha Farmstay",
+    "tier": 2,
+    "p": "US$45 and up",
+    "u": "http://www.phong-nha-cave.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Phong Nha Lake House Resort",
+    "tier": 2,
+    "p": "",
+    "u": "http://phongnhalakehouse.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Chay Lap",
+    "tier": 2,
+    "p": "",
+    "u": "https://chaylapfarmstay.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Hang Toi",
+    "ll": [
+     17.57378,
+     106.25417
+    ]
+   },
+   {
+    "n": "Ruc Mon Cave",
+    "ll": [
+     17.73138,
+     105.91612
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Phong_Nha-Ke_Bang"
+  ],
+  "auto": 1,
+  "q": "Q23513",
+  "arw": "متنزه فونك نها كه بانغ القومي",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Phongnhakebang6.jpg/960px-Phongnhakebang6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Phongnhakebang6.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "vietnam_vungtau",
+  "n": "فونغ تاو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   10.35,
+   107.0667
+  ],
+  "f": [
+   "الشاطئ الخلفي",
+   "المنارة وإطلالتها",
+   "عبّارة سريعة من المدينة"
+  ],
+  "v": "شاطئ قريب من هو تشي منه، مناسب ليوم أو ليلة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "The Imperial Hotel",
+    "tier": 3,
+    "p": "From €120",
+    "u": "http://www.imperialhotel.vn",
+    "su": "",
+    "ll": [
+     10.3437,
+     107.0946
+    ]
+   },
+   {
+    "n": "Pullman Vung Tau",
+    "tier": 3,
+    "p": "From €80",
+    "u": "",
+    "su": "",
+    "ll": [
+     10.34848,
+     107.09436
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Bạch Dinh",
+    "ll": [
+     10.35079,
+     107.06858
+    ]
+   },
+   {
+    "n": "Đài Liệt Sĩ",
+    "ll": [
+     10.34891,
+     107.09271
+    ]
+   },
+   {
+    "n": "Robert Taylor Museum of Worldwide Arms",
+    "ll": [
+     10.35113,
+     107.0748
+    ]
+   },
+   {
+    "n": "Ho May Park",
+    "ll": [
+     10.35947,
+     107.06765
+    ]
+   },
+   {
+    "n": "Bãi Dâu",
+    "ll": [
+     10.36874,
+     107.0616
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Vung_Tau"
+  ],
+  "auto": 1,
+  "q": "Q21194",
+  "arw": "فنغ تاو",
+  "t": [
+   29,
+   30,
+   31,
+   32,
+   32,
+   32,
+   31,
+   31,
+   31,
+   31,
+   31,
+   30
+  ],
+  "r": [
+   1,
+   0,
+   1,
+   4,
+   14,
+   19,
+   20,
+   19,
+   18,
+   17,
+   7,
+   4
+  ],
+  "st": "Vũng Tàu — Vietnam Institute for Building Science and Technology",
+  "u": "https://en.wikipedia.org/wiki/Vũng_Tàu_(city)#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/B%E1%BB%9D_bi%E1%BB%83n_V%C5%A9ng_T%C3%A0u.JPG/960px-B%E1%BB%9D_bi%E1%BB%83n_V%C5%A9ng_T%C3%A0u.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:B%E1%BB%9D_bi%E1%BB%83n_V%C5%A9ng_T%C3%A0u.JPG"
+  ],
+  "tg": [
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "vietnam_sapa",
+  "n": "سا با",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   22.35,
+   103.8667
+  ],
+  "f": [
+   "مدرجات الأرز",
+   "تلفريك جبل فانسيبان",
+   "قرى الجبال"
+  ],
+  "v": "مرتفعات شمالية بمدرجات أرز وضباب، أجمل أوقاتها سبتمبر وأبريل.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Little View Homestay",
+    "tier": 2,
+    "p": "USD17",
+    "u": "http://www.littleviewhomestay.com",
+    "su": "",
+    "ll": [
+     22.33214,
+     103.84278
+    ]
+   },
+   {
+    "n": "Chau Long Sapa Hotel",
+    "tier": 2,
+    "p": "USD50–160",
+    "u": "http://www.chaulonghotel.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Fansipan View Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.fansipanview.com",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Phan Si Păng",
+    "ll": [
+     22.30333,
+     103.775
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sa_Pa"
+  ],
+  "auto": 1,
+  "q": "Q7395483",
+  "arw": "سا با",
+  "t": [
+   12,
+   14,
+   18,
+   21,
+   22,
+   23,
+   23,
+   23,
+   22,
+   19,
+   16,
+   13
+  ],
+  "r": [
+   16,
+   16,
+   16,
+   18,
+   22,
+   24,
+   26,
+   23,
+   20,
+   19,
+   14,
+   14
+  ],
+  "st": "Sa Pa, elevation — Vietnam Institute for Building Science and Technology",
+  "u": "https://en.wikipedia.org/wiki/Sa_Pa_(town)#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Thacbac3.jpg/960px-Thacbac3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Thacbac3.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "vietnam_cantho",
+  "n": "كان ثو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   10.0333,
+   105.7833
+  ],
+  "f": [
+   "سوق كاي رانغ العائم",
+   "قوارب القنوات",
+   "بساتين الفواكه"
+  ],
+  "v": "أكبر مدن دلتا الميكونغ، أسواق عائمة وبساتين وقنوات.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hello 2 Hotel",
+    "tier": 1,
+    "p": "USD15-25",
+    "u": "",
+    "su": "",
+    "ll": [
+     10.03096,
+     105.78617
+    ]
+   },
+   {
+    "n": "Hotel Xoai",
+    "tier": 1,
+    "p": "USD11-23",
+    "u": "http://hotelxoai.com",
+    "su": "",
+    "ll": [
+     10.03139,
+     105.775
+    ]
+   },
+   {
+    "n": "Spring Hotel",
+    "tier": 1,
+    "p": "USD17-25",
+    "u": "http://www.springhotel.vn/?lang=en",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Kim Lan Hotel",
+    "tier": 2,
+    "p": "USD19-48",
+    "u": "https://www.facebook.com/khachsankimlan/",
+    "su": "",
+    "ll": [
+     10.03157,
+     105.78406
+    ]
+   },
+   {
+    "n": "Kim Thơ",
+    "tier": 2,
+    "p": "USD90-130",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Nam Bộ Boutique Hotel",
+    "tier": 3,
+    "p": "USD100+",
+    "u": "http://nambocantho.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Victoria Can Tho",
+    "tier": 3,
+    "p": "USD108-175",
+    "u": "https://www.victoriahotels.asia/en/hotels-resorts/cantho.html",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Mekong Rustic Can Tho",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.mekongrustic.com/mekong-rustic-can-tho-rl2.html",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Ninh Kieu Park & Riverfront",
+    "ll": [
+     10.03314,
+     105.78862
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Can_Tho"
+  ],
+  "auto": 1,
+  "q": "Q216075",
+  "arw": "كن تاه",
+  "t": [
+   30,
+   31,
+   33,
+   34,
+   33,
+   32,
+   31,
+   31,
+   31,
+   31,
+   31,
+   30
+  ],
+  "r": [
+   2,
+   1,
+   2,
+   6,
+   16,
+   20,
+   22,
+   22,
+   22,
+   22,
+   14,
+   7
+  ],
+  "st": "Cần Thơ — Vietnam Institute for Building Science and Technology",
+  "u": "https://en.wikipedia.org/wiki/Cần_Thơ#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Can-tho-tuonglamphotos.jpg/960px-Can-tho-tuonglamphotos.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Can-tho-tuonglamphotos.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "vietnam_halongbay",
+  "n": "خليج ها لونغ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   20.85,
+   107.15
+  ],
+  "f": [
+   "رحلة بحرية بمبيت",
+   "كهف سونغ سوت",
+   "كاياك بين الجزر"
+  ],
+  "v": "آلاف الجزر الصخرية في بحر هادئ، والمبيت على سفينة ليلة أشهر تجاربه.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ha_Long_Bay"
+  ],
+  "auto": 1,
+  "q": "Q190128",
+  "arw": "خليج ها لونج",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/960px-Ha_Long_Bay_in_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_in_2019.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
  }
 ]
