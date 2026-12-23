@@ -11,6 +11,16 @@
 - **مولّدة، لا تُعدَّل يدويًا:** `index.html` و`country_data.html` ومجلد `d/`. عند تعارض git أعد بناءها. تصحيح بياناتها يكون في `data/make_country_data.py`.
 - `data/`: سكربتات الجلب وملفات JSON. التحديث اليومي والأسبوعي يعمل في GitHub Actions بلا توكنز.
 
+## إضافة مناطق (آليًا)
+المناطق المولّدة تحمل `auto:1`. الملفات اليدوية المساندة: `data/region_texts.json` (الاسم `n` والوصف `v` والمميزات `f` وصورة بديلة `img`: عنوان مقالة ويكيبيديا إنجليزية أو `File:…` من كومنز) و`data/categories.json` (حروف التصنيفات، والأهم أولًا، ومعانيها في `CATN` داخل `ui_addon.html`).
+1. `gen_regions.py find <slug> <عنوان Wikivoyage>` ثم اختر رموز Q من الجدول، واكتب نصوصها وتصنيفها (check يفشل إذا نقص التصنيف).
+2. `gen_regions.py add <slug> Q1,Q2`، ثم `fetch_osm.py` و`fetch_wikidata.py` و`airports.py` بخيار `--missing`، و`fetch_climate.py`. تعمل معًا في الخلفية، لكن مهمة واحدة لكل موقع. عند 429 أعد التشغيل لاحقًا، والمحفوظ باقٍ.
+3. `gen_regions.py finish <slug>` ثم `fetch_prices.py` ثم `tools/check.mjs`.
+4. راجع قبل النشر: الصور (أعلام وخرائط وصور مجمّعة ودور عبادة)، والمعالم، والمطار (الأقرب ليس دائمًا الأنسب للمسافر).
+- مطار غير مناسب: أضفه إلى `FIX` في `airports.py`، واحذف مفتاح المنطقة من `airports.json`، ثم `--missing`.
+- معلم مخالف للثوابت: `BAD` في `gen_regions.py` لقائمة `s` (يعمل عند التوليد فقط، فللمناطق الموجودة أعد `add <slug>` بلا رموز ثم `finish`، أو احذف المعلم من ملفها)، و`HIDE` و`MOSQ` في `make_country_data.py` لمعالم Wikidata (يعمل عند كل بناء، فلا يرجعه التحديث الأسبوعي).
+- التحديث الأسبوعي يمر على ربع المناطق كل أسبوع (`--part`).
+
 ## قراءة الملفات (أكبر مصدر هدر)
 `index.html` و`country_data.html` و`d/*.json` فيها أسطر طويلة جدًا (عشرات الآلاف من الحروف)؛ لا تطبعها.
 - البيانات: `node tools/show.mjs` (الدول) · `node tools/show.mjs تركيا` (مناطقها) · `node tools/show.mjs istanbul [حقل]`.
