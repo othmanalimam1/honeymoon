@@ -383,5 +383,1805 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/The_Twelve_Apostles_2011.jpg/960px-The_Twelve_Apostles_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "https://commons.wikimedia.org/wiki/File:The_Twelve_Apostles_2011.jpg"
   ]
+ },
+ {
+  "k": "australia_hobart",
+  "n": "هوبارت (تسمانيا)",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -42.8509,
+   147.291
+  ],
+  "f": [
+   "جبل ولينغتون",
+   "سوق سالامانكا",
+   "متحف مونا"
+  ],
+  "v": "عاصمة تسمانيا، ميناء صغير تحت جبل وطبيعة باردة قريبة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Dr Syntax Hotel",
+    "tier": 1,
+    "p": "$45-70",
+    "u": "http://doctorsyntaxhotel.com.au/",
+    "su": "",
+    "ll": [
+     -42.8937,
+     147.3256
+    ]
+   },
+   {
+    "n": "Battery Point Boutique Accommodation",
+    "tier": 2,
+    "p": "$145-210 per night",
+    "u": "http://www.batterypointaccommodation.com.au",
+    "su": "",
+    "ll": [
+     -42.8893,
+     147.3355
+    ]
+   },
+   {
+    "n": "Motel 429",
+    "tier": 2,
+    "p": "$99-113 per night",
+    "u": "http://www.motel429.com.au/",
+    "su": "",
+    "ll": [
+     -42.9047,
+     147.3373
+    ]
+   },
+   {
+    "n": "Rydges Hobart",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.rydges.com/accommodation/hobart-tas/hobart/",
+    "su": "",
+    "ll": [
+     -42.867,
+     147.3136
+    ]
+   },
+   {
+    "n": "The Henry Jones Art Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.thehenryjones.com/",
+    "su": "",
+    "ll": [
+     -42.8813,
+     147.3356
+    ]
+   },
+   {
+    "n": "The Islington",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.islingtonhotel.com/",
+    "su": "",
+    "ll": [
+     -42.8965,
+     147.3136
+    ]
+   },
+   {
+    "n": "Hadley's Orient Hotel",
+    "tier": 3,
+    "p": "$250 per night for a single room and up",
+    "u": "",
+    "su": "",
+    "ll": [
+     -42.88381,
+     147.3279
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Battery Point",
+    "ll": [
+     -42.8882,
+     147.3335
+    ]
+   },
+   {
+    "n": "Cascades Female Factory",
+    "ll": [
+     -42.8939,
+     147.2994
+    ]
+   },
+   {
+    "n": "Kangaroo Bluff Historic Site",
+    "ll": [
+     -42.88129,
+     147.36718
+    ]
+   },
+   {
+    "n": "Parliament House of Tasmania",
+    "ll": [
+     -42.8856,
+     147.3304
+    ]
+   },
+   {
+    "n": "Salamanca Place",
+    "ll": [
+     -42.88671,
+     147.33287
+    ]
+   },
+   {
+    "n": "Shot Tower",
+    "ll": [
+     -42.95798,
+     147.33748
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Hobart"
+  ],
+  "auto": 1,
+  "q": "Q40191",
+  "arw": "هوبرت (أستراليا)",
+  "t": [
+   23,
+   23,
+   21,
+   18,
+   16,
+   13,
+   13,
+   14,
+   16,
+   18,
+   20,
+   21
+  ],
+  "r": [
+   9,
+   9,
+   10,
+   10,
+   10,
+   11,
+   13,
+   14,
+   14,
+   13,
+   12,
+   11
+  ],
+  "st": "Hobart Airport (Cambridge) 1991–2020 averages, 1958–2022 extremes — Bureau of Meteorology",
+  "u": "https://en.wikipedia.org/wiki/Hobart#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Franklin_Wharf_2015_b_%28cropped%29.jpg/960px-Franklin_Wharf_2015_b_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Franklin_Wharf_2015_b_%28cropped%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "australia_brisbane",
+  "n": "بريزبان",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -27.4728,
+   153.0278
+  ],
+  "f": [
+   "ساوث بانك وشاطئها",
+   "محمية لون باين للكوالا",
+   "عبّارات نهر بريزبان"
+  ],
+  "v": "مدينة نهر مشمسة قريبة من غولد كوست، سهلة ومريحة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Brisbane City YHA",
+    "tier": 1,
+    "p": "From $29",
+    "u": "http://www.yha.com.au/Hostels/QLD/Brisbane-Surrounds/Brisbane-Backpackers-Hostel/",
+    "su": "",
+    "ll": [
+     -27.46676,
+     153.01276
+    ]
+   },
+   {
+    "n": "ibis budget Brisbane Airport",
+    "tier": 1,
+    "p": "From $89",
+    "u": "https://all.accor.com/hotel/3512/index.en.shtml",
+    "su": "",
+    "ll": [
+     -27.41267,
+     153.07623
+    ]
+   },
+   {
+    "n": "ibis budget Windsor",
+    "tier": 1,
+    "p": "From $74",
+    "u": "https://all.accor.com/hotel/5403/index.en.shtml",
+    "su": "",
+    "ll": [
+     -27.43962,
+     153.03127
+    ]
+   },
+   {
+    "n": "Adina Apartment Hotel Brisbane Anzac Square",
+    "tier": 2,
+    "p": "From $104",
+    "u": "https://www.tfehotels.com/brands/adina-apartment-hotels/adina-apartment-hotel-brisbane-anzac-square",
+    "su": "",
+    "ll": [
+     -27.46679,
+     153.02593
+    ]
+   },
+   {
+    "n": "Albion Manor Apartments and Motel",
+    "tier": 2,
+    "p": "From $105",
+    "u": "http://www.albionmanor.com.au/",
+    "su": "",
+    "ll": [
+     -27.4283,
+     153.0438
+    ]
+   },
+   {
+    "n": "Central Brunswick Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.centralbrunswickhotel.com.au/",
+    "su": "",
+    "ll": [
+     -27.46033,
+     153.03707
+    ]
+   },
+   {
+    "n": "Capri by Fraser Brisbane",
+    "tier": 3,
+    "p": "From approx $180",
+    "u": "https://www.frasershospitality.com/en/australia/brisbane/capri-by-fraser-brisbane/",
+    "su": "",
+    "ll": [
+     -27.47224,
+     153.02743
+    ]
+   },
+   {
+    "n": "The Valley",
+    "tier": 3,
+    "p": "",
+    "u": "https://thevalleybrisbane.com.au/",
+    "su": "",
+    "ll": [
+     -27.4524,
+     153.03928
+    ]
+   },
+   {
+    "n": "Royal on the Park Hotel",
+    "tier": 3,
+    "p": "From $169",
+    "u": "http://www.royalonthepark.com.au/",
+    "su": "",
+    "ll": [
+     -27.47291,
+     153.02906
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Brisbane City Hall and King George Square",
+    "ll": [
+     -27.46893,
+     153.02352
+    ]
+   },
+   {
+    "n": "Brisbane City Hall Clock Tower",
+    "ll": [
+     -27.46888,
+     153.02417
+    ]
+   },
+   {
+    "n": "The University of Queensland",
+    "ll": [
+     -27.49541,
+     153.012
+    ]
+   },
+   {
+    "n": "Wheel of Brisbane",
+    "ll": [
+     -27.4753,
+     153.021
+    ]
+   },
+   {
+    "n": "State Law Building",
+    "ll": [
+     -27.4691,
+     153.0221
+    ]
+   },
+   {
+    "n": "Commissariat Store Museum",
+    "ll": [
+     -27.47325,
+     153.02424
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Brisbane"
+  ],
+  "auto": 1,
+  "q": "Q34932",
+  "arw": "بريزبان",
+  "t": [
+   30,
+   30,
+   29,
+   27,
+   25,
+   22,
+   22,
+   24,
+   26,
+   27,
+   28,
+   30
+  ],
+  "r": [
+   9,
+   10,
+   10,
+   7,
+   6,
+   6,
+   4,
+   4,
+   4,
+   7,
+   8,
+   9
+  ],
+  "st": "Brisbane (1999–2024 normals) — Bureau of Meteorology",
+  "u": "https://en.wikipedia.org/wiki/Brisbane#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Brisbane_CBD_seen_from_Kangaroo_Point%2C_2024%2C_01_%282%29.jpg/960px-Brisbane_CBD_seen_from_Kangaroo_Point%2C_2024%2C_01_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Brisbane_CBD_seen_from_Kangaroo_Point%2C_2024%2C_01_%282%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "australia_cairns",
+  "n": "كيرنز",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -16.9256,
+   145.7753
+  ],
+  "f": [
+   "رحلات الحاجز المرجاني العظيم",
+   "قطار وتلفريك كوراندا",
+   "بحيرة الشاطئ العامة"
+  ],
+  "v": "بوابة الحاجز المرجاني العظيم والغابات المطرية الاستوائية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Asylum Cairns",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.asylumcairns.hostel.com/",
+    "su": "",
+    "ll": [
+     -16.9177,
+     145.7698
+    ]
+   },
+   {
+    "n": "Bohemia Resort",
+    "tier": 1,
+    "p": "From $23 per person, per night",
+    "u": "http://www.bohemiaresort.com.au/",
+    "su": "",
+    "ll": [
+     -16.9098,
+     145.7604
+    ]
+   },
+   {
+    "n": "Floriana Guesthouse",
+    "tier": 1,
+    "p": "",
+    "u": "https://florianaguesthouse.com.au/",
+    "su": "",
+    "ll": [
+     -16.9108,
+     145.76705
+    ]
+   },
+   {
+    "n": "181 The Esplanade",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.181.com.au/",
+    "su": "",
+    "ll": [
+     -16.911,
+     145.7672
+    ]
+   },
+   {
+    "n": "Amaroo At Trinity",
+    "tier": 2,
+    "p": "$130-216",
+    "u": "http://www.amarooresort.com/",
+    "su": "",
+    "ll": [
+     -16.7831,
+     145.6981
+    ]
+   },
+   {
+    "n": "Doubletree by Hilton Cairns",
+    "tier": 2,
+    "p": "Double rooms approximately $150 per night",
+    "u": "https://doubletree3.hilton.com/en/hotels/queensland/doubletree-by-hilton-hotel-cairns-CNSDCDI/index.html",
+    "su": "",
+    "ll": [
+     -16.9172,
+     145.774
+    ]
+   },
+   {
+    "n": "Cairns Harbour Lights",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.mirvachotels.com/cairns-harbour-lights",
+    "su": "",
+    "ll": [
+     -16.9223,
+     145.7803
+    ]
+   },
+   {
+    "n": "Clarendon on Spence",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.clarendononspence.com.au",
+    "su": "",
+    "ll": [
+     -16.9264,
+     145.7743
+    ]
+   },
+   {
+    "n": "Hilton Cairns",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hilton.com/en/hi/hotels/index.jhtml?ctyhocn=CRNHITW",
+    "su": "",
+    "ll": [
+     -16.9231,
+     145.7803
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Cairns Regional Gallery",
+    "ll": [
+     -16.9213,
+     145.7772
+    ]
+   },
+   {
+    "n": "Cairns Museum",
+    "ll": [
+     -16.92196,
+     145.77536
+    ]
+   },
+   {
+    "n": "Cairns Botanic Gardens",
+    "ll": [
+     -16.8994,
+     145.74837
+    ]
+   },
+   {
+    "n": "Cairns Aquarium",
+    "ll": [
+     -16.91859,
+     145.77364
+    ]
+   },
+   {
+    "n": "Mike Ball Dive Expeditions",
+    "ll": [
+     -16.92478,
+     145.77929
+    ]
+   },
+   {
+    "n": "Passions of Paradise",
+    "ll": [
+     -16.9214,
+     145.78074
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Cairns"
+  ],
+  "auto": 1,
+  "q": "Q189133",
+  "arw": "كيرنز (ولاية كوينزلاند)",
+  "t": [
+   32,
+   32,
+   31,
+   30,
+   28,
+   27,
+   26,
+   27,
+   29,
+   30,
+   31,
+   32
+  ],
+  "r": [
+   16,
+   16,
+   15,
+   14,
+   10,
+   7,
+   6,
+   5,
+   4,
+   6,
+   8,
+   11
+  ],
+  "st": "Cairns (16º52'12\"S, 145º45'00\"E, 2 m AMSL) (1991–2020 normals, extremes 1942–pre — Bureau of Meteorology",
+  "u": "https://en.wikipedia.org/wiki/Cairns#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Cairns_%28Queensland%29_%28cropped%29.jpg/960px-Cairns_%28Queensland%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Cairns_%28Queensland%29_%28cropped%29.jpg"
+  ],
+  "tg": [
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "australia_darwin",
+  "n": "داروين",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -12.45,
+   130.8333
+  ],
+  "f": [
+   "شلالات متنزه ليتشفيلد",
+   "متنزه كاكادو",
+   "واجهة داروين المائية"
+  ],
+  "v": "مدينة استوائية شمالية وبوابة متنزهات كاكادو وليتشفيلد. الأفضل في الموسم الجاف مايو إلى سبتمبر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "YMCA of Darwin",
+    "tier": 1,
+    "p": "Single room $25/night or from $120/week",
+    "u": "",
+    "su": "",
+    "ll": [
+     -12.45882,
+     130.83365
+    ]
+   },
+   {
+    "n": "FreeSpirit Resort Darwin",
+    "tier": 2,
+    "p": "$28-340",
+    "u": "http://www.darwinfreespiritresort.com.au/",
+    "su": "",
+    "ll": [
+     -12.45856,
+     130.97084
+    ]
+   },
+   {
+    "n": "Mantra on the Esplanade",
+    "tier": 2,
+    "p": "$215-750",
+    "u": "http://cityhotels.mantraresorts.com.au/default.asp?action=article&ID=45",
+    "su": "",
+    "ll": [
+     -12.46319,
+     130.83843
+    ]
+   },
+   {
+    "n": "Botanic Gardens Apartments",
+    "tier": 2,
+    "p": "$129-395",
+    "u": "http://www.botanicgardens.com.au/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Bamurru Plains",
+    "tier": 3,
+    "p": "$898-1345",
+    "u": "http://www.bamurruplains.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Darwin Wharf Precinct",
+    "ll": [
+     -12.46714,
+     130.84644
+    ]
+   },
+   {
+    "n": "Fannie Bay Gaol",
+    "ll": [
+     -12.42518,
+     130.83626
+    ]
+   },
+   {
+    "n": "Burnett House at Myilly Point",
+    "ll": [
+     -12.45086,
+     130.82969
+    ]
+   },
+   {
+    "n": "Browns Mart",
+    "ll": [
+     -12.46533,
+     130.84416
+    ]
+   },
+   {
+    "n": "Lyons Cottage",
+    "ll": [
+     -12.46457,
+     130.83974
+    ]
+   },
+   {
+    "n": "The Old Court House and Police",
+    "ll": [
+     -12.46657,
+     130.84482
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Darwin"
+  ],
+  "auto": 1,
+  "q": "Q11568",
+  "arw": "داروين (الإقليم الشمالي)",
+  "t": [
+   32,
+   32,
+   32,
+   33,
+   32,
+   31,
+   31,
+   32,
+   33,
+   34,
+   34,
+   33
+  ],
+  "r": [
+   20,
+   18,
+   17,
+   8,
+   2,
+   0,
+   0,
+   0,
+   2,
+   6,
+   10,
+   15
+  ],
+  "st": "Darwin Airport, Northern Territory, Australia, 1991–2020 averages, extremes 1941 — }}",
+  "u": "https://en.wikipedia.org/wiki/Darwin,_Northern_Territory#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/DarwinOct172024_02.jpg/960px-DarwinOct172024_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:DarwinOct172024_02.jpg"
+  ],
+  "tg": [
+   "بحر"
+  ]
+ },
+ {
+  "k": "australia_canberra",
+  "n": "كانبرا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -35.2827,
+   149.1313
+  ],
+  "f": [
+   "بحيرة بورلي غريفين",
+   "المتحف الوطني",
+   "مهرجان الزهور في سبتمبر"
+  ],
+  "v": "عاصمة منظمة بمتاحف وبحيرة، محطة بين سيدني وملبورن.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Cotter Campground",
+    "tier": 1,
+    "p": "From $18.42 per night",
+    "u": "https://www.parks.act.gov.au/find-a-nature-park/murrumbidgee-river-corridor/cotter-campground",
+    "su": "",
+    "ll": [
+     -35.32546,
+     148.94794
+    ]
+   },
+   {
+    "n": "Abode Belconnen",
+    "tier": 2,
+    "p": "",
+    "u": "https://abodehotels.com.au/hotels/belconnen/",
+    "su": "",
+    "ll": [
+     -35.24018,
+     149.0713
+    ]
+   },
+   {
+    "n": "Mercure Canberra Belconnen",
+    "tier": 2,
+    "p": "From",
+    "u": "https://all.accor.com/hotel/B390/index.en.shtml",
+    "su": "",
+    "ll": [
+     -35.2409,
+     149.07105
+    ]
+   },
+   {
+    "n": "Ramada Encore Belconnen",
+    "tier": 2,
+    "p": "From",
+    "u": "http://www.premierhotelcbr.com.au/",
+    "su": "",
+    "ll": [
+     -35.24585,
+     149.0671
+    ]
+   },
+   {
+    "n": "Jamala Wildlife Lodge",
+    "tier": 3,
+    "p": "From $1,795",
+    "u": "http://www.jamalawildlifelodge.com.au/",
+    "su": "",
+    "ll": [
+     -35.2992,
+     149.06937
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Mount Ainslie",
+    "ll": [
+     -35.2698,
+     149.1587
+    ]
+   },
+   {
+    "n": "Mount Pleasant",
+    "ll": [
+     -35.2987,
+     149.15819
+    ]
+   },
+   {
+    "n": "Mount Majura",
+    "ll": [
+     -35.2376,
+     149.1815
+    ]
+   },
+   {
+    "n": "Mount Taylor",
+    "ll": [
+     -35.3718,
+     149.0747
+    ]
+   },
+   {
+    "n": "Red Hill",
+    "ll": [
+     -35.3282,
+     149.1167
+    ]
+   },
+   {
+    "n": "Australian Institute of Sport",
+    "ll": [
+     -35.2467,
+     149.101
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Canberra"
+  ],
+  "auto": 1,
+  "q": "Q3114",
+  "arw": "كانبرا",
+  "t": [
+   29,
+   28,
+   25,
+   21,
+   17,
+   13,
+   12,
+   14,
+   17,
+   20,
+   23,
+   27
+  ],
+  "r": [
+   7,
+   7,
+   6,
+   5,
+   6,
+   10,
+   10,
+   9,
+   10,
+   9,
+   10,
+   7
+  ],
+  "st": "Canberra Airport Comparison (1991–2010 averages, extremes 1939–2023); 578 m AMSL — Climate averages for Canberra Airport Comparison (1939–2010); averages given are for 1991–",
+  "u": "https://en.wikipedia.org/wiki/Canberra#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Canberra_panorama_from_Mount_Ainslie.jpg/960px-Canberra_panorama_from_Mount_Ainslie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Canberra_panorama_from_Mount_Ainslie.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "australia_perth",
+  "n": "بيرث",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -31.9522,
+   115.8589
+  ],
+  "f": [
+   "حديقة كينغز",
+   "جزيرة روتنست وحيوان الكووكا",
+   "شاطئ كوتسلو"
+  ],
+  "v": "مدينة مشمسة على المحيط الهندي، شواطئها نظيفة وقربها جزيرة روتنست.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Comfort Inn Goodearth",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.choicehotels.com/western-australia/perth/comfort-inn-hotels/au903?mc=llgoxxap",
+    "su": "",
+    "ll": [
+     -31.95949,
+     115.86941
+    ]
+   },
+   {
+    "n": "Ibis Perth Hotel",
+    "tier": 1,
+    "p": "",
+    "u": "https://all.accor.com/hotel/1773/index.en.shtml",
+    "su": "",
+    "ll": [
+     -31.95161,
+     115.85576
+    ]
+   },
+   {
+    "n": "Fremantle Prison YHA",
+    "tier": 1,
+    "p": "$55 for a bed, $120 for your own cell, $190 for an ensuite d",
+    "u": "https://www.yha.com.au/hostels/wa/perth-surrounds/fremantle-backpackers-hostel/",
+    "su": "",
+    "ll": [
+     -32.05409,
+     115.75263
+    ]
+   },
+   {
+    "n": "Four Points by Sheraton Perth",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.marriott.com/hotels/travel/perfp-four-points-perth/",
+    "su": "",
+    "ll": [
+     -31.9495,
+     115.8517
+    ]
+   },
+   {
+    "n": "Duxton Hotel Perth",
+    "tier": 2,
+    "p": "Twin rooms from $139, double rooms (king sized bed) from $15",
+    "u": "http://www.duxton.com.au",
+    "su": "",
+    "ll": [
+     -31.9579,
+     115.86461
+    ]
+   },
+   {
+    "n": "Mercure Perth",
+    "tier": 2,
+    "p": "Rooms from $115",
+    "u": "https://all.accor.com/hotel/1754/index.en.shtml",
+    "su": "",
+    "ll": [
+     -31.95646,
+     115.86344
+    ]
+   },
+   {
+    "n": "Pan Pacific Perth",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.panpacific.com/en/hotels-resorts/australia/perth.html",
+    "su": "",
+    "ll": [
+     -31.95897,
+     115.86822
+    ]
+   },
+   {
+    "n": "Rydges Esplanade Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.rydges.com/accommodation/perth-wa/esplanade-hotel-fremantle-by-rydges/",
+    "su": "",
+    "ll": [
+     -32.05737,
+     115.74638
+    ]
+   },
+   {
+    "n": "Fothergills of Fremantle",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.fothergills.net.au",
+    "su": "",
+    "ll": [
+     -32.05325,
+     115.75513
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Kings Park & Botanic Gardens",
+    "ll": [
+     -31.9595,
+     115.8343
+    ]
+   },
+   {
+    "n": "Barracks Arch",
+    "ll": [
+     -31.95224,
+     115.84888
+    ]
+   },
+   {
+    "n": "Kangaroos in the City",
+    "ll": [
+     -31.95597,
+     115.8599
+    ]
+   },
+   {
+    "n": "Heirisson Island",
+    "ll": [
+     -31.96565,
+     115.88287
+    ]
+   },
+   {
+    "n": "Perth Mint",
+    "ll": [
+     -31.95723,
+     115.86926
+    ]
+   },
+   {
+    "n": "The Swan Bells",
+    "ll": [
+     -31.959,
+     115.85818
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Perth"
+  ],
+  "auto": 1,
+  "q": "Q3183",
+  "arw": "برث",
+  "t": [
+   31,
+   32,
+   30,
+   26,
+   22,
+   20,
+   19,
+   19,
+   21,
+   24,
+   27,
+   30
+  ],
+  "r": [
+   2,
+   1,
+   3,
+   5,
+   9,
+   12,
+   15,
+   13,
+   11,
+   6,
+   4,
+   2
+  ],
+  "st": "Perth Metro — Bureau of Meteorology<br/>Temperatures: 1993–2023; Rainfall: 1993–2023; Relative humidity:",
+  "u": "https://en.wikipedia.org/wiki/Perth#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Perth_CBD_skyline_from_State_War_Memorial_Lookout%2C_2023%2C_04_b.jpg/960px-Perth_CBD_skyline_from_State_War_Memorial_Lookout%2C_2023%2C_04_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Perth_CBD_skyline_from_State_War_Memorial_Lookout%2C_2023%2C_04_b.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "australia_adelaide",
+  "n": "أديلايد",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -34.9267,
+   138.5991
+  ],
+  "f": [
+   "شاطئ غلينيلغ",
+   "الحدائق النباتية",
+   "جزيرة كانغرو"
+  ],
+  "v": "مدينة هادئة وحدائق كثيرة، قاعدة لجزيرة كانغرو.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Adelaide Central YHA",
+    "tier": 1,
+    "p": "$116 double, en suite: $163, dorm: from $50, parking: $15 (Y",
+    "u": "http://www.yha.com.au/hostels/details.cfm?hostelid=156",
+    "su": "",
+    "ll": [
+     -34.92624,
+     138.59463
+    ]
+   },
+   {
+    "n": "Adelaide Travellers Inn",
+    "tier": 1,
+    "p": "",
+    "u": "http://adelaidebackpackers.com.au/",
+    "su": "",
+    "ll": [
+     -34.9329,
+     138.6127
+    ]
+   },
+   {
+    "n": "The Austral",
+    "tier": 1,
+    "p": "Double $55, single $35",
+    "u": "http://www.theaustral.com/",
+    "su": "",
+    "ll": [
+     -34.92279,
+     138.6074
+    ]
+   },
+   {
+    "n": "Ambassadors Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.facebook.com/AmbassadorsAdelaide/",
+    "su": "",
+    "ll": [
+     -34.92539,
+     138.59941
+    ]
+   },
+   {
+    "n": "Mantra on Frome",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.mantra.com.au/south-australia/adelaide-and-surrounds/adelaide/accommodation/hotels/mantra-on-frome/",
+    "su": "",
+    "ll": [
+     -34.9243,
+     138.6084
+    ]
+   },
+   {
+    "n": "Mantra Hindmarsh Square",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.mantra.com.au/south-australia/adelaide-and-surrounds/adelaide/accommodation/hotels/mantra-hindmarsh-square/",
+    "su": "",
+    "ll": [
+     -34.92491,
+     138.60466
+    ]
+   },
+   {
+    "n": "Hilton Adelaide",
+    "tier": 3,
+    "p": "Deluxe king sized rooms from $250/night",
+    "u": "http://www.hilton.com/en/hi/hotels/index.jhtml?ctyhocn=ADLHITW",
+    "su": "",
+    "ll": [
+     -34.92953,
+     138.59877
+    ]
+   },
+   {
+    "n": "Adina Grand Adelaide Treasury",
+    "tier": 3,
+    "p": "Studio rooms from $210",
+    "u": "https://www.adinahotels.com/en/apartments/adelaide-treasury/",
+    "su": "",
+    "ll": [
+     -34.92695,
+     138.60018
+    ]
+   },
+   {
+    "n": "Peppers Waymouth Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.peppers.com.au/waymouth/",
+    "su": "",
+    "ll": [
+     -34.92611,
+     138.59747
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "The Adelaide Botanic Garden",
+    "ll": [
+     -34.91797,
+     138.6117
+    ]
+   },
+   {
+    "n": "Bicentennial Conservatory",
+    "ll": [
+     -34.91694,
+     138.61231
+    ]
+   },
+   {
+    "n": "Montefiore Hill",
+    "ll": [
+     -34.91277,
+     138.59405
+    ]
+   },
+   {
+    "n": "North Terrace",
+    "ll": [
+     -34.92145,
+     138.60089
+    ]
+   },
+   {
+    "n": "Rundle Lantern light display",
+    "ll": [
+     -34.92278,
+     138.60572
+    ]
+   },
+   {
+    "n": "Adelaide Zoo",
+    "ll": [
+     -34.91278,
+     138.60624
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Adelaide"
+  ],
+  "auto": 1,
+  "q": "Q5112",
+  "arw": "أديلايد",
+  "t": [
+   29,
+   28,
+   26,
+   23,
+   19,
+   16,
+   15,
+   16,
+   19,
+   22,
+   25,
+   26
+  ],
+  "r": [
+   5,
+   4,
+   6,
+   8,
+   13,
+   15,
+   16,
+   16,
+   14,
+   10,
+   8,
+   7
+  ],
+  "st": "Adelaide Airport M.O. ( W of Adelaide,  ASL, 1991–2020 averages, 1887–2025 extre — Adelaide Airport M.O. (averages 1991–2020, extremes 1955–2025)",
+  "u": "https://en.wikipedia.org/wiki/Adelaide#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Adelaide_skyline%2C_December_2022_b.jpg/960px-Adelaide_skyline%2C_December_2022_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Adelaide_skyline%2C_December_2022_b.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "australia_sunshinecoast",
+  "n": "ساحل الشمس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -26.65,
+   153.0667
+  ],
+  "f": [
+   "نوسا ومتنزهها الوطني",
+   "حديقة حيوان أستراليا",
+   "شاطئ مولولابا"
+  ],
+  "v": "شواطئ هادئة شمال بريزبان وبلدة نوسا الأنيقة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Banyandah Towers",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.banyandah.com.au/",
+    "su": "",
+    "ll": [
+     -26.6475,
+     153.0882
+    ]
+   },
+   {
+    "n": "Crystal Waters EcoPark",
+    "tier": 1,
+    "p": "",
+    "u": "http://crystalwaters.org.au/things-to-do/eco-caravan-park/",
+    "su": "",
+    "ll": [
+     -26.7858,
+     152.71706
+    ]
+   },
+   {
+    "n": "Ocean View Caravan Park",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.oceanviewtouristpark.com.au/",
+    "su": "",
+    "ll": [
+     -26.79341,
+     152.93647
+    ]
+   },
+   {
+    "n": "Bamboo Retreat",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.bambooretreat.com.au/",
+    "su": "",
+    "ll": [
+     -26.68053,
+     152.79558
+    ]
+   },
+   {
+    "n": "Maleny Lodge",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.malenylodge.com.au/",
+    "su": "",
+    "ll": [
+     -26.75767,
+     152.84986
+    ]
+   },
+   {
+    "n": "Maleny Hills Motel",
+    "tier": 2,
+    "p": "From $130",
+    "u": "http://www.malenyhills.com.au/",
+    "su": "",
+    "ll": [
+     -26.76182,
+     152.88647
+    ]
+   },
+   {
+    "n": "Lillypilly's Country Cottages",
+    "tier": 3,
+    "p": "from $320",
+    "u": "http://www.lillypillys.com.au/",
+    "su": "",
+    "ll": [
+     -26.73597,
+     152.89947
+    ]
+   },
+   {
+    "n": "Maleny Views Cottage Resort",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.malenyterracecottages.com.au/",
+    "su": "",
+    "ll": [
+     -26.77576,
+     152.8911
+    ]
+   },
+   {
+    "n": "Middleton House Maleny",
+    "tier": 3,
+    "p": "",
+    "u": "http://middletonhousemaleny.com/",
+    "su": "",
+    "ll": [
+     -26.71304,
+     152.82851
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Caloundra Lighthouses",
+    "ll": [
+     -26.8014,
+     153.1376
+    ]
+   },
+   {
+    "n": "Eumundi Museum",
+    "ll": [
+     -26.4772,
+     152.9521
+    ]
+   },
+   {
+    "n": "Landsborough Museum",
+    "ll": [
+     -26.8094,
+     152.9648
+    ]
+   },
+   {
+    "n": "Maleny Light Horse Museum",
+    "ll": [
+     -26.75919,
+     152.85356
+    ]
+   },
+   {
+    "n": "Maroochydore RSL Museum",
+    "ll": [
+     -26.65554,
+     153.09341
+    ]
+   },
+   {
+    "n": "Point Cartwright Lighthouse",
+    "ll": [
+     -26.67971,
+     153.13846
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sunshine_Coast"
+  ],
+  "auto": 1,
+  "q": "Q828357",
+  "arw": "صن شاين كوست",
+  "t": [
+   29,
+   29,
+   28,
+   26,
+   24,
+   22,
+   21,
+   22,
+   24,
+   26,
+   27,
+   28
+  ],
+  "r": [
+   10,
+   12,
+   13,
+   11,
+   10,
+   9,
+   7,
+   5,
+   6,
+   7,
+   7,
+   10
+  ],
+  "st": "Sunshine Coast Airport (1996–2025) — Bureau of Meteorology (Dew point for 3pm)",
+  "u": "https://en.wikipedia.org/wiki/Sunshine_Coast,_Queensland#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Kings_Beach%2C_Caloundra_%281%29_%28cropped%29.jpg/960px-Kings_Beach%2C_Caloundra_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Kings_Beach%2C_Caloundra_%281%29_%28cropped%29.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "australia_portdouglas",
+  "n": "بورت دوغلاس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -16.4836,
+   145.4653
+  ],
+  "f": [
+   "شاطئ الأميال الأربعة",
+   "غابة داينتري",
+   "سنوركل الحاجز المرجاني"
+  ],
+  "v": "بلدة منتجعات هادئة شمال كيرنز، بين الحاجز المرجاني وغابة داينتري.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Port Douglas Motel",
+    "tier": 1,
+    "p": "Motel rooms starting at $70 per night, family rooms availabl",
+    "u": "http://www.portdouglasmotel.com.au",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Club Tropical Resort",
+    "tier": 2,
+    "p": "120.00",
+    "u": "http://www.clubtropicalresort.com",
+    "su": "",
+    "ll": [
+     -16.28502,
+     145.27457
+    ]
+   },
+   {
+    "n": "Lychee Tree Holiday Apartments",
+    "tier": 2,
+    "p": "$75-215",
+    "u": "http://www.lychee-tree.com.au",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Port Douglas Retreat Holiday Apartments",
+    "tier": 2,
+    "p": "$89-155",
+    "u": "http://www.portdouglasretreat.com.au",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Sea Temple Resort & Spa Port Douglas",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.mirvachotels.com/sea-temple-resort-port-douglas",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Port_Douglas"
+  ],
+  "auto": 1,
+  "q": "Q1364325",
+  "arw": "بورت دوغلاس",
+  "t": [
+   30,
+   30,
+   30,
+   28,
+   27,
+   25,
+   25,
+   25,
+   27,
+   28,
+   30,
+   30
+  ],
+  "r": [
+   16,
+   16,
+   16,
+   13,
+   10,
+   7,
+   6,
+   5,
+   5,
+   6,
+   9,
+   12
+  ],
+  "st": "Port Douglas, Queensland — Bureau of Meteorology",
+  "u": "https://en.wikipedia.org/wiki/Port_Douglas#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Port_douglas_qld_australia.jpg/960px-Port_douglas_qld_australia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Port_douglas_qld_australia.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "australia_yulara",
+  "n": "أولورو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -25.2333,
+   130.9833
+  ],
+  "f": [
+   "غروب صخرة أولورو",
+   "قباب كاتا تجوتا",
+   "مشاهدة النجوم"
+  ],
+  "v": "الصخرة الحمراء في قلب أستراليا، غروبها وسماؤها الليلية تجربة لا تتكرر. الأفضل مايو إلى سبتمبر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Ayers Rock Campground",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.ayersrockresort.com.au/arrcamp/",
+    "su": "",
+    "ll": [
+     -25.23879,
+     130.99021
+    ]
+   },
+   {
+    "n": "Outback Pioneer Hotel",
+    "tier": 1,
+    "p": "from $38 per night in the lodge; $350 per night in the hotel",
+    "u": "https://www.ayersrockresort.com.au/accommodation/outback-hotel-and-lodge",
+    "su": "",
+    "ll": [
+     -25.2431,
+     130.9893
+    ]
+   },
+   {
+    "n": "Desert Gardens Hotel",
+    "tier": 3,
+    "p": "From $400 per night per room",
+    "u": "http://www.ayersrockresort.com.au/desert/",
+    "su": "",
+    "ll": [
+     -25.2435,
+     130.9856
+    ]
+   },
+   {
+    "n": "Emu Walk Apartments",
+    "tier": 3,
+    "p": "$420 per night 1br, $680 per night 2br",
+    "u": "http://www.ayersrockresort.com.au/emu/",
+    "su": "",
+    "ll": [
+     -25.2426,
+     130.9851
+    ]
+   },
+   {
+    "n": "Lost Camel Hotel",
+    "tier": 3,
+    "p": "$330 per room per night (min stay 2 nights)",
+    "u": "https://www.ayersrockresort.com.au/accommodation/the-lost-camel",
+    "su": "",
+    "ll": [
+     -25.2412,
+     130.9839
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Imalung Lookout",
+    "ll": [
+     -25.2406,
+     130.9869
+    ]
+   },
+   {
+    "n": "Pioneer Lookout",
+    "ll": [
+     -25.2443,
+     130.9905
+    ]
+   },
+   {
+    "n": "Naninga Lookout",
+    "ll": [
+     -25.2387,
+     130.9923
+    ]
+   },
+   {
+    "n": "Field of Light",
+    "ll": [
+     -25.2553,
+     130.9963
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Yulara"
+  ],
+  "auto": 1,
+  "q": "Q18042",
+  "arw": "يولارا",
+  "t": [
+   38,
+   37,
+   35,
+   30,
+   24,
+   20,
+   21,
+   24,
+   29,
+   33,
+   35,
+   36
+  ],
+  "r": [
+   4,
+   3,
+   2,
+   2,
+   1,
+   2,
+   2,
+   1,
+   1,
+   3,
+   4,
+   5
+  ],
+  "st": "Yulara Aero (1991–2020, extremes 1983–present) — Australian Bureau of Meteorology",
+  "u": "https://en.wikipedia.org/wiki/Yulara,_Northern_Territory#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Yulara_from_helicopter_%28August_2004%29.jpg/960px-Yulara_from_helicopter_%28August_2004%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Yulara_from_helicopter_%28August_2004%29.jpg"
+  ],
+  "tg": []
  }
 ]

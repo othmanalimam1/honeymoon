@@ -470,5 +470,565 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/WomenWorking_SeaweedZanzibar_3.jpg/960px-WomenWorking_SeaweedZanzibar_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "https://commons.wikimedia.org/wiki/File:WomenWorking_SeaweedZanzibar_3.jpg"
   ]
+ },
+ {
+  "k": "tanzania_daressalaam",
+  "n": "دار السلام",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -6.8,
+   39.2833
+  ],
+  "f": [
+   "العبّارة إلى زنجبار",
+   "شاطئ كوكو",
+   "جزيرة بونغويو"
+  ],
+  "v": "أكبر مدن تنزانيا، وعبّارتها إلى زنجبار تجعلها محطة ليلة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Econo Lodge",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     -6.81747,
+     39.28191
+    ]
+   },
+   {
+    "n": "Holiday Hotel",
+    "tier": 1,
+    "p": "Singles with shared bath for around TSh 15,000, en suite dou",
+    "u": "",
+    "su": "",
+    "ll": [
+     -6.81844,
+     39.28278
+    ]
+   },
+   {
+    "n": "Safari Inn",
+    "tier": 1,
+    "p": "",
+    "u": "http://safariinn.co.tz/",
+    "su": "",
+    "ll": [
+     -6.81818,
+     39.28123
+    ]
+   },
+   {
+    "n": "Peacock Hotel",
+    "tier": 2,
+    "p": "Tsh 132525",
+    "u": "http://www.peacock-hotel.com/",
+    "su": "",
+    "ll": [
+     -6.81803,
+     39.2805
+    ]
+   },
+   {
+    "n": "Harbour View Suites",
+    "tier": 2,
+    "p": "Tsh 204600",
+    "u": "http://www.harbourview-suites.com",
+    "su": "",
+    "ll": [
+     -6.80005,
+     39.28328
+    ]
+   },
+   {
+    "n": "Seashells Millennium Hotel",
+    "tier": 2,
+    "p": "Tsh 127875",
+    "u": "http://www.seashellshoteltz.com/",
+    "su": "",
+    "ll": [
+     -6.77534,
+     39.24373
+    ]
+   },
+   {
+    "n": "Hyatt Regency Dar es Salaam, The Kilimanjaro",
+    "tier": 3,
+    "p": "TSh 369,675",
+    "u": "https://www.hyatt.com/en-US/hotel/tanzania/hyatt-regency-dar-es-salaam-the-kilimanjaro/darhr",
+    "su": "",
+    "ll": [
+     -6.81679,
+     39.29315
+    ]
+   },
+   {
+    "n": "Southern Sun",
+    "tier": 3,
+    "p": "avg US$180 (TSh 418,500)",
+    "u": "https://www.tsogosun.com/southern-sun-dar-es-salaam",
+    "su": "",
+    "ll": [
+     -6.81156,
+     39.29379
+    ]
+   },
+   {
+    "n": "Serena Hotel",
+    "tier": 3,
+    "p": "TSh 406,875",
+    "u": "",
+    "su": "",
+    "ll": [
+     -6.81067,
+     39.28805
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "National Museum",
+    "ll": [
+     -6.81367,
+     39.294
+    ]
+   },
+   {
+    "n": "Makumbusho Village Museum",
+    "ll": [
+     -6.77584,
+     39.24569
+    ]
+   },
+   {
+    "n": "Askari Monument",
+    "ll": [
+     -6.81321,
+     39.29455
+    ]
+   },
+   {
+    "n": "Zoological Gardens",
+    "ll": [
+     -6.9442,
+     39.4008
+    ]
+   },
+   {
+    "n": "Karimjee Hall",
+    "ll": [
+     -6.8182,
+     39.2896
+    ]
+   },
+   {
+    "n": "Century Cinemax",
+    "ll": [
+     -6.7718,
+     39.2203
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Dar_es_Salaam"
+  ],
+  "auto": 1,
+  "q": "Q1960",
+  "arw": "دار السلام (تنزانيا)",
+  "t": [
+   32,
+   33,
+   32,
+   31,
+   30,
+   30,
+   30,
+   30,
+   31,
+   32,
+   32,
+   32
+  ],
+  "r": [
+   4,
+   4,
+   11,
+   17,
+   11,
+   4,
+   3,
+   3,
+   4,
+   5,
+   9,
+   8
+  ],
+  "st": "Dar es Salaam (Julius Nyerere International Airport) 1991–2020 — NOAA;",
+  "u": "https://en.wikipedia.org/wiki/Dar_es_Salaam#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Tanzanite_Bridge_2%2C_Msasani_to_Kivukoni%2C_Kinondoni_District_to_Ilala_District.jpg/960px-Tanzanite_Bridge_2%2C_Msasani_to_Kivukoni%2C_Kinondoni_District_to_Ilala_District.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Tanzanite_Bridge_2%2C_Msasani_to_Kivukoni%2C_Kinondoni_District_to_Ilala_District.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ],
+  "imgt": "Kivukoni"
+ },
+ {
+  "k": "tanzania_arusha",
+  "n": "أروشا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -3.3669,
+   36.6911
+  ],
+  "f": [
+   "متنزه أروشا الوطني",
+   "انطلاق السفاري إلى سيرينغيتي",
+   "أسواق الحرف"
+  ],
+  "v": "بوابة رحلات السفاري شمال تنزانيا، مدينة خضراء تحت جبل ميرو.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Arusha by Night Annexe",
+    "tier": 1,
+    "p": "Tsh 35000 for a double room",
+    "u": "",
+    "su": "",
+    "ll": [
+     -3.36821,
+     36.68522
+    ]
+   },
+   {
+    "n": "Raha Leo",
+    "tier": 1,
+    "p": "dbl from Tsh 30,000",
+    "u": "",
+    "su": "",
+    "ll": [
+     -3.3679,
+     36.6876
+    ]
+   },
+   {
+    "n": "Seuri Guesti (Guesthouse)",
+    "tier": 1,
+    "p": "Tsh 12,000 - 15,000 (Oct 2014)",
+    "u": "",
+    "su": "",
+    "ll": [
+     -3.36844,
+     36.68036
+    ]
+   },
+   {
+    "n": "Briston Hotel",
+    "tier": 2,
+    "p": "double US$50",
+    "u": "",
+    "su": "",
+    "ll": [
+     -3.36754,
+     36.68804
+    ]
+   },
+   {
+    "n": "Mount Meru Hotel",
+    "tier": 2,
+    "p": "US$90",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Tumaini Cottage",
+    "tier": 2,
+    "p": "",
+    "u": "http://tumainicottage.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Onsea House",
+    "tier": 3,
+    "p": "US$185",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "The African Tulip",
+    "tier": 3,
+    "p": "US$230",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Arusha Declaration Museum",
+    "ll": [
+     -3.36918,
+     36.68764
+    ]
+   },
+   {
+    "n": "Arusha National Natural History Museum",
+    "ll": [
+     -3.3693,
+     36.696
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Arusha"
+  ],
+  "auto": 1,
+  "q": "Q4301",
+  "arw": "أروشا",
+  "t": [
+   28,
+   28,
+   27,
+   25,
+   22,
+   21,
+   20,
+   22,
+   24,
+   26,
+   27,
+   27
+  ],
+  "r": null,
+  "st": "Arusha — Weatherbase",
+  "u": "https://en.wikipedia.org/wiki/Arusha#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Arusha_City_view.jpg/960px-Arusha_City_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Arusha_City_view.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "tanzania_moshi",
+  "n": "موشي وكليمنجارو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -3.3557,
+   37.3427
+  ],
+  "f": [
+   "إطلالة جبل كليمنجارو",
+   "ينابيع كيكوليتوا",
+   "شلالات ماتيروني"
+  ],
+  "v": "بلدة هادئة تحت جبل كليمنجارو، للطبيعة والشلالات حتى بدون صعود القمة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Haria Hotel",
+    "tier": 1,
+    "p": "Dorm TSh 10,000, double TSh 25,000",
+    "u": "",
+    "su": "",
+    "ll": [
+     -3.35535,
+     37.34021
+    ]
+   },
+   {
+    "n": "Buffalo Hotel",
+    "tier": 1,
+    "p": "US$10-15/night",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Camel Hotel",
+    "tier": 1,
+    "p": "TSh 23,000",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Bristol Cottages Kilimanjaro",
+    "tier": 2,
+    "p": "US$40-150/night",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Kindoroko Hotel",
+    "tier": 2,
+    "p": "US$25-45/night",
+    "u": "http://www.kindorokohotels.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Parkview Inn",
+    "tier": 2,
+    "p": "US$65-120/night",
+    "u": "http://www.pvim.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Protea Hotel Aishi",
+    "tier": 3,
+    "p": "US$120-145 /night",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Weru Weru River Lodge",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.weruweruriverlodge.com",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Moshi"
+  ],
+  "auto": 1,
+  "q": "Q271733",
+  "arw": "موشي",
+  "t": [
+   33,
+   34,
+   33,
+   30,
+   27,
+   26,
+   26,
+   27,
+   30,
+   31,
+   32,
+   32
+  ],
+  "r": [
+   4,
+   3,
+   6,
+   12,
+   9,
+   2,
+   1,
+   1,
+   1,
+   3,
+   5,
+   4
+  ],
+  "st": "Moshi (Kilimanjaro Airport), elevation , (1991–2020) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Moshi,_Tanzania#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/960px-Kilimanjaro_from_Amboseli.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg"
+  ],
+  "tg": [],
+  "imgt": "Mount Kilimanjaro"
+ },
+ {
+  "k": "tanzania_mafiaisland",
+  "n": "جزيرة مافيا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -7.85,
+   39.7833
+  ],
+  "f": [
+   "السباحة مع قرش الحوت",
+   "محمية بحرية للغوص",
+   "شواطئ هادئة"
+  ],
+  "v": "جزيرة هادئة بعيدة عن الزحام، محمية بحرية وأسماك قرش الحوت من أكتوبر إلى مارس تقريبًا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Kinasi Lodge",
+    "tier": 2,
+    "p": "average rate USD140, full board",
+    "u": "http://www.kinasilodge.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Lua Cheia",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Mafia Island Lodge",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.mafialodge.com",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Mafia_Island"
+  ],
+  "auto": 1,
+  "q": "Q713391",
+  "arw": "جزيرة مافيا",
+  "t": [
+   31,
+   32,
+   31,
+   30,
+   29,
+   28,
+   28,
+   28,
+   29,
+   30,
+   31,
+   31
+  ],
+  "r": null,
+  "st": "Kilindoni — Climate-Data.ORG",
+  "u": "https://en.wikipedia.org/wiki/Mafia_Island#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Mafia_Island_%2851554991378%29.jpg/960px-Mafia_Island_%2851554991378%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Mafia_Island_%2851554991378%29.jpg"
+  ],
+  "tg": [
+   "بحر"
+  ]
  }
 ]

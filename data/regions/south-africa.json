@@ -631,5 +631,567 @@
     "q": "Home from Home Holiday Villas, Homes & Apartments Knysna"
    }
   ]
+ },
+ {
+  "k": "southafrica_pretoria",
+  "n": "بريتوريا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -25.75,
+   28.2
+  ],
+  "f": [
+   "مباني الاتحاد وحدائقها",
+   "أشجار الجاكرندا",
+   "محمية ديندينغ القريبة"
+  ],
+  "v": "عاصمة هادئة نسبيًا بشوارع أشجار الجاكرندا التي تزهر في أكتوبر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Khayalethu Guest House",
+    "tier": 1,
+    "p": "Dorm bed R240 per person.",
+    "u": "http://www.khayalethu.co.za",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Victoria Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     -25.75649,
+     28.1886
+    ]
+   },
+   {
+    "n": "Dark Chocolate Guest House Pretoria",
+    "tier": 2,
+    "p": "From R1,040",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Khayalethu GuestHouse",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.ghk.co.za",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Ellensgate Guest House",
+    "tier": 3,
+    "p": "From R860 per person with breakfast",
+    "u": "http://ellensgate.co.za",
+    "su": "",
+    "ll": [
+     -25.74441,
+     28.22191
+    ]
+   },
+   {
+    "n": "Sheraton Pretoria Hotel",
+    "tier": 3,
+    "p": "From R1750pp",
+    "u": "http://www.sheratonpretoria.com",
+    "su": "",
+    "ll": [
+     -25.74528,
+     28.21165
+    ]
+   },
+   {
+    "n": "Villa Sterne",
+    "tier": 3,
+    "p": "From R650pps",
+    "u": "http://www.villasterne.com/",
+    "su": "",
+    "ll": [
+     -25.78967,
+     28.23207
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Pretoria Botanical Gardens",
+    "ll": [
+     -25.73838,
+     28.27218
+    ]
+   },
+   {
+    "n": "National Zoological Gardens (The Zoo)",
+    "ll": [
+     -25.7395,
+     28.1825
+    ]
+   },
+   {
+    "n": "The Union Buildings",
+    "ll": [
+     -25.7407,
+     28.21181
+    ]
+   },
+   {
+    "n": "The Wonderboom",
+    "ll": [
+     -25.68734,
+     28.19182
+    ]
+   },
+   {
+    "n": "Correctional Services Museum (Kgosi Mampuru II Correctional Centre)",
+    "ll": [
+     -25.76152,
+     28.18175
+    ]
+   },
+   {
+    "n": "Melrose House Museum",
+    "ll": [
+     -25.7555,
+     28.1925
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Pretoria"
+  ],
+  "auto": 1,
+  "q": "Q3926",
+  "arw": "بريتوريا",
+  "t": [
+   29,
+   29,
+   28,
+   25,
+   23,
+   21,
+   21,
+   24,
+   27,
+   29,
+   29,
+   29
+  ],
+  "r": [
+   10,
+   8,
+   7,
+   4,
+   2,
+   1,
+   0,
+   1,
+   2,
+   6,
+   9,
+   11
+  ],
+  "st": "Pretoria, elevation , (1991–2020 normals, extremes 1951–1990) — NOAA (sun and humidity 1961−1990)",
+  "u": "https://en.wikipedia.org/wiki/Pretoria#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/6/6b/Uniegebou.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Uniegebou.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "southafrica_portelizabeth",
+  "n": "بورت إليزابيث (كيبيرها)",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -33.9667,
+   25.6
+  ],
+  "f": [
+   "متنزه أدو للأفيال",
+   "شاطئ كينغز",
+   "بداية طريق الحدائق"
+  ],
+  "v": "مدينة شواطئ شرقية، نهاية طريق الحدائق وقريبة من متنزه أدو للأفيال.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Bishops Inn",
+    "tier": 2,
+    "p": "From R540 to R1200 per unit per night",
+    "u": "http://www.bishopsinn.co.za",
+    "su": "",
+    "ll": [
+     -33.97495,
+     25.64082
+    ]
+   },
+   {
+    "n": "Algoa Guest House",
+    "tier": 2,
+    "p": "from R320 per person sharing",
+    "u": "http://www.algoaguesthouse.co.za",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "The Admiralty Beach House",
+    "tier": 2,
+    "p": "From R340",
+    "u": "http://www.theadmiralty.co.za",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Donkin Reserve",
+    "ll": [
+     -33.96213,
+     25.62061
+    ]
+   },
+   {
+    "n": "South Africa Airforce Museum",
+    "ll": [
+     -33.98956,
+     25.61805
+    ]
+   },
+   {
+    "n": "Nelson Mandela Metropolitan Art Museum",
+    "ll": [
+     -33.9656,
+     25.6113
+    ]
+   },
+   {
+    "n": "South End Museum",
+    "ll": [
+     -33.96937,
+     25.62936
+    ]
+   },
+   {
+    "n": "St George's Park",
+    "ll": [
+     -33.9665,
+     25.6101
+    ]
+   },
+   {
+    "n": "Kragga Kamma Game Park",
+    "ll": [
+     -33.988,
+     25.457
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Port_Elizabeth"
+  ],
+  "auto": 1,
+  "q": "Q125434",
+  "arw": "بورت إليزابيث",
+  "t": [
+   26,
+   26,
+   25,
+   23,
+   22,
+   21,
+   20,
+   20,
+   20,
+   21,
+   23,
+   24
+  ],
+  "r": [
+   5,
+   5,
+   6,
+   6,
+   5,
+   5,
+   6,
+   7,
+   7,
+   6,
+   7,
+   6
+  ],
+  "st": "Gqeberha (1991–2020, extremes 1936–1990) — NOAA (temperature, precipitation/precipitation days and sunshine 1991–2020, humidity 1961–",
+  "u": "https://en.wikipedia.org/wiki/Gqeberha#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/City_Hall_Port_Elizabeth-003.jpg/960px-City_Hall_Port_Elizabeth-003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:City_Hall_Port_Elizabeth-003.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "southafrica_mosselbay",
+  "n": "موسل باي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -34.1833,
+   22.1333
+  ],
+  "f": [
+   "شاطئ سانتوس",
+   "مشاهدة الحيتان في الموسم",
+   "طريق الحدائق"
+  ],
+  "v": "مدينة ساحلية هادئة على طريق الحدائق بشواطئ آمنة نسبيًا للسباحة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Avenues Guesthouse",
+    "tier": 2,
+    "p": "From R260 per person sharing per night B&B",
+    "u": "http://www.avenues-guesthouse.com",
+    "su": "",
+    "ll": [
+     -34.1898,
+     22.1445
+    ]
+   },
+   {
+    "n": "Bantry House",
+    "tier": 2,
+    "p": "From R300pps",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Botlierskop Private Game Reserve",
+    "tier": 2,
+    "p": "In low season R550-R2560pps and in high season R2107-R3120pp",
+    "u": "http://www.botlierskop.co.za/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Bartholomeu Dias Museum Complex",
+    "ll": [
+     -34.18034,
+     22.14254
+    ]
+   },
+   {
+    "n": "Cape St. Blaize Lighthouse",
+    "ll": [
+     -34.1109,
+     22.09229
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Mossel_Bay"
+  ],
+  "auto": 1,
+  "q": "Q995615",
+  "arw": "خليج موسيل",
+  "t": [
+   23,
+   23,
+   22,
+   21,
+   19,
+   19,
+   18,
+   17,
+   17,
+   18,
+   20,
+   22
+  ],
+  "r": null,
+  "st": "Mossel Bay, South Africa — Weatherbase",
+  "u": "https://en.wikipedia.org/wiki/Mossel_Bay#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Mossel_Bay_%2815412141375%29.jpg/960px-Mossel_Bay_%2815412141375%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Mossel_Bay_%2815412141375%29.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "southafrica_pilanesbergnationalpark",
+  "n": "محمية بيلانسبيرغ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -25.243,
+   27.082
+  ],
+  "f": [
+   "سفاري الحيوانات الخمسة الكبار",
+   "نزل داخل المحمية",
+   "بحيرة مانكوي"
+  ],
+  "v": "سفاري قريب من جوهانسبرغ داخل فوهة بركان قديمة، وخالٍ من الملاريا حسب المعروف عنه. تأكدوا من طبيبكم قبل السفر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Kwa Maritane Bush Lodge",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.kwamaritane.co.za",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Bakubung Bush Lodge",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Valley View Guest House",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.valleyviewguesthouse.co.za",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Pilanesberg_National_Park"
+  ],
+  "auto": 1,
+  "q": "Q1424093",
+  "arw": "منتزه بيلانسبرغ الوطني",
+  "t": [
+   32,
+   32,
+   30,
+   27,
+   23,
+   20,
+   19,
+   22,
+   26,
+   29,
+   29,
+   30
+  ],
+  "r": null,
+  "st": "Kwa Maritane Lodge — ",
+  "u": "https://en.wikipedia.org/wiki/Pilanesberg_National_Park#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Animals_at_Pilanesberg_National_Park_4.jpg/960px-Animals_at_Pilanesberg_National_Park_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Animals_at_Pilanesberg_National_Park_4.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "southafrica_blyderivercanyon",
+  "n": "وادي نهر بلايد",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -24.5639,
+   30.8075
+  ],
+  "f": [
+   "إطلالة الأكواخ الثلاثة",
+   "طريق البانوراما وإطلالاته",
+   "حفر بوركس لاك"
+  ],
+  "v": "من أكبر الأودية الخضراء، طريق بانوراما بإطلالات قرب محمية كروغر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [],
+  "s": [
+   {
+    "n": "Bourkes Luck Potholes",
+    "ll": [
+     -24.6738,
+     30.8104
+    ]
+   },
+   {
+    "n": "Lowveld View",
+    "ll": [
+     -24.6045,
+     30.8157
+    ]
+   },
+   {
+    "n": "Three Rondavels Viewpoint",
+    "ll": [
+     -24.5722,
+     30.7981
+    ]
+   },
+   {
+    "n": "Berlin Falls",
+    "ll": [
+     -24.8448,
+     30.8423
+    ]
+   },
+   {
+    "n": "God's Window",
+    "ll": [
+     -24.8767,
+     30.8885
+    ]
+   },
+   {
+    "n": "Lisbon Falls",
+    "ll": [
+     -24.8617,
+     30.8356
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Blyde_River_Canyon"
+  ],
+  "auto": 1,
+  "q": "Q886892",
+  "arw": "خانق بليد ريفر",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/20131119_162543b.jpg/960px-20131119_162543b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:20131119_162543b.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
  }
 ]

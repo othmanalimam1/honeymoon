@@ -3280,5 +3280,471 @@ null
 "I Gusti Ngurah Rai International Airport",
 null
 ]
+],
+"tanzania_daressalaam": [
+[
+"DAR",
+"Julius Nyerere International Airport",
+12
+]
+],
+"tanzania_moshi": [
+[
+"JRO",
+"Kilimanjaro International Airport",
+31
+]
+],
+"tanzania_mafiaisland": [
+[
+"DAR",
+"Julius Nyerere International Airport",
+126
+]
+],
+"southafrica_portelizabeth": [
+[
+"PLZ",
+"Chief Dawid Stuurman International Airport",
+3
+]
+],
+"usa_charlestonsouthcarolina": [
+[
+"CHS",
+"Charleston International Airport",
+16
+]
+],
+"usa_orlando": [
+[
+"MCO",
+"Orlando International Airport",
+8
+]
+],
+"usa_boston": [
+[
+"BOS",
+"Boston Logan International Airport",
+4
+]
+],
+"usa_kailuakona": [
+[
+"KOA",
+"Ellison Onizuka Kona International Airport at Keāhole",
+11
+]
+],
+"usa_waikiki": [
+[
+"HNL",
+"Daniel K. Inouye International Airport",
+11
+]
+],
+"brazil_fortaleza": [
+[
+"FOR",
+"Pinto Martins International Airport",
+5
+]
+],
+"brazil_manaus": [
+[
+"MAO",
+"Eduardo Gomes International Airport",
+8
+]
+],
+"brazil_florianopolis": [
+[
+"FLN",
+"Hercílio Luz International Airport",
+13
+]
+],
+"brazil_natal": [
+[
+"NAT",
+"Rio Grande do Norte/São Gonçalo do Amarante–Governador Aluízio Alves International Airport",
+18
+]
+],
+"brazil_curitiba": [
+[
+"CWB",
+"Curitiba-Afonso Pena International Airport",
+14
+]
+],
+"brazil_salvador": [
+[
+"SSA",
+"Deputado Luiz Eduardo Magalhães International Airport",
+19
+]
+],
+"brazil_maceio": [
+[
+"MCZ",
+"Zumbi dos Palmares International Airport",
+18
+]
+],
+"brazil_lencoismaranhenses": [
+[
+"SLZ",
+"Marechal Cunha Machado International Airport",
+124
+]
+],
+"australia_hobart": [
+[
+"HBA",
+"Hobart International Airport",
+18
+]
+],
+"australia_brisbane": [
+[
+"BNE",
+"Brisbane International Airport",
+13
+]
+],
+"australia_cairns": [
+[
+"CNS",
+"Cairns International Airport",
+6
+]
+],
+"australia_darwin": [
+[
+"DRW",
+"Darwin International Airport / RAAF Darwin",
+7
+]
+],
+"australia_canberra": [
+[
+"CBR",
+"Canberra Airport",
+6
+]
+],
+"australia_perth": [
+[
+"PER",
+"Perth International Airport",
+10
+]
+],
+"australia_adelaide": [
+[
+"ADL",
+"Adelaide International Airport",
+6
+]
+],
+"australia_portdouglas": [
+[
+"CNS",
+"Cairns International Airport",
+53
+]
+],
+"czechia_liberec": [
+[
+"PRG",
+"Václav Havel Airport Prague",
+89
+]
+],
+"hungary_gyor": [
+[
+"BUD",
+"Budapest Liszt Ferenc International Airport",
+125
+]
+],
+"hungary_szeged": [
+[
+"BUD",
+"Budapest Liszt Ferenc International Airport",
+148
+]
+],
+"hungary_sopron": [
+[
+"BUD",
+"Budapest Liszt Ferenc International Airport",
+203
+]
+],
+"hungary_veszprem": [
+[
+"BUD",
+"Budapest Liszt Ferenc International Airport",
+108
+]
+],
+"tanzania_arusha": [
+[
+"JRO",
+"Kilimanjaro International Airport",
+null
+],
+[
+"ARK",
+"Arusha Airport",
+null
+]
+],
+"southafrica_pretoria": [
+[
+"JNB",
+"O.R. Tambo International Airport",
+null
+]
+],
+"southafrica_mosselbay": [
+[
+"GRJ",
+"George Airport",
+null
+],
+[
+"CPT",
+"Cape Town International Airport",
+null
+]
+],
+"southafrica_pilanesbergnationalpark": [
+[
+"JNB",
+"O.R. Tambo International Airport",
+null
+]
+],
+"southafrica_blyderivercanyon": [
+[
+"JNB",
+"O.R. Tambo International Airport",
+null
+],
+[
+"MQP",
+"Kruger Mpumalanga International Airport",
+null
+]
+],
+"usa_yellowstonenationalpark": [
+[
+"BZN",
+"Bozeman Yellowstone International Airport",
+null
+],
+[
+"JAC",
+"Jackson Hole Airport",
+null
+]
+],
+"usa_yosemitenationalpark": [
+[
+"SFO",
+"San Francisco International Airport",
+null
+],
+[
+"FAT",
+"Fresno Yosemite International Airport",
+null
+]
+],
+"usa_grandcanyon": [
+[
+"LAS",
+"Harry Reid International Airport",
+null
+],
+[
+"PHX",
+"Phoenix Sky Harbor International Airport",
+null
+]
+],
+"usa_sanfrancisco": [
+[
+"SFO",
+"San Francisco International Airport",
+null
+]
+],
+"usa_seattle": [
+[
+"SEA",
+"Seattle–Tacoma International Airport",
+null
+]
+],
+"usa_chicago": [
+[
+"ORD",
+"Chicago O'Hare International Airport",
+null
+]
+],
+"usa_zionnationalpark": [
+[
+"LAS",
+"Harry Reid International Airport",
+null
+]
+],
+"usa_washingtondc": [
+[
+"IAD",
+"Washington Dulles International Airport",
+null
+],
+[
+"DCA",
+"Ronald Reagan Washington National Airport",
+null
+]
+],
+"usa_niagarafallsnewyork": [
+[
+"BUF",
+"Buffalo Niagara International Airport",
+null
+]
+],
+"usa_losangeles": [
+[
+"LAX",
+"Los Angeles International Airport",
+null
+]
+],
+"usa_laketahoe": [
+[
+"RNO",
+"Reno Tahoe International Airport",
+null
+]
+],
+"brazil_saopaulo": [
+[
+"GRU",
+"São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+null
+]
+],
+"brazil_gramado": [
+[
+"POA",
+"Porto Alegre-Salgado Filho International Airport",
+null
+]
+],
+"australia_sunshinecoast": [
+[
+"BNE",
+"Brisbane International Airport",
+null
+],
+[
+"MCY",
+"Sunshine Coast Airport",
+null
+]
+],
+"australia_yulara": [
+[
+"AYQ",
+"Ayers Rock Connellan Airport",
+null
+],
+[
+"SYD",
+"Sydney Kingsford Smith International Airport",
+null
+]
+],
+"czechia_brno": [
+[
+"PRG",
+"Václav Havel Airport Prague",
+null
+],
+[
+"BRQ",
+"Brno-Tuřany Airport",
+null
+]
+],
+"czechia_olomouc": [
+[
+"PRG",
+"Václav Havel Airport Prague",
+null
+]
+],
+"czechia_giantmountainsnationalpark": [
+[
+"PRG",
+"Václav Havel Airport Prague",
+null
+]
+],
+"czechia_marianskelazne": [
+[
+"PRG",
+"Václav Havel Airport Prague",
+null
+]
+],
+"czechia_lednicevalticeculturallandscape": [
+[
+"PRG",
+"Václav Havel Airport Prague",
+null
+],
+[
+"BRQ",
+"Brno-Tuřany Airport",
+null
+]
+],
+"hungary_miskolc": [
+[
+"BUD",
+"Budapest Liszt Ferenc International Airport",
+null
+]
+],
+"hungary_debrecen": [
+[
+"BUD",
+"Budapest Liszt Ferenc International Airport",
+null
+],
+[
+"DEB",
+"Debrecen International Airport",
+null
+]
+],
+"hungary_pecs": [
+[
+"BUD",
+"Budapest Liszt Ferenc International Airport",
+null
+]
 ]
 }

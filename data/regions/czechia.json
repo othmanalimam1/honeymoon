@@ -575,5 +575,790 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Prav%C4%8Dick%C3%A1_br%C3%A1na_%28Prebischtor%29_-_by_Pudelek.jpg/960px-Prav%C4%8Dick%C3%A1_br%C3%A1na_%28Prebischtor%29_-_by_Pudelek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "https://commons.wikimedia.org/wiki/File:Prav%C4%8Dick%C3%A1_br%C3%A1na_%28Prebischtor%29_-_by_Pudelek.jpg"
   ]
+ },
+ {
+  "k": "czechia_brno",
+  "n": "برنو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   49.2,
+   16.6167
+  ],
+  "f": [
+   "قلعة شبيلبرك",
+   "فيلا توغندهات",
+   "كهوف مورافيا القريبة"
+  ],
+  "v": "ثاني مدن التشيك، حيوية وأقل زحامًا من براغ وقريبة من كهوف مورافيا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Garni Vinařská",
+    "tier": 1,
+    "p": "Hotel Garni: double from 980 Kč, triple from 1620 Kč, quad f",
+    "u": "http://www.skm.muni.cz/ubytovani.php?akce=39&lang=en",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Bunker 10-Z",
+    "tier": 1,
+    "p": "CZK 550 dorm bed",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Penzion Luna",
+    "tier": 2,
+    "p": "Double from 1100 Kč",
+    "u": "http://www.penzion-luna.cz",
+    "su": "",
+    "ll": [
+     49.20826,
+     16.6045
+    ]
+   },
+   {
+    "n": "Hotel Barceló Brno Palace",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.barcelo.com/barcelohotels/en_gb/hotels/czech-republic/brno/hotel-barcelo-brno-palace/general-description.aspx",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Penzion Brno",
+    "tier": 2,
+    "p": "Double from 800 Kč, triple from 1200 Kč/room",
+    "u": "http://www.penzionbrno.eu",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Grandhotel Brno",
+    "tier": 3,
+    "p": "",
+    "u": "https://grandhotelbrno.cz/",
+    "su": "",
+    "ll": [
+     49.19266,
+     16.613
+    ]
+   },
+   {
+    "n": "Hotel Santander",
+    "tier": 3,
+    "p": "Single 1590 Kč, double 1990 Kč/room. The price can rise duri",
+    "u": "http://www.hotelsantander.cz/cz/hotel-brno.php",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Continental Brno",
+    "tier": 3,
+    "p": "Single 1700 Kč, double 2300 Kč/room. 10% discount if booked ",
+    "u": "http://www.continentalbrno.cz",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Old Town Hall",
+    "ll": [
+     49.19304,
+     16.60868
+    ]
+   },
+   {
+    "n": "Špilberk Castle",
+    "ll": [
+     49.19448,
+     16.59927
+    ]
+   },
+   {
+    "n": "Tugendhat Villa",
+    "ll": [
+     49.20716,
+     16.61604
+    ]
+   },
+   {
+    "n": "Veveří street",
+    "ll": [
+     49.2051,
+     16.5942
+    ]
+   },
+   {
+    "n": "Villa Stiassni",
+    "ll": [
+     49.19691,
+     16.57308
+    ]
+   },
+   {
+    "n": "The Mendel Museum of Genetics",
+    "ll": [
+     49.19124,
+     16.59383
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Brno"
+  ],
+  "auto": 1,
+  "q": "Q14960",
+  "arw": "برنو",
+  "t": [
+   2,
+   5,
+   10,
+   16,
+   20,
+   24,
+   27,
+   26,
+   21,
+   14,
+   8,
+   3
+  ],
+  "r": [
+   6,
+   5,
+   6,
+   6,
+   9,
+   8,
+   10,
+   7,
+   6,
+   7,
+   7,
+   7
+  ],
+  "st": "Brno-Tuřany Airport, Brno<br>Coordinates ; elevation: ; WMO ID: 11723; 1991–2020 — NOAA (dew point 1961–1990)",
+  "u": "https://en.wikipedia.org/wiki/Brno#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Brno-Freiheitsplatz2.jpg/960px-Brno-Freiheitsplatz2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Brno-Freiheitsplatz2.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "czechia_olomouc",
+  "n": "أولوموتس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   49.5942,
+   17.2507
+  ],
+  "f": [
+   "نوافير الساحات القديمة",
+   "الساعة الفلكية",
+   "حدائق المدينة"
+  ],
+  "v": "مدينة جامعية قديمة بنوافير وساحات واسعة وهدوء.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Best Hotel Garni",
+    "tier": 1,
+    "p": "Single room from 720 Kč, double or twin from 1120 Kč, breakf",
+    "u": "http://best-hotel-garni.cz/en/home/",
+    "su": "",
+    "ll": [
+     49.60167,
+     17.24944
+    ]
+   },
+   {
+    "n": "Hotel Flora",
+    "tier": 2,
+    "p": "Single from 1900 Kč, double from 2300 Kč including breakfast",
+    "u": "http://www.hotelflora.cz/",
+    "su": "",
+    "ll": [
+     49.5911,
+     17.2435
+    ]
+   },
+   {
+    "n": "Hotel Lafayette",
+    "tier": 2,
+    "p": "Single from 1600 Kč, double from 1800 Kč including breakfast",
+    "u": "http://www.lafayette.cz/",
+    "su": "",
+    "ll": [
+     49.58431,
+     17.25517
+    ]
+   },
+   {
+    "n": "Clarion Congress Hotel Olomouc",
+    "tier": 2,
+    "p": "standard rooms from 1900 Kč",
+    "u": "",
+    "su": "",
+    "ll": [
+     49.5925,
+     17.27588
+    ]
+   },
+   {
+    "n": "Hotel Alley",
+    "tier": 3,
+    "p": "2170 Kč",
+    "u": "http://www.hotel-alley.com/",
+    "su": "",
+    "ll": [
+     49.5903,
+     17.2561
+    ]
+   },
+   {
+    "n": "NH Olomouc Congress",
+    "tier": 3,
+    "p": "Rooms from 3100 Kč",
+    "u": "http://www.nh-hotels.com/nh/en/hotels/czech-republic/olomouc/nh-olomouc-congress.html",
+    "su": "",
+    "ll": [
+     49.60122,
+     17.24619
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Astronomical clock",
+    "ll": [
+     49.5946,
+     17.25117
+    ]
+   },
+   {
+    "n": "The Premyslid palace",
+    "ll": [
+     49.59805,
+     17.26237
+    ]
+   },
+   {
+    "n": "Museum of Modern Art",
+    "ll": [
+     49.59605,
+     17.25631
+    ]
+   },
+   {
+    "n": "Regional Museum in Olomouc",
+    "ll": [
+     49.59655,
+     17.25717
+    ]
+   },
+   {
+    "n": "Veteran Arena",
+    "ll": [
+     49.60363,
+     17.27727
+    ]
+   },
+   {
+    "n": "Olomouc Zoological Garden",
+    "ll": [
+     49.63344,
+     17.34336
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Olomouc"
+  ],
+  "auto": 1,
+  "q": "Q81137",
+  "arw": "أولوموتس",
+  "t": [
+   1,
+   4,
+   9,
+   16,
+   20,
+   24,
+   26,
+   26,
+   20,
+   14,
+   8,
+   2
+  ],
+  "r": null,
+  "st": "Olomouc-Holice, 1991–2020 normals, extremes 1853–present — Czech Hydrometeorological Institute}}",
+  "u": "https://en.wikipedia.org/wiki/Olomouc#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Olomouc%2C_Doln%C3%AD_n%C3%A1m%C4%9Bst%C3%AD_%285%29.jpg/960px-Olomouc%2C_Doln%C3%AD_n%C3%A1m%C4%9Bst%C3%AD_%285%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Olomouc%2C_Doln%C3%AD_n%C3%A1m%C4%9Bst%C3%AD_%285%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "czechia_liberec",
+  "n": "ليبريتس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   50.7167,
+   15.0667
+  ],
+  "f": [
+   "جبل ييشتيد وبرجه",
+   "حديقة الحيوان",
+   "مدينة ألعاب بابيلون"
+  ],
+  "v": "مدينة جبلية شمالية، للثلج شتاءً وللمشي صيفًا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Pension Bambino",
+    "tier": 2,
+    "p": "One person 500 Kč, two people 900 Kč, three people 1200 Kč/r",
+    "u": "",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "City Hall",
+    "ll": [
+     50.76972,
+     15.05833
+    ]
+   },
+   {
+    "n": "Liberec Castle",
+    "ll": [
+     50.76806,
+     15.06054
+    ]
+   },
+   {
+    "n": "North Bohemian museum",
+    "ll": [
+     50.77465,
+     15.0684
+    ]
+   },
+   {
+    "n": "Regional Gallery",
+    "ll": [
+     50.77373,
+     15.0679
+    ]
+   },
+   {
+    "n": "Zoo",
+    "ll": [
+     50.77783,
+     15.08074
+    ]
+   },
+   {
+    "n": "Botanical garden",
+    "ll": [
+     50.77884,
+     15.07524
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Liberec"
+  ],
+  "auto": 1,
+  "q": "Q146351",
+  "arw": "ليبيريتس",
+  "t": [
+   1,
+   3,
+   7,
+   14,
+   18,
+   21,
+   24,
+   24,
+   18,
+   13,
+   6,
+   2
+  ],
+  "r": [
+   13,
+   11,
+   12,
+   8,
+   11,
+   11,
+   12,
+   10,
+   10,
+   10,
+   11,
+   13
+  ],
+  "st": "Liberec (1991−2020 normals, extremes 1880-present) — Czech Hydrometeorological Institute",
+  "u": "https://en.wikipedia.org/wiki/Liberec#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Liberec%2C_radnice%2C_v%C3%BDhled_01.jpg/960px-Liberec%2C_radnice%2C_v%C3%BDhled_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Liberec%2C_radnice%2C_v%C3%BDhled_01.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "czechia_giantmountainsnationalpark",
+  "n": "جبال كركونوشه",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   50.75,
+   15.5833
+  ],
+  "f": [
+   "جبل سنيجكا",
+   "منتجع شبيندلروف ملين",
+   "مسارات بين الأشجار"
+  ],
+  "v": "أعلى جبال التشيك، منتجعات ثلج ومسارات صيفية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Martinova bouda",
+    "tier": 2,
+    "p": "505 Kč",
+    "u": "http://www.martinovka.cz/en/index.php",
+    "su": "",
+    "ll": [
+     50.77211,
+     15.57531
+    ]
+   },
+   {
+    "n": "Brádlerovy boudy",
+    "tier": 2,
+    "p": "250 Kč per person in dorm",
+    "u": "https://www.bradlerovy-boudy.cz",
+    "su": "",
+    "ll": [
+     50.76758,
+     15.58501
+    ]
+   },
+   {
+    "n": "Hotel Horizont",
+    "tier": 2,
+    "p": "€70 double room",
+    "u": "https://www.hotelhorizont.cz/en",
+    "su": "",
+    "ll": [
+     50.69618,
+     15.73558
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Sněžka",
+    "ll": [
+     50.73603,
+     15.73977
+    ]
+   },
+   {
+    "n": "Mumlava Waterfall",
+    "ll": [
+     50.77065,
+     15.45323
+    ]
+   },
+   {
+    "n": "Rozhledna Černá hora",
+    "ll": [
+     50.64892,
+     15.75199
+    ]
+   },
+   {
+    "n": "Elbe Waterfall",
+    "ll": [
+     50.77091,
+     15.54866
+    ]
+   },
+   {
+    "n": "Elbe spring",
+    "ll": [
+     50.7757,
+     15.53616
+    ]
+   },
+   {
+    "n": "Pěchotní srub T-S 82",
+    "ll": [
+     50.63953,
+     15.8893
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Giant_Mountains_National_Park"
+  ],
+  "auto": 1,
+  "q": "Q214644",
+  "arw": "كركونوشه",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Sn%C4%9B%C5%BEka_a_Ob%C5%99%C3%AD_d%C5%AFl.jpg/960px-Sn%C4%9B%C5%BEka_a_Ob%C5%99%C3%AD_d%C5%AFl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Sn%C4%9B%C5%BEka_a_Ob%C5%99%C3%AD_d%C5%AFl.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "czechia_marianskelazne",
+  "n": "ماريانسكي لازني",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   49.9644,
+   12.7011
+  ],
+  "f": [
+   "الرواق الكبير والنافورة الموسيقية",
+   "ينابيع معدنية",
+   "غابات ومسارات مشي"
+  ],
+  "v": "بلدة منتجعات صحية بحدائق وأروقة أنيقة، أهدأ من كارلوفي فاري.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Villa Sunbeam",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.villa-sonnenstrahl.com/",
+    "su": "",
+    "ll": [
+     49.97644,
+     12.71105
+    ]
+   },
+   {
+    "n": "Boutique Hotel SwissHouse",
+    "tier": 3,
+    "p": "100 €",
+    "u": "https://www.swisshouse.cz/en/",
+    "su": "",
+    "ll": [
+     49.96473,
+     12.70866
+    ]
+   },
+   {
+    "n": "Esplanade Spa and Golf Resort",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.esplanade-marienbad.cz/default-en.html",
+    "su": "",
+    "ll": [
+     49.9766,
+     12.7125
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "The Singing Fountain",
+    "ll": [
+     49.97659,
+     12.70617
+    ]
+   },
+   {
+    "n": "The Colonnade",
+    "ll": [
+     49.97723,
+     12.7065
+    ]
+   },
+   {
+    "n": "Boheminium Miniature Park",
+    "ll": [
+     49.9711,
+     12.7207
+    ]
+   },
+   {
+    "n": "Tourist mini train",
+    "ll": [
+     49.97335,
+     12.70308
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Mariánské_Lázně"
+  ],
+  "auto": 1,
+  "q": "Q523469",
+  "arw": "ماريانسكي لازني",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Kolon%C3%A1da_M.Gork%C3%A9ho.JPG/960px-Kolon%C3%A1da_M.Gork%C3%A9ho.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Kolon%C3%A1da_M.Gork%C3%A9ho.JPG"
+  ],
+  "tg": [
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "czechia_lednicevalticeculturallandscape",
+  "n": "ليدنيتسه وفالتيسه",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   48.781,
+   16.786
+  ],
+  "f": [
+   "قصر ليدنيتسه وحديقته",
+   "البيت الزجاجي",
+   "المنارة في الحديقة"
+  ],
+  "v": "قصور وحدائق واسعة جنوب مورافيا على قائمة اليونسكو، هادئة وتصلح للدراجات.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Černý jezdec",
+    "tier": 1,
+    "p": "800- 1,900Kč (5 bed)",
+    "u": "http://www.cerny-jezdec.cz",
+    "su": "",
+    "ll": [
+     48.8,
+     16.80235
+    ]
+   },
+   {
+    "n": "Garni Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotel-lednice.cz",
+    "su": "",
+    "ll": [
+     48.80648,
+     16.80458
+    ]
+   },
+   {
+    "n": "Hraniční zámeček",
+    "tier": 2,
+    "p": "1,300 - 1,850Kč",
+    "u": "http://www.hranicnizamecek.cz",
+    "su": "",
+    "ll": [
+     48.78043,
+     16.75788
+    ]
+   },
+   {
+    "n": "Hotel Galant",
+    "tier": 2,
+    "p": "1,490 - 2,790Kč",
+    "u": "https://www.galant.cz/",
+    "su": "",
+    "ll": [
+     48.80307,
+     16.80113
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Lednice Castle",
+    "ll": [
+     48.80169,
+     16.80548
+    ]
+   },
+   {
+    "n": "Jan's Castle",
+    "ll": [
+     48.80462,
+     16.83234
+    ]
+   },
+   {
+    "n": "Valtice Castle",
+    "ll": [
+     48.73921,
+     16.75527
+    ]
+   },
+   {
+    "n": "Rendezvous",
+    "ll": [
+     48.75033,
+     16.7928
+    ]
+   },
+   {
+    "n": "Raistna Colonnade",
+    "ll": [
+     48.73704,
+     16.73618
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lednice–Valtice_Cultural_Landscape"
+  ],
+  "auto": 1,
+  "q": "Q735278",
+  "arw": "مجمع ليدنيتسه-فالتيتسه الثقافي",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Valtice_-_Ortsansicht.JPG/960px-Valtice_-_Ortsansicht.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Valtice_-_Ortsansicht.JPG"
+  ],
+  "tg": [
+   "تاريخ"
+  ],
+  "imgt": "Valtice"
  }
 ]

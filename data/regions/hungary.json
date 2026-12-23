@@ -566,5 +566,1152 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Szentendre_montage1.jpg/960px-Szentendre_montage1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "https://commons.wikimedia.org/wiki/File:Szentendre_montage1.jpg"
   ]
+ },
+ {
+  "k": "hungary_miskolc",
+  "n": "ميشكولتس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   48.1042,
+   20.7917
+  ],
+  "f": [
+   "حمّام الكهف في تابولتسا",
+   "قلعة ديوشدير",
+   "قطار ليلافورد في الغابة"
+  ],
+  "v": "مدينة شمالية مشهورة بحمّام داخل كهف وقلعة وغابات.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hungaria Pansion and Restaurant",
+    "tier": 2,
+    "p": "Double Ft&nbsp;10,000",
+    "u": "http://www.hungariapanzio.hu",
+    "su": "",
+    "ll": [
+     48.06401,
+     20.753
+    ]
+   },
+   {
+    "n": "Hotel Lido",
+    "tier": 2,
+    "p": "Single/double/triple/quad (shower) Ft&nbsp;3000/4200/5400/66",
+    "u": "http://www.lido.ini.hu",
+    "su": "",
+    "ll": [
+     48.0652,
+     20.74608
+    ]
+   },
+   {
+    "n": "Hotel Kolibri",
+    "tier": 2,
+    "p": "Double Ft&nbsp;14 400, superior double room Ft&nbsp;16 600, ",
+    "u": "http://www.hotelkolibri.hu/",
+    "su": "",
+    "ll": [
+     48.05662,
+     20.75812
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Diósgyőri Papermill Museum of the Paper Industry",
+    "ll": [
+     48.11397,
+     20.66289
+    ]
+   },
+   {
+    "n": "Herman Ottó Museum Exhibition building",
+    "ll": [
+     48.10132,
+     20.78011
+    ]
+   },
+   {
+    "n": "Ottó Herman Museum, Picture Collection",
+    "ll": [
+     48.09582,
+     20.78525
+    ]
+   },
+   {
+    "n": "Pannon-sea Museum",
+    "ll": [
+     48.09582,
+     20.78525
+    ]
+   },
+   {
+    "n": "Telecommunications Museum",
+    "ll": [
+     48.08104,
+     20.77865
+    ]
+   },
+   {
+    "n": "Szőnyi István Gallery",
+    "ll": [
+     48.10277,
+     20.78298
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Miskolc"
+  ],
+  "auto": 1,
+  "q": "Q102397",
+  "arw": "ميشكولتس",
+  "t": [
+   2,
+   5,
+   11,
+   18,
+   23,
+   26,
+   28,
+   28,
+   22,
+   16,
+   9,
+   3
+  ],
+  "r": [
+   6,
+   6,
+   5,
+   7,
+   9,
+   9,
+   9,
+   7,
+   6,
+   7,
+   7,
+   7
+  ],
+  "st": "Miskolc, 1991−2020 normals, extremes 1961−2020 — NOAA (sun and dew point for 1961−1990)",
+  "u": "https://en.wikipedia.org/wiki/Miskolc#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/en/d/df/Diosgyor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Diosgyor.jpg"
+  ],
+  "tg": [
+   "بحر",
+   "متاحف"
+  ],
+  "imgt": "Castle of Diósgyőr"
+ },
+ {
+  "k": "hungary_debrecen",
+  "n": "ديبريتسن",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   47.53,
+   21.6392
+  ],
+  "f": [
+   "الغابة الكبيرة",
+   "أكواتيكوم المائي",
+   "سهول هورتوباج"
+  ],
+  "v": "ثاني مدن المجر، غابة كبيرة ومنتجع مائي، وقربها سهول هورتوباج.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Stop Pension",
+    "tier": 2,
+    "p": "Ft&nbsp;7100/9400 including all tax",
+    "u": "",
+    "su": "",
+    "ll": [
+     47.5281,
+     21.6279
+    ]
+   },
+   {
+    "n": "Cívis Grand Hotel Aranybika",
+    "tier": 2,
+    "p": "Ft&nbsp;14 000/16 000",
+    "u": "https://www.hotelaranybika.com/index.php/en/",
+    "su": "",
+    "ll": [
+     47.5302,
+     21.6242
+    ]
+   },
+   {
+    "n": "Centrum Hotel",
+    "tier": 2,
+    "p": "From Ft&nbsp;18 000",
+    "u": "http://www.centrumhotel.hu/",
+    "su": "",
+    "ll": [
+     47.5326,
+     21.6254
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Déri Museum",
+    "ll": [
+     47.5332,
+     21.6221
+    ]
+   },
+   {
+    "n": "Ferenc Medgyessy Memorial Museum",
+    "ll": [
+     47.53576,
+     21.62579
+    ]
+   },
+   {
+    "n": "Medgyessy Gallery",
+    "ll": [
+     47.52922,
+     21.62484
+    ]
+   },
+   {
+    "n": "László Holló Memorial Museum",
+    "ll": [
+     47.52352,
+     21.60518
+    ]
+   },
+   {
+    "n": "Delizsánsz exhibition hall - Post Museum",
+    "ll": [
+     47.53229,
+     21.62193
+    ]
+   },
+   {
+    "n": "Debrecen Literary Museum",
+    "ll": [
+     47.5394,
+     21.61538
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Debrecen"
+  ],
+  "auto": 1,
+  "q": "Q79880",
+  "arw": "دبرتسن",
+  "t": [
+   2,
+   5,
+   11,
+   18,
+   23,
+   26,
+   28,
+   28,
+   23,
+   17,
+   10,
+   3
+  ],
+  "r": [
+   6,
+   7,
+   6,
+   7,
+   8,
+   8,
+   8,
+   6,
+   7,
+   6,
+   7,
+   7
+  ],
+  "st": "Debrecen, 1991−2020 normals, extremes 1901-present — HMS",
+  "u": "https://en.wikipedia.org/wiki/Debrecen#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Universit%C3%A4t_Debrecen_Nr._3.jpg/960px-Universit%C3%A4t_Debrecen_Nr._3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Universit%C3%A4t_Debrecen_Nr._3.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "hungary_pecs",
+  "n": "بيتش",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   46.0711,
+   18.233
+  ],
+  "f": [
+   "حي زولناي الثقافي",
+   "ساحة سيتشيني",
+   "جبال ميتشيك"
+  ],
+  "v": "مدينة جنوبية دافئة بأثر عثماني واضح وحي فنون من الخزف الملون.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Central apartment",
+    "tier": 1,
+    "p": "Single/double From Ft&nbsp;7500/10000",
+    "u": "http://www.central-apartman.tk/",
+    "su": "",
+    "ll": [
+     46.07526,
+     18.22906
+    ]
+   },
+   {
+    "n": "Berg Toboz Pension",
+    "tier": 1,
+    "p": "Single/double/triple Ft&nbsp;7000/10 000/13 000; Breakfast F",
+    "u": "http://tobozpanzio.hu/",
+    "su": "",
+    "ll": [
+     46.0914,
+     18.2261
+    ]
+   },
+   {
+    "n": "Agoston hotel",
+    "tier": 2,
+    "p": "Single/double/triple/quad €35/49/60/75",
+    "u": "http://www.agostonhotel.hu/",
+    "su": "",
+    "ll": [
+     46.07992,
+     18.23667
+    ]
+   },
+   {
+    "n": "Hotel Főnix",
+    "tier": 2,
+    "p": "Single/double/triple/Family room (2-4 people) Ft&nbsp;8000/1",
+    "u": "http://www.fonixhotel.com",
+    "su": "",
+    "ll": [
+     46.07751,
+     18.22823
+    ]
+   },
+   {
+    "n": "Delanta Pension",
+    "tier": 2,
+    "p": "Single Ft&nbsp;7500-10 000, double Ft&nbsp;8400-11 000, all ",
+    "u": "http://www.delanta.hu/index.php?lang=eng",
+    "su": "",
+    "ll": [
+     46.0887,
+     18.2699
+    ]
+   },
+   {
+    "n": "Arkadia Hotel",
+    "tier": 3,
+    "p": "Single/double Ft&nbsp;16 500/20 000",
+    "u": "http://www.hotelarkadia.hu",
+    "su": "",
+    "ll": [
+     46.07777,
+     18.22788
+    ]
+   },
+   {
+    "n": "Hotel Fenyves Panoráma",
+    "tier": 3,
+    "p": "Single/double Ft&nbsp;12 000-18 000/23 000, suite Ft&nbsp;46",
+    "u": "http://www.hotelfenyves.hu/index.php",
+    "su": "",
+    "ll": [
+     46.0879,
+     18.22721
+    ]
+   },
+   {
+    "n": "Hotel Makár Sport & Wellness",
+    "tier": 3,
+    "p": "From €55/66 (standard room 3-star), from €75/96 (superior ro",
+    "u": "http://hotelmakar.hu/en",
+    "su": "",
+    "ll": [
+     46.0738,
+     18.2
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Archaeological Exhibition",
+    "ll": [
+     46.07745,
+     18.22799
+    ]
+   },
+   {
+    "n": "Csontváry Museum",
+    "ll": [
+     46.07737,
+     18.22514
+    ]
+   },
+   {
+    "n": "Ethnographic Exhibition",
+    "ll": [
+     46.07292,
+     18.2264
+    ]
+   },
+   {
+    "n": "Gyugyi Laszlo Collection",
+    "ll": [
+     46.07891,
+     18.24834
+    ]
+   },
+   {
+    "n": "Modern Hungarian Gallery I",
+    "ll": [
+     46.0789,
+     18.22595
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Pécs"
+  ],
+  "auto": 1,
+  "q": "Q45779",
+  "arw": "بيتش (المجر)",
+  "t": [
+   4,
+   6,
+   12,
+   17,
+   22,
+   26,
+   28,
+   28,
+   22,
+   17,
+   10,
+   4
+  ],
+  "r": [
+   6,
+   7,
+   6,
+   7,
+   9,
+   9,
+   8,
+   7,
+   8,
+   7,
+   8,
+   8
+  ],
+  "st": "Pécs, 1991−2020 normals, extremes 1901-2020 — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Pécs#Climate",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/3/36/Hungary_pecs_-_zsolnay1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Hungary_pecs_-_zsolnay1.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ],
+  "imgt": "Zsolnay"
+ },
+ {
+  "k": "hungary_gyor",
+  "n": "جور",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   47.684,
+   17.634
+  ],
+  "f": [
+   "البلدة القديمة على الأنهار",
+   "منتجع رابا كويله للمياه الحارة",
+   "حديقة الحيوان"
+  ],
+  "v": "مدينة أنهار بين بودابست وفيينا، بلدتها القديمة أنيقة ومياهها الحارة قريبة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Arpad Pension",
+    "tier": 1,
+    "p": "Ft&nbsp;5500/9800/12700 incl. tax (2014). breakfast Ft&nbsp;",
+    "u": "http://www.travelporthotels.hu/arpadpanzio",
+    "su": "",
+    "ll": [
+     47.69809,
+     17.73012
+    ]
+   },
+   {
+    "n": "Baross Boutique Apartman",
+    "tier": 1,
+    "p": "Apts for max. four people Ft&nbsp;24000",
+    "u": "",
+    "su": "",
+    "ll": [
+     47.68529,
+     17.63433
+    ]
+   },
+   {
+    "n": "Buda Pension",
+    "tier": 1,
+    "p": "Standard room €44, Classic room €60, Superior €70, 'First' s",
+    "u": "http://www.budapanzio.hu/",
+    "su": "",
+    "ll": [
+     47.68148,
+     17.64076
+    ]
+   },
+   {
+    "n": "Amstel Hattyú Inn",
+    "tier": 2,
+    "p": "Apr-Oct (season) Ft&nbsp;13200/17500/22800 all tax incl. (20",
+    "u": "http://amstelhattyu.eu/",
+    "su": "",
+    "ll": [
+     47.69151,
+     17.62362
+    ]
+   },
+   {
+    "n": "Alfa Hotel and",
+    "tier": 2,
+    "p": "Single/double/triple/quad €33/46/58/70 all tax incl.",
+    "u": "http://www.hotelalfa-gyor.hu/",
+    "su": "",
+    "ll": [
+     47.68036,
+     17.64477
+    ]
+   },
+   {
+    "n": "Amarillis Hotel",
+    "tier": 2,
+    "p": "Single/double/triple Ft&nbsp;7400/10200/12800 plus Ft&nbsp;7",
+    "u": "http://www.hotelamarillis.hu/kezdolap",
+    "su": "",
+    "ll": [
+     47.64197,
+     17.61881
+    ]
+   },
+   {
+    "n": "ETO PARK HOTEL Business & Stadium",
+    "tier": 3,
+    "p": "Rooms from €127, Suites from €250",
+    "u": "",
+    "su": "",
+    "ll": [
+     47.69493,
+     17.66397
+    ]
+   },
+   {
+    "n": "Hotel Famulus",
+    "tier": 3,
+    "p": "2014 single/double €90/100, suite 1/2 person €120/130",
+    "u": "http://www.famulushotel.hu/",
+    "su": "",
+    "ll": [
+     47.68944,
+     17.64655
+    ]
+   },
+   {
+    "n": "Hotel Isabell",
+    "tier": 3,
+    "p": "Single/double €80/90 suite €90/113/135. Price of the extra b",
+    "u": "http://www.isabellhotel.hu/",
+    "su": "",
+    "ll": [
+     47.68822,
+     17.62001
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Baby Exhibition",
+    "ll": [
+     47.6887,
+     17.6374
+    ]
+   },
+   {
+    "n": "Galgóczi Elizabeth Memorial Room",
+    "ll": [
+     47.6252,
+     17.6048
+    ]
+   },
+   {
+    "n": "Romer Floris Art and History Museum",
+    "ll": [
+     47.6883,
+     17.6329
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Győr"
+  ],
+  "auto": 1,
+  "q": "Q134494",
+  "arw": "جيور",
+  "t": [
+   4,
+   6,
+   12,
+   18,
+   22,
+   26,
+   28,
+   28,
+   22,
+   16,
+   10,
+   4
+  ],
+  "r": [
+   6,
+   6,
+   7,
+   6,
+   8,
+   7,
+   8,
+   6,
+   7,
+   7,
+   8,
+   7
+  ],
+  "st": "Győr, 1991−2020 normals — Meteorological Service of Hungary (sun 1981-2010)",
+  "u": "https://en.wikipedia.org/wiki/Győr#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Gy%C3%B6r_Raabm%C3%BCndung.jpg/960px-Gy%C3%B6r_Raabm%C3%BCndung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Gy%C3%B6r_Raabm%C3%BCndung.jpg"
+  ],
+  "tg": [
+   "متاحف"
+  ],
+  "imgt": "File:Györ Raabmündung.jpg"
+ },
+ {
+  "k": "hungary_szeged",
+  "n": "سيغيد",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   46.25,
+   20.1667
+  ],
+  "f": [
+   "ممشى نهر تيسا",
+   "قصر رايك",
+   "حمّامات سيغيد الحارة"
+  ],
+  "v": "مدينة مشمسة على نهر تيسا بمبانٍ أنيقة وساحات خضراء.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Balassi Institute College of Aaron Martin",
+    "tier": 1,
+    "p": "Guest rooms: individual placement/dorm Ft&nbsp;2700/2500, st",
+    "u": "https://www.elte.hu/en/student-residence-halls/martonaron/szeged",
+    "su": "",
+    "ll": [
+     46.25423,
+     20.11869
+    ]
+   },
+   {
+    "n": "Berdi-Bene Guesthouse",
+    "tier": 1,
+    "p": "Double rooms for two person Ft&nbsp;14000/room. Double room ",
+    "u": "https://www.berdibenevendeghaz.hu/",
+    "su": "",
+    "ll": [
+     46.21606,
+     20.082
+    ]
+   },
+   {
+    "n": "Madzsar Jozsef College",
+    "tier": 1,
+    "p": "Guest house (apartment) 1 double room with private entrance ",
+    "u": "http://etszk.u-szeged.hu/kollegium.htm",
+    "su": "",
+    "ll": [
+     46.24685,
+     20.17076
+    ]
+   },
+   {
+    "n": "Hotel Bella",
+    "tier": 2,
+    "p": "Single/double Ft&nbsp;10900/15,900, Double with extra/1 apar",
+    "u": "http://www.hotelbella.hu/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Matrix Hotel Szeged",
+    "tier": 2,
+    "p": "Single/double Ft&nbsp;12 300/15 000, extra bed in room Ft&nb",
+    "u": "http://www.matrixhotel.eu",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Tisza",
+    "tier": 3,
+    "p": "May-Sep: apartment for 1/2/3/4 people Ft&nbsp;27 000/31 500/",
+    "u": "http://www.tiszahotel.hu/",
+    "su": "",
+    "ll": [
+     46.25372,
+     20.15042
+    ]
+   },
+   {
+    "n": "Novotel Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://all.accor.com/hotel/2996/index.en.shtml",
+    "su": "",
+    "ll": [
+     46.256,
+     20.1568
+    ]
+   },
+   {
+    "n": "Hunguest Hotel Forrás",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.hunguesthotels.hu/en/hotel/szeged/hunguest_hotel_forras/",
+    "su": "",
+    "ll": [
+     46.2516,
+     20.1607
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Ferenc Mora Art Museum",
+    "ll": [
+     46.2523,
+     20.1521
+    ]
+   },
+   {
+    "n": "Pick Salami and Szeged Paprika Museum",
+    "ll": [
+     46.2567,
+     20.1587
+    ]
+   },
+   {
+    "n": "Gróf-palace",
+    "ll": [
+     46.2563,
+     20.1516
+    ]
+   },
+   {
+    "n": "Town Hall",
+    "ll": [
+     46.2542,
+     20.148
+    ]
+   },
+   {
+    "n": "Water tower",
+    "ll": [
+     46.25775,
+     20.15019
+    ]
+   },
+   {
+    "n": "Reök Palace",
+    "ll": [
+     46.2515,
+     20.1454
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Szeged"
+  ],
+  "auto": 1,
+  "q": "Q81581",
+  "arw": "سيجد",
+  "t": [
+   3,
+   6,
+   12,
+   19,
+   23,
+   27,
+   29,
+   29,
+   24,
+   18,
+   11,
+   4
+  ],
+  "r": [
+   6,
+   6,
+   6,
+   6,
+   8,
+   8,
+   7,
+   6,
+   7,
+   6,
+   6,
+   7
+  ],
+  "st": "Szeged, 1991–2020 — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Szeged#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ferenc_M%C3%B3ra_Museum_2021-03-02%2C_Szeged.jpg/960px-Ferenc_M%C3%B3ra_Museum_2021-03-02%2C_Szeged.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ferenc_M%C3%B3ra_Museum_2021-03-02%2C_Szeged.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "hungary_sopron",
+  "n": "شوبرون",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   47.684,
+   16.583
+  ],
+  "f": [
+   "برج المراقبة",
+   "بحيرة فيرتو",
+   "قصر إسترهازي القريب"
+  ],
+  "v": "بلدة قديمة على حدود النمسا، أزقتها هادئة وقربها بحيرة فيرتو.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Brennberg Children and Youth Camp",
+    "tier": 1,
+    "p": "Six-bed dorm Ft&nbsp;3050 p.p., four-bed dorm Ft&nbsp;3450, ",
+    "u": "http://soprontabor.hu/",
+    "su": "",
+    "ll": [
+     47.67833,
+     16.54266
+    ]
+   },
+   {
+    "n": "Cyclamen Chalets",
+    "tier": 1,
+    "p": "Chalet/night (up to 6/7-8/9-10 persons) Ft&nbsp;16 000/20 00",
+    "u": "http://ciklamenfahazak.hu/",
+    "su": "",
+    "ll": [
+     47.67414,
+     16.51548
+    ]
+   },
+   {
+    "n": "Alpesi Trimmel Guesthouse",
+    "tier": 1,
+    "p": "Room single/double/triple/quad Ft&nbsp;4500/8000/10 000/12 0",
+    "u": "http://szallassopron.hu/",
+    "su": "",
+    "ll": [
+     47.67831,
+     16.56801
+    ]
+   },
+   {
+    "n": "Anna Pansion",
+    "tier": 2,
+    "p": "Single/double Ft&nbsp;7350/10 800 all tax included, + breakf",
+    "u": "http://www.annapanzio.net/annapanzio.php",
+    "su": "",
+    "ll": [
+     47.68242,
+     16.56801
+    ]
+   },
+   {
+    "n": "Atrium Pansion & Wellness",
+    "tier": 2,
+    "p": "(High season-low season-air conditioned room) deluxe single/",
+    "u": "http://www.atriumsopron.hu/",
+    "su": "",
+    "ll": [
+     47.67744,
+     16.59512
+    ]
+   },
+   {
+    "n": "Bástya Pansion",
+    "tier": 2,
+    "p": "Double/four-bed room/five-bed room Ft&nbsp;12 900/19 300/22 ",
+    "u": "http://www.bastyapanzio-sopron.hu/en/index.html",
+    "su": "",
+    "ll": [
+     47.69061,
+     16.59116
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Firewatch Tower",
+    "ll": [
+     47.68674,
+     16.59117
+    ]
+   },
+   {
+    "n": "City Hall",
+    "ll": [
+     47.68652,
+     16.59083
+    ]
+   },
+   {
+    "n": "Storno House museum",
+    "ll": [
+     47.68649,
+     16.59049
+    ]
+   },
+   {
+    "n": "Kossow-House",
+    "ll": [
+     47.68622,
+     16.5902
+    ]
+   },
+   {
+    "n": "Fabricius-House",
+    "ll": [
+     47.68645,
+     16.59052
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sopron"
+  ],
+  "auto": 1,
+  "q": "Q168648",
+  "arw": "شوبرون",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Storno-h%C3%A1z_T%C5%B1ztorony_%C3%A9s_V%C3%A1rosh%C3%A1za.jpg/960px-Storno-h%C3%A1z_T%C5%B1ztorony_%C3%A9s_V%C3%A1rosh%C3%A1za.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Storno-h%C3%A1z_T%C5%B1ztorony_%C3%A9s_V%C3%A1rosh%C3%A1za.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "hungary_veszprem",
+  "n": "فيسبريم وبحيرة بالاتون",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   47.093,
+   17.9138
+  ],
+  "f": [
+   "حي القلعة",
+   "بحيرة بالاتون وبلدة بالاتونفورد",
+   "وادي السرو والممشى"
+  ],
+  "v": "مدينة تلال قريبة من شمال بحيرة بالاتون، أكبر بحيرات وسط أوروبا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Malomvölgy Education and Recreation Centre",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     47.0119,
+     17.9471
+    ]
+   },
+   {
+    "n": "Hotel Jade - Hotel Ezüsthíd",
+    "tier": 2,
+    "p": "Double/triple Ft&nbsp;16800/18000 plus bed Ft&nbsp;5000, Apt",
+    "u": "http://www.hoteljade.hu",
+    "su": "",
+    "ll": [
+     47.0838,
+     17.8974
+    ]
+   },
+   {
+    "n": "Pension Baláca",
+    "tier": 2,
+    "p": "Single/double/triple Ft&nbsp;13400/16800/20200 plus bed Ft&n",
+    "u": "http://www.balacapanzio.hu",
+    "su": "",
+    "ll": [
+     47.0774,
+     17.9024
+    ]
+   },
+   {
+    "n": "Pension Éllő",
+    "tier": 2,
+    "p": "Single/double/tpl Ft&nbsp;10.900/12.800/16.200 included brea",
+    "u": "http://www.ellopanzio.hu",
+    "su": "",
+    "ll": [
+     47.0882,
+     17.9021
+    ]
+   },
+   {
+    "n": "Betekints Hotel and Restaurant",
+    "tier": 3,
+    "p": "Standard single/double Ft&nbsp;25 300/29 000, superior szoba",
+    "u": "http://www.betekints.hu",
+    "su": "",
+    "ll": [
+     47.0979,
+     17.8943
+    ]
+   },
+   {
+    "n": "Hotel Gizella and Restaurant",
+    "tier": 3,
+    "p": "Double room (1 person) Mansard/Standard/Superior Ft&nbsp;14 ",
+    "u": "http://www.hotelgizella.hu",
+    "su": "",
+    "ll": [
+     47.0973,
+     17.9011
+    ]
+   },
+   {
+    "n": "Hotel Villa Medici and Restaurant",
+    "tier": 3,
+    "p": "Standard double (1 person/2 persons) Ft&nbsp;24 400/26 000, ",
+    "u": "http://www.villamedici.hu",
+    "su": "",
+    "ll": [
+     47.0963,
+     17.8954
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Queen Gizella Museum",
+    "ll": [
+     47.0969,
+     17.9026
+    ]
+   },
+   {
+    "n": "Castle Gate (Heroic Gate) and Castle Museum",
+    "ll": [
+     47.0951,
+     17.9054
+    ]
+   },
+   {
+    "n": "House of Arts & the Csikász Gallery",
+    "ll": [
+     47.0956,
+     17.9043
+    ]
+   },
+   {
+    "n": "Vass Collection",
+    "ll": [
+     47.0952,
+     17.9052
+    ]
+   },
+   {
+    "n": "Hungarian Construction Industry Museum - Brick Museum",
+    "ll": [
+     47.0962,
+     17.9033
+    ]
+   },
+   {
+    "n": "Dubniczay House, László Károly collection",
+    "ll": [
+     47.0961,
+     17.9035
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Veszprém"
+  ],
+  "auto": 1,
+  "q": "Q146317",
+  "arw": "فيسبرم",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Veszpr%C3%A9m_castle.jpg/960px-Veszpr%C3%A9m_castle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Veszpr%C3%A9m_castle.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
  }
 ]

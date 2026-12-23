@@ -340,5 +340,1348 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/EDUARDO_MURUCI_-_BAIA_DOS_PORCOS-%28recorte%29.jpg/960px-EDUARDO_MURUCI_-_BAIA_DOS_PORCOS-%28recorte%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "https://commons.wikimedia.org/wiki/File:EDUARDO_MURUCI_-_BAIA_DOS_PORCOS-%28recorte%29.jpg"
   ]
+ },
+ {
+  "k": "brazil_fortaleza",
+  "n": "فورتاليزا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -3.7306,
+   -38.5218
+  ],
+  "f": [
+   "كورنيش بيرا مار",
+   "مدينة الألعاب المائية بيتش بارك",
+   "شواطئ كومبوكو"
+  ],
+  "v": "مدينة شواطئ مشمسة أغلب السنة، وقربها كثبان وقرى ساحلية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Caxambu",
+    "tier": 1,
+    "p": "singles R$ 25.",
+    "u": "",
+    "su": "",
+    "ll": [
+     -3.72336,
+     -38.52461
+    ]
+   },
+   {
+    "n": "Hotel Pousada Pedra do Sal",
+    "tier": 2,
+    "p": "doubles R$ 120",
+    "u": "http://www.ondehospedar.com.br/sob_medida/8956.php",
+    "su": "",
+    "ll": [
+     -3.72022,
+     -38.51381
+    ]
+   },
+   {
+    "n": "La Maison",
+    "tier": 2,
+    "p": "Rates from R$130 in the low season, from R$150 in July, Janu",
+    "u": "http://www.hotellamaison.com.br/",
+    "su": "",
+    "ll": [
+     -3.729,
+     -38.4956
+    ]
+   },
+   {
+    "n": "Ibis Fortaleza",
+    "tier": 2,
+    "p": "R$ 85 single, 109 double. Breakfast R$ 10. Wi-Fi R$ 12/day",
+    "u": "https://all.accor.com/hotel/1142/index.en.shtml",
+    "su": "",
+    "ll": [
+     -3.7241,
+     -38.5075
+    ]
+   },
+   {
+    "n": "Vila Galé",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.vilagale.com/en/hotels/ceara/vila-gale-fortaleza",
+    "su": "",
+    "ll": [
+     -3.7504,
+     -38.448
+    ]
+   },
+   {
+    "n": "Hotel Marina Park",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.marinapark.com.br/",
+    "su": "",
+    "ll": [
+     -3.7197,
+     -38.5297
+    ]
+   },
+   {
+    "n": "Gran Marquise Hotel",
+    "tier": 3,
+    "p": "rates from R$411, \"early booking\" rates (30 days ahead) from",
+    "u": "http://www.granmarquise.com.br",
+    "su": "",
+    "ll": [
+     -3.7236,
+     -38.4845
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Theatro José de Alencar",
+    "ll": [
+     -3.7277,
+     -38.5316
+    ]
+   },
+   {
+    "n": "Estoril",
+    "ll": [
+     -3.71914,
+     -38.51605
+    ]
+   },
+   {
+    "n": "Mercado dos Pinhões",
+    "ll": [
+     -3.72679,
+     -38.51524
+    ]
+   },
+   {
+    "n": "Ponte dos Ingleses (Metálica)",
+    "ll": [
+     -3.7181,
+     -38.5168
+    ]
+   },
+   {
+    "n": "Iracema Statue",
+    "ll": [
+     -3.7203,
+     -38.509
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Fortaleza"
+  ],
+  "auto": 1,
+  "q": "Q43463",
+  "arw": "فورتاليزا",
+  "t": [
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   32,
+   32,
+   32
+  ],
+  "r": [
+   13,
+   14,
+   20,
+   21,
+   16,
+   10,
+   7,
+   3,
+   3,
+   3,
+   3,
+   5
+  ],
+  "st": "Fortaleza (1991–2020 normals, extremes 1931–present) — Brazilian National Institute of Meteorology (INMET)",
+  "u": "https://en.wikipedia.org/wiki/Fortaleza#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Fortaleza%2C_Brazil_%284%29_%28cropped%29.jpg/960px-Fortaleza%2C_Brazil_%284%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Fortaleza%2C_Brazil_%284%29_%28cropped%29.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "brazil_manaus",
+  "n": "ماناوس والأمازون",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -3.1,
+   -60.0167
+  ],
+  "f": [
+   "ملتقى النهرين",
+   "نزل الغابة",
+   "مسرح الأمازون"
+  ],
+  "v": "بوابة غابة الأمازون، رحلات نهرية ونزل وسط الغابة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Pensão Sulista",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.facebook.com/pages/Pensao-Sulista/167651003286365",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Pensao Jangada",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Colonial",
+    "tier": 1,
+    "p": "R$80 for single with breakfast",
+    "u": "https://www.facebook.com/HotelColonialManaus/?rf=1841477752545775",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "São Pedro Palace Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Continental Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Tiwa Amazonas Ecoresort",
+    "tier": 2,
+    "p": "",
+    "u": "https://m.facebook.com/profile.php?id=258182034215147&__tn__=C-R",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Tropical",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.tropicalmanaus.com.br",
+    "su": "",
+    "ll": [
+     -3.06138,
+     -60.10729
+    ]
+   },
+   {
+    "n": "Seringal Hotel",
+    "tier": 3,
+    "p": "R$208",
+    "u": "http://www.seringalhotel.online/",
+    "su": "",
+    "ll": [
+     -3.12918,
+     -60.02262
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Teatro Amazonas",
+    "ll": [
+     -3.13027,
+     -60.02328
+    ]
+   },
+   {
+    "n": "Museu da Casa Eduardo Ribeiro",
+    "ll": [
+     -3.13078,
+     -60.02518
+    ]
+   },
+   {
+    "n": "Mercado Municipal Adolpho Lisboa",
+    "ll": [
+     -3.13995,
+     -60.02355
+    ]
+   },
+   {
+    "n": "Palácio Rio Negro",
+    "ll": [
+     -3.1351,
+     -60.0168
+    ]
+   },
+   {
+    "n": "Praca Heliodoro Balbi",
+    "ll": [
+     -3.13537,
+     -60.02116
+    ]
+   },
+   {
+    "n": "Palacete Provincial",
+    "ll": [
+     -3.1356,
+     -60.02101
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Manaus"
+  ],
+  "auto": 1,
+  "q": "Q40236",
+  "arw": "ماناوس",
+  "t": [
+   31,
+   31,
+   31,
+   31,
+   32,
+   32,
+   33,
+   34,
+   34,
+   34,
+   33,
+   32
+  ],
+  "r": [
+   19,
+   18,
+   19,
+   18,
+   16,
+   10,
+   7,
+   6,
+   6,
+   8,
+   10,
+   15
+  ],
+  "st": "Manaus (1991–2020 normals, extremes 1872–present) — Instituto Nacional de Meteorologia",
+  "u": "https://en.wikipedia.org/wiki/Manaus#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Manaus_amazonas.jpg/960px-Manaus_amazonas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Manaus_amazonas.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "brazil_florianopolis",
+  "n": "فلوريانوبوليس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -27.5717,
+   -48.6256
+  ],
+  "f": [
+   "شواطئ الجزيرة",
+   "بحيرة كونسيساو",
+   "كثبان جواكينا"
+  ],
+  "v": "جزيرة شواطئ كثيرة في الجنوب، مرتبة وهادئة خارج الموسم.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Bruggemann",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Pousada Colinas da Lagoa",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.pousadacolinasdalagoa.com.br/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Pousada Bangalos da Mole",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.oyorooms.com/br/104679/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Ibis Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.ibis.com.br",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Joaquina Beach Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.joaquinabeachhotel.com.br",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Maratea Mare Hotel",
+    "tier": 2,
+    "p": "R$99 in low season",
+    "u": "http://www.hotelmaratea.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Costão do Santinho",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.costao.com.br",
+    "su": "",
+    "ll": [
+     -27.4652,
+     -48.3808
+    ]
+   },
+   {
+    "n": "Novotel Florianópolis Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://all.accor.com/hotel/5947/index.en.shtml",
+    "su": "",
+    "ll": [
+     -27.58642,
+     -48.55054
+    ]
+   },
+   {
+    "n": "Hotel Boutique Quinta das Videiras",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.quintadasvideiras.com",
+    "su": "",
+    "ll": [
+     -27.60086,
+     -48.46838
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Cruz e Sousa Palace",
+    "ll": [
+     -27.59556,
+     -48.54861
+    ]
+   },
+   {
+    "n": "Municipal Market",
+    "ll": [
+     -27.59739,
+     -48.55264
+    ]
+   },
+   {
+    "n": "Hercílio Luz Bridge",
+    "ll": [
+     -27.5935,
+     -48.5649
+    ]
+   },
+   {
+    "n": "Lagoa da Conceição",
+    "ll": [
+     -27.59715,
+     -48.45301
+    ]
+   },
+   {
+    "n": "Ribeirão da Ilha",
+    "ll": [
+     -27.72068,
+     -48.56475
+    ]
+   },
+   {
+    "n": "Teatro Álvaro de Carvalho",
+    "ll": [
+     -27.59568,
+     -48.54833
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Florianopolis"
+  ],
+  "auto": 1,
+  "q": "Q132997",
+  "arw": "فلوريانوبوليس",
+  "t": [
+   29,
+   30,
+   29,
+   27,
+   24,
+   22,
+   21,
+   22,
+   22,
+   24,
+   26,
+   28
+  ],
+  "r": [
+   16,
+   15,
+   14,
+   9,
+   9,
+   7,
+   9,
+   7,
+   11,
+   13,
+   13,
+   12
+  ],
+  "st": "Florianópolis (1991–2020 normals, extremes 1961–present)) — Instituto Nacional de Meteorologia",
+  "u": "https://en.wikipedia.org/wiki/Florianópolis#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Morro_da_Cruz%2C_Florian%C3%B3polis_-_SC%2C_Brazil_-_panoramio_%28cropped%29.jpg/960px-Morro_da_Cruz%2C_Florian%C3%B3polis_-_SC%2C_Brazil_-_panoramio_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Morro_da_Cruz%2C_Florian%C3%B3polis_-_SC%2C_Brazil_-_panoramio_%28cropped%29.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "تسوق"
+  ]
+ },
+ {
+  "k": "brazil_natal",
+  "n": "ناتال",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -5.795,
+   -35.2089
+  ],
+  "f": [
+   "كثبان جينيبابو",
+   "شاطئ بونتا نيغرا",
+   "سنوركل ماراكاجاو"
+  ],
+  "v": "كثبان رملية وشواطئ وجولات عربات الرمل.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Pousada Maravista",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Esmeralda Praia Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.esmeraldapraiahotel.com.br/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Pestana Natal Beach Resort",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.pestana.com/hotels/en/hotels/southamerica/NatalHotels/Natal/Home/PestanaNatal.htm",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Natal"
+  ],
+  "auto": 1,
+  "q": "Q131620",
+  "arw": "ناتال",
+  "t": [
+   30,
+   31,
+   31,
+   30,
+   30,
+   29,
+   28,
+   29,
+   29,
+   30,
+   30,
+   30
+  ],
+  "r": [
+   7,
+   8,
+   13,
+   16,
+   15,
+   18,
+   16,
+   12,
+   8,
+   5,
+   4,
+   5
+  ],
+  "st": "Natal, Rio Grande do Norte (1991–2020 normals, extremes 1931–1970 and 1983–prese — Instituto Nacional de Meteorologia",
+  "u": "https://en.wikipedia.org/wiki/Natal,_Rio_Grande_do_Norte#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alex_Regis_Morro_do_Careca_Ponta_Negra_Natal_RN_%2840261556354%29.jpg/960px-Alex_Regis_Morro_do_Careca_Ponta_Negra_Natal_RN_%2840261556354%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Alex_Regis_Morro_do_Careca_Ponta_Negra_Natal_RN_%2840261556354%29.jpg"
+  ],
+  "tg": [
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "brazil_curitiba",
+  "n": "كوريتيبا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -25.4167,
+   -49.25
+  ],
+  "f": [
+   "الحديقة النباتية",
+   "قطار سيرا دو مار",
+   "متحف أوسكار نيماير"
+  ],
+  "v": "مدينة خضراء منظمة، وقطارها الجبلي من أجمل رحلات القطار في البلاد.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Deville Curitiba",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.deville.com.br/hotel-deville-business-curitiba",
+    "su": "",
+    "ll": [
+     -25.43442,
+     -49.27725
+    ]
+   },
+   {
+    "n": "Pestana Curitiba Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.pestana.com/br/hotel/pestana-curitiba",
+    "su": "",
+    "ll": [
+     -25.43711,
+     -49.2796
+    ]
+   },
+   {
+    "n": "Bourbon Curitiba Convention Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.bourbon.com.br/hotel/bourbon-curitiba",
+    "su": "",
+    "ll": [
+     -25.43053,
+     -49.27343
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Jerusalem Fountain",
+    "ll": [
+     -25.45213,
+     -49.30454
+    ]
+   },
+   {
+    "n": "Memory Fountain",
+    "ll": [
+     -25.42747,
+     -49.27349
+    ]
+   },
+   {
+    "n": "Maria Lata D'Água Fountain",
+    "ll": [
+     -25.42975,
+     -49.27033
+    ]
+   },
+   {
+    "n": "Arab Memorial",
+    "ll": [
+     -25.42333,
+     -49.26841
+    ]
+   },
+   {
+    "n": "Curitiba Memorial",
+    "ll": [
+     -25.42772,
+     -49.27272
+    ]
+   },
+   {
+    "n": "Mocinhas da Cidade Fountain",
+    "ll": [
+     -25.431,
+     -49.27717
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Curitiba"
+  ],
+  "auto": 1,
+  "q": "Q4361",
+  "arw": "كوريتيبا",
+  "t": [
+   26,
+   27,
+   26,
+   24,
+   21,
+   20,
+   20,
+   22,
+   22,
+   24,
+   25,
+   26
+  ],
+  "r": [
+   15,
+   13,
+   12,
+   7,
+   8,
+   7,
+   7,
+   6,
+   9,
+   11,
+   10,
+   12
+  ],
+  "st": "Curitiba (1991–2020 normals, extremes 1885–present) — Instituto Nacional de Meteorologia",
+  "u": "https://en.wikipedia.org/wiki/Curitiba#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Tangu%C3%A1_Curitiba.jpg/960px-Tangu%C3%A1_Curitiba.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Tangu%C3%A1_Curitiba.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "brazil_salvador",
+  "n": "سلفادور",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -12.9801,
+   -38.4824
+  ],
+  "f": [
+   "حي بيلورينيو الملون",
+   "مصعد لاسيردا",
+   "شاطئ بورتو دا بارا"
+  ],
+  "v": "مدينة ساحلية ملونة، بلدتها التاريخية على قائمة اليونسكو.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Albergue da Lucia",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.facebook.com/pages/category/Hostel/Albergue-da-Lucia-1140594839353026/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Open House",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.openhousebarra.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Ibis Salvador Rio Vermelho",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.accorhotels.com.br",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Pousada Rancho Fundo",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.pousada-rancho-fundo.com",
+    "su": "",
+    "ll": [
+     -12.81883,
+     -38.26008
+    ]
+   },
+   {
+    "n": "Pousada Poesia Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.pousadapoesiahotel.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Bahia Othon Palace Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.othon.com.br/hotel/salvador/bahia-othon-palace/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Aram Yami",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hotelaramyami.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Zank Hotel Boutique",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.zankhotel.com.br",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Casa do Amarelindo",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.casadoamarelindo.com",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Museu Afro-Brasileiro",
+    "ll": [
+     -12.97252,
+     -38.51002
+    ]
+   },
+   {
+    "n": "Largo do Pelourinho",
+    "ll": [
+     -12.97132,
+     -38.50831
+    ]
+   },
+   {
+    "n": "Mercado Modelo",
+    "ll": [
+     -12.97293,
+     -38.51397
+    ]
+   },
+   {
+    "n": "Solar do Unhão",
+    "ll": [
+     -12.98232,
+     -38.5203
+    ]
+   },
+   {
+    "n": "Farol da Barra",
+    "ll": [
+     -13.01036,
+     -38.53291
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Salvador"
+  ],
+  "auto": 1,
+  "q": "Q36947",
+  "arw": "سلفادور (باهيا)",
+  "t": [
+   31,
+   31,
+   31,
+   30,
+   28,
+   27,
+   27,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "r": [
+   9,
+   9,
+   11,
+   16,
+   18,
+   19,
+   18,
+   16,
+   11,
+   8,
+   8,
+   7
+  ],
+  "st": "Salvador (Bahia) 1991–2020 normals, extremes 1911–present — Instituto Nacional de Meteorologia",
+  "u": "https://en.wikipedia.org/wiki/Salvador,_Bahia#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Salvador_BA_%28cropped%29_2.jpg/960px-Salvador_BA_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Salvador_BA_%28cropped%29_2.jpg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "brazil_saopaulo",
+  "n": "ساو باولو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -23.55,
+   -46.6333
+  ],
+  "f": [
+   "حديقة إيبيرابويرا",
+   "شارع باوليستا",
+   "متحف كرة القدم"
+  ],
+  "v": "أكبر مدن البرازيل ومحطة الوصول، متاحف وتسوق وجالية عربية كبيرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Banri Hotel",
+    "tier": 1,
+    "p": "R$170-200",
+    "u": "https://api.whatsapp.com/send/?phone=5511996708877",
+    "su": "",
+    "ll": [
+     -23.5574,
+     -46.6349
+    ]
+   },
+   {
+    "n": "Hotel Calstar",
+    "tier": 1,
+    "p": "R$200-300",
+    "u": "https://www.hotelcalstar.com.br/",
+    "su": "",
+    "ll": [
+     -23.546,
+     -46.6459
+    ]
+   },
+   {
+    "n": "Hotel Cápsula São Paulo",
+    "tier": 1,
+    "p": "R$100-200",
+    "u": "https://www.capsulahotel.com.br/",
+    "su": "",
+    "ll": [
+     -23.5521,
+     -46.6577
+    ]
+   },
+   {
+    "n": "Dublin Hotel",
+    "tier": 2,
+    "p": "R$350-400",
+    "u": "https://www.instagram.com/hoteldublinsp/",
+    "su": "",
+    "ll": [
+     -23.5339,
+     -46.6597
+    ]
+   },
+   {
+    "n": "H3 Hotel Paulista",
+    "tier": 2,
+    "p": "R$300-350",
+    "u": "https://www.facebook.com/h3hotelpaulista/",
+    "su": "",
+    "ll": [
+     -23.5582,
+     -46.6496
+    ]
+   },
+   {
+    "n": "Hotel Augusta Boulevard",
+    "tier": 2,
+    "p": "R$400-500",
+    "u": "https://hotelaugustaboulevard.com.br/",
+    "su": "",
+    "ll": [
+     -23.5528,
+     -46.6539
+    ]
+   },
+   {
+    "n": "INNSiDE by Meliá São Paulo Higienópolis",
+    "tier": 3,
+    "p": "R$600-700",
+    "u": "https://www.melia.com/pt/hoteis/brasil/sao-paulo/hotel-sao-paulo-higienopolis-by-melia",
+    "su": "",
+    "ll": [
+     -23.5449,
+     -46.656
+    ]
+   },
+   {
+    "n": "The Park Hall Flat",
+    "tier": 3,
+    "p": "R$600-700",
+    "u": "https://theparkhall.com.br/",
+    "su": "",
+    "ll": [
+     -23.5425,
+     -46.6595
+    ]
+   },
+   {
+    "n": "Slaviero Downtown São Paulo",
+    "tier": 3,
+    "p": "R$600-800",
+    "u": "https://www.slavierohoteis.com.br/hoteis/slaviero-downtown-sao-paulo",
+    "su": "",
+    "ll": [
+     -23.5448,
+     -46.6444
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Luz Garden",
+    "ll": [
+     -23.5325,
+     -46.6357
+    ]
+   },
+   {
+    "n": "Memória Square",
+    "ll": [
+     -23.5478,
+     -46.6396
+    ]
+   },
+   {
+    "n": "Minhocão",
+    "ll": [
+     -23.5433,
+     -46.6478
+    ]
+   },
+   {
+    "n": "República Square",
+    "ll": [
+     -23.5429,
+     -46.6424
+    ]
+   },
+   {
+    "n": "Sé Square",
+    "ll": [
+     -23.5504,
+     -46.633
+    ]
+   },
+   {
+    "n": "Anhangabaú Valley",
+    "ll": [
+     -23.5458,
+     -46.6367
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/São_Paulo"
+  ],
+  "auto": 1,
+  "q": "Q174",
+  "arw": "ساو باولو",
+  "t": [
+   29,
+   29,
+   28,
+   27,
+   23,
+   23,
+   23,
+   25,
+   25,
+   27,
+   27,
+   28
+  ],
+  "r": [
+   17,
+   14,
+   13,
+   6,
+   6,
+   5,
+   4,
+   4,
+   7,
+   10,
+   11,
+   13
+  ],
+  "st": "São Paulo (Mirante de Santana), elevation , (1991–2020 normals, extremes 1943–pr — Instituto Nacional de Meteorologia (sun 1981–2010;",
+  "u": "https://en.wikipedia.org/wiki/São_Paulo#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_02.jpg/960px-Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_02.jpg"
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "brazil_maceio",
+  "n": "ماسيو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -9.6658,
+   -35.735
+  ],
+  "f": [
+   "برك باجوسارا الطبيعية",
+   "شاطئ غونغا",
+   "ساحل ماراغوجي"
+  ],
+  "v": "ساحل بمياه فيروزية وشعاب وبرك طبيعية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Pousada Gogó da Ema",
+    "tier": 2,
+    "p": "Double room:",
+    "u": "http://www.hotelgogodaema.com.br",
+    "su": "",
+    "ll": [
+     -9.66321,
+     -35.69674
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Maceió"
+  ],
+  "auto": 1,
+  "q": "Q168888",
+  "arw": "ماسايو",
+  "t": [
+   31,
+   31,
+   32,
+   31,
+   30,
+   28,
+   28,
+   28,
+   28,
+   30,
+   31,
+   31
+  ],
+  "r": [
+   9,
+   7,
+   10,
+   16,
+   18,
+   22,
+   23,
+   20,
+   13,
+   7,
+   5,
+   6
+  ],
+  "st": "Maceió (1981–2010, extremes 1961–present) — Instituto Nacional de Meteorologia",
+  "u": "https://en.wikipedia.org/wiki/Maceió#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Praia_de_Ipioca_-_Macei%C3%B3_-_Alagoas_%2811394603505%29.jpg/960px-Praia_de_Ipioca_-_Macei%C3%B3_-_Alagoas_%2811394603505%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Praia_de_Ipioca_-_Macei%C3%B3_-_Alagoas_%2811394603505%29.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "brazil_gramado",
+  "n": "غرامادو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -29.38,
+   -50.87
+  ],
+  "f": [
+   "البحيرة السوداء",
+   "متنزه كاراكول وشلاله",
+   "شوارع الزهور"
+  ],
+  "v": "بلدة جبلية بطابع أوروبي، من أشهر وجهات شهر العسل عند البرازيليين.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Recanto da Serra",
+    "tier": 2,
+    "p": "R$327",
+    "u": "https://www.recantodaserra.com.br/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Cabanas Tio Chico",
+    "tier": 2,
+    "p": "R$60",
+    "u": "https://www.facebook.com/Hotel-Cabanas-Tio-Chico-217350275051762/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Pousada Colina de Pedra",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.colinadepedra.com.br/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Gramado"
+  ],
+  "auto": 1,
+  "q": "Q694833",
+  "arw": "جرامودا",
+  "t": [
+   26,
+   25,
+   23,
+   20,
+   18,
+   17,
+   17,
+   18,
+   19,
+   21,
+   23,
+   23
+  ],
+  "r": null,
+  "st": "Gramado — }}",
+  "u": "https://en.wikipedia.org/wiki/Gramado#Climate",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/GRAMADO_-_RIO_GRANDE_DO_SUL_-_BRASIL_BY_AUGUSTO_JANISCKI_JUNIOR_%2814281900109%29.jpg/960px-GRAMADO_-_RIO_GRANDE_DO_SUL_-_BRASIL_BY_AUGUSTO_JANISCKI_JUNIOR_%2814281900109%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:GRAMADO_-_RIO_GRANDE_DO_SUL_-_BRASIL_BY_AUGUSTO_JANISCKI_JUNIOR_%2814281900109%29.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "brazil_lencoismaranhenses",
+  "n": "لينسويس مارانهينسيس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   -2.5333,
+   -43.1167
+  ],
+  "f": [
+   "بحيرات بين الكثبان",
+   "جولات جيب",
+   "بلدة باريرينياس والنهر"
+  ],
+  "v": "كثبان بيضاء بينها بحيرات مياه أمطار صافية، أجملها من يونيو إلى سبتمبر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lençóis_Maranhenses"
+  ],
+  "auto": 1,
+  "q": "Q647777",
+  "arw": "منتزه لينسويس مارنيانسيس الوطني",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Len%C3%A7%C3%B3is_Maranhenses_2018.jpg/960px-Len%C3%A7%C3%B3is_Maranhenses_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Len%C3%A7%C3%B3is_Maranhenses_2018.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
  }
 ]
