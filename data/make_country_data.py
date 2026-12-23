@@ -37,8 +37,12 @@ def out(name,o):
   with open(os.path.join(OUT,name),"w",encoding="utf-8",newline="\n") as f:f.write(t)
   return hashlib.sha256(t.encode()).hexdigest()[:10]
 LIGHT={};DV={}
+CT=rd("categories.json")  # تصنيفات المناطق: حرف لكل تصنيف، والأهم أولًا (الأسماء في CATN داخل ui_addon.html)
 for c,L in REG.items():
-  for r in L:climate(r)
+  for r in L:
+    climate(r)
+    if CT.get(r["k"]):r["ct"]=CT[r["k"]]
+    else:print("بلا تصنيف",r["k"])
   skip=[r["k"] for r in L if not r.get("t") and not r.get("city")]  # بلا مناخ: لا تُعرض حتى يكتمل
   if skip:print("بلا مناخ، لم تُنشر:",*skip)
   L=[r for r in L if r["k"] not in skip];s=SLUG[c];ks=[r["k"] for r in L]
@@ -48,7 +52,7 @@ for c,L in REG.items():
   DV[c]=[s,out(s+".json",{"r":L,"o":pick(O),"od":O.get("_date",""),"w":pick(W),"p":hot,"a":air}),
          out(s+".fl.json",{"date":F.get("_date",""),"f":{k:v for k,v in F.items() if k[0]!="_" and k.split("-")[1] in dst}})]
   # الفهرس: ما تحتاجه الرئيسية والمفضلة قبل فتح الدولة (من الفعاليات: الشهر فقط)
-  LIGHT[c]=[{k:v for k,v in(("k",r["k"]),("n",r["n"]),("city",r.get("city")),("img",r["img"][:1] if r.get("img") else None),("ev",[[e[0]] for e in r.get("ev",[])])) if v} for r in L]
+  LIGHT[c]=[{k:v for k,v in(("k",r["k"]),("n",r["n"]),("city",r.get("city")),("ct",r.get("ct")),("img",r["img"][:1] if r.get("img") else None),("ev",[[e[0]] for e in r.get("ev",[])])) if v} for r in L]
 for p in glob.glob(os.path.join(OUT,"*.json")):
   if os.path.basename(p) not in keep:os.remove(p)
 with open(os.path.join(ROOT,"country_data.html"),"w",encoding="utf-8",newline="\n") as f:

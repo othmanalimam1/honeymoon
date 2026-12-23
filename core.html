@@ -383,7 +383,7 @@ function openRegion(c,i){const r=REG[c][i],g=regData(r),y=+$("#year").value,loc=
   <p class="legend">ملخص بأسلوبنا من آراء ومراجعات منشورة: ${r.src.map((u,j)=>`<a href="${u}" target="_blank">مصدر ${j+1}</a>`).join(" · ")}</p>`:`<p class="legend">${r.auto?`${r.tx?`الوصف ملخص بأسلوبنا. اقرأ المزيد في <a href="https://ar.wikipedia.org/wiki/${encodeURIComponent(r.arw)}" target="_blank">ويكيبيديا</a>. `:`الوصف من <a href="https://ar.wikipedia.org/wiki/${encodeURIComponent(r.arw)}" target="_blank">ويكيبيديا العربية</a> (CC BY-SA). `}المنطقة مجمّعة آليًا من مصادر مفتوحة. `:""}لم نجمع آراء الزوار لهذه المنطقة بعد.</p>`;
  $("#dbody").innerHTML=`<p><a href="#" onclick="openCountry('${c}');return false">→ رجوع إلى مناطق ${c}</a></p>
  ${g.img?`<div class="hero" style="background-image:url('${g.img[0]}')"></div><div class="credit">📷 ويكيميديا كومنز — <a href="${g.img[1]}" target="_blank">المصدر والترخيص</a></div>`:""}
- <h3 class="sec">${ic("star")}بماذا تتميز</h3><ul class="ev">${r.f.map(x=>`<li>${x}</li>`).join("")}</ul>
+ ${ctTags(r)}<h3 class="sec">${ic("star")}بماذا تتميز</h3><ul class="ev">${r.f.map(x=>`<li>${x}</li>`).join("")}</ul>
  <h3 class="sec">${ic("leaf")}الأجواء وكلام الناس</h3><p>${r.v}</p>${op}
  ${r.hl?`<h3 class="sec">${ic("leaf")}الحلال والصلاة</h3><p>${r.hl}</p>`:""}${r.tr?`<h3 class="sec">${ic("pin")}الوصول والتنقل</h3><p>${r.tr}</p>`:""}
  <h3 class="sec">${ic("sun")}المناخ على مدار سنة ${y}م</h3>

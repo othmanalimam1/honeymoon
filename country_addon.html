@@ -108,7 +108,7 @@ function countryPage(c){const R=REG[c],Ls=D.map((d,i)=>[d,i]).filter(([d])=>d.c=
  <div class="mf">${LAY.map(([k,n,col])=>`<label><input type="checkbox" value="${k}" checked><span class="sw" style="background:${col}"></span>${n}</label>`).join("")}</div>
  <div class="mapwrap"><div id="cmap"></div><button class="maplock" onclick="this.remove();CMAP&&CMAP.dragging.enable()"><span>اضغط لتحريك الخريطة</span></button></div>
  <h3 class="sec">${ic("leaf")}المطاعم الحلال</h3>${cHalal(c)}
- <h3 class="sec">🗂️ ${R?"المناطق السياحية":"الوجهات"}</h3><div class="rgrid">${R?R.map((r,i)=>{const g=regData(r);return`<div class="card" onclick="openPage('region','${c}',${i})">
+ <h3 class="sec">🗂️ ${R?"المناطق السياحية":"الوجهات"}</h3>${R&&R.length>4?catBar("",new Set(R.flatMap(r=>[...(r.ct||"")]))):""}<div class="rgrid">${R?R.map((r,i)=>{const g=regData(r);return`<div class="card" data-ct="${r.ct||""}" onclick="openPage('region','${c}',${i})">
   <div class="ph" style="background-image:url('${(g.img||[""])[0]}')"></div><div class="bd"><h3>${r.n}</h3><div class="why">${r.v}</div>
   <span class="tag best">⭐ ${g.best.map(b=>GM[b-1]).slice(0,3).join("، ")}</span></div></div>`}).join("")
  :Ls.map(([d,i])=>`<div class="card" onclick="openPage('city',${i})"><div class="ph" style="background-image:url('${(IMG[d.n]||[""])[0]}')"></div>
