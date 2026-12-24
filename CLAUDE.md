@@ -11,7 +11,7 @@
 - `detailPage` تنسخ المحتوى كنص HTML، فاربط الأحداث على `document` وليس على العنصر نفسه.
 - المعاينة المحلية تحتاج سيرفر (`python -m http.server`)، ولا يكفي فتح الملف مباشرة.
 - **مولّدة، لا تُعدَّل يدويًا:** `index.html` و`country_data.html` ومجلد `d/`. عند تعارض git أعد بناءها. تصحيح بياناتها يكون في `data/make_country_data.py`.
-- `simple_addon.html` (آخر إضافة): الوضع البسيط لتوتة (`rahhal_simple`، أو الرابط `#simple`). صفحاته `smCountry` و`smRegion` بدل الكاملة إلا إذا كان `full` في `STK`، والمزاج في `MOOD`، والأمنيات في `rahhal_wish` (والمستلمة عبر `#w=` في `rahhal_wish_in`).
+- `simple_addon.html` (آخر إضافة): الوضع البسيط لتوتة، وهو الأساسي (`rahhal_simple` = 0 للوضع العادي، والرابط `#simple` يرجعه)، والترحيبة في `HI` والكلمات في `LV`. صفحاته `smCountry` و`smRegion` بدل الكاملة إلا إذا كان `full` في `STK`، والمزاج في `MOOD`، والأمنيات في `rahhal_wish` (والمستلمة عبر `#w=` في `rahhal_wish_in`).
 - `prints_addon.html`: اختيار الاثنين والذكريات بقلبين (أزرق لموني وأحمر لتوتة) وثيم «تذكرة سفر» الموحّد (المتغيرات في `:root`). الاختيارات في `rahhal_picks` والذكريات في `rahhal_mem`، وصورها في IndexedDB `rahhal-mem`. القلوب تُربط بـ`pointerup` لأن اللمس بإصبعين معًا لا يولّد `click` للثاني.
 - `data/`: سكربتات الجلب وملفات JSON. التحديث اليومي والأسبوعي يعمل في GitHub Actions بلا توكنز.
 

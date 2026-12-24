@@ -1921,6 +1921,7 @@ rcHome();$("#grid").after($(".hint"));if($("#offl"))$(".hint").after($("#offl"))
 .sm #nav :is([data-v=map],[data-v=cmp],[data-v=fav]){display:none}.sm #nav [data-v=wish]{display:flex}
 .sm:not(.sma) #grid>.card:nth-child(n+9){display:none}
 .smd{margin:18px 16px}.smd h2{margin:0 0 10px;font-size:20px;line-height:1.5}
+.smt2{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}.smt2 h2{margin:0}.smt2 .fln{flex:none;font-size:14px;color:var(--mute);padding:0}
 .smg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.smg button{min-height:56px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-size:16px;font-weight:700;cursor:pointer}.smg button[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}
 .smr{display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:center;width:100%;margin-top:10px;padding:0;border:0;background:none;color:var(--ink);font:inherit;line-height:1.6;text-align:start;cursor:pointer}.smr .im{height:88px;border-radius:12px;background:var(--soft) center/cover no-repeat}.smr b{display:block;font-size:17px}.smr small{display:block;font-size:14px;color:var(--mute)}.smr span span{display:block;font-size:15px}
 .smw{display:block;width:100%;min-height:48px;margin:12px 0 0;padding:0 14px;border:1px solid var(--pri);border-radius:12px;background:#fff;color:var(--pri);font:inherit;font-weight:700;cursor:pointer}
@@ -1933,18 +1934,35 @@ rcHome();$("#grid").after($(".hint"));if($("#offl"))$(".hint").after($("#offl"))
 .smn{margin:4px 0 8px;padding:10px 12px;border-radius:12px;background:var(--soft);font-size:14px;line-height:1.7}
 .smk{margin:0;font-size:15px;line-height:1.7}.smk div{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line)}.smk div:first-child{border-top:0}.smk dt{color:var(--mute)}.smk dd{margin:0}
 .smq{margin:0 0 20px}.smq .smr{margin:0 0 4px}.rgrid.smc{grid-template-columns:1fr 1fr;gap:10px}.rgrid.smc .card{border-top:0}.rgrid.smc .ph{height:120px}.rgrid.smc .why{-webkit-line-clamp:2}
+/* كلمة حلوة بين السطور، والترحيبة */
+.lv{display:flex;align-items:center;gap:8px;margin:16px 0;color:var(--pri);font-size:16px;font-weight:600;line-height:1.7}.lv svg{flex:none;width:18px;height:16px;fill:currentColor}#smend .lv{justify-content:center}
+#hi{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;overflow:hidden;background:linear-gradient(160deg,#d81f57,#a50f3f);color:#fff}
+#hi::backdrop{background:#a50f3f}#hi .hib{position:relative;z-index:1;height:100%;max-width:440px;margin:0 auto;padding:24px 24px calc(24px + env(safe-area-inset-bottom));display:grid;grid-template-rows:1fr auto;gap:16px;overflow:auto}
+#hi .hic{align-self:center;text-align:center}#hi h2{margin:0 0 10px;font-size:32px;font-weight:800;line-height:1.45;outline:0}#hi p{margin:0 auto;max-width:310px;font-size:18px;line-height:1.8}#hi .hil{margin-top:18px;font-weight:700}
+#hi .hin{display:inline-grid;place-items:center;width:44px;height:44px;margin-bottom:14px;border-radius:50%;background:#fff;color:#a50f3f;font-size:20px;font-weight:800}
+#hi .hig{display:grid;gap:4px}#hi .hiy{min-height:54px;border:0;border-radius:14px;background:#fff;color:#a50f3f;font:inherit;font-size:18px;font-weight:800;cursor:pointer}#hi .hix{min-height:48px;border:0;background:none;color:#fff;font:inherit;font-size:16px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+#hi button:focus-visible{outline:3px solid #fff;outline-offset:3px}#hi .fht{font-size:130px;margin-bottom:12px;--ho:#a50f3f}#hi .fht .fb{color:#fff}
+#hi .fly{position:absolute;inset:0;pointer-events:none}.fly svg{position:absolute;bottom:-60px;fill:#ffb3c7;opacity:0;animation:fly var(--t) linear var(--w) infinite;will-change:transform}
+@keyframes fly{0%{opacity:0;transform:translate(0,0) rotate(-12deg)}12%{opacity:.5}50%{transform:translate(var(--x),-55vh) rotate(12deg)}85%{opacity:.4}100%{opacity:0;transform:translate(0,-112vh) rotate(-10deg)}}
+@media(prefers-reduced-motion:reduce){.fly svg{animation:none;opacity:.35;bottom:var(--s)}}
 </style>
 <script>
 /* ===== الوضع البسيط =====
-   rahhal_simple="1" يشغّله في هذا الجوال، والرابط ‎#simple يشغّله مباشرة. الأمنيات في rahhal_wish: [مفتاح المنطقة، النوع، النص]، والمستلمة في rahhal_wish_in.
+   هو الأساسي، وrahhal_simple="0" يعني أن صاحب الجوال اختار الوضع العادي. الرابط ‎#simple يرجعه. الأمنيات في rahhal_wish: [مفتاح المنطقة، النوع، النص]، والمستلمة في rahhal_wish_in.
    يخفي أدوات التخطيط والمصادر والخرائط والأسعار، وتبقى التأشيرة والحلال والشهور والتنبيهات مختصرة، و«كل التفاصيل» يفتح الصفحة الكاملة. */
 if(location.hash==="#simple"){jset("rahhal_simple",1);history.replaceState(null,"",location.pathname+location.search);}
-const SM=(()=>{try{return localStorage.getItem("rahhal_simple")==="1"}catch(e){return false}})();
+const SM=(()=>{try{return localStorage.getItem("rahhal_simple")!=="0"}catch(e){return true}})();
 window.addEventListener("hashchange",()=>{if(location.hash==="#simple")location.reload();});
 let WSH=jget("rahhal_wish",[]);
 const smHeart='<svg viewBox="0 0 100 90" aria-hidden="true"><use href="#fps"/></svg>',wHas=(k,t)=>WSH.some(w=>w[0]===k&&w[2]===t);
 const smX=(k,y,t)=>`<button type="button" class="smx" data-wk="${k}" data-wy="${y}" data-wt="${esc(t)}" aria-pressed="${wHas(k,t)}" aria-label="أبغى هذا: ${esc(t)}">${smHeart}</button>`;
 const smFav=n=>`<button type="button" class="smb" data-wf="${esc(n)}" aria-pressed="${FAV.has(n)}">${smHeart}<span>${FAV.has(n)?"في أمنياتي":"أبغى أروح هنا"}</span></button>`;
+/* ---- كلام خفيف من موني: h تحت اسم التطبيق (جملة لكل يوم، وتتبدل مع المزاج)، وسطر واحد في كل صفحة، وثابت لنفس الصفحة حتى ما يتغير كل مرة ---- */
+const LV={h:["وين ما نروح، أنتِ وجهتي","أحلى رحلة هي اللي معك","توتة، أنتِ أحلى من كل مكان","قلبي اختارك، والباقي عليك","معك كل مكان يحلى"],
+c:["أحلى ما في الرحلة إنك فيها","أي مكان معك يصير وجهة","موني يتخيلك هنا من الحين"],
+r:["وأحلى منظر هنا؟ موني يقول أنتِ","يدك بيده، والباقي تفاصيل","مكان يستاهل صورة لكم سوا","تختارين المكان، وهو اختارك من زمان","كل يوم معك عنده شهر عسل"],
+m:{"بحر":"البحر حلو، وموني يشوفك أحلى","جبال وبرود":"والبرد عذر حلو عشان يمسك يدك","دلال وهدوء":"تستاهلين الدلال كله","مغامرة":"يروح معك لآخر الدنيا"}};
+const lv=t=>`<p class="lv">${smHeart}<span>${t}</span></p>`,lvOf=(L,k)=>lv(L[[...k].reduce((a,x)=>a+x.charCodeAt(0),0)%L.length]);
 /* ---- وش مزاجك؟ [المفتاح، السبب، اسم أوضح عند الحاجة]. الأسباب من محتوى المناطق، وكل ثلاث لمسة ---- */
 const MOOD={
 "بحر":[["tr_fethiye","بحيرة زرقاء، وماؤها هادي ودافي"],["indonesia_gili","تسبحون مع السلاحف، وبلا سيارات"],["mu_east","رمل أبيض طويل بين الأشجار","شرق موريشيوس"],["capetown","جبال على البحر، وبطاريق على الشاطئ"],["langkawi","منتجعات بين الغابة والبحر"],["id_lombok","شواطئ أهدأ من بالي، والحلال هو الأصل"],["batumi","كورنيش طويل على البحر الأسود"],["sc_ladigue","أكثر جزر سيشل استرخاءً","لاديغ"],["krabi","غروب بين صخور فوق البحر"]],
@@ -1956,7 +1974,8 @@ const smN=(r,c)=>{const p=r.n.split(" — ");return(p[0]===c&&p[1]?p[1]:p[0]).re
 let MDK="",MDN=0;
 const smRow=(r,l,n)=>`<button type="button" class="smr" onclick="openPage('region','${r[0]}',${r[1]})">${bg(regImg(r[2]))}<span><b>${n||smN(r[2],r[0])}</b><small>${r[0]}</small><span>${l}</span></span></button>`;
 function smMood(){const L=MDK?MOOD[MDK].map(m=>[regOf(m[0]),m[1],m[2]]).filter(m=>m[0]):[],P=[0,1,2].map(i=>L[(MDN+i)%L.length]).filter(Boolean);
- $("#smmood").innerHTML=`<h2>وش مزاجك اليوم؟</h2><div class="smg" role="group" aria-label="المزاج">${Object.keys(MOOD).map(k=>`<button type="button" data-md="${k}" aria-pressed="${k===MDK}">${k}</button>`).join("")}</div><div role="status">${P.map(m=>smRow(...m)).join("")}</div>${P.length?'<button type="button" class="smw" data-md="+">وريني غيرها</button>':""}`;}
+ $("#smmood").innerHTML=`<div class="smt2"><h2>وش مزاجك اليوم؟</h2><button type="button" class="fln" data-smo="0">الوضع العادي</button></div><div class="smg" role="group" aria-label="المزاج">${Object.keys(MOOD).map(k=>`<button type="button" data-md="${k}" aria-pressed="${k===MDK}">${k}</button>`).join("")}</div><div role="status">${P.map(m=>smRow(...m)).join("")}</div>${P.length?'<button type="button" class="smw" data-md="+">وريني غيرها</button>':""}`;smTag();}
+const smTag=()=>{$("header p").textContent=MDK?LV.m[MDK]:LV.h[Math.floor(Date.now()/864e5)%LV.h.length];};
 /* ---- الصفحات المختصرة ---- */
 const smOk=t=>!/مسجد|مساجد|جوامع/.test(t),smTx=s=>String(s||"").replace(/^[^\p{L}\d]+/u,"").replace(/ والمساجد منتشرة/,""),smMon=b=>b&&b.length?b.map(m=>GM[m-1]).join("، "):"";
 function smFacts(c,d,best){const v=CV[c]||["",""],vs=VS[v[0]],h=halal(d);
@@ -1968,7 +1987,7 @@ function smCountry(c){const R=REG[c],d=D.find(x=>x.c===c),p=RC[c]?RC[c].p.map(x=
  $("#ptitle").textContent=c;
  $("#pbody").innerHTML=`<div class="smi" style="background-image:url('${cImg(c)}')"></div><p class="smp">${cLine(c)}</p>${smFav(c)}${RC[c]?rcBox(c):""}
  <h3 class="sec">${p.length?"وفيها بعد":"أحلى المناطق"}</h3><div class="rgrid smc">${A.map(([r,i],j)=>`<div class="card" data-k="${esc(r.n)}" ${j>=n?"hidden":""} onclick="openPage('region','${c}',${i})"><div class="ph" style="background-image:url('${regImg(r)}')"></div><div class="bd"><h3>${smN(r,c)}</h3><div class="why">${(r.f||[]).filter(smOk)[0]||r.v||""}</div></div></div>`).join("")}</div>
- ${A.length>n?`<button type="button" class="smw" data-smm>شوفي باقي المناطق (${A.length-n})</button>`:""}${smFacts(c,d,best.length<12?best:[])}${canPick(c)?`<div style="margin-top:18px">${fEntry(c)}</div>`:""}${smFull}`;}
+ ${A.length>n?`<button type="button" class="smw" data-smm>شوفي باقي المناطق (${A.length-n})</button>`:""}${lvOf(LV.c,c)}${smFacts(c,d,best.length<12?best:[])}${canPick(c)?`<div style="margin-top:18px">${fEntry(c)}</div>`:""}${smFull}`;}
 function smHotels(r){const seen=new Set(),A=[...(RES[r.k]||[]).map(h=>[h.n,h.a||"منتجع",4]),...(r.h||[]).map(h=>[h.n,smTx(TIER[h.tier]),h.tier])].filter(([n])=>!/camping|hostel|backpack/i.test(n)&&!seen.has(n)&&seen.add(n));
  return A.sort((a,b)=>b[2]-a[2]).slice(0,3);}
 function smRegion(c,i){const r=REG[c][i],g=regData(r),k=r.k,f=(r.f||[]).filter(smOk).slice(0,4),H=smHotels(r),dy=[...(r.dy||[])].sort((a,b)=>!!a.x-!!b.x);
@@ -1977,7 +1996,7 @@ function smRegion(c,i){const r=REG[c][i],g=regData(r),k=r.k,f=(r.f||[]).filter(s
  ${f.length?`<h3 class="sec">وش الحلو فيها؟</h3><p class="srcn">المسي القلب على أي شي تبغينه، ويروح لأمنياتك.</p><ul class="sml">${f.map(t=>`<li><span>${t}</span>${smX(k,"f",t)}</li>`).join("")}</ul>`:""}
  ${dy.length?`<h3 class="sec">يومنا هناك</h3><ul class="sml">${dy.map((d,j)=>`<li ${j>2?"hidden":""}><details><summary>${d.t}<small>${DYC[d.c]} · ${dyMon(d.m)}</small></summary><ol>${d.st.map(s=>`<li><b>${s.h}</b><span>${s.t}</span></li>`).join("")}</ol>${d.nt?`<p class="smn">${d.nt}</p>`:""}</details>${smX(k,"d",d.t)}</li>`).join("")}</ul>${dy.length>3?`<button type="button" class="smw" data-smm>شوفي باقي الأيام (${dy.length-3})</button>`:""}`:""}
  ${H.length?`<h3 class="sec">وين نسكن؟</h3><ul class="sml">${H.map(([n,a])=>`<li><span><bdi>${n}</bdi><small>${a}</small></span>${smX(k,"h",n)}</li>`).join("")}</ul>`:""}
- ${smFacts(c,D.find(x=>x.n===r.city&&x.c===c)||D.find(x=>x.c===c),g&&g.best)}${(r.con||[]).length?`<details class="info"><summary>أشياء تنتبهون لها</summary>${r.con.map(t=>`<p class="smn">${t}</p>`).join("")}</details>`:""}${smFull}`;}
+ ${lvOf(LV.r,k)}${smFacts(c,D.find(x=>x.n===r.city&&x.c===c)||D.find(x=>x.c===c),g&&g.best)}${(r.con||[]).length?`<details class="info"><summary>أشياء تنتبهون لها</summary>${r.con.map(t=>`<p class="smn">${t}</p>`).join("")}</details>`:""}${smFull}`;}
 const _smTop=()=>STK[STK.length-1]||[];
 const _cpS=countryPage;countryPage=function(c){SM&&REG[c]&&!_smTop().full?smCountry(c):_cpS(c);};
 const _dpS=detailPage;detailPage=function(f,t,n){const s=_smTop();SM&&s[0]==="region"&&!s.full?smRegion(s[1],s[2]):_dpS(f,t,n);};
@@ -1989,14 +2008,14 @@ function wGroups(W,F){const G=[],by=n=>{let g=G.find(x=>x.n===n);if(g)return g;c
   else if(di>=0)g={n,t:n,c:D[di].c,i:(IMG[n]||[""])[0],go:`openPage('city',${di})`,w:[]};else return null;G.push(g);return g;};
  F.forEach(n=>{const g=by(n);if(g)g.p=1;});W.forEach(w=>{const r=regOf(w[0]),g=r&&by(r[2].n);if(g)g.w.push(w);});return G;}
 const WY={f:"",d:"يوم: ",h:"سكن: "};
-function wishPage(src){const inn=src==="in",o=inn?wIn()||{w:[],f:[]}:{w:WSH,f:[...FAV]},G=wGroups(o.w,o.f);
+function wishPage(src){const inn=src==="in",o=inn?wIn()||{w:[],f:[]}:{w:WSH,f:[...FAV]},G=wGroups(o.w,o.f),smIn=!inn&&wIn()?`<button type="button" class="smw" onclick="openPage('wish','in')">الأمنيات اللي وصلت من ${nm("B")}</button>`:"";
  $("#ptitle").textContent=inn?`أمنيات ${nm("B")}`:"أمنياتي";
- $("#pbody").innerHTML=G.length?`<p class="su">${inn?`هذي الأشياء اللي تبغاها ${nm("B")}`:`كل شي حطيتي عليه قلب، ترسلينه ${nmTo("A")} بلمسة`}</p>${G.map(g=>`<section class="smq"><button type="button" class="smr" onclick="${g.go}">${bg(g.i)}<span><b>${g.t}</b><small>${g.c}</small></span></button>${g.w.length||(!inn&&g.p)?`<ul class="sml">${!inn&&g.p?`<li><span>أبغى أروح هنا</span><button type="button" class="smx" data-wf="${esc(g.n)}" aria-pressed="true" aria-label="شيلي ${esc(g.t)} من أمنياتي">${smHeart}</button></li>`:""}${g.w.map(w=>`<li><span>${WY[w[1]]||""}<bdi>${esc(w[2])}</bdi></span>${inn?"":smX(...w)}</li>`).join("")}</ul>`:""}</section>`).join("")}${inn?"":`<div class="fbot"><button type="button" class="fbtn" data-ws>أرسليها ${nmTo("A")}</button></div>`}`
- :`<div class="fcov">${FH("xl")}<h3 class="ti">ما فيه أمنيات للحين</h3><p class="su">افتحي أي مكان، والمسي القلب على اللي يعجبك.</p><button type="button" class="fbtn" onclick="goHome()">شوفي الدول</button></div>`;}
+ $("#pbody").innerHTML=G.length?`<p class="su">${inn?`هذي الأشياء اللي تبغاها ${nm("B")}`:`كل شي حطيتي عليه قلب، ترسلينه ${nmTo("A")} بلمسة. يحب يعرف كل اللي في خاطرك`}</p>${G.map(g=>`<section class="smq"><button type="button" class="smr" onclick="${g.go}">${bg(g.i)}<span><b>${g.t}</b><small>${g.c}</small></span></button>${g.w.length||(!inn&&g.p)?`<ul class="sml">${!inn&&g.p?`<li><span>أبغى أروح هنا</span><button type="button" class="smx" data-wf="${esc(g.n)}" aria-pressed="true" aria-label="شيلي ${esc(g.t)} من أمنياتي">${smHeart}</button></li>`:""}${g.w.map(w=>`<li><span>${WY[w[1]]||""}<bdi>${esc(w[2])}</bdi></span>${inn?"":smX(...w)}</li>`).join("")}</ul>`:""}</section>`).join("")}${inn?"":`<div class="fbot"><button type="button" class="fbtn" data-ws>أرسليها ${nmTo("A")}</button></div>`}${smIn}`
+ :`<div class="fcov">${FH("xl")}<h3 class="ti">ما فيه أمنيات للحين</h3><p class="su">افتحي أي مكان، والمسي القلب على اللي يعجبك. ${nm("A")} ينتظر يعرف وش تحبين.</p><button type="button" class="fbtn" onclick="goHome()">شوفي الدول</button></div>${smIn}`;}
 function goWish(src){const go=()=>openPage("wish",src||"me");if(STK.length){window.addEventListener("popstate",go,{once:true});closePages();}else go();}
 async function wSend(){const f=[...FAV],G=wGroups(WSH,f),url=location.origin+location.pathname+"#w="+await packShare({v:1,w:WSH,f});
  const txt=`أمنيات ${nm("B")}\n`+G.map(g=>`• ${g.t}${g.w.length?": "+g.w.map(w=>w[2]).join("، "):""}`).join("\n");
- if(navigator.share){try{await navigator.share({title:`أمنيات ${nm("B")}`,text:txt,url});return;}catch(e){if(e.name==="AbortError")return;}}
+ if(navigator.share){try{await navigator.share({title:`أمنيات ${nm("B")}`,text:txt,url});toast(`${nm("A")} بيبتسم أول ما يقراها`);return;}catch(e){if(e.name==="AbortError")return;}}
  try{await navigator.clipboard.writeText(txt+"\n"+url);toast(`نسخنا الأمنيات، الصقيها ${nmTo("A")} في الواتساب`);}catch(e){prompt("انسخي الرابط وأرسليه:",url);}}
 async function wRecv(){const m=location.hash.match(/^#w=([zj][\w-]+)/);if(!m)return;let o;
  try{o=await unpackShare(m[1]);}catch(e){toast("رابط الأمنيات ناقص. اطلب إرساله مرة ثانية");return;}
@@ -2018,15 +2037,31 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-md],[data-
  if(d.wf){on?FAV.add(d.wf):FAV.delete(d.wf);saveFav();const s=b.querySelector("span");if(s)s.textContent=on?"في أمنياتي":"أبغى أروح هنا";}
  else{WSH=on?[...WSH,[d.wk,d.wy,d.wt]]:WSH.filter(w=>!(w[0]===d.wk&&w[2]===d.wt));jset("rahhal_wish",WSH);}
  b.setAttribute("aria-pressed",on);buzz(15);toast(on?"انضاف لأمنياتك":"انشال من أمنياتك");});
+/* ---- الترحيبة: مرة وحدة في كل جوال (rahhal_hi)، وترجع من زر آخر الواجهة. خطوة = [العنوان، الشرح، الكلمة الحلوة، زر المتابعة، زر الخروج] ---- */
+const HI=[["أهلًا يا توتة الحب",`هالمكان لك أنتِ و${nm("A")}، تختارون منه رحلة عمركم سوا.`,"","يا هلا","تخطّي"],
+["أساعدك تختارين؟","ثلاث خطوات بس، وما تاخذ دقيقة.",`${nm("A")} يبغاها رحلة على ذوقك.`,"إيه، وريني","لا، بكتشف لحالي"],
+["قولي وش مزاجك","بحر، جبال، دلال أو مغامرة. ونوريك 3 أماكن تناسبك.",`و${nm("A")} راضي بأي مكان، دامك معه.`,"وبعدين؟","تخطّي"],
+["المسي القلب","على أي مكان أو نشاط يعجبك، ويروح لأمنياتك.",`وقلب ${nm("A")} عندك من زمان.`,"وبعدين؟","تخطّي"],
+[`أرسليها ${nmTo("A")}`,"من صفحة «أمنياتي»، بلمسة وحدة.","أمنياتك تهمه أكثر من الرحلة نفسها.","خلصنا؟",""],
+[`${nm("A")} يحبك ويعشقك`,"والباقي عليك: وين تبغين تروحون؟","","يلا نختار",""]];
+const hFly=()=>`<div class="fly" aria-hidden="true">${Array.from({length:16},(_,i)=>{const w=16+(i*7)%26;return`<svg viewBox="0 0 100 90" width="${w}" height="${w*.9}" style="left:${(i*37+5)%96}%;--t:${6+(i*5)%5}s;--w:${-((i*1.7)%9).toFixed(1)}s;--x:${i%2?26:-26}px;--s:${(i*23)%92}%"><use href="#fps"/></svg>`;}).join("")}</div>`;
+let HIN=0;
+function hiDraw(){const[h,p,l,y,x]=HI[HIN],n=HI.length-1,b=!HIN||HIN===n,g=$("#hi");
+ if(!g.firstChild)g.innerHTML=hFly()+'<div class="hib"></div>';g.querySelector(".fly").style.opacity=b?1:.35;
+ g.querySelector(".hib").innerHTML=`<div class="hic">${b?FH():HIN>1?`<span class="hin" aria-hidden="true">${HIN-1}</span>`:""}<h2 id="hih" tabindex="-1">${h}</h2><p>${p}</p>${l?`<p class="hil">${l}</p>`:""}</div><div class="hig"><button type="button" class="hiy" data-hi="1">${y}</button>${x?`<button type="button" class="hix" data-hi="0">${x}</button>`:""}</div>`;$("#hih").focus({preventScroll:true});}
+function hiOpen(){let g=$("#hi");if(!g){g=document.createElement("dialog");g.id="hi";g.setAttribute("aria-labelledby","hih");document.body.appendChild(g);g.addEventListener("close",()=>{jset("rahhal_hi",1);g.innerHTML="";});}
+ HIN=0;if(!g.open)g.showModal();hiDraw();}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-hi]");if(!b)return;const a=b.dataset.hi;if(a==="open")return hiOpen();
+ if(a==="1"&&HIN<HI.length-1){HIN++;buzz(15);hiDraw();}else{$("#hi").close();scrollTo(0,0);}});
 /* ---- الربط بالواجهة ---- */
 const _rS=render;render=function(){_rS();const n=(wIn()||{w:[],f:[]}),b=$("#shbar");if(!SM&&MODE==="fav"&&b&&!FVR&&n.w.length+n.f.length)b.insertAdjacentHTML("afterbegin",`<button type="button" onclick="goWish('in')">أمنيات ${nm("B")}</button>`);};
 $("#nav [data-v=mem]").insertAdjacentHTML("beforebegin",`<button data-v="wish" onclick="goWish()"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/></svg></i>أمنياتي</button>`);
 $("#count").parentElement.classList.add("smh");
 $("#count").parentElement.insertAdjacentHTML("beforeend",'<button type="button" id="smt" class="fln" data-smo="1">الوضع البسيط</button>');
 if(SM){document.documentElement.classList.add("sm");cmpPick=()=>{};
- $("header p").textContent=`أهلًا ${nm("B")}، وين نروح؟`;
  $("#fhome").insertAdjacentHTML("beforebegin",'<section id="smmood" class="smd"></section>');smMood();
- $("#grid").insertAdjacentHTML("afterend",`<div id="smend"><button type="button" class="smw" data-smo="all">شوفي كل الدول</button><button type="button" class="fln" data-smo="0">الوضع الكامل</button></div>`);}
+ $("#grid").insertAdjacentHTML("afterend",`<div id="smend"><button type="button" class="smw" data-smo="all">شوفي كل الدول</button>${lv(`من ${nm("A")}، بكل الحب ${nmTo("B")}`)}<button type="button" class="fln" data-hi="open">شوفي الترحيبة</button></div>`);
+ if(!jget("rahhal_hi",0)&&!/^#[ws]=/.test(location.hash))hiOpen();}
 wRecv();window.addEventListener("hashchange",wRecv);
 </script>
 
