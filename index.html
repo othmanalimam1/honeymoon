@@ -1706,7 +1706,10 @@ body,button,input,select{font-family:Alexandria,Tajawal,"Segoe UI",Tahoma,sans-s
 :focus-visible{outline-color:#36121f}
 #page{--bg:#fff8f9;background:var(--bg)}
 header{background:var(--grad);color:#fff;padding:14px 16px 20px;margin-bottom:4px;-webkit-mask:radial-gradient(circle 6px at 50% 100%,#0000 97%,#000) 50% 0/20px 100%;mask:radial-gradient(circle 6px at 50% 100%,#0000 97%,#000) 50% 0/20px 100%}
-header h1{font:700 29px/1.35 Marhey,Alexandria,sans-serif}header p{display:block!important;margin:0;opacity:1;font-size:14px;line-height:1.6;color:#fff}header img{width:58px;height:58px;border-radius:14px;box-shadow:0 0 0 2px #ffffff80}
+header h1{position:relative;font:700 36px/1.4 Marhey,Alexandria,sans-serif}
+/* نقطتا التاء قلبان؛ المواضع بوحدة em محسوبة لخط Marhey */
+header h1 svg{position:absolute;width:.27em;height:.248em;top:.08em;right:1.405em;fill:#ffb3c6;transform:rotate(12deg)}header h1 svg+svg{right:1.68em;fill:#fff;transform:rotate(-12deg)}
+header p{display:block!important;margin:0;opacity:1;font-size:14px;line-height:1.6;color:#fff}header img{width:58px;height:58px;border-radius:14px;box-shadow:0 0 0 2px #ffffff80}
 .card,.pl-box,.day,.pc>div,.costs>div{box-shadow:none;border:1px solid var(--line)}
 .hint{margin:0 16px 12px}#nav{box-shadow:none;border-color:var(--line)}#when{box-shadow:none;background:#fff5f6;border:1px solid var(--line)}
 #when .ms{display:flex;overflow-x:auto;margin:0 -14px;padding:2px 14px;scrollbar-width:none}#when .ms button{flex:none;min-width:86px;min-height:52px}#when .ms button small{font-size:12px}
@@ -1823,6 +1826,8 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-fk],[data-
 document.addEventListener("input",e=>{const k=e.target.dataset&&e.target.dataset.fn;if(k&&MEM[k]){MEM[k].t=e.target.value;mSave();}});
 document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.fph,f=k&&e.target.files[0];if(f)phSave(k,f).then(()=>{const t=STK[STK.length-1];if(t&&t[0]==="stamp"&&t[2]===k)stampPage(t[1],k);});});
 {const m=document.querySelector("meta[name=theme-color]");if(m)m.content="#c2194b";}fHome();
+/* الاسم بالقلبين يظهر فقط إذا حُمّل الخط، وإلا يبقى «رحلة عمر» بنقطتيه */
+document.fonts.load('700 36px Marhey',"رحلة عمر").then(r=>{if(!r.length)return;const h=$("header h1"),v='<svg viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21C5 15 1 11 1 6.500A5.500 5.500 0 0 1 12 4.500 5.500 5.500 0 0 1 23 6.500C23 11 19 15 12 21Z"/></svg>';h.setAttribute("aria-label","رحلة عمر");h.innerHTML="رحله عمر"+v+v;}).catch(()=>{});
 $("#grid").after($(".hint"));if($("#offl"))$(".hint").after($("#offl")); // الصور أولًا، والتلميح وزر التحميل بعدها
 </script>
 
