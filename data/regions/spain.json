@@ -406,8 +406,8 @@
   "st": "Granada <small>(Granada Base Aérea, altitude )</small> — Agencia Estatal de Meteorología",
   "u": "https://en.wikipedia.org/wiki/Granada#Climate",
   "img": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Granada_%2825987961022%29.jpg/960px-Granada_%2825987961022%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "https://commons.wikimedia.org/wiki/File:Granada_%2825987961022%29.jpg"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg/960px-Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+   "https://commons.wikimedia.org/wiki/File:Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg"
   ],
   "res": [
    {
@@ -428,19 +428,18 @@
    -5.99
   ],
   "f": [
-   "إرث أندلسي: قصر إشبيلية والخيرالدا",
+   "إرث أندلسي: قصر إشبيلية وحدائقه",
    "أفنية مزهرة وأزقة تاريخية",
    "43 دقيقة فقط بالقطار السريع بين المدينتين"
   ],
   "v": "رحلة في التاريخ الإسلامي بالأندلس، ولها مسار رسمي بالعربية لزوار الخليج من هيئة السياحة الإسبانية.",
   "pro": [
    "تراث إسلامي يهم الزوجين",
-   "مطاعم حلال ومسجد",
+   "مطاعم حلال",
    "قطار AVE سريع ومريح"
   ],
   "con": [
    "الصيف شديد الحرارة جدًا",
-   "المسجد الجامع بقرطبة كاتدرائية اليوم ولا يُسمح بالصلاة فيه",
    "الحلال محدود خارج أماكن معدودة"
   ],
   "src": [
@@ -555,7 +554,7 @@
    "https://en.wikivoyage.org/wiki/Seville",
    "https://en.wikivoyage.org/wiki/Córdoba_(city,_Spain)"
   ],
-  "hl": "إشبيلية: مسجد الهداية (أول مسجد دائم فيها، 2003) ومطعم Jimios الحلال للطلبات الخارجية. قرطبة: Damasquino Halal (حلال بلا كحول) ومطعم Los Almendros الحاصل على شهادة حلال، وBocaíto Andalusí في دليل السياحة الإسبانية. تحقّق من الشهادات قبل الذهاب.",
+  "hl": "إشبيلية: مطعم Jimios الحلال للطلبات الخارجية. قرطبة: Damasquino Halal (حلال بلا كحول) ومطعم Los Almendros الحاصل على شهادة حلال، وBocaíto Andalusí في دليل السياحة الإسبانية. تحقّق من الشهادات قبل الذهاب.",
   "tr": "القطار السريع AVE بين إشبيلية وقرطبة نحو 43 دقيقة.",
   "bm": [
    3,

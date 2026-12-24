@@ -24,8 +24,13 @@ W={k:[{kk:x[kk] for kk in("id","ar","en","ll","img","arw") if x.get(kk) and not(
 # صور بديلة لمعالم صورتها في ويكيبيديا خريطة وليست صورة (تبقى بعد كل تحديث أسبوعي)
 ARFIX={"Q3861073":"جبل تيانمن"}  # تسمية عربية خاطئة في ويكي بيانات
 IMGFIX={"Q129296":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Oia%2C_Santorini_HDR_sunset.jpg/500px-Oia%2C_Santorini_HDR_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"}
+# معالم تُخفى كلها (أماكن عبادة بأسماء عامة)، ومعالم تبقى بلا صورتها لأن الصورة مسجد أو كنيسة أو كنيس
+WHIDE={"Q79961","Q1472544","Q834479","Q102401443","Q15544113"}
+NOIMG={"Q28220963","Q5500625","Q6740809","Q2716513","Q248667","Q51108","Q1988240","Q2993461","Q29660","Q3853332","Q16932670","Q5574219","Q2880208"}
+for k in W:W[k]=[x for x in W[k] if x.get("id") not in WHIDE]
 for v in W.values():
   for x in v:
+    if x.get("id") in NOIMG or MOSQ.search(x.get("img","").replace("_"," ")):x.pop("img",None)
     if x.get("id") in ARFIX:x["ar"]=ARFIX[x["id"]]
     if x.get("id") in IMGFIX:x["img"]=IMGFIX[x["id"]]
 def climate(r):
