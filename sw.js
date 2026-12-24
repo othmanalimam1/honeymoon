@@ -1,8 +1,8 @@
-// رحّال — العمل بدون إنترنت
+// رحلة عمر — العمل بدون إنترنت
 // الصفحة نفسها: من الشبكة أولًا ثم المخزّن. باقي الملفات (الخطوط، الخريطة، الصور التي فُتحت): من المخزّن أولًا.
 // بيانات الدول d/*.json: تديرها الصفحة نفسها (load_addon.html) في مخزن rahhal-data، فلا نلمسها هنا.
-const V = "rahhal-v3", IMG = "rahhal-img", DATA = "rahhal-data";
-const SHELL = ["./", "index.html", "icon.svg", "manifest.json",
+const V = "rahhal-v4", IMG = "rahhal-img", DATA = "rahhal-data";
+const SHELL = ["./", "index.html", "icon.svg", "icon.png", "manifest.json",
   "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css", "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"];
 const RUNTIME = /^(https:\/\/(unpkg\.com|fonts\.googleapis\.com|fonts\.gstatic\.com|upload\.wikimedia\.org|thumb\.wikimedia\.org|[abc]\.tile\.openstreetmap\.org))/;
 const MAX = 600;

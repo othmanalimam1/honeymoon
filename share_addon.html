@@ -39,8 +39,8 @@ function myPlans(){const P={};for(let i=0;i<localStorage.length;i++){const k=loc
 async function shareAll(onlyC){const plans=myPlans(),o={v:1,fav:[...FAV],plans:onlyC?{[onlyC]:plans[onlyC]}:plans};
  if(onlyC&&!plans[onlyC])delete o.plans[onlyC];
  const url=location.origin+location.pathname+"#s="+await packShare(o);
- const txt=onlyC?`خطة رحلتنا إلى ${onlyC} على رحّال 💍`:"مفضلتي على رحّال — افتح الرابط وأضف مفضلتك 💍";
- if(navigator.share){try{await navigator.share({title:"رحّال",text:txt,url});return;}catch(e){if(e.name==="AbortError")return;}}
+ const txt=onlyC?`خطة رحلتنا إلى ${onlyC} على رحلة عمر 💍`:"مفضلتي على رحلة عمر — افتح الرابط وأضف مفضلتك 💍";
+ if(navigator.share){try{await navigator.share({title:"رحلة عمر",text:txt,url});return;}catch(e){if(e.name==="AbortError")return;}}
  try{await navigator.clipboard.writeText(url);toast("نُسخ الرابط — أرسله لشريكك");}catch(e){prompt("انسخ هذا الرابط وأرسله:",url);}}
 /* ---- استقبال المشاركة ---- */
 const PFAV=()=>{try{return JSON.parse(localStorage.getItem("fav_partner")||"[]")}catch(e){return[]}};
@@ -77,7 +77,7 @@ drawPlan=function(){_draw4();const p=PL,def=p.start||(typeof WHEN!=="undefined"&
  $("#pbody").insertAdjacentHTML("afterbegin",`<div class="tools"><button class="main" onclick="shareAll(PL.c)">↗ شارك الخطة</button><button onclick="printPlan()">⎙ حفظ PDF</button><button onclick="icsPlan()">📅 أضف للتقويم</button></div>
  <div class="pl-box noprint startd"><label for="pstart">تاريخ أول يوم:</label><input type="date" id="pstart" value="${def}" onchange="PL.start=this.value;savePlan(PL)"></div>`);
  if(p.start||def)$(".ph2 h2")&&0;};
-function printPlan(){const t=document.title;document.title=`خطة رحلة ${PL.c} — رحّال`;window.print();setTimeout(()=>document.title=t,500);}
+function printPlan(){const t=document.title;document.title=`خطة رحلة ${PL.c} — رحلة عمر`;window.print();setTimeout(()=>document.title=t,500);}
 function icsPlan(){const st=PL.start||($("#pstart")||{}).value;if(!st){toast("اختر تاريخ أول يوم أولًا");$("#pstart")&&$("#pstart").focus();return;}
  const U=units(PL.c),esc=s=>String(s).replace(/\\/g,"\\\\").replace(/[,;]/g,m=>"\\"+m).replace(/\n/g,"\\n"),d0=new Date(st+"T00:00:00");
  const f=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,"0")}${String(d.getDate()).padStart(2,"0")}`,now=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";

@@ -3,8 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>رحّال — وجهات السفر</title>
+<title>رحلة عمر — وجهات السفر</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="apple-mobile-web-app-title" content="رحلة عمر">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#ffffff">
 <style>
@@ -76,8 +78,8 @@ ul.ev b{color:var(--pri)}
 </head>
 <body>
 <header>
-  <img src="icon.svg" alt="أيقونة">
-  <div><h1>رحّال</h1><p>دليلكما لوجهات شهر العسل — المناخ بالهجري والميلادي، والفعاليات والأنشطة</p></div>
+  <img src="icon.svg" alt="">
+  <div><h1>رحلة عمر</h1><p>وين ما نروح، أنت وجهتي</p></div>
 </header>
 <div class="bar">
   <input id="q" aria-label="ابحث عن مدينة أو دولة" placeholder="ابحث عن مدينة أو دولة…">
@@ -488,7 +490,7 @@ function openD(i){
 $("#ctrybtns").innerHTML=Object.keys(REG).map(c=>`<button class="mapbtn" onclick="openCountry('${c}')">${c} (${REG[c].length})</button>`).join(" ");
 render();
 </script>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=Marhey:wght@700&display=swap" rel="stylesheet">
 <style>
 /* ===== النسخة التجريبية v2 ===== */
 body{padding-bottom:76px}
@@ -1073,8 +1075,8 @@ function myPlans(){const P={};for(let i=0;i<localStorage.length;i++){const k=loc
 async function shareAll(onlyC){const plans=myPlans(),o={v:1,fav:[...FAV],plans:onlyC?{[onlyC]:plans[onlyC]}:plans};
  if(onlyC&&!plans[onlyC])delete o.plans[onlyC];
  const url=location.origin+location.pathname+"#s="+await packShare(o);
- const txt=onlyC?`خطة رحلتنا إلى ${onlyC} على رحّال 💍`:"مفضلتي على رحّال — افتح الرابط وأضف مفضلتك 💍";
- if(navigator.share){try{await navigator.share({title:"رحّال",text:txt,url});return;}catch(e){if(e.name==="AbortError")return;}}
+ const txt=onlyC?`خطة رحلتنا إلى ${onlyC} على رحلة عمر 💍`:"مفضلتي على رحلة عمر — افتح الرابط وأضف مفضلتك 💍";
+ if(navigator.share){try{await navigator.share({title:"رحلة عمر",text:txt,url});return;}catch(e){if(e.name==="AbortError")return;}}
  try{await navigator.clipboard.writeText(url);toast("نُسخ الرابط — أرسله لشريكك");}catch(e){prompt("انسخ هذا الرابط وأرسله:",url);}}
 /* ---- استقبال المشاركة ---- */
 const PFAV=()=>{try{return JSON.parse(localStorage.getItem("fav_partner")||"[]")}catch(e){return[]}};
@@ -1111,7 +1113,7 @@ drawPlan=function(){_draw4();const p=PL,def=p.start||(typeof WHEN!=="undefined"&
  $("#pbody").insertAdjacentHTML("afterbegin",`<div class="tools"><button class="main" onclick="shareAll(PL.c)">↗ شارك الخطة</button><button onclick="printPlan()">⎙ حفظ PDF</button><button onclick="icsPlan()">📅 أضف للتقويم</button></div>
  <div class="pl-box noprint startd"><label for="pstart">تاريخ أول يوم:</label><input type="date" id="pstart" value="${def}" onchange="PL.start=this.value;savePlan(PL)"></div>`);
  if(p.start||def)$(".ph2 h2")&&0;};
-function printPlan(){const t=document.title;document.title=`خطة رحلة ${PL.c} — رحّال`;window.print();setTimeout(()=>document.title=t,500);}
+function printPlan(){const t=document.title;document.title=`خطة رحلة ${PL.c} — رحلة عمر`;window.print();setTimeout(()=>document.title=t,500);}
 function icsPlan(){const st=PL.start||($("#pstart")||{}).value;if(!st){toast("اختر تاريخ أول يوم أولًا");$("#pstart")&&$("#pstart").focus();return;}
  const U=units(PL.c),esc=s=>String(s).replace(/\\/g,"\\\\").replace(/[,;]/g,m=>"\\"+m).replace(/\n/g,"\\n"),d0=new Date(st+"T00:00:00");
  const f=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,"0")}${String(d.getDate()).padStart(2,"0")}`,now=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
@@ -1665,7 +1667,7 @@ const g=document.getElementById("grid");if(g){new MutationObserver(()=>window.__
 })();
 </script>
 <style>
-/* ===== القلبان (أزرق للعريس وأحمر للعروس): كل واحد يختار 3، يطلع المشترك، ثم تحطون قلبيكم على كل مكان تزورونه ===== */
+/* ===== القلبان (أزرق لموني وأحمر لتوتة): كل واحد يختار 3، يطلع المشترك، ثم تحطون قلبيكم على كل مكان تزورونه ===== */
 :root{--ha:#1747a6;--hb:#c9184a}
 #page.prt{--bg:#fff}#page.prt .ph2{background:#241b3a}
 .fp{display:block;fill:currentColor;stroke:currentColor;stroke-width:5;stroke-linejoin:round;overflow:visible}
@@ -1703,7 +1705,7 @@ const g=document.getElementById("grid");if(g){new MutationObserver(()=>window.__
 body,button,input,select{font-family:Alexandria,Tajawal,"Segoe UI",Tahoma,sans-serif}
 :focus-visible{outline-color:#1747a6}
 #page{--bg:#f5f4f9;background:var(--bg)}
-header{background:#fff;color:var(--ink);padding:14px 16px 6px}header p{opacity:1;color:var(--mute)}header h1{font-weight:800}
+header{background:#fff;color:var(--ink);padding:14px 16px 6px}header p{opacity:1;color:var(--mute)}header h1{font:700 29px/1.35 Marhey,Alexandria,sans-serif}header p{display:block!important;margin:0;font-size:14px;line-height:1.6;color:#b0164a!important}header img{width:58px;height:58px}
 .card,.pl-box,.day,.pc>div,.costs>div{box-shadow:none;border:1px solid #e3dfec}
 .hint{margin:0 16px 12px}#nav{box-shadow:none;border-color:#e3dfec}#when{box-shadow:none;background:#f5f4f9}
 #when .ms{display:flex;overflow-x:auto;margin:0 -14px;padding:2px 14px;scrollbar-width:none}#when .ms button{flex:none;min-width:86px;min-height:52px}#when .ms button small{font-size:12px}
