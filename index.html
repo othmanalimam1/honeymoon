@@ -1957,11 +1957,10 @@ let WSH=jget("rahhal_wish",[]);
 const smHeart='<svg viewBox="0 0 100 90" aria-hidden="true"><use href="#fps"/></svg>',wHas=(k,t)=>WSH.some(w=>w[0]===k&&w[2]===t);
 const smX=(k,y,t)=>`<button type="button" class="smx" data-wk="${k}" data-wy="${y}" data-wt="${esc(t)}" aria-pressed="${wHas(k,t)}" aria-label="أبغى هذا: ${esc(t)}">${smHeart}</button>`;
 const smFav=n=>`<button type="button" class="smb" data-wf="${esc(n)}" aria-pressed="${FAV.has(n)}">${smHeart}<span>${FAV.has(n)?"في أمنياتي":"أبغى أروح هنا"}</span></button>`;
-/* ---- كلام خفيف من موني: h تحت اسم التطبيق (جملة لكل يوم، وتتبدل مع المزاج)، وسطر واحد في كل صفحة، وثابت لنفس الصفحة حتى ما يتغير كل مرة ---- */
-const LV={h:["وين ما نروح، أنتِ وجهتي","أحلى رحلة هي اللي معك","توتة، أنتِ أحلى من كل مكان","قلبي اختارك، والباقي عليك","معك كل مكان يحلى"],
+/* ---- كلام خفيف من موني: h تحت اسم التطبيق (ثابتة)، وسطر واحد في كل صفحة، وثابت لنفس الصفحة حتى ما يتغير كل مرة ---- */
+const LV={h:"وين ما نروح انتي وجهتي",
 c:["أحلى ما في الرحلة إنك فيها","أي مكان معك يصير وجهة","موني يتخيلك هنا من الحين"],
-r:["وأحلى منظر هنا؟ موني يقول أنتِ","يدك بيده، والباقي تفاصيل","مكان يستاهل صورة لكم سوا","تختارين المكان، وهو اختارك من زمان","كل يوم معك عنده شهر عسل"],
-m:{"بحر":"البحر حلو، وموني يشوفك أحلى","جبال وبرود":"والبرد عذر حلو عشان يمسك يدك","دلال وهدوء":"تستاهلين الدلال كله","مغامرة":"يروح معك لآخر الدنيا"}};
+r:["وأحلى منظر هنا؟ موني يقول أنتِ","يدك بيده، والباقي تفاصيل","مكان يستاهل صورة لكم سوا","تختارين المكان، وهو اختارك من زمان","كل يوم معك عنده شهر عسل"]};
 const lv=t=>`<p class="lv">${smHeart}<span>${t}</span></p>`,lvOf=(L,k)=>lv(L[[...k].reduce((a,x)=>a+x.charCodeAt(0),0)%L.length]);
 /* ---- وش مزاجك؟ [المفتاح، السبب، اسم أوضح عند الحاجة]. الأسباب من محتوى المناطق، وكل ثلاث لمسة ---- */
 const MOOD={
@@ -1975,7 +1974,7 @@ let MDK="",MDN=0;
 const smRow=(r,l,n)=>`<button type="button" class="smr" onclick="openPage('region','${r[0]}',${r[1]})">${bg(regImg(r[2]))}<span><b>${n||smN(r[2],r[0])}</b><small>${r[0]}</small><span>${l}</span></span></button>`;
 function smMood(){const L=MDK?MOOD[MDK].map(m=>[regOf(m[0]),m[1],m[2]]).filter(m=>m[0]):[],P=[0,1,2].map(i=>L[(MDN+i)%L.length]).filter(Boolean);
  $("#smmood").innerHTML=`<div class="smt2"><h2>وش مزاجك اليوم؟</h2><button type="button" class="fln" data-smo="0">الوضع العادي</button></div><div class="smg" role="group" aria-label="المزاج">${Object.keys(MOOD).map(k=>`<button type="button" data-md="${k}" aria-pressed="${k===MDK}">${k}</button>`).join("")}</div><div role="status">${P.map(m=>smRow(...m)).join("")}</div>${P.length?'<button type="button" class="smw" data-md="+">وريني غيرها</button>':""}`;smTag();}
-const smTag=()=>{$("header p").textContent=MDK?LV.m[MDK]:LV.h[Math.floor(Date.now()/864e5)%LV.h.length];};
+const smTag=()=>{$("header p").textContent=LV.h;};
 /* ---- الصفحات المختصرة ---- */
 const smOk=t=>!/مسجد|مساجد|جوامع/.test(t),smTx=s=>String(s||"").replace(/^[^\p{L}\d]+/u,""),smMon=b=>b&&b.length?b.map(m=>GM[m-1]).join("، "):"";
 function smFacts(c,d,best){const v=CV[c]||["",""],vs=VS[v[0]],h=halal(d);
