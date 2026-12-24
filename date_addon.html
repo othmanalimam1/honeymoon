@@ -26,7 +26,7 @@ function drawWhen(){let el=$("#when");if(!el){el=document.createElement("div");e
  const y0=new Date().getFullYear(),re=$("#whenre");re.style.display="none";
  if(WHEN==="skip"){el.className="skip";el.innerHTML="";re.style.display="block";return;}
  if(WHEN&&WHEN.m){el.className="set";
-  el.innerHTML=`<span class="grow">سفرتكم في <b>${GM[WHEN.m-1]} ${WHEN.y}</b> <small style="color:var(--mute)">(${hijri(WHEN.y,WHEN.m-1)})</small> — الدول مرتّبة حسب الأنسب</span>
+  el.innerHTML=`<span class="grow">سفرتكم في <b>${GM[WHEN.m-1]} ${WHEN.y}</b> <small style="color:var(--mute)">(${hijri(WHEN.y,WHEN.m-1)})</small> — وعلى كل دولة جوها في موعدكم</span>
   <button class="lnk" onclick="saveWhen(null)">تغيير</button><button class="lnk" onclick="saveWhen('skip')">إلغاء الترتيب</button>`;return;}
  el.className="";const yy=+(el.dataset.y||y0+(new Date().getMonth()>9?1:0));
  el.innerHTML=`<h3>متى سفرتكم؟</h3><p>اختيار اختياري: نرتّب لكم الدول حسب الجو والفعاليات في موعدكم.</p>
