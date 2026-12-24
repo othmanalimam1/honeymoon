@@ -9,7 +9,7 @@ const NE=JSON.parse(fs.readFileSync(src,"utf8")).features.map(f=>({n:f.propertie
 // أراضٍ بعيدة لا تُرسم حتى لا تصغر الخريطة: [غرب, جنوب, شرق, شمال]
 const BOX={FRA:[-6,41,10,52],PRT:[-20,30,-5,43],USA:[-180,15,-60,72],AUS:[110,-45,155,-9],ZAF:[15,-36,34,-21],SYC:[55,-5,56.5,-3.5],MUS:[57,-21,58.2,-19.5],BRA:[-75,-35,-32,6],JPN:[122,24,150,46]};
 const FIX={uae_hatta:"Dubay",thailand_kophiphi:"-"}; // المحافظة الصحيحة إذا أخطأ المصدر، و"-" بلا مساحة
-const COAST=new Set(["my_kotakinabalu","vietnam_halongbay"]); // ساحلية ونقطتها في البحر
+const COAST=new Set(["my_kotakinabalu","vietnam_halongbay","poland_leba"]); // ساحلية ونقطتها في البحر
 const ISLE=new Set(["qa_banana","japan_naoshima","thailand_kosamet","indonesia_nusalembongan","indonesia_gili"]); // جزر قريبة لا تصلها سيارة
 const BRIDGE=new Set(["miami","penang"]); // جزر يربطها جسر
 const inR=(p,R)=>{let c=false;for(let i=0,j=R.length-1;i<R.length;j=i++){const [a,b]=R[i],[d,e]=R[j];if((b>p[1])!==(e>p[1])&&p[0]<(d-a)*(p[1]-b)/(e-b)+a)c=!c;}return c;};

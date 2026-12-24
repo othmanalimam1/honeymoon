@@ -1,65 +1,5 @@
 [
  {
-  "q": "Q131127",
-  "wv": "Banja Luka",
-  "ar": "بانيا لوكا",
-  "arw": "بانيا لوكا",
-  "enw": "Banja Luka",
-  "ll": [
-   44.7667,
-   17.1833
-  ],
-  "see": 16,
-  "bed": 12,
-  "lang": 89,
-  "lvl": "usable",
-  "near": [
-   141,
-   "sarajevo"
-  ],
-  "score": 25.1
- },
- {
-  "q": "Q174684",
-  "wv": "Tuzla",
-  "ar": "طوزلة",
-  "arw": "طوزلة (البوسنة والهرسك)",
-  "enw": "Tuzla",
-  "ll": [
-   44.5381,
-   18.6761
-  ],
-  "see": 2,
-  "bed": 6,
-  "lang": 79,
-  "lvl": "usable",
-  "near": [
-   78,
-   "sarajevo"
-  ],
-  "score": 17.4
- },
- {
-  "q": "Q320623",
-  "wv": "Neum",
-  "ar": "نيوم",
-  "arw": "نيوم (البوسنة والهرسك)",
-  "enw": "Neum",
-  "ll": [
-   42.9167,
-   17.6167
-  ],
-  "see": 1,
-  "bed": 5,
-  "lang": 52,
-  "lvl": "usable",
-  "near": [
-   50,
-   "mostar"
-  ],
-  "score": 14.4
- },
- {
   "q": "Q204434",
   "wv": "Bihać",
   "ar": "بيخاتش",
@@ -258,5 +198,187 @@
    "mostar"
   ],
   "score": 7.5
+ },
+ {
+  "k": "bosnia_ilidza",
+  "q": "Q247962",
+  "wv": "Ilidža",
+  "ar": "",
+  "arw": "",
+  "enw": "Ilidža",
+  "ll": [
+   43.81666667,
+   18.3
+  ],
+  "see": 0,
+  "bed": 0
+ },
+ {
+  "k": "bosnia_jahorina",
+  "q": "Q187944",
+  "wv": "Jahorina",
+  "ar": "ياهورينا",
+  "arw": "ياهورينا",
+  "enw": "Jahorina",
+  "ll": [
+   43.69319194,
+   18.61415083
+  ],
+  "see": 0,
+  "bed": 0
+ },
+ {
+  "k": "bosnia_bjelasnica",
+  "q": "Q879414",
+  "wv": "Bjelašnica",
+  "ar": "",
+  "arw": "",
+  "enw": "Bjelašnica",
+  "ll": [
+   43.704,
+   18.257
+  ],
+  "see": 0,
+  "bed": 0
+ },
+ {
+  "k": "bosnia_travnik",
+  "q": "Q159818",
+  "wv": "Travnik",
+  "ar": "تراونيك",
+  "arw": "تراونيك",
+  "enw": "Travnik",
+  "ll": [
+   44.22638889,
+   17.65972222
+  ],
+  "see": 3,
+  "bed": 1
+ },
+ {
+  "k": "bosnia_fojnica",
+  "q": "Q1017950",
+  "wv": "Fojnica",
+  "ar": "فوينيكا",
+  "arw": "فوينيكا",
+  "enw": "Fojnica",
+  "ll": [
+   43.96666667,
+   17.9
+  ],
+  "see": 0,
+  "bed": 0
+ },
+ {
+  "k": "bosnia_visegrad",
+  "q": "Q239266",
+  "wv": "Višegrad",
+  "ar": "فيزيغراد",
+  "arw": "فيزيغراد",
+  "enw": "Višegrad",
+  "ll": [
+   43.78277778,
+   19.29111111
+  ],
+  "see": 10,
+  "bed": 3
+ },
+ {
+  "k": "bosnia_sutjeska",
+  "q": "Q1262800",
+  "wv": "Sutjeska National Park",
+  "ar": "محمية سوتيسكا",
+  "arw": "محمية سوتيسكا",
+  "enw": "Sutjeska National Park",
+  "ll": [
+   43.33333333,
+   18.68333333
+  ],
+  "see": 0,
+  "bed": 0
+ },
+ {
+  "k": "bosnia_tuzla",
+  "q": "Q174684",
+  "wv": "Tuzla",
+  "ar": "طوزلة",
+  "arw": "طوزلة (البوسنة والهرسك)",
+  "enw": "Tuzla",
+  "ll": [
+   44.53805556,
+   18.67611111
+  ],
+  "see": 2,
+  "bed": 6
+ },
+ {
+  "k": "bosnia_blagaj",
+  "q": "Q1277723",
+  "wv": "Blagaj",
+  "ar": "بلاغاي",
+  "arw": "بلاغاي",
+  "enw": "Blagaj, Mostar",
+  "ll": [
+   43.257426,
+   17.894667
+  ],
+  "see": 0,
+  "bed": 0
+ },
+ {
+  "k": "bosnia_kravice",
+  "q": "Q37472",
+  "wv": "Ljubuški",
+  "ar": "شلالات كرافيتسا",
+  "arw": "",
+  "enw": "Kravica (waterfall)",
+  "ll": [
+   43.154121,
+   17.603672
+  ],
+  "see": 0,
+  "bed": 0
+ },
+ {
+  "k": "bosnia_blidinje",
+  "q": "Q2906584",
+  "wv": "Blidinje",
+  "ar": "",
+  "arw": "",
+  "enw": "Blidinje plateau",
+  "ll": [
+   43.62,
+   17.61
+  ],
+  "see": 0,
+  "bed": 0
+ },
+ {
+  "k": "bosnia_neum",
+  "q": "Q320623",
+  "wv": "Neum",
+  "ar": "نيوم",
+  "arw": "نيوم (البوسنة والهرسك)",
+  "enw": "Neum",
+  "ll": [
+   42.925,
+   17.61666667
+  ],
+  "see": 1,
+  "bed": 5
+ },
+ {
+  "k": "bosnia_banjaluka",
+  "q": "Q131127",
+  "wv": "Banja Luka",
+  "ar": "بانيا لوكا",
+  "arw": "بانيا لوكا",
+  "enw": "Banja Luka",
+  "ll": [
+   44.7725,
+   17.1925
+  ],
+  "see": 22,
+  "bed": 12
  }
 ]

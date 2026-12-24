@@ -1,0 +1,4502 @@
+[
+ {
+  "k": "poland_krakow",
+  "n": "كراكوف",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   50.0614,
+   19.9372
+  ],
+  "f": [
+   "ساحة السوق الرئيسية (يونسكو)",
+   "قلعة فافل",
+   "رحلات نهر فيستولا"
+  ],
+  "v": "عاصمة بولندا القديمة: ساحة واسعة وقلعة فافل على النهر، وقاعدة لمنجم الملح وجبال تاترا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Santorini",
+    "tier": 2,
+    "p": "B&B double 230 zł",
+    "u": "http://www.santorinikrakow.pl/",
+    "su": "",
+    "ll": [
+     50.082,
+     20.049
+    ]
+   },
+   {
+    "n": "Ibis Styles Kraków East",
+    "tier": 2,
+    "p": "",
+    "u": "https://all.accor.com/hotel/B3L6/index.en.shtml",
+    "su": "",
+    "ll": [
+     50.08177,
+     20.04821
+    ]
+   },
+   {
+    "n": "Hotel Centrum",
+    "tier": 2,
+    "p": "B&B double 250 zł",
+    "u": "http://www.hotel-centrum.pl/",
+    "su": "",
+    "ll": [
+     50.07,
+     20.04
+    ]
+   },
+   {
+    "n": "PURO Krakow Stare Miasto",
+    "tier": 2,
+    "p": "حديث قرب محطة القطار والمدينة القديمة",
+    "u": "https://purohotels.com/en/cracow/cracow-old-town/",
+    "su": "",
+    "ll": [
+     50.06882,
+     19.94489
+    ]
+   },
+   {
+    "n": "Rubinstein Hotel",
+    "tier": 3,
+    "p": "B&B double 330 zł",
+    "u": "https://rubinstein.pl/",
+    "su": "",
+    "ll": [
+     50.0523,
+     19.9486
+    ]
+   },
+   {
+    "n": "Ester Hotel",
+    "tier": 3,
+    "p": "B&B double 350 zł",
+    "u": "http://www.hotel-ester.krakow.pl/en/",
+    "su": "",
+    "ll": [
+     50.05199,
+     19.94863
+    ]
+   },
+   {
+    "n": "Hotel Copernicus",
+    "tier": 3,
+    "p": "B&B double 700 zł",
+    "u": "http://www.copernicus.hotel.com.pl",
+    "su": "",
+    "ll": [
+     50.05628,
+     19.93758
+    ]
+   },
+   {
+    "n": "Hotel Stary",
+    "tier": 3,
+    "p": "فندق فاخر في مبنى تاريخي قرب الساحة وفيه مسبح",
+    "u": "https://stary.hotel.com.pl/hotel-stary/en/",
+    "su": "",
+    "ll": [
+     50.06318,
+     19.93656
+    ]
+   },
+   {
+    "n": "Hotel Unicus Palace",
+    "tier": 3,
+    "p": "قصر تاريخي خمس نجوم على بعد دقائق من الساحة",
+    "u": "https://www.hotelunicuspalace.pl/en/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Wanda Mound",
+    "ll": [
+     50.07022,
+     20.06807
+    ]
+   },
+   {
+    "n": "Krakow Historical Museum - The History of Nowa Huta Quarter",
+    "ll": [
+     50.07713,
+     20.03942
+    ]
+   },
+   {
+    "n": "Nowa Huta Cultural Centre",
+    "ll": [
+     50.07038,
+     20.03499
+    ]
+   },
+   {
+    "n": "Jan Matejko Manor",
+    "ll": [
+     50.08179,
+     20.05547
+    ]
+   },
+   {
+    "n": "Polish Aviation Museum",
+    "ll": [
+     50.07748,
+     19.99132
+    ]
+   },
+   {
+    "n": "Garden of Experiences",
+    "ll": [
+     50.06867,
+     19.9963
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kraków"
+  ],
+  "auto": 1,
+  "q": "Q31487",
+  "arw": "كراكوف",
+  "t": [
+   2,
+   4,
+   9,
+   16,
+   21,
+   24,
+   26,
+   26,
+   20,
+   15,
+   8,
+   3
+  ],
+  "r": [
+   17,
+   15,
+   15,
+   13,
+   15,
+   14,
+   15,
+   12,
+   12,
+   14,
+   15,
+   16
+  ],
+  "st": "Kraków-Observatory, 1991–2020 normals, extremes 1951–present — https://meteomodel.pl/dane/srednie-miesieczne",
+  "u": "https://en.wikipedia.org/wiki/Kraków#Climate",
+  "imgt": "File:Wawel Castle.jpg",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Wawel_Castle.jpg/960px-Wawel_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Wawel_Castle.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "poland_zakopane",
+  "n": "زاكوباني وجبال تاترا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   49.3,
+   19.95
+  ],
+  "f": [
+   "بحيرة مورسكي أوكو",
+   "تلفريك كاسبروفي",
+   "شارع كروبوفكي"
+  ],
+  "v": "أشهر بلدة جبلية في بولندا: بيوت خشبية وبحيرة مورسكي أوكو وثلج وتزلج شتاءً.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Aparthotel Zakopane",
+    "tier": 1,
+    "p": "غرف وشقق اقتصادية مع فطور",
+    "u": "https://www.aparthotelzakopane.com.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Radisson Blu Zakopane",
+    "tier": 2,
+    "p": "قريب من كروبوفكي ومعه مسبح",
+    "u": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-zakopane",
+    "su": "",
+    "ll": [
+     49.29258,
+     19.96671
+    ]
+   },
+   {
+    "n": "Villa Vita",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     49.2963,
+     19.9489
+    ]
+   },
+   {
+    "n": "Nosalowy Dwor Resort and Spa",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.nosalowy-dwor.eu",
+    "su": "",
+    "ll": [
+     49.28574,
+     19.98818
+    ]
+   },
+   {
+    "n": "Aries Hotel and Spa",
+    "tier": 3,
+    "p": "starting at 440 zł",
+    "u": "http://www.hotelaries.pl/en/",
+    "su": "",
+    "ll": [
+     49.29411,
+     19.94991
+    ]
+   },
+   {
+    "n": "Aries Hotel & SPA",
+    "tier": 3,
+    "p": "خمس نجوم قرب كروبوفكي بمنظر الجبال",
+    "u": "https://www.hotelaries.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Nosalowy Dwor Resort & SPA",
+    "tier": 3,
+    "p": "منتجع بمسبح وقريب من المنحدرات",
+    "u": "https://www.nosalowy-dwor.eu/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "The Tatra Museum",
+    "ll": [
+     49.2948,
+     19.9499
+    ]
+   },
+   {
+    "n": "Gallery of 20th Century Art at Oksza villa",
+    "ll": [
+     49.28871,
+     19.96629
+    ]
+   },
+   {
+    "n": "Museum of the Zakopane Style - Inspirations",
+    "ll": [
+     49.29198,
+     19.93695
+    ]
+   },
+   {
+    "n": "Villa Atma",
+    "ll": [
+     49.2923,
+     19.9484
+    ]
+   },
+   {
+    "n": "Owczarnia U Edka",
+    "ll": [
+     49.3105,
+     19.9707
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Zakopane"
+  ],
+  "auto": 1,
+  "q": "Q144786",
+  "arw": "زكوبن",
+  "t": [
+   1,
+   2,
+   5,
+   11,
+   16,
+   20,
+   21,
+   21,
+   16,
+   12,
+   7,
+   2
+  ],
+  "r": [
+   17,
+   16,
+   17,
+   16,
+   19,
+   18,
+   18,
+   15,
+   14,
+   15,
+   16,
+   17
+  ],
+  "st": "Zakopane,   ( , 1991–2020 normals, extremes 1951–present) — Institute of Meteorology and Water Management",
+  "u": "https://en.wikipedia.org/wiki/Zakopane#Climate",
+  "imgt": "Morskie Oko",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Morskie_Oko%2C_widok_na_Mi%C4%99guszowieckie_Szczyty.jpg/960px-Morskie_Oko%2C_widok_na_Mi%C4%99guszowieckie_Szczyty.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Morskie_Oko%2C_widok_na_Mi%C4%99guszowieckie_Szczyty.jpg"
+  ],
+  "bm": [
+   1,
+   2,
+   6,
+   9
+  ],
+  "tg": [
+   "طبيعة",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "poland_warsaw",
+  "n": "وارسو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   52.23,
+   21.0111
+  ],
+  "f": [
+   "البلدة القديمة (يونسكو)",
+   "حديقة وازينكي",
+   "مركز كوبرنيكوس للعلوم"
+  ],
+  "v": "عاصمة حديثة أعادت بناء بلدتها القديمة: حدائق ملكية وطواويس وضفاف نهر ومتاحف تفاعلية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "ibis Budget Warszawa Centrum",
+    "tier": 1,
+    "p": "From 159 zl",
+    "u": "https://all.accor.com/hotel/6401/index.en.shtml",
+    "su": "",
+    "ll": [
+     52.22656,
+     21.04199
+    ]
+   },
+   {
+    "n": "Hotel Logos",
+    "tier": 1,
+    "p": "Rooms starting at 134 zł per night",
+    "u": "http://www.hotellogos.pl/",
+    "su": "",
+    "ll": [
+     52.23781,
+     21.03248
+    ]
+   },
+   {
+    "n": "Hit Hotel",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.hithotel.pl/ang_index.html",
+    "su": "",
+    "ll": [
+     52.25225,
+     21.03587
+    ]
+   },
+   {
+    "n": "ibis Warszawa Stare Miasto",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     52.2539,
+     20.9986
+    ]
+   },
+   {
+    "n": "Maria Hotel",
+    "tier": 2,
+    "p": "From 222 zł",
+    "u": "http://www.hotelmaria.pl/",
+    "su": "",
+    "ll": [
+     52.25282,
+     20.98323
+    ]
+   },
+   {
+    "n": "MDM Hotel",
+    "tier": 2,
+    "p": "Rates start at €130",
+    "u": "http://www.hotelmdm.com.pl/?pid=222",
+    "su": "",
+    "ll": [
+     52.2223,
+     21.0165
+    ]
+   },
+   {
+    "n": "Hotel Bristol",
+    "tier": 3,
+    "p": "Rates start at 420 zł",
+    "u": "http://www.hotelbristolwarsaw.pl/",
+    "su": "",
+    "ll": [
+     52.24222,
+     21.01611
+    ]
+   },
+   {
+    "n": "Regent Warsaw Hotel",
+    "tier": 3,
+    "p": "From €55",
+    "u": "https://www.regent-warsaw.com/en/",
+    "su": "",
+    "ll": [
+     52.20753,
+     21.02929
+    ]
+   },
+   {
+    "n": "InterContinental Warszawa",
+    "tier": 3,
+    "p": "€120-180 during the week, as low as €60 if booked in advance",
+    "u": "http://warszawa.intercontinental.com/en/",
+    "su": "",
+    "ll": [
+     52.23233,
+     21.00247
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Palace of Culture and Science",
+    "ll": [
+     52.23167,
+     21.00639
+    ]
+   },
+   {
+    "n": "Tomb of The Unknown Soldier",
+    "ll": [
+     52.24111,
+     21.01139
+    ]
+   },
+   {
+    "n": "Zamek Ujazdowski",
+    "ll": [
+     52.21944,
+     21.03056
+    ]
+   },
+   {
+    "n": "Saxon Palace",
+    "ll": [
+     52.2409,
+     21.0112
+    ]
+   },
+   {
+    "n": "Palace on the Isle",
+    "ll": [
+     52.215,
+     21.0358
+    ]
+   },
+   {
+    "n": "Sejm Rzeczypospolitej Polskiej",
+    "ll": [
+     52.22567,
+     21.02861
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Warsaw"
+  ],
+  "auto": 1,
+  "q": "Q270",
+  "arw": "وارسو",
+  "t": [
+   1,
+   3,
+   7,
+   15,
+   20,
+   23,
+   25,
+   25,
+   19,
+   13,
+   7,
+   2
+  ],
+  "r": [
+   8,
+   8,
+   8,
+   7,
+   9,
+   9,
+   9,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "st": "Warsaw (WAW), 1991–2020 normals, extremes 1779–present — Institute of Meteorology and Water Management",
+  "u": "https://en.wikipedia.org/wiki/Warsaw#Climate",
+  "imgt": "File:Castle Square, Warsaw.jpg",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/0/0b/Castle_Square%2C_Warsaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Castle_Square%2C_Warsaw.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   9,
+   12
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "poland_wieliczka",
+  "n": "منجم ملح فياليتشكا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   49.9894,
+   20.0661
+  ],
+  "f": [
+   "منجم الملح (يونسكو)",
+   "بحيرات تحت الأرض",
+   "برج الاستنشاق الملحي"
+  ],
+  "v": "مدينة كاملة تحت الأرض منحوتة في الملح، بممرات وبحيرات مضاءة، على نصف ساعة من كراكوف.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Pensjonat ULMA",
+    "tier": 1,
+    "p": "Double room 40-50 zł per person, triple room 30-35 zł pp, fo",
+    "u": "",
+    "su": "",
+    "ll": [
+     49.98985,
+     20.05483
+    ]
+   },
+   {
+    "n": "Hotel Górsko",
+    "tier": 1,
+    "p": "Apr-Sep/Oct-Mar: single 130/100 zł, double 160/130 zł, tripl",
+    "u": "http://www.hotelgorsko.pl",
+    "su": "",
+    "ll": [
+     49.98183,
+     20.05854
+    ]
+   },
+   {
+    "n": "Na Wierzynka",
+    "tier": 2,
+    "p": "Price per room: 1 person: 100 zł, 2 person room: 120 zł, 3 p",
+    "u": "http://www.nawierzynka.pl",
+    "su": "",
+    "ll": [
+     49.98249,
+     20.07633
+    ]
+   },
+   {
+    "n": "Hotel Grand Sal",
+    "tier": 2,
+    "p": "ملاصق لمنجم الملح داخل الحديقة",
+    "u": "https://grandsal.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Turowka Hotel & SPA",
+    "tier": 2,
+    "p": "مبنى تاريخي بمسبح قريب من المنجم",
+    "u": "https://turowka.pl/en",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Salin",
+    "tier": 3,
+    "p": "140 - 360 zł",
+    "u": "http://www.hotelsalin.pl",
+    "su": "",
+    "ll": [
+     49.9834,
+     20.04751
+    ]
+   },
+   {
+    "n": "Hotel Galicja",
+    "tier": 3,
+    "p": "€54 - 92",
+    "u": "http://www.hotelgalicja.pl/",
+    "su": "",
+    "ll": [
+     49.98496,
+     20.05377
+    ]
+   },
+   {
+    "n": "Folwark Zalesie",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.folwarkzalesie.pl",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Wieliczka Salt Mine",
+    "ll": [
+     49.98337,
+     20.05612
+    ]
+   },
+   {
+    "n": "Graduation Tower",
+    "ll": [
+     49.98415,
+     20.05237
+    ]
+   },
+   {
+    "n": "Castle Saltworks & Saltworks Museum",
+    "ll": [
+     49.98396,
+     20.05992
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Wieliczka"
+  ],
+  "auto": 1,
+  "q": "Q472621",
+  "arw": "فياليتشكا",
+  "imgt": "File:Wieliczka salt mine chandelier.jpg",
+  "bm": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Wieliczka_salt_mine_chandelier.jpg/500px-Wieliczka_salt_mine_chandelier.jpg",
+   "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine_chandelier.jpg"
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "poland_bukowina",
+  "n": "بوكوفينا تاترزانسكا وبيالكا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   49.35,
+   20.1167
+  ],
+  "f": [
+   "مسابح حرارية بإطلالة جبلية",
+   "تزلج بيالكا تاترزانسكا",
+   "قرى خشبية هادئة"
+  ],
+  "v": "قرى جبلية بمسابح حرارية تطل على قمم تاترا، ومنحدرات تزلج سهلة للمبتدئين.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Willa pod Kotelnica",
+    "tier": 1,
+    "p": "بيت ضيافة صغير قرب التزلج والمسابح",
+    "u": "https://willapodkotelnica.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Pensjonat Czupurek",
+    "tier": 1,
+    "p": "350 مترا من منحدر كوتيلنيتسا",
+    "u": "https://czupurekbialka.pl/pensjonat-pod-kotelnica.html",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Bania Thermal & Ski",
+    "tier": 2,
+    "p": "على منحدر التزلج ومتصل بتيرما بانيا",
+    "u": "https://hotelbania.pl/en",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Bukovina",
+    "tier": 3,
+    "p": "متصل بمسابح بوكوفينا مباشرة",
+    "u": "https://www.bukovina.pl/hotele/hotel-bukovina",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Poland"
+  ],
+  "auto": 1,
+  "q": "Q1003408",
+  "arw": "",
+  "imgt": "File:Tatry widok z Tarasowek.jpg",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Tatry_widok_z_Tarasowek.jpg/500px-Tatry_widok_z_Tarasowek.jpg",
+   "https://commons.wikimedia.org/wiki/File:Tatry_widok_z_Tarasowek.jpg"
+  ],
+  "bm": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "poland_szczawnica",
+  "n": "شتشافنيتسا ونهر دوناييتس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   49.4253,
+   20.4825
+  ],
+  "f": [
+   "طوافات وادي دوناييتس",
+   "قلعة نيدزيتسا وبحيرة تشورشتين",
+   "قمة تشي كوروني"
+  ],
+  "v": "بلدة جبلية هادئة تنتهي عندها رحلة الطوافات الخشبية في وادي دوناييتس، وقربها قلعة نيدزيتسا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Nawigator",
+    "tier": 1,
+    "p": "خيار متوسط في وسط البلدة",
+    "u": "https://www.szczawnicanawigator.pl/",
+    "su": "",
+    "ll": [
+     49.42839,
+     20.48626
+    ]
+   },
+   {
+    "n": "Hotel Solar SPA",
+    "tier": 2,
+    "p": "مسبح وقريب من تلفريك بالينيتسا",
+    "u": "https://kurortszczawnica.pl/hotel/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Batory",
+    "tier": 2,
+    "p": "فندق تاريخي قرب حديقة المصحة",
+    "u": "https://batory-hotel.pl/",
+    "su": "",
+    "ll": [
+     49.42552,
+     20.48691
+    ]
+   },
+   {
+    "n": "Szczawnica Park Resort & Spa",
+    "tier": 3,
+    "p": "منتجع فاخر على ممشى النهر",
+    "u": "https://www.szczawnica-park.pl/en",
+    "su": "",
+    "ll": [
+     49.42612,
+     20.47683
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Poland"
+  ],
+  "auto": 1,
+  "q": "Q1000438",
+  "arw": "",
+  "imgt": "Dunajec River Gorge",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Prze%C5%82om_Dunajca_a1.jpg/960px-Prze%C5%82om_Dunajca_a1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Prze%C5%82om_Dunajca_a1.jpg"
+  ],
+  "bm": [
+   6,
+   9
+  ],
+  "tg": []
+ },
+ {
+  "k": "poland_krynica",
+  "n": "كرينيتسا زدروي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   49.4117,
+   20.955
+  ],
+  "f": [
+   "برج الممشى فوق الأشجار",
+   "تلفريك يافوجينا",
+   "ممشى الينابيع المعدنية"
+  ],
+  "v": "بلدة منتجعات جبلية بينابيع معدنية وممشى أنيق، وبرج يمشي بكم فوق رؤوس الأشجار.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Pensjonat Witoldowka",
+    "tier": 1,
+    "p": "فيلا تاريخية على الممشى الرئيسي",
+    "u": "https://witoldowka-krynica.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Willa Krynica",
+    "tier": 1,
+    "p": "بيت ضيافة عائلي بفطور",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Krynica",
+    "tier": 2,
+    "p": "أربع نجوم بمنظر على المصحة",
+    "u": "https://www.hotelkrynica.eu/en",
+    "su": "",
+    "ll": [
+     49.42512,
+     20.95279
+    ]
+   },
+   {
+    "n": "Hotel SPA Dr Irena Eris",
+    "tier": 3,
+    "p": "فاخر للكبار قرب غوندولا يافوجينا",
+    "u": "https://www.drirenaerisspa.pl/en/krynica-zdroj",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Nikifor's Museum",
+    "ll": [
+     49.41852,
+     20.95616
+    ]
+   },
+   {
+    "n": "Old Mineral Baths",
+    "ll": [
+     49.41593,
+     20.9568
+    ]
+   },
+   {
+    "n": "New Mineral Baths",
+    "ll": [
+     49.42178,
+     20.96089
+    ]
+   },
+   {
+    "n": "Słotwinka Source",
+    "ll": [
+     49.43139,
+     20.954
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Krynica-Zdrój"
+  ],
+  "auto": 1,
+  "q": "Q259497",
+  "arw": "",
+  "imgt": "File:Krynica-Zdrój, fontanna, w tle Stary dom zdrojowy (HB2).jpg",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Krynica-Zdr%C3%B3j%2C_fontanna%2C_w_tle_Stary_dom_zdrojowy_%28HB2%29.jpg/500px-Krynica-Zdr%C3%B3j%2C_fontanna%2C_w_tle_Stary_dom_zdrojowy_%28HB2%29.jpg",
+   "https://commons.wikimedia.org/wiki/File:Krynica-Zdr%C3%B3j,_fontanna,_w_tle_Stary_dom_zdrojowy_(HB2).jpg"
+  ],
+  "bm": [
+   1,
+   2,
+   6,
+   9
+  ],
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "poland_ojcow",
+  "n": "متنزه أويتسوف ودرب القلاع",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   50.2067,
+   19.8292
+  ],
+  "f": [
+   "صخرة عصا هرقل",
+   "قلعة بيسكوفا سكالا",
+   "قلعة أوغرودجينيتس"
+  ],
+  "v": "وادٍ صخري أخضر صغير قرب كراكوف، تتوزع حوله كهوف وقلاع على الصخور.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Pod Bocianem",
+    "tier": 1,
+    "p": "بيت قديم في قلب أويتسوف مع فطور",
+    "u": "https://podbocianem.pl/pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Zajazd Zazamcze",
+    "tier": 2,
+    "p": "نزل داخل الحديقة الوطنية في أويتسوف",
+    "u": "https://zajazdzazamcze.pl/en/",
+    "su": "",
+    "ll": [
+     50.21685,
+     19.83525
+    ]
+   },
+   {
+    "n": "Zajazd Wernyhora",
+    "tier": 2,
+    "p": "غرف قليلة قرب قلعة بيسكوفا سكاوا",
+    "u": "https://www.zajazd-wernyhora.pl/",
+    "su": "",
+    "ll": [
+     50.24014,
+     19.78845
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Pieskowa Skała Castle",
+    "ll": [
+     50.24417,
+     19.78
+    ]
+   },
+   {
+    "n": "Maczuga Herkulesa",
+    "ll": [
+     50.24278,
+     19.78287
+    ]
+   },
+   {
+    "n": "Skały Wdowie",
+    "ll": [
+     50.23722,
+     19.81667
+    ]
+   },
+   {
+    "n": "Igła Deotymy",
+    "ll": [
+     50.1994,
+     19.8294
+    ]
+   },
+   {
+    "n": "Rękawica",
+    "ll": [
+     50.1964,
+     19.8317
+    ]
+   },
+   {
+    "n": "Kraków Gate",
+    "ll": [
+     50.1959,
+     19.8289
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Ojców_National_Park"
+  ],
+  "auto": 1,
+  "q": "Q619007",
+  "arw": "",
+  "imgt": "Ojców National Park",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Bia%C5%82a_R%C4%99ka_Ojcowski_PN.jpg/960px-Bia%C5%82a_R%C4%99ka_Ojcowski_PN.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Bia%C5%82a_R%C4%99ka_Ojcowski_PN.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "poland_zator",
+  "n": "زاتور ومدينة إنرجي لانديا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   49.9966,
+   19.438
+  ],
+  "f": [
+   "مدينة إنرجي لانديا",
+   "أفعوانيات كبيرة",
+   "متنزه الديناصورات"
+  ],
+  "v": "بلدة ملاهٍ بين كراكوف وكاتوفيتسه، فيها إنرجي لانديا أكبر مدينة ألعاب في بولندا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Holiday Park Zator",
+    "tier": 1,
+    "p": "أكواخ على بعد 100 متر من المدينة الترفيهية",
+    "u": "https://www.holidayparkzator.pl/en",
+    "su": "",
+    "ll": [
+     50.00357,
+     19.40382
+    ]
+   },
+   {
+    "n": "Western Camp Resort",
+    "tier": 2,
+    "p": "قرية بطابع الغرب بنقل مجاني للمدينة الترفيهية",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Zator",
+    "tier": 2,
+    "p": "في ساحة البلدة على بعد دقائق من الألعاب",
+    "u": "https://www.zatorhotel.pl/en",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Poland"
+  ],
+  "auto": 1,
+  "q": "Q2920754",
+  "arw": "",
+  "imgt": "Energylandia",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Energylandia_-_Entrance_%282018%29.jpg/960px-Energylandia_-_Entrance_%282018%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Energylandia_-_Entrance_%282018%29.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "tg": [
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "poland_katowice",
+  "n": "كاتوفيتسه وسيليزيا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   50.2625,
+   19.0217
+  ],
+  "f": [
+   "متنزه سيليزيا وملاهي ليجينديا",
+   "منجم غويدو",
+   "متحف سيليزيا"
+  ],
+  "v": "مدينة فحم تحولت إلى متاحف وعمارة حديثة، وفيها متنزه ضخم وملاهٍ ومنجم تنزلون إليه.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Ibis Budget Katowice Centrum",
+    "tier": 1,
+    "p": "B&B double 250 zł",
+    "u": "https://all.accor.com/hotel/6601/index.en.shtml",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Courtyard by Marriott",
+    "tier": 2,
+    "p": "Double (room only) 500 zł",
+    "u": "https://www.marriott.com/en-us/hotels/ktwcy-courtyard-katowice-city-center/overview/",
+    "su": "",
+    "ll": [
+     50.2621,
+     19.0236
+    ]
+   },
+   {
+    "n": "Novotel",
+    "tier": 2,
+    "p": "B&B double 500 zł",
+    "u": "https://all.accor.com/hotel/3377/index.en.shtml",
+    "su": "",
+    "ll": [
+     50.261,
+     19.0334
+    ]
+   },
+   {
+    "n": "Hotel Senator",
+    "tier": 2,
+    "p": "B&B double 300 zł",
+    "u": "https://senator.katowice.pl/",
+    "su": "",
+    "ll": [
+     50.2581,
+     19.0367
+    ]
+   },
+   {
+    "n": "Hotel Diament Plaza Katowice",
+    "tier": 2,
+    "p": "وسط المدينة قرب محطة القطار",
+    "u": "https://www.hotelediament.pl/en/hotels/hotel-diament-plaza-katowice/",
+    "su": "",
+    "ll": [
+     50.25776,
+     19.02213
+    ]
+   },
+   {
+    "n": "Hotel Monopol",
+    "tier": 3,
+    "p": "B&B double 600 zł",
+    "u": "https://hotel.com.pl/",
+    "su": "",
+    "ll": [
+     50.2577,
+     19.0226
+    ]
+   },
+   {
+    "n": "Qubus Hotel",
+    "tier": 3,
+    "p": "B&B double 600 zł",
+    "u": "https://www.qubushotel.com/pl/hotel-katowice/",
+    "su": "",
+    "ll": [
+     50.2615,
+     19.0248
+    ]
+   },
+   {
+    "n": "Vienna House Easy",
+    "tier": 3,
+    "p": "B&B double 550 zł",
+    "u": "https://www.wyndhamhotels.com/en-uk/vienna-house/katowice-poland/vienna-house-easy-katowice/",
+    "su": "",
+    "ll": [
+     50.2636,
+     19.0168
+    ]
+   },
+   {
+    "n": "Hotel Monopol Katowice",
+    "tier": 3,
+    "p": "فاخر بمسبح في المركز",
+    "u": "https://monopolkatowice.hotel.com.pl/hotel-monopol-katowice",
+    "su": "",
+    "ll": [
+     50.25773,
+     19.02274
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Rynek",
+    "ll": [
+     50.2594,
+     19.0222
+    ]
+   },
+   {
+    "n": "History of Katowice Museum",
+    "ll": [
+     50.2554,
+     19.0285
+    ]
+   },
+   {
+    "n": "Goldstein Palace",
+    "ll": [
+     50.2592,
+     19.0131
+    ]
+   },
+   {
+    "n": "Former Municipal Bathhouse",
+    "ll": [
+     50.2606,
+     19.0205
+    ]
+   },
+   {
+    "n": "BWA Contemporary Art Gallery",
+    "ll": [
+     50.2623,
+     19.0221
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Katowice"
+  ],
+  "auto": 1,
+  "q": "Q588",
+  "arw": "كاتوفيتسه",
+  "t": [
+   2,
+   4,
+   8,
+   15,
+   20,
+   23,
+   25,
+   25,
+   19,
+   14,
+   8,
+   3
+  ],
+  "r": [
+   18,
+   16,
+   15,
+   12,
+   15,
+   14,
+   15,
+   12,
+   12,
+   14,
+   14,
+   16
+  ],
+  "st": "Katowice (1991–2020 normals, extremes 1951–present) — Institute of Meteorology and Water Management",
+  "u": "https://en.wikipedia.org/wiki/Katowice#Climate",
+  "imgt": "Spodek",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/At_Katowice_2024_430_-_Spodek.jpg/960px-At_Katowice_2024_430_-_Spodek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:At_Katowice_2024_430_-_Spodek.jpg"
+  ],
+  "bm": [
+   4,
+   5,
+   9,
+   12
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "poland_szczyrk",
+  "n": "شتشيرك وجبال بيسكيدي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   49.7161,
+   19.0269
+  ],
+  "f": [
+   "تلفريك سكشيتشنه",
+   "تزلج شتاءً ودراجات صيفًا",
+   "بلدة فيسوا القريبة"
+  ],
+  "v": "وادٍ جبلي أخضر بمنحدرات تزلج وتلفريك ومسارات دراجات، أهدأ من زاكوباني.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Willa Bienkula",
+    "tier": 1,
+    "p": "بيت ضيافة هادئ قرب الغوندولا",
+    "u": "https://willabienkula.pl/",
+    "su": "",
+    "ll": [
+     49.69639,
+     18.99816
+    ]
+   },
+   {
+    "n": "Pokoje Haratek",
+    "tier": 1,
+    "p": "غرف اقتصادية بجانب الغوندولا",
+    "u": "https://www.haratek.pl/",
+    "su": "",
+    "ll": [
+     49.69746,
+     18.99609
+    ]
+   },
+   {
+    "n": "U Kozakow",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     49.7207,
+     19.0384
+    ]
+   },
+   {
+    "n": "Hotel Skalny",
+    "tier": 2,
+    "p": "B&B double 250 zł",
+    "u": "https://www.hotelskalnyszczyrk.pl/",
+    "su": "",
+    "ll": [
+     49.7184,
+     19.0315
+    ]
+   },
+   {
+    "n": "Hotel Elbrus",
+    "tier": 2,
+    "p": "B&B double 500 zł",
+    "u": "https://www.hotel-elbrus.pl/",
+    "su": "",
+    "ll": [
+     49.7188,
+     19.0287
+    ]
+   },
+   {
+    "n": "Hotel Golebiewski Wisla",
+    "tier": 2,
+    "p": "فندق كبير بحديقة مائية في فيسوا",
+    "u": "https://www.golebiewski.pl/en/wisla",
+    "su": "",
+    "ll": [
+     49.66093,
+     18.85906
+    ]
+   },
+   {
+    "n": "Hotel Klimczok Resort & SPA",
+    "tier": 3,
+    "p": "منتجع بمسابح في جبال شتشيرك",
+    "u": "https://www.klimczok.pl/",
+    "su": "",
+    "ll": [
+     49.72613,
+     19.00339
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Bator Art Gallery",
+    "ll": [
+     49.7105,
+     19.0154
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Szczyrk"
+  ],
+  "auto": 1,
+  "q": "Q581609",
+  "arw": "",
+  "imgt": "Szczyrk",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Szczyrk%2C_Poland_-_panoramio_%2821%29.jpg/960px-Szczyrk%2C_Poland_-_panoramio_%2821%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Szczyrk%2C_Poland_-_panoramio_%2821%29.jpg"
+  ],
+  "bm": [
+   1,
+   6,
+   9
+  ],
+  "tg": [
+   "طبيعة",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "poland_wroclaw",
+  "n": "فروتسواف",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   51.11,
+   17.0325
+  ],
+  "f": [
+   "ساحة السوق الملونة",
+   "البحث عن أقزام المدينة",
+   "أفريكاريوم والحديقة اليابانية"
+  ],
+  "v": "مدينة الجسور والأقزام البرونزية: ساحة ملونة ونهر بقوارب ونافورة ضوئية وحديقة حيوان مائية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Qubus Hotel Wrocław",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.qubushotel.com/hotele.php?id_h=4&lang=2",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel System",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.wroclaw-online.eu/53,system_premium-hotel.php",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Scandic Wrocław",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.scandichotels.com/wroclaw",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "PURO Wroclaw Stare Miasto",
+    "tier": 2,
+    "p": "حديث على بعد دقائق من الساحة",
+    "u": "https://purohotels.com/en/wroclaw/",
+    "su": "",
+    "ll": [
+     51.10795,
+     17.02475
+    ]
+   },
+   {
+    "n": "Art Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.arthotel.pl/en/",
+    "su": "",
+    "ll": [
+     51.11222,
+     17.02983
+    ]
+   },
+   {
+    "n": "Hotel Monopol",
+    "tier": 3,
+    "p": "",
+    "u": "http://monopolwroclaw.hotel.com.pl/en/Home",
+    "su": "",
+    "ll": [
+     51.10611,
+     17.03115
+    ]
+   },
+   {
+    "n": "Sofitel Wrocław Old Town",
+    "tier": 3,
+    "p": "216 zł and up",
+    "u": "",
+    "su": "",
+    "ll": [
+     51.1112,
+     17.02893
+    ]
+   },
+   {
+    "n": "The Bridge Wroclaw MGallery",
+    "tier": 3,
+    "p": "خمس نجوم على ضفة نهر الأودر في الحي التاريخي",
+    "u": "https://thebridgewroclaw.pl/en/",
+    "su": "",
+    "ll": [
+     51.11376,
+     17.04814
+    ]
+   },
+   {
+    "n": "Hotel Monopol Wroclaw",
+    "tier": 3,
+    "p": "فاخر تاريخي قرب الساحة",
+    "u": "https://monopolwroclaw.hotel.com.pl/hotel-monopol-wroclaw/en/",
+    "su": "",
+    "ll": [
+     51.10623,
+     17.03056
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Market Square",
+    "ll": [
+     51.11037,
+     17.03113
+    ]
+   },
+   {
+    "n": "Old Town Hall",
+    "ll": [
+     51.10961,
+     17.03182
+    ]
+   },
+   {
+    "n": "Salt Square",
+    "ll": [
+     51.10941,
+     17.02936
+    ]
+   },
+   {
+    "n": "Botanical Garden of the University of Wrocław",
+    "ll": [
+     51.11611,
+     17.0475
+    ]
+   },
+   {
+    "n": "Monument to the Anonymous Pedestrians",
+    "ll": [
+     51.1014,
+     17.02954
+    ]
+   },
+   {
+    "n": "Centennial Hall",
+    "ll": [
+     51.10694,
+     17.07722
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Wrocław"
+  ],
+  "auto": 1,
+  "q": "Q1799",
+  "arw": "فروتسواف",
+  "t": [
+   3,
+   5,
+   9,
+   15,
+   20,
+   23,
+   26,
+   25,
+   20,
+   14,
+   8,
+   4
+  ],
+  "r": [
+   16,
+   13,
+   14,
+   11,
+   13,
+   13,
+   14,
+   12,
+   11,
+   12,
+   13,
+   15
+  ],
+  "st": "Wrocław (Wrocław Airport), elevation: 120 m, 1991–2020 normals, extremes 1951–pr — IMGW (normals, except humidity)",
+  "u": "https://en.wikipedia.org/wiki/Wrocław#Climate",
+  "imgt": "File:Rynek Starego Miasta We Wroclawiu (152991773).jpeg",
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Rynek_Starego_Miasta_We_Wroclawiu_%28152991773%29.jpeg/500px-Rynek_Starego_Miasta_We_Wroclawiu_%28152991773%29.jpeg",
+   "https://commons.wikimedia.org/wiki/File:Rynek_Starego_Miasta_We_Wroclawiu_(152991773).jpeg"
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "تسوق",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "poland_karpacz",
+  "n": "كارباتش وجبال كاركونوشه",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   50.7783,
+   15.7572
+  ],
+  "f": [
+   "قمة شنيجكا",
+   "شلالات كامينتشيك وشكلاركا",
+   "زحليقة كولوروفا"
+  ],
+  "v": "بلدتا كارباتش وشكلارسكا بوريمبا تحت قمة شنيجكا: شلالات وزحليقات جبلية وثلج.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Karkonosze",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.hotel-karkonosze.com.pl/",
+    "su": "",
+    "ll": [
+     50.77112,
+     15.75112
+    ]
+   },
+   {
+    "n": "Radisson Szklarska Poreba",
+    "tier": 2,
+    "p": "حديث بمنظر جبلي في شكلارسكا",
+    "u": "https://www.radissonhotels.com/en-us/hotels/radisson-resort-szklarska-poreba",
+    "su": "",
+    "ll": [
+     50.83828,
+     15.51637
+    ]
+   },
+   {
+    "n": "Hotel Golebiewski Karpacz",
+    "tier": 2,
+    "p": "حديقة مائية ومنظر على سنيجكا",
+    "u": "https://www.golebiewski.pl/en/karpacz",
+    "su": "",
+    "ll": [
+     50.7775,
+     15.73047
+    ]
+   },
+   {
+    "n": "Sandra SPA Karpacz",
+    "tier": 2,
+    "p": "منتجع سبا بمسبح في كارباتش",
+    "u": "https://www.sandra.karpacz.pl/en/about-us/about-us",
+    "su": "",
+    "ll": [
+     50.77328,
+     15.76171
+    ]
+   },
+   {
+    "n": "Green Mountain Hotel",
+    "tier": 3,
+    "p": "خمس نجوم بمسبح عند مسار سنيجكا",
+    "u": "https://www.green-mountain.pl/en",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Łomnica Dam",
+    "ll": [
+     50.77709,
+     15.74469
+    ]
+   },
+   {
+    "n": "Wild Waterfall",
+    "ll": [
+     50.76873,
+     15.72774
+    ]
+   },
+   {
+    "n": "Gravity Hill",
+    "ll": [
+     50.76977,
+     15.7296
+    ]
+   },
+   {
+    "n": "Centre of Leisure and Sport \"Kolorowa\"",
+    "ll": [
+     50.77449,
+     15.75268
+    ]
+   },
+   {
+    "n": "Sleigh and Snowtubbing Hill",
+    "ll": [
+     50.78094,
+     15.73939
+    ]
+   },
+   {
+    "n": "Biały Jar Ski Station",
+    "ll": [
+     50.77259,
+     15.73788
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Karpacz"
+  ],
+  "auto": 1,
+  "q": "Q606126",
+  "arw": "",
+  "imgt": "Śnieżka",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/%C5%9Anie%C5%BCka_z_zachodu.jpg/960px-%C5%9Anie%C5%BCka_z_zachodu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:%C5%9Anie%C5%BCka_z_zachodu.jpg"
+  ],
+  "bm": [
+   2,
+   6,
+   9
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "poland_klodzko",
+  "n": "وادي كوودزكو وجبال الطاولة",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   50.4386,
+   16.655
+  ],
+  "f": [
+   "متاهة بوونجنه سكالي الصخرية",
+   "حدائق كودوفا وبولانيتسا",
+   "قلعة كوودزكو"
+  ],
+  "v": "متاهات صخرية وكهوف وبلدات ينابيع معدنية، وقلعة ضخمة بأنفاق فوق المدينة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Casa d'Oro",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.casadoro.com.pl/",
+    "su": "",
+    "ll": [
+     50.43718,
+     16.65733
+    ]
+   },
+   {
+    "n": "Hotel Korona",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotel-korona.pl/",
+    "su": "",
+    "ll": [
+     50.4406,
+     16.64748
+    ]
+   },
+   {
+    "n": "Hotel Marhaba",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.marhaba.ng.pl/",
+    "su": "",
+    "ll": [
+     50.43555,
+     16.65381
+    ]
+   },
+   {
+    "n": "Hotel Polanica Resort & SPA",
+    "tier": 2,
+    "p": "بمسبح كبير في بولانيتسا",
+    "u": "https://www.hotelpolanica.pl/",
+    "su": "",
+    "ll": [
+     50.41574,
+     16.50881
+    ]
+   },
+   {
+    "n": "Hotel Adam & SPA",
+    "tier": 2,
+    "p": "قرب جبال الطاولة بمسبح",
+    "u": "https://www.adamspa.pl/",
+    "su": "",
+    "ll": [
+     50.44243,
+     16.25095
+    ]
+   },
+   {
+    "n": "Hotel Kudowa",
+    "tier": 3,
+    "p": "هادئ مع سبا في مصحة كودوفا",
+    "u": "https://www.hotelkudowa.pl/en",
+    "su": "",
+    "ll": [
+     50.44088,
+     16.23874
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Kłodzko Fortress",
+    "ll": [
+     50.44053,
+     16.65251
+    ]
+   },
+   {
+    "n": "Underground tunnels",
+    "ll": [
+     50.43833,
+     16.65278
+    ]
+   },
+   {
+    "n": "Gothic Bridge",
+    "ll": [
+     50.43804,
+     16.65546
+    ]
+   },
+   {
+    "n": "Town Hall with Renaissance Tower",
+    "ll": [
+     50.43861,
+     16.65417
+    ]
+   },
+   {
+    "n": "Kłodzko Land Museum",
+    "ll": [
+     50.43811,
+     16.65132
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kłodzko"
+  ],
+  "auto": 1,
+  "q": "Q284604",
+  "arw": "كلودزكو",
+  "t": [
+   1,
+   3,
+   7,
+   14,
+   18,
+   22,
+   24,
+   24,
+   18,
+   13,
+   7,
+   2
+  ],
+  "r": [
+   15,
+   13,
+   15,
+   11,
+   14,
+   14,
+   15,
+   12,
+   13,
+   14,
+   14,
+   15
+  ],
+  "st": "Kłodzko, elevation: 320 m, (1991–2020 normals, extremes 1951–present) — Institute of Meteorology and Water Management",
+  "u": "https://en.wikipedia.org/wiki/Kłodzko#Climate",
+  "imgt": "File:Sudety-1-37.jpg",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sudety-1-37.jpg/500px-Sudety-1-37.jpg",
+   "https://commons.wikimedia.org/wiki/File:Sudety-1-37.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "poland_walbrzych",
+  "n": "قلعة كشيونج وفاوبجيخ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   50.7667,
+   16.2833
+  ],
+  "f": [
+   "قلعة كشيونج",
+   "أنفاق مشروع ريزه",
+   "بيت النخيل"
+  ],
+  "v": "ثالث أكبر قلعة في بولندا على حافة غابة، وقربها أنفاق غامضة وبيت نخيل قديم.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Aqua Zdroj",
+    "tier": 1,
+    "p": "اقتصادي مع مسبح في فالبجيخ",
+    "u": "https://www.hotel.aqua-zdroj.pl/",
+    "su": "",
+    "ll": [
+     50.785,
+     16.25252
+    ]
+   },
+   {
+    "n": "Dworek Adamski",
+    "tier": 2,
+    "p": "",
+    "u": "https://dworek-adamski.eu/en/",
+    "su": "",
+    "ll": [
+     50.82575,
+     16.30236
+    ]
+   },
+   {
+    "n": "ibis Styles Wałbrzych",
+    "tier": 2,
+    "p": "149 zł per night",
+    "u": "http://www.ibisstyles-walbrzych.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Castle Hotel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotelzamkowy.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Ksiaz",
+    "tier": 2,
+    "p": "داخل مجمع قلعة كشيونج",
+    "u": "https://www.ksiazhotel.pl/",
+    "su": "",
+    "ll": [
+     50.84286,
+     16.29361
+    ]
+   },
+   {
+    "n": "Hotel przy Oslej Bramie",
+    "tier": 2,
+    "p": "غرف عند بوابة القلعة",
+    "u": "https://www.zamek-ksiaz-hotel-przy-oslej-bramie.pl/",
+    "su": "",
+    "ll": [
+     50.84371,
+     16.294
+    ]
+   },
+   {
+    "n": "Dworzysko Resort",
+    "tier": 3,
+    "p": "منتجع ريفي هادئ في شتشافنو",
+    "u": "https://dworzysko.pl/en",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Książ Castle",
+    "ll": [
+     50.8421,
+     16.292
+    ]
+   },
+   {
+    "n": "Palm House",
+    "ll": [
+     50.83,
+     16.308
+    ]
+   },
+   {
+    "n": "Ruins of Old Książ Castle",
+    "ll": [
+     50.83782,
+     16.29493
+    ]
+   },
+   {
+    "n": "Centrum department store building",
+    "ll": [
+     50.76852,
+     16.27975
+    ]
+   },
+   {
+    "n": "Old Mine in Wałbrzych",
+    "ll": [
+     50.772,
+     16.262
+    ]
+   },
+   {
+    "n": "Gold Train",
+    "ll": [
+     50.821,
+     16.306
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Wałbrzych"
+  ],
+  "auto": 1,
+  "q": "Q110732",
+  "arw": "واوب جيخ",
+  "imgt": "Książ Castle",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Zamek_Ksi%C4%85%C5%BC_2026_01.jpg/960px-Zamek_Ksi%C4%85%C5%BC_2026_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Zamek_Ksi%C4%85%C5%BC_2026_01.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   12
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "poland_lodz",
+  "n": "وودج",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   51.7769,
+   19.4547
+  ],
+  "f": [
+   "مجمع مانوفاكتورا",
+   "مركز EC1 والقبة الفلكية",
+   "أورينتاريوم"
+  ],
+  "v": "مدينة مصانع حمراء تحولت إلى مراكز تسوق ومتاحف وجداريات، وفيها حديقة حيوان آسيوية كبيرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Łodzki Dom Turystyczny Helenówek",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     51.8271,
+     19.4198
+    ]
+   },
+   {
+    "n": "Syrenka",
+    "tier": 1,
+    "p": "50 zł single, 70 zł double",
+    "u": "",
+    "su": "",
+    "ll": [
+     51.77549,
+     19.45265
+    ]
+   },
+   {
+    "n": "Hotel Boss Łódź**",
+    "tier": 1,
+    "p": "59 zł single room, 118 zł double room, 12 zł breakfast",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Ambasador Chojny",
+    "tier": 2,
+    "p": "Up to US$90 for a",
+    "u": "http://www.hotelambasador.eu/chojny/hotel",
+    "su": "",
+    "ll": [
+     51.7129,
+     19.4834
+    ]
+   },
+   {
+    "n": "Hotel Borowiecki",
+    "tier": 2,
+    "p": "",
+    "u": "https://hotelborowiecki-lodz.pl/",
+    "su": "",
+    "ll": [
+     51.77196,
+     19.42842
+    ]
+   },
+   {
+    "n": "Boutique Hotel's Rewolucji",
+    "tier": 2,
+    "p": "144 zł for single room 188 zł for double",
+    "u": "http://www.hotels24.com.pl/obiekty/lodz/rewolucji/",
+    "su": "",
+    "ll": [
+     51.77495,
+     19.45695
+    ]
+   },
+   {
+    "n": "Hotel Ambasador Centrum",
+    "tier": 3,
+    "p": "US$100-120",
+    "u": "http://www.hotelambasador.eu/centrum/hotel",
+    "su": "",
+    "ll": [
+     51.75982,
+     19.46747
+    ]
+   },
+   {
+    "n": "Andel's Hotel Łódź",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.hrg-hotels.com/pl/viennahouse/andels-lodz",
+    "su": "",
+    "ll": [
+     51.7786,
+     19.4486
+    ]
+   },
+   {
+    "n": "Grand Hotel",
+    "tier": 3,
+    "p": "US$100-140",
+    "u": "http://www.grand.hotel.com.pl/",
+    "su": "",
+    "ll": [
+     51.76854,
+     19.45709
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Piotrkowska street",
+    "ll": [
+     51.77611,
+     19.45472
+    ]
+   },
+   {
+    "n": "Łódź Walk of Fame",
+    "ll": [
+     51.7687,
+     19.4564
+    ]
+   },
+   {
+    "n": "Poznański Palace",
+    "ll": [
+     51.7789,
+     19.4511
+    ]
+   },
+   {
+    "n": "Ludwik Geyer's Mansion",
+    "ll": [
+     51.7433,
+     19.4623
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Łódź"
+  ],
+  "auto": 1,
+  "q": "Q580",
+  "arw": "وودج",
+  "t": [
+   1,
+   3,
+   7,
+   14,
+   19,
+   23,
+   25,
+   25,
+   19,
+   13,
+   7,
+   2
+  ],
+  "r": [
+   17,
+   15,
+   14,
+   11,
+   13,
+   13,
+   14,
+   12,
+   12,
+   13,
+   14,
+   16
+  ],
+  "st": "Łódź, elevation: , 1991–2020 normals, extremes 1951–present — Institute of Meteorology and Water Management",
+  "u": "https://en.wikipedia.org/wiki/Łódź#Climate",
+  "imgt": "Manufaktura",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Rynek_Manufaktury.jpg/960px-Rynek_Manufaktury.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Rynek_Manufaktury.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "tg": [
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "poland_torun",
+  "n": "تورون",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   53.0222,
+   18.6111
+  ],
+  "f": [
+   "البلدة القديمة (يونسكو)",
+   "متحف خبز الزنجبيل",
+   "القبة الفلكية"
+  ],
+  "v": "بلدة كوبرنيكوس على نهر فيستولا: أسوار حمراء مضاءة ليلًا وورش خبز الزنجبيل.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Fort Yorck",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.fort.torun.pl/",
+    "su": "",
+    "ll": [
+     53.041,
+     18.6326
+    ]
+   },
+   {
+    "n": "Hotel Spichrz",
+    "tier": 1,
+    "p": "مخزن حبوب تاريخي داخل المدينة القديمة",
+    "u": "https://www.spichrz.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Central Hotel, Hotel Pod Orłem",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotel.torun.pl/",
+    "su": "",
+    "ll": [
+     53.00998,
+     18.60792
+    ]
+   },
+   {
+    "n": "ibis Budget",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     53.00835,
+     18.59576
+    ]
+   },
+   {
+    "n": "Gotyk",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotel-gotyk.com.pl",
+    "su": "",
+    "ll": [
+     53.00952,
+     18.60244
+    ]
+   },
+   {
+    "n": "1231 Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hotelesolaris.pl/",
+    "su": "",
+    "ll": [
+     53.0099,
+     18.6111
+    ]
+   },
+   {
+    "n": "Bulwar",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.hotelbulwar.pl/",
+    "su": "",
+    "ll": [
+     53.008,
+     18.602
+    ]
+   },
+   {
+    "n": "Mercure Helios",
+    "tier": 3,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     53.0132,
+     18.5966
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Nicolaus Copernicus' House",
+    "ll": [
+     53.0093,
+     18.60384
+    ]
+   },
+   {
+    "n": "Old Town Hall",
+    "ll": [
+     53.0105,
+     18.6043
+    ]
+   },
+   {
+    "n": "Baj Pomorski Theatre",
+    "ll": [
+     53.01023,
+     18.61238
+    ]
+   },
+   {
+    "n": "House Under the Star",
+    "ll": [
+     53.01072,
+     18.60511
+    ]
+   },
+   {
+    "n": "Medieval, Renaissance and Baroque Granaries",
+    "ll": [
+     53.00844,
+     18.60272
+    ]
+   },
+   {
+    "n": "Krzywa Wieża",
+    "ll": [
+     53.00836,
+     18.60206
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Toruń"
+  ],
+  "auto": 1,
+  "q": "Q47554",
+  "arw": "تورون",
+  "t": [
+   1,
+   3,
+   8,
+   15,
+   20,
+   23,
+   25,
+   25,
+   19,
+   13,
+   7,
+   3
+  ],
+  "r": [
+   16,
+   13,
+   13,
+   11,
+   13,
+   13,
+   14,
+   13,
+   12,
+   13,
+   14,
+   16
+  ],
+  "st": "Toruń (St. Joseph), elevation: 69&nbsp;m, 1991–2020 normals, extremes 1951–prese — Institute of Meteorology and Water Management",
+  "u": "https://en.wikipedia.org/wiki/Toruń#Climate",
+  "imgt": "File:Torun Ratusz Staromiejski 2010 03 04 7189.JPG",
+  "bm": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Torun_Ratusz_Staromiejski_2010_03_04_7189.JPG/500px-Torun_Ratusz_Staromiejski_2010_03_04_7189.JPG",
+   "https://commons.wikimedia.org/wiki/File:Torun_Ratusz_Staromiejski_2010_03_04_7189.JPG"
+  ],
+  "tg": [
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "poland_poznan",
+  "n": "بوزنان",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   52.4083,
+   16.9336
+  ],
+  "f": [
+   "ساحة السوق القديمة",
+   "بحيرة مالطا",
+   "قلعتا كورنيك وروغالين"
+  ],
+  "v": "ساحة بيوت ملونة وماعزان يتناطحان على الساعة كل ظهر، وبحيرة مالطا وقلاع قريبة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "APG Guest Rooms - Pensjon Polska",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.pensjonpolska.pl/en/",
+    "su": "",
+    "ll": [
+     52.41709,
+     16.87162
+    ]
+   },
+   {
+    "n": "Don Prestige Residence",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.donprestige.com/",
+    "su": "",
+    "ll": [
+     52.40583,
+     16.93027
+    ]
+   },
+   {
+    "n": "Hotel IOR - Congress Centre",
+    "tier": 2,
+    "p": "",
+    "u": "https://hotelior.pl/en/",
+    "su": "",
+    "ll": [
+     52.39332,
+     16.85815
+    ]
+   },
+   {
+    "n": "Hotel HP Park",
+    "tier": 2,
+    "p": "",
+    "u": "https://hotelepark.pl/poznan",
+    "su": "",
+    "ll": [
+     52.39993,
+     16.97178
+    ]
+   },
+   {
+    "n": "Hotel Kolegiacki",
+    "tier": 2,
+    "p": "بوتيك هادئ بجوار ساحة السوق",
+    "u": "https://poznan.hotelkolegiacki.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "PURO Poznan Stare Miasto",
+    "tier": 2,
+    "p": "تصميم عصري في المدينة القديمة",
+    "u": "https://purohotel.pl/en/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Andersia Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.radissonhotels.com/en-us/hotels/radisson-individuals-andersia-poznan",
+    "su": "",
+    "ll": [
+     52.401,
+     16.92599
+    ]
+   },
+   {
+    "n": "Blow Up Hall",
+    "tier": 3,
+    "p": "",
+    "u": "https://blowuphall.com/",
+    "su": "",
+    "ll": [
+     52.40171,
+     16.92615
+    ]
+   },
+   {
+    "n": "Hotel Vivaldi",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.vivaldi.pl/",
+    "su": "",
+    "ll": [
+     52.42298,
+     16.92347
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Stary Rynek",
+    "ll": [
+     52.40828,
+     16.93353
+    ]
+   },
+   {
+    "n": "Town Hall",
+    "ll": [
+     52.40859,
+     16.93402
+    ]
+   },
+   {
+    "n": "King's Castle",
+    "ll": [
+     52.40913,
+     16.93098
+    ]
+   },
+   {
+    "n": "The models of Old Poznan",
+    "ll": [
+     52.40834,
+     16.93083
+    ]
+   },
+   {
+    "n": "Archaeological Museum",
+    "ll": [
+     52.40745,
+     16.9346
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Poznań"
+  ],
+  "auto": 1,
+  "q": "Q268",
+  "arw": "بوزنان",
+  "t": [
+   2,
+   4,
+   8,
+   15,
+   20,
+   23,
+   25,
+   25,
+   20,
+   13,
+   7,
+   3
+  ],
+  "r": [
+   16,
+   13,
+   13,
+   10,
+   12,
+   12,
+   14,
+   12,
+   11,
+   13,
+   13,
+   17
+  ],
+  "st": "Poznań (Poznań Airport), elevation: , 1991–2020 normals, extremes 1951–present — Institute of Meteorology and Water Management",
+  "u": "https://en.wikipedia.org/wiki/Poznań#Climate",
+  "imgt": "Old Market Square, Poznań",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Stary_Rynek_Pozna%C5%84.jpg/960px-Stary_Rynek_Pozna%C5%84.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Stary_Rynek_Pozna%C5%84.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   8,
+   9,
+   12
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "poland_gdansk",
+  "n": "غدانسك",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   54.3481,
+   18.655
+  ],
+  "f": [
+   "شارع دووغا ونافورة نبتون",
+   "ممشى موتوافا والرافعة القديمة",
+   "ورش الكهرمان"
+  ],
+  "v": "ميناء ملون على البلطيق: واجهات تجارية قديمة وقوارب وورش كهرمان وممشى مائي مضاء ليلًا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Dom Harcerza",
+    "tier": 1,
+    "p": "Singles at 50 zł, double at 120 zł. Generous breakfast offer",
+    "u": "http://www.domharcerza.pl",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Focus Hotel Premium Gdansk",
+    "tier": 1,
+    "p": "عملي ومعتدل السعر",
+    "u": "https://www.focushotels.pl/focus-hotel-premium-gdansk",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Willa Litarion",
+    "tier": 2,
+    "p": "From 255 zł per night",
+    "u": "http://www.litarion.pl",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Villa Palladium",
+    "tier": 2,
+    "p": "From 180 zł per night",
+    "u": "http://villapalladium.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Hanza",
+    "tier": 2,
+    "p": "على النهر بجانب الرافعة القديمة",
+    "u": "https://hotelhanza.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "PURO Gdansk",
+    "tier": 2,
+    "p": "تصميم عصري قريب من المدينة القديمة",
+    "u": "https://purohotel.pl/en/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Qubus Hotel Gdańsk",
+    "tier": 3,
+    "p": "",
+    "u": "http://www.qubushotel.com/hotele.php?lang=2&id_h=18",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Wolne Miasto",
+    "tier": 3,
+    "p": "320+ zł",
+    "u": "http://www.hotelwm.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Mariacka Residence",
+    "tier": 3,
+    "p": "",
+    "u": "https://mariackaresidence.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Main Town Hall",
+    "ll": [
+     54.34883,
+     18.6527
+    ]
+   },
+   {
+    "n": "Artus Court",
+    "ll": [
+     54.34877,
+     18.65337
+    ]
+   },
+   {
+    "n": "Neptune Fountain",
+    "ll": [
+     54.34857,
+     18.65322
+    ]
+   },
+   {
+    "n": "Golden House",
+    "ll": [
+     54.34862,
+     18.65383
+    ]
+   },
+   {
+    "n": "Uphagen House",
+    "ll": [
+     54.34923,
+     18.64927
+    ]
+   },
+   {
+    "n": "Highland Gate",
+    "ll": [
+     54.34992,
+     18.64652
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Gdańsk"
+  ],
+  "auto": 1,
+  "q": "Q1792",
+  "arw": "غدانسك",
+  "t": [
+   2,
+   3,
+   7,
+   12,
+   17,
+   20,
+   23,
+   23,
+   19,
+   13,
+   7,
+   3
+  ],
+  "r": [
+   17,
+   14,
+   14,
+   11,
+   13,
+   14,
+   13,
+   14,
+   12,
+   15,
+   16,
+   18
+  ],
+  "st": "Gdańsk (1991–2020) — Institute of Meteorology and Water Management",
+  "u": "https://en.wikipedia.org/wiki/Gdańsk#Climate",
+  "imgt": "Długi Targ",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Gda%C5%84sk%2C_G%C5%82%C3%B3wne_Miasto%2C_Rarusz_%28HB1%29.jpg/960px-Gda%C5%84sk%2C_G%C5%82%C3%B3wne_Miasto%2C_Rarusz_%28HB1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk%2C_G%C5%82%C3%B3wne_Miasto%2C_Rarusz_%28HB1%29.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "poland_sopot",
+  "n": "سوبوت وغدينيا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   54.4333,
+   18.55
+  ],
+  "f": [
+   "رصيف سوبوت الخشبي",
+   "جرف أورووفو",
+   "أكواريوم غدينيا"
+  ],
+  "v": "مصيف أنيق بأطول رصيف خشبي في أوروبا، وجارته غدينيا بمينائها وجرف أورووفو.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Family Friendly Home Villa Lipowa",
+    "tier": 1,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     54.43824,
+     18.56672
+    ]
+   },
+   {
+    "n": "GuestRooms Sopot",
+    "tier": 1,
+    "p": "",
+    "u": "http://www.tylkosopot.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Focus Hotel Premium Sopot",
+    "tier": 1,
+    "p": "اقتصادي نسبيا في سوبوت",
+    "u": "https://www.focushotels.pl/focus-hotel-premium-sopot",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Haffner",
+    "tier": 2,
+    "p": "قريب من البحر مع مسبح",
+    "u": "https://www.hotelhaffner.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Sheraton Sopot Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.marriott.com/en-us/hotels/gdnsi-sheraton-sopot-hotel/",
+    "su": "",
+    "ll": [
+     54.4467,
+     18.5689
+    ]
+   },
+   {
+    "n": "Hotel Rezydent Sopot",
+    "tier": 3,
+    "p": "",
+    "u": "https://rezydentsopotmgallery.pl/en/",
+    "su": "",
+    "ll": [
+     54.4427,
+     18.5628
+    ]
+   },
+   {
+    "n": "Bayjonn Hotel",
+    "tier": 3,
+    "p": "",
+    "u": "https://www.bayjonnhotel.pl/",
+    "su": "",
+    "ll": [
+     54.44532,
+     18.56785
+    ]
+   },
+   {
+    "n": "Sofitel Grand Sopot",
+    "tier": 3,
+    "p": "فندق تاريخي على الشاطئ بجوار الرصيف",
+    "u": "https://www.sofitelgrandsopot.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Sopot Pier",
+    "ll": [
+     54.4474,
+     18.5747
+    ]
+   },
+   {
+    "n": "Heroes of Monte Cassino Street",
+    "ll": [
+     54.4439,
+     18.5662
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Sopot"
+  ],
+  "auto": 1,
+  "q": "Q92689",
+  "arw": "سوبوت",
+  "imgt": "Sopot Pier",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Muelle_de_Sopot%2C_Polonia%2C_2013-05-22%2C_DD_21.jpg/960px-Muelle_de_Sopot%2C_Polonia%2C_2013-05-22%2C_DD_21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Muelle_de_Sopot%2C_Polonia%2C_2013-05-22%2C_DD_21.jpg"
+  ],
+  "bm": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "poland_hel",
+  "n": "شبه جزيرة هيل",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   54.6117,
+   18.8081
+  ],
+  "f": [
+   "شواطئ طويلة",
+   "محمية الفقمات",
+   "ركوب الأمواج الشراعي"
+  ],
+  "v": "لسان رملي طويل بين البحر والخليج: شواطئ على الجانبين وفقمات ورياضات شراعية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Horyzont Villa",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.willa-horyzont-hel.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Jastarnia",
+    "tier": 2,
+    "p": "وسط Jastarnia بين البحر والخليج",
+    "u": "https://hoteljastarnia.com.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Hel",
+    "tier": 2,
+    "p": "فندق هادئ قرب شاطئ Hel",
+    "u": "https://hotelhel.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Dom Zdrojowy Jastarnia",
+    "tier": 3,
+    "p": "أربع نجوم قرب الشاطئ",
+    "u": "https://www.hoteldomzdrojowy.pl/en",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Bryza",
+    "tier": 3,
+    "p": "منتجع سبا على شاطئ Jurata",
+    "u": "https://www.bryza.pl/en",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Museum of Fishery",
+    "ll": [
+     54.60518,
+     18.80202
+    ]
+   },
+   {
+    "n": "Museum of Coastal Defense",
+    "ll": [
+     54.623,
+     18.80171
+    ]
+   },
+   {
+    "n": "Seal Sanctuary",
+    "ll": [
+     54.60721,
+     18.79985
+    ]
+   },
+   {
+    "n": "Lighthouse",
+    "ll": [
+     54.60167,
+     18.81556
+    ]
+   },
+   {
+    "n": "Wreck of the ORP Wicher II",
+    "ll": [
+     54.61291,
+     18.77746
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Hel"
+  ],
+  "auto": 1,
+  "q": "Q848973",
+  "arw": "",
+  "t": [
+   2,
+   3,
+   6,
+   11,
+   16,
+   20,
+   22,
+   22,
+   18,
+   12,
+   7,
+   4
+  ],
+  "r": [
+   18,
+   15,
+   14,
+   11,
+   12,
+   14,
+   14,
+   14,
+   14,
+   16,
+   17,
+   19
+  ],
+  "st": "Hel (Hel Lighthouse), elevation: 1&nbsp;m, 1991–2020 normals, extremes 1951–pres — Institute of Meteorology and Water Management",
+  "u": "https://en.wikipedia.org/wiki/Hel,_Poland#Climate",
+  "imgt": "File:Hel in summer.jpg",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Hel_in_summer.jpg/500px-Hel_in_summer.jpg",
+   "https://commons.wikimedia.org/wiki/File:Hel_in_summer.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "tg": [
+   "بحر",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "poland_leba",
+  "n": "ويبا وكثبان سووفينسكي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   54.7833,
+   17.55
+  ],
+  "f": [
+   "الكثبان المتحركة",
+   "شاطئ أبيض واسع",
+   "قوارب ودراجات في المتنزه"
+  ],
+  "v": "صحراء صغيرة على البلطيق: كثبان رملية متحركة بين البحر والبحيرات.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Nadmorski Leba",
+    "tier": 1,
+    "p": "خيار معتدل قريب من البحر",
+    "u": "https://www.hotelnadmorskileba.pl/en",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Neptun Leba",
+    "tier": 2,
+    "p": "فيلا تاريخية على الشاطئ",
+    "u": "https://www.neptunhotel.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Leba Hotel & Spa",
+    "tier": 2,
+    "p": "مسبح داخلي وسبا",
+    "u": "https://www.hotelleba.com.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Saltic Resort & Spa Leba",
+    "tier": 3,
+    "p": "منتجع هادئ وسط الخضرة",
+    "u": "https://www.hotelsaltic.pl/leba/en",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Łeba"
+  ],
+  "auto": 1,
+  "q": "Q345339",
+  "arw": "",
+  "t": [
+   2,
+   3,
+   6,
+   11,
+   16,
+   19,
+   22,
+   22,
+   18,
+   13,
+   7,
+   4
+  ],
+  "r": [
+   18,
+   16,
+   14,
+   11,
+   11,
+   12,
+   14,
+   15,
+   15,
+   16,
+   18,
+   19
+  ],
+  "st": "Łeba (1991–2020 normals, extremes 1951–present) — Institute of Meteorology and Water Management",
+  "u": "https://en.wikipedia.org/wiki/Łeba#Climate",
+  "imgt": "File:Leba Dunes.jpg",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Leba_Dunes.jpg/500px-Leba_Dunes.jpg",
+   "https://commons.wikimedia.org/wiki/File:Leba_Dunes.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "tg": []
+ },
+ {
+  "k": "poland_malbork",
+  "n": "قلعة مالبورك",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   54.0333,
+   19.0333
+  ],
+  "f": [
+   "قلعة مالبورك (يونسكو)",
+   "ممرات وأبراج وخنادق",
+   "قوارب نهر نوغات"
+  ],
+  "v": "أكبر قلعة في العالم من حيث المساحة، من الطوب الأحمر على ضفة النهر، رحلة يوم من غدانسك.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Focus Hotel Premium Elblag",
+    "tier": 1,
+    "p": "قاعدة لرحلة القناة من Elblag",
+    "u": "https://www.focushotels.pl/focus-hotel-premium-elblag",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Chiltuś",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.noclegi.malborktravel.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Parkowy",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Malbork",
+    "tier": 2,
+    "p": "أربع نجوم وسط المدينة قرب القلعة",
+    "u": "https://www.hotelmalbork.com/en",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Zamek Gniew",
+    "tier": 3,
+    "p": "إقامة داخل قلعة قروسطية مطلة على نهر Vistula",
+    "u": "https://www.zamek-gniew.pl/en",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Malbork Castle / Castle of the Virgin Mary",
+    "ll": [
+     54.04013,
+     19.02908
+    ]
+   },
+   {
+    "n": "The Town square with fountain",
+    "ll": [
+     54.03702,
+     19.03241
+    ]
+   },
+   {
+    "n": "Monument of King Jagiellończyk",
+    "ll": [
+     54.03693,
+     19.03293
+    ]
+   },
+   {
+    "n": "Mary’s Gate",
+    "ll": [
+     54.0357,
+     19.0251
+    ]
+   },
+   {
+    "n": "Potters’ Gate",
+    "ll": [
+     54.03693,
+     19.02868
+    ]
+   },
+   {
+    "n": "Old Town Hall",
+    "ll": [
+     54.03703,
+     19.02617
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Malbork"
+  ],
+  "auto": 1,
+  "q": "Q146820",
+  "arw": "مالبورك",
+  "imgt": "Malbork Castle",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Zesp%C3%B3%C5%82_Zamku_Krzy%C5%BCackiego_MALBORK_01.jpg/960px-Zesp%C3%B3%C5%82_Zamku_Krzy%C5%BCackiego_MALBORK_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Zesp%C3%B3%C5%82_Zamku_Krzy%C5%BCackiego_MALBORK_01.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "tg": [
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "poland_kolobrzeg",
+  "n": "كوووبجيغ",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   54.1761,
+   15.5761
+  ],
+  "f": [
+   "المنارة والرصيف",
+   "شاطئ البلطيق",
+   "منتجعات سبا"
+  ],
+  "v": "مدينة بحرية هادئة بمنارة ورصيف وشاطئ طويل ومنتجعات علاجية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Royal Tulip Sand",
+    "tier": 2,
+    "p": "420 zł",
+    "u": "https://royal-tulip-sand-kolobrzeg.goldentulip.com/",
+    "su": "",
+    "ll": [
+     54.18329,
+     15.56845
+    ]
+   },
+   {
+    "n": "Jantar Hotel & SPA",
+    "tier": 2,
+    "p": "500 zł",
+    "u": "http://www.jantarspa.pl/",
+    "su": "",
+    "ll": [
+     54.1838,
+     15.57192
+    ]
+   },
+   {
+    "n": "New Skanpol",
+    "tier": 2,
+    "p": "فندق سبا وسط البلدة",
+    "u": "https://www.newskanpol.pl/en",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Leda Spa",
+    "tier": 2,
+    "p": "أربع نجوم قرب البحر",
+    "u": "https://www.hotelleda.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Aquarius SPA",
+    "tier": 3,
+    "p": "منتجع سبا قريب من البحر",
+    "u": "https://www.aquariusspa.pl/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Braunschweigs Palace",
+    "ll": [
+     54.17699,
+     15.57406
+    ]
+   },
+   {
+    "n": "Ratuszowy Square",
+    "ll": [
+     54.17609,
+     15.57671
+    ]
+   },
+   {
+    "n": "Fuse Tower",
+    "ll": [
+     54.1775,
+     15.57653
+    ]
+   },
+   {
+    "n": "Więzienna Tower",
+    "ll": [
+     54.17689,
+     15.57206
+    ]
+   },
+   {
+    "n": "Museum of Polish Arms",
+    "ll": [
+     54.17471,
+     15.57449
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Kołobrzeg"
+  ],
+  "auto": 1,
+  "q": "Q110011",
+  "arw": "كووبجك",
+  "t": [
+   3,
+   4,
+   7,
+   12,
+   16,
+   19,
+   22,
+   22,
+   18,
+   13,
+   8,
+   4
+  ],
+  "r": [
+   18,
+   16,
+   14,
+   11,
+   13,
+   13,
+   14,
+   14,
+   14,
+   16,
+   16,
+   19
+  ],
+  "st": "Kołobrzeg (1991–2020 normals, extremes 1951–present) — Institute of Meteorology and Water Management",
+  "u": "https://en.wikipedia.org/wiki/Kołobrzeg#Climate",
+  "imgt": "Kołobrzeg",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Ko%C5%82obrzeg%2C_Hafen%2C_Leuchtturm%2C_f_%282011-07-26%29_by_Klugschnacker_in_Wikipedia.jpg/960px-Ko%C5%82obrzeg%2C_Hafen%2C_Leuchtturm%2C_f_%282011-07-26%29_by_Klugschnacker_in_Wikipedia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Ko%C5%82obrzeg%2C_Hafen%2C_Leuchtturm%2C_f_%282011-07-26%29_by_Klugschnacker_in_Wikipedia.jpg"
+  ],
+  "bm": [
+   6,
+   7,
+   8
+  ],
+  "tg": [
+   "تاريخ",
+   "متاحف",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "poland_swinoujscie",
+  "n": "شفينويتشيه وجزيرة فولين",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   53.9167,
+   14.25
+  ],
+  "f": [
+   "شاطئ عريض ومنارة",
+   "متنزه فولين ومحمية البيسون",
+   "بحيرة توركوسوفه"
+  ],
+  "v": "جزر على حدود ألمانيا: أعرض شواطئ بولندا وأعلى منارة على البلطيق، وبحيرة فيروزية ومحمية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Interferie Swinoujscie",
+    "tier": 1,
+    "p": "سلسلة فنادق بحرية بأسعار معتدلة",
+    "u": "https://www.interferie.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Cesarskie Ogrody",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.cesarskieogrody.pl/en",
+    "su": "",
+    "ll": [
+     53.91579,
+     14.23896
+    ]
+   },
+   {
+    "n": "Villa Herkules",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.villaherkules.pl/en",
+    "su": "",
+    "ll": [
+     53.91908,
+     14.24596
+    ]
+   },
+   {
+    "n": "Hotel Hamilton",
+    "tier": 2,
+    "p": "على واجهة Świnoujście البحرية",
+    "u": "https://hotelhamilton.pl/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Former Town Hall",
+    "ll": [
+     53.90796,
+     14.25187
+    ]
+   },
+   {
+    "n": "Western Fort",
+    "ll": [
+     53.91813,
+     14.2756
+    ]
+   },
+   {
+    "n": "Fort Anioła",
+    "ll": [
+     53.91475,
+     14.27356
+    ]
+   },
+   {
+    "n": "Fort Gerhard",
+    "ll": [
+     53.9179,
+     14.28703
+    ]
+   },
+   {
+    "n": "Beach",
+    "ll": [
+     53.92202,
+     14.25262
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Świnoujście"
+  ],
+  "auto": 1,
+  "q": "Q41599",
+  "arw": "اشوينواويشتشه",
+  "t": [
+   3,
+   4,
+   7,
+   12,
+   17,
+   20,
+   23,
+   23,
+   19,
+   13,
+   7,
+   4
+  ],
+  "r": [
+   16,
+   15,
+   14,
+   11,
+   12,
+   13,
+   14,
+   13,
+   13,
+   15,
+   15,
+   17
+  ],
+  "st": "Świnoujście (1991–2020 normals, extremes 1951–present) — Institute of Meteorology and Water Management",
+  "u": "https://en.wikipedia.org/wiki/Świnoujście#Climate",
+  "imgt": "Świnoujście",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%C5%9Awinouj%C5%9Bcie_widok_z_promu.JPG/960px-%C5%9Awinouj%C5%9Bcie_widok_z_promu.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:%C5%9Awinouj%C5%9Bcie_widok_z_promu.JPG"
+  ],
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "tg": [
+   "بحر",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "poland_masuria",
+  "n": "بحيرات مازوريا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   53.8017,
+   21.5703
+  ],
+  "f": [
+   "ميكووايكي وجيجيتسكو",
+   "كاياك نهر كروتينيا",
+   "بحيرة شنياردفي"
+  ],
+  "v": "أكثر من ألفي بحيرة تربطها قنوات: قوارب شراعية وكاياك وغابات وبلدات ميناء صغيرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Focus Hotel Premium Olsztyn",
+    "tier": 1,
+    "p": "قاعدة معتدلة السعر في Olsztyn",
+    "u": "https://www.focushotels.pl/focus-hotel-premium-olsztyn",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel St. Bruno",
+    "tier": 2,
+    "p": "في قلعة قديمة على قناة Giżycko",
+    "u": "https://www.hotelstbruno.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Golebiewski Mikolajki",
+    "tier": 3,
+    "p": "منتجع كبير على البحيرة بمسابح",
+    "u": "https://www.golebiewski.pl/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Mikołajki"
+  ],
+  "auto": 1,
+  "q": null,
+  "arw": "",
+  "imgt": "Masurian Lake District",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Jezioro_Dadaj_by_RecDronepl.jpg/960px-Jezioro_Dadaj_by_RecDronepl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Jezioro_Dadaj_by_RecDronepl.jpg"
+  ],
+  "bm": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "poland_augustow",
+  "n": "أوغستوف وسوفاوكي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   53.8436,
+   22.9794
+  ],
+  "f": [
+   "قناة أوغستوف",
+   "بحيرة فيغري",
+   "كاياك تشارنا هاينتشا"
+  ],
+  "v": "غابة وبحيرات هادئة في الشمال الشرقي، وقناة تاريخية تعبرها السفن بين البوابات المائية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Augustow",
+    "tier": 1,
+    "p": "خيار بسيط داخل المدينة",
+    "u": "https://www.hotelaugustow.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Karmel",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.karmel.augustow.pl/",
+    "su": "",
+    "ll": [
+     53.84965,
+     22.98436
+    ]
+   },
+   {
+    "n": "Hotel Hetman",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hetman.augustow.pl/",
+    "su": "",
+    "ll": [
+     53.86188,
+     22.99929
+    ]
+   },
+   {
+    "n": "Hotel Warszawa SPA & Resort",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotelwarszawa.pl/",
+    "su": "",
+    "ll": [
+     53.85831,
+     22.99849
+    ]
+   },
+   {
+    "n": "Sanatorium Uzdrowiskowe Augustow",
+    "tier": 2,
+    "p": "سبا علاجي هادئ وسط الغابة",
+    "u": "https://www.sanatorium.augustow.pl/en",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Augustów"
+  ],
+  "auto": 1,
+  "q": "Q464763",
+  "arw": "أوغوستوف",
+  "imgt": "Augustów Canal",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bulwar_w_Augustowie.JPG/960px-Bulwar_w_Augustowie.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Bulwar_w_Augustowie.JPG"
+  ],
+  "bm": [
+   6,
+   7,
+   8
+  ],
+  "tg": []
+ },
+ {
+  "k": "poland_bialowieza",
+  "n": "غابة بياوفييجا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   52.7521,
+   23.8791
+  ],
+  "f": [
+   "البيسون الأوروبي",
+   "مشي مع مرشد في الغابة البكر (يونسكو)",
+   "عربات السكة اليدوية"
+  ],
+  "v": "آخر غابة بكر كبيرة في سهول أوروبا، وموطن البيسون الأوروبي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Dwor Wejmutka",
+    "tier": 1,
+    "p": "نزل خشبي صغير وهادئ",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Świronek",
+    "tier": 2,
+    "p": "",
+    "u": "https://swironek.business.site/",
+    "su": "",
+    "ll": [
+     52.7052,
+     23.86083
+    ]
+   },
+   {
+    "n": "Carska Apartamenty",
+    "tier": 2,
+    "p": "شقق في محطة قطار تاريخية",
+    "u": "https://www.carska.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Zubrowka Bialowieza",
+    "tier": 3,
+    "p": "أربع نجوم ومسبح على أطراف المنتزه",
+    "u": "https://www.hotel-zubrowka.pl/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "European Bison Show Reserve",
+    "ll": [
+     52.7053,
+     23.7961
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Białowieża_National_Park"
+  ],
+  "auto": 1,
+  "q": "Q6870388",
+  "arw": "",
+  "imgt": "European bison",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/European_bison_%28Bison_bonasus%29_male_Bia%C5%82owieza.jpg/960px-European_bison_%28Bison_bonasus%29_male_Bia%C5%82owieza.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:European_bison_%28Bison_bonasus%29_male_Bia%C5%82owieza.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "poland_lublin",
+  "n": "لوبلين وكازيميج دولني",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   51.25,
+   22.5667
+  ],
+  "f": [
+   "البلدة القديمة في لوبلين",
+   "كازيميج دولني",
+   "قوارب نهر فيستولا"
+  ],
+  "v": "مدينة قديمة دافئة في الشرق، وقربها بلدة كازيميج الفنية على نهر فيستولا ووديانها الطينية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Guest House Wytchnienie",
+    "tier": 1,
+    "p": "",
+    "u": "https://www.noclegi-lublin.pl/en",
+    "su": "",
+    "ll": [
+     51.25689,
+     22.5271
+    ]
+   },
+   {
+    "n": "Focus Hotel Premium Lublin",
+    "tier": 1,
+    "p": "خيار عملي في Lublin",
+    "u": "https://www.focushotels.pl/focus-hotel-premium-lublin",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Mercure",
+    "tier": 2,
+    "p": "",
+    "u": "https://all.accor.com/hotel/3404/index.en.shtml",
+    "su": "",
+    "ll": [
+     51.24759,
+     22.54605
+    ]
+   },
+   {
+    "n": "Hotel Victoria",
+    "tier": 2,
+    "p": "",
+    "u": "https://victorialublin.pl/en/home-en/",
+    "su": "",
+    "ll": [
+     51.24181,
+     22.5554
+    ]
+   },
+   {
+    "n": "Hotel Przystań",
+    "tier": 2,
+    "p": "",
+    "u": "https://przystanlublin.pl/",
+    "su": "",
+    "ll": [
+     51.21576,
+     22.58088
+    ]
+   },
+   {
+    "n": "Arche Naleczow",
+    "tier": 2,
+    "p": "فندق سبا هادئ في Nałęczów",
+    "u": "https://archenaleczow.pl/en",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "IBB Grand Hotel Lublinianka",
+    "tier": 3,
+    "p": "260 - 710 zł",
+    "u": "https://ibbhotellublin.com/en/home/",
+    "su": "",
+    "ll": [
+     51.24772,
+     22.55784
+    ]
+   },
+   {
+    "n": "Hotel Alter",
+    "tier": 3,
+    "p": "فندق راق قرب البلدة القديمة",
+    "u": "https://www.hotelalter.pl/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Po Farze square",
+    "ll": [
+     51.24881,
+     22.56915
+    ]
+   },
+   {
+    "n": "Crown Tribunal",
+    "ll": [
+     51.24785,
+     22.56789
+    ]
+   },
+   {
+    "n": "Grodzka Gate",
+    "ll": [
+     51.24963,
+     22.56979
+    ]
+   },
+   {
+    "n": "Kraków Gate",
+    "ll": [
+     51.24757,
+     22.56642
+    ]
+   },
+   {
+    "n": "Krakowskie Przedmieście",
+    "ll": [
+     51.24764,
+     22.56406
+    ]
+   },
+   {
+    "n": "TV tower",
+    "ll": [
+     51.24435,
+     22.54485
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Lublin"
+  ],
+  "auto": 1,
+  "q": "Q37333",
+  "arw": "لوبلين",
+  "t": [
+   0,
+   2,
+   7,
+   14,
+   19,
+   22,
+   25,
+   24,
+   19,
+   13,
+   6,
+   1
+  ],
+  "r": [
+   17,
+   15,
+   15,
+   13,
+   13,
+   13,
+   14,
+   11,
+   12,
+   13,
+   14,
+   16
+  ],
+  "st": "Lublin (1991–2020, extremes 1951–present) — Institute of Meteorology and Water Management",
+  "u": "https://en.wikipedia.org/wiki/Lublin#Climate",
+  "imgt": "Kazimierz Dolny",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Kazimierz_Dolny_20150518_6333.jpg/960px-Kazimierz_Dolny_20150518_6333.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Kazimierz_Dolny_20150518_6333.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "tg": [
+   "تاريخ",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "poland_zamosc",
+  "n": "زاموشتش وروزتوتشه",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   50.7167,
+   23.2528
+  ],
+  "f": [
+   "الساحة الكبرى الملونة (يونسكو)",
+   "شلالات شومي",
+   "كاياك نهر فيبش"
+  ],
+  "v": "مدينة خُططت كاملة في عصر النهضة، وقربها تلال وشلالات صغيرة وكاياك هادئ.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Renesans",
+    "tier": 1,
+    "p": "وسط البلدة القديمة",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Gościniec Kanclerz",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.goscinieckanclerz.pl/",
+    "su": "",
+    "ll": [
+     50.7149,
+     23.25633
+    ]
+   },
+   {
+    "n": "Artis Hotel and Spa",
+    "tier": 2,
+    "p": "",
+    "u": "https://www.hotelartis.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Senator",
+    "tier": 2,
+    "p": "في بيوت تاريخية بالساحة المالحة",
+    "u": "https://senatorhotel.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Artis Hotel & SPA",
+    "tier": 3,
+    "p": "سبا على أطراف زاموشتش",
+    "u": "https://www.hotelartis.pl/en",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Town Hall",
+    "ll": [
+     50.71757,
+     23.25253
+    ]
+   },
+   {
+    "n": "Market square",
+    "ll": [
+     50.71706,
+     23.2526
+    ]
+   },
+   {
+    "n": "Szczebrzeszyn Gate",
+    "ll": [
+     50.71618,
+     23.24913
+    ]
+   },
+   {
+    "n": "New Lublin Gate",
+    "ll": [
+     50.71905,
+     23.25415
+    ]
+   },
+   {
+    "n": "Zoo",
+    "ll": [
+     50.71498,
+     23.23932
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Zamość"
+  ],
+  "auto": 1,
+  "q": "Q145972",
+  "arw": "زاموشتش",
+  "t": [
+   1,
+   3,
+   7,
+   14,
+   19,
+   23,
+   25,
+   25,
+   19,
+   13,
+   6,
+   2
+  ],
+  "r": [
+   14,
+   15,
+   15,
+   12,
+   15,
+   11,
+   14,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "st": "Zamość, Poland (1991–2020 normals, extremes 1951–2000 and 2015–present) — Meteomodel.pl",
+  "u": "https://en.wikipedia.org/wiki/Zamość#Climate",
+  "imgt": "Zamość",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Zamojski_ratusz_2.jpg/960px-Zamojski_ratusz_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Zamojski_ratusz_2.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "tg": [
+   "تاريخ",
+   "تسوق",
+   "ترفيه وحدائق"
+  ]
+ },
+ {
+  "k": "poland_bieszczady",
+  "n": "بيششادي وبحيرة سولينا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   49.288,
+   22.497
+  ],
+  "f": [
+   "مروج بووونينا",
+   "سد وبحيرة سولينا",
+   "قطار الغابة الضيق"
+  ],
+  "v": "أهدأ جبال بولندا وأظلم سمائها: مروج مفتوحة وبحيرة كبيرة وقطار غابة صغير.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Solina Spa",
+    "tier": 1,
+    "p": "في Myczkowce قرب البحيرتين",
+    "u": "https://www.hotelsolina.eu/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Karino Spa",
+    "tier": 2,
+    "p": "هادئ في Polańczyk",
+    "u": "https://karinospa.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Skalny Spa",
+    "tier": 3,
+    "p": "سبا فاخر قرب بحيرة سولينا",
+    "u": "https://www.skalnyspa.pl/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Arlamow",
+    "tier": 3,
+    "p": "منتجع كبير وسط الغابات",
+    "u": "https://www.arlamow.pl/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Zagroda Pokazowa Żubrów",
+    "ll": [
+     49.1424,
+     22.7143
+    ]
+   },
+   {
+    "n": "Ostrowski Waterfall",
+    "ll": [
+     49.1618,
+     22.458
+    ]
+   },
+   {
+    "n": "Tarnawa Bog",
+    "ll": [
+     49.1105,
+     22.8298
+    ]
+   },
+   {
+    "n": "Hucul pony conservation farm",
+    "ll": [
+     49.0679,
+     22.678
+    ]
+   },
+   {
+    "n": "Połonina Wetlińska",
+    "ll": [
+     49.1644,
+     22.5337
+    ]
+   },
+   {
+    "n": "Połonina Caryńska",
+    "ll": [
+     49.135,
+     22.608
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bieszczady_National_Park"
+  ],
+  "auto": 1,
+  "q": "Q613888",
+  "arw": "",
+  "imgt": "Bieszczady Mountains",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bieszczady-2022-10-09_14.jpg/960px-Bieszczady-2022-10-09_14.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Bieszczady-2022-10-09_14.jpg"
+  ],
+  "bm": [
+   6,
+   7,
+   9
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ }
+]

@@ -2578,13 +2578,6 @@ null
 46
 ]
 ],
-"bosnia_konjic": [
-[
-"SJJ",
-"Sarajevo International Airport",
-35
-]
-],
 "georgia_borjomi": [
 [
 "TBS",
@@ -2698,42 +2691,6 @@ null
 "ERH",
 "Moulay Ali Cherif Airport",
 null
-]
-],
-"bosnia_bihac": [
-[
-"SJJ",
-"Sarajevo International Airport",
-null
-],
-[
-"BNX",
-"Banja Luka International Airport",
-114
-]
-],
-"bosnia_jajce": [
-[
-"SJJ",
-"Sarajevo International Airport",
-null
-],
-[
-"BNX",
-"Banja Luka International Airport",
-67
-]
-],
-"bosnia_trebinje": [
-[
-"SJJ",
-"Sarajevo International Airport",
-null
-],
-[
-"OMO",
-"Mostar International Airport",
-76
 ]
 ],
 "malaysia_kuching": [
@@ -4442,6 +4399,453 @@ null
 [
 "WGP",
 "Waingapu Airport",
+null
+]
+],
+"كراكوف": [
+[
+"KRK",
+"Kraków John Paul II International Airport",
+11
+],
+[
+"KTW",
+"Katowice Wojciech Korfanty International Airport",
+76
+]
+],
+"زاكوباني": [
+[
+"KRK",
+"Kraków John Paul II International Airport",
+87
+]
+],
+"وارسو": [
+[
+"WAW",
+"Warsaw Chopin Airport",
+8
+],
+[
+"WMI",
+"Warsaw Modlin Airport",
+35
+]
+],
+"bosnia_bihac": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+],
+[
+"BNX",
+"Banja Luka International Airport",
+114
+]
+],
+"bosnia_jajce": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+],
+[
+"BNX",
+"Banja Luka International Airport",
+67
+]
+],
+"bosnia_trebinje": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+],
+[
+"OMO",
+"Mostar International Airport",
+76
+]
+],
+"bosnia_konjic": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+]
+],
+"bosnia_ilidza": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+]
+],
+"bosnia_jahorina": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+]
+],
+"bosnia_bjelasnica": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+]
+],
+"bosnia_travnik": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+]
+],
+"bosnia_fojnica": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+]
+],
+"bosnia_visegrad": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+]
+],
+"bosnia_sutjeska": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+]
+],
+"bosnia_tuzla": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+],
+[
+"TZL",
+"Tuzla International Airport",
+null
+]
+],
+"bosnia_blagaj": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+]
+],
+"bosnia_kravice": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+]
+],
+"bosnia_blidinje": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+]
+],
+"bosnia_neum": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+]
+],
+"bosnia_banjaluka": [
+[
+"SJJ",
+"Sarajevo International Airport",
+null
+],
+[
+"BNX",
+"Banja Luka International Airport",
+null
+]
+],
+"poland_krakow": [
+[
+"KRK",
+"Kraków John Paul II International Airport",
+null
+]
+],
+"poland_wieliczka": [
+[
+"KRK",
+"Kraków John Paul II International Airport",
+null
+]
+],
+"poland_zakopane": [
+[
+"KRK",
+"Kraków John Paul II International Airport",
+null
+]
+],
+"poland_bukowina": [
+[
+"KRK",
+"Kraków John Paul II International Airport",
+null
+]
+],
+"poland_szczawnica": [
+[
+"KRK",
+"Kraków John Paul II International Airport",
+null
+]
+],
+"poland_krynica": [
+[
+"KRK",
+"Kraków John Paul II International Airport",
+null
+]
+],
+"poland_ojcow": [
+[
+"KRK",
+"Kraków John Paul II International Airport",
+null
+]
+],
+"poland_zator": [
+[
+"KRK",
+"Kraków John Paul II International Airport",
+null
+]
+],
+"poland_katowice": [
+[
+"KRK",
+"Kraków John Paul II International Airport",
+null
+],
+[
+"KTW",
+"Katowice Wojciech Korfanty International Airport",
+null
+]
+],
+"poland_szczyrk": [
+[
+"KRK",
+"Kraków John Paul II International Airport",
+null
+],
+[
+"KTW",
+"Katowice Wojciech Korfanty International Airport",
+null
+]
+],
+"poland_wroclaw": [
+[
+"WRO",
+"Copernicus Wrocław Airport",
+null
+],
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+]
+],
+"poland_karpacz": [
+[
+"WRO",
+"Copernicus Wrocław Airport",
+null
+],
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+]
+],
+"poland_klodzko": [
+[
+"WRO",
+"Copernicus Wrocław Airport",
+null
+],
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+]
+],
+"poland_walbrzych": [
+[
+"WRO",
+"Copernicus Wrocław Airport",
+null
+],
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+]
+],
+"poland_warsaw": [
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+]
+],
+"poland_lodz": [
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+]
+],
+"poland_torun": [
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+]
+],
+"poland_poznan": [
+[
+"POZ",
+"Poznań-Ławica Airport",
+null
+],
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+]
+],
+"poland_gdansk": [
+[
+"GDN",
+"Gdańsk Lech Wałęsa Airport",
+null
+]
+],
+"poland_sopot": [
+[
+"GDN",
+"Gdańsk Lech Wałęsa Airport",
+null
+]
+],
+"poland_hel": [
+[
+"GDN",
+"Gdańsk Lech Wałęsa Airport",
+null
+]
+],
+"poland_leba": [
+[
+"GDN",
+"Gdańsk Lech Wałęsa Airport",
+null
+]
+],
+"poland_malbork": [
+[
+"GDN",
+"Gdańsk Lech Wałęsa Airport",
+null
+]
+],
+"poland_kolobrzeg": [
+[
+"SZZ",
+"Solidarity Szczecin–Goleniów Airport",
+null
+],
+[
+"GDN",
+"Gdańsk Lech Wałęsa Airport",
+null
+]
+],
+"poland_swinoujscie": [
+[
+"SZZ",
+"Solidarity Szczecin–Goleniów Airport",
+null
+],
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+]
+],
+"poland_masuria": [
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+],
+[
+"GDN",
+"Gdańsk Lech Wałęsa Airport",
+null
+]
+],
+"poland_augustow": [
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+]
+],
+"poland_bialowieza": [
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+]
+],
+"poland_lublin": [
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+]
+],
+"poland_zamosc": [
+[
+"WAW",
+"Warsaw Chopin Airport",
+null
+]
+],
+"poland_bieszczady": [
+[
+"KRK",
+"Kraków John Paul II International Airport",
+null
+],
+[
+"RZE",
+"Rzeszów-Jasionka Airport",
 null
 ]
 ]

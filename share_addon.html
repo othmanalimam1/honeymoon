@@ -24,6 +24,9 @@
  .day,.leg,.pl-box{box-shadow:none;border:1px solid #ddd;break-inside:avoid}
  a{color:#000;text-decoration:none}
 }
+.fvh{display:none!important}.fvk{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}.fvk button{min-height:44px;padding:0 4px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.fvk [data-fvk="1"][aria-pressed=true]{background:var(--soft);border-color:var(--pri);color:var(--pri);font-weight:700}.fvk [data-fvk="0"][aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff;font-weight:700}
+.card.fvx .ph{filter:grayscale(1);opacity:.45}#shbar button:disabled{opacity:1;background:#f3dde2;color:#6b4450;border-color:#f3dde2;cursor:default}#shbar p{flex-basis:100%;margin:0}#shbar [data-fvr=off]{background:#fff;color:var(--pri);box-shadow:inset 0 0 0 1px var(--line)}#shbar button{min-height:44px}
 </style>
 <script>
 /* ---- ترميز المشاركة داخل الرابط (مضغوط، بدون خادم وبدون حساب) ---- */
@@ -60,10 +63,11 @@ async function checkInbox(){const m=location.hash.match(/^#s=([zj][\w-]+)/);if(!
   box.remove();if(pc.length===1)openPage("plan",pc[0]);else goFav();toast("تم الاستقبال ✓");};}
 /* ---- المفضلة: زر المشاركة + مفضلة الشريك + علامة «الاثنين» ---- */
 const _render4=render;
-render=function(){_render4();let bar=$("#shbar");["#when","#whenre"].forEach(x=>{const e=$(x);if(e)e.style.visibility=MODE==="fav"?"hidden":"";if(e)e.style.position=MODE==="fav"?"absolute":"";});
+render=function(){_render4();let bar=$("#shbar");["#when","#whenre"].forEach(x=>{const e=$(x);if(e)e.classList.toggle("fvh",MODE==="fav");});
  if(MODE!=="fav"){if(bar)bar.remove();return;}
  if(!bar){bar=document.createElement("div");bar.id="shbar";$("#grid").before(bar);}
- const P=PFAV();bar.innerHTML=`<button onclick="shareAll()">↗ شارك مفضلتي مع شريكي</button>${P.length?`<span class="note">مفضلة شريكك: ${P.length}</span>`:""}`;
+ const P=PFAV();if(FVR){favReview(bar);return;}
+ bar.innerHTML=`${FAV.size?`<button type="button" data-fvr="on">حدّث مفضلتي</button>`:""}<button onclick="shareAll()">↗ شارك مفضلتي مع شريكي</button>${P.length?`<span class="note">مفضلة شريكك: ${P.length}</span>`:""}`;
  const g=$("#grid");g.querySelectorAll(".card[data-k]").forEach(cd=>{if(P.includes(cd.dataset.k)&&!cd.querySelector(".both"))cd.insertAdjacentHTML("beforeend",'<span class="both">❤️ الاثنين</span>');});
  const only=P.filter(k=>!FAV.has(k));if(!only.length)return;
  g.insertAdjacentHTML("beforeend",`<h3 class="sec psec">💌 مفضلة شريكك</h3>`+only.map(k=>{const di=D.findIndex(d=>d.n===k),ri=regionByName(k);let img="",sub="",go="";
@@ -71,6 +75,22 @@ render=function(){_render4();let bar=$("#shbar");["#when","#whenre"].forEach(x=>
   else if(ri){const r=REG[ri[0]][ri[1]];img=regImg(r);sub=ri[0]+" · منطقة";go=`openPage('region','${ri[0]}',${ri[1]})`;}
   else if(isCountry(k)){const d0=D.find(d=>d.c===k);img=(IMG[d0.n]||[""])[0];sub="دولة";go=`openPage('country','${k}')`;}else return"";
   return`<div class="card" data-k="${k}" onclick="${go}"><div class="ph" style="background-image:url('${img}')"></div><div class="bd"><h3>${k}</h3><small>${sub} · من شريكك</small></div></div>`;}).join(""));};
+/* ---- تحديث المفضلة: كل بطاقة «أبقيها» أو «أشيلها»، ولا يتغير شيء قبل الحفظ ---- */
+let FVR=null;
+function favReview(bar){const n=FVR.size;
+ bar.innerHTML=`<p class="note" role="status">${n?`اخترتوا تشيلون ${n} من ${FAV.size}. الباقي ما يتغير.`:"المسوا «أشيلها» على اللي ما تبغونه، والباقي يبقى."}</p><button type="button" data-fvr="save"${n?"":" disabled"}>احفظ التحديث</button><button type="button" data-fvr="off">رجوع بلا تغيير</button>`;
+ document.querySelectorAll("#grid>.card[data-k]").forEach(c=>{const k=c.dataset.k,x=FVR.has(k);c.classList.toggle("fvx",x);
+  let g=c.querySelector(".fvk");if(!g){g=document.createElement("div");g.className="fvk";g.setAttribute("role","group");g.setAttribute("aria-label",k);g.innerHTML='<button type="button" data-fvk="1">أبقيها</button><button type="button" data-fvk="0">أشيلها</button>';c.querySelector(".bd").appendChild(g);}
+  g.children[0].setAttribute("aria-pressed",!x);g.children[1].setAttribute("aria-pressed",x);});}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-fvr]");if(!b)return;const a=b.dataset.fvr;
+ if(a==="on")FVR=new Set();
+ else{if(a==="save"){const n=FVR.size;FVR.forEach(k=>FAV.delete(k));saveFav();toast(`تحدّثت المفضلة: شلنا ${n} وبقي ${FAV.size}`);}FVR=null;}
+ render();const f=$("#shbar button");if(f)f.focus({preventScroll:true});});
+/* وقت التحديث: لمس البطاقة يبدّل اختيارها بدل فتحها، ويوقف النقرتين والضغط المطوّل */
+$("#grid").addEventListener("click",e=>{if(!FVR)return;const c=e.target.closest(".card[data-k]");if(!c)return;e.stopPropagation();e.preventDefault();
+ const k=c.dataset.k,b=e.target.closest("[data-fvk]"),x=b?b.dataset.fvk==="0":!FVR.has(k);x?FVR.add(k):FVR.delete(k);favReview($("#shbar"));},true);
+$("#grid").addEventListener("pointerdown",e=>{if(FVR)e.stopPropagation();},true);
+const _goFavR=goFav;goFav=function(){FVR=null;_goFavR();};
 /* ---- أدوات الخطة: مشاركة، PDF، تقويم ---- */
 const _draw4=drawPlan;
 drawPlan=function(){_draw4();const p=PL,def=p.start||(typeof WHEN!=="undefined"&&WHEN&&WHEN.m?`${WHEN.y}-${String(WHEN.m).padStart(2,"0")}-01`:"");

@@ -1,0 +1,436 @@
+[
+ {
+  "k": "poland_krakow",
+  "q": "Q31487",
+  "wv": "Kraków",
+  "ar": "كراكوف",
+  "arw": "كراكوف",
+  "enw": "Kraków",
+  "ll": [
+   50.06138889,
+   19.93722222
+  ],
+  "see": 13,
+  "bed": 0
+ },
+ {
+  "k": "poland_wieliczka",
+  "q": "Q472621",
+  "wv": "Wieliczka",
+  "ar": "فياليتشكا",
+  "arw": "فياليتشكا",
+  "enw": "Wieliczka",
+  "ll": [
+   49.98944444,
+   20.06611111
+  ],
+  "see": 5,
+  "bed": 6
+ },
+ {
+  "k": "poland_zakopane",
+  "q": "Q144786",
+  "wv": "Zakopane",
+  "ar": "زكوبن",
+  "arw": "زكوبن",
+  "enw": "Zakopane",
+  "ll": [
+   49.3,
+   19.95
+  ],
+  "see": 14,
+  "bed": 5
+ },
+ {
+  "k": "poland_bukowina",
+  "q": "Q1003408",
+  "wv": "Bukowina Tatrzańska",
+  "ar": "",
+  "arw": "",
+  "enw": "Bukowina Tatrzańska",
+  "ll": [
+   49.35,
+   20.11666667
+  ],
+  "see": 0,
+  "bed": 0
+ },
+ {
+  "k": "poland_szczawnica",
+  "q": "Q1000438",
+  "wv": "Szczawnica",
+  "ar": "",
+  "arw": "",
+  "enw": "Szczawnica",
+  "ll": [
+   49.42527778,
+   20.4825
+  ],
+  "see": 0,
+  "bed": 0
+ },
+ {
+  "k": "poland_krynica",
+  "q": "Q259497",
+  "wv": "Krynica-Zdrój",
+  "ar": "",
+  "arw": "",
+  "enw": "Krynica-Zdrój",
+  "ll": [
+   49.41166667,
+   20.955
+  ],
+  "see": 6,
+  "bed": 0
+ },
+ {
+  "k": "poland_ojcow",
+  "q": "Q619007",
+  "wv": "Ojców National Park",
+  "ar": "",
+  "arw": "",
+  "enw": "Ojców National Park",
+  "ll": [
+   50.206667,
+   19.829167
+  ],
+  "see": 9,
+  "bed": 0
+ },
+ {
+  "k": "poland_zator",
+  "q": "Q2920754",
+  "wv": "Zator",
+  "ar": "",
+  "arw": "",
+  "enw": "Zator",
+  "ll": [
+   null,
+   null
+  ],
+  "see": 0,
+  "bed": 0
+ },
+ {
+  "k": "poland_katowice",
+  "q": "Q588",
+  "wv": "Katowice",
+  "ar": "كاتوفيتسه",
+  "arw": "كاتوفيتسه",
+  "enw": "Katowice",
+  "ll": [
+   50.2625,
+   19.02166667
+  ],
+  "see": 44,
+  "bed": 16
+ },
+ {
+  "k": "poland_szczyrk",
+  "q": "Q581609",
+  "wv": "Szczyrk",
+  "ar": "",
+  "arw": "",
+  "enw": "Szczyrk",
+  "ll": [
+   49.71611111,
+   19.02694444
+  ],
+  "see": 3,
+  "bed": 6
+ },
+ {
+  "k": "poland_wroclaw",
+  "q": "Q1799",
+  "wv": "Wrocław",
+  "ar": "فروتسواف",
+  "arw": "فروتسواف",
+  "enw": "Wrocław",
+  "ll": [
+   51.11,
+   17.0325
+  ],
+  "see": 50,
+  "bed": 12
+ },
+ {
+  "k": "poland_karpacz",
+  "q": "Q606126",
+  "wv": "Karpacz",
+  "ar": "",
+  "arw": "",
+  "enw": "Karpacz",
+  "ll": [
+   50.77833333,
+   15.75722222
+  ],
+  "see": 8,
+  "bed": 1
+ },
+ {
+  "k": "poland_klodzko",
+  "q": "Q284604",
+  "wv": "Kłodzko",
+  "ar": "كلودزكو",
+  "arw": "كلودزكو",
+  "enw": "Kłodzko",
+  "ll": [
+   50.4386,
+   16.655
+  ],
+  "see": 8,
+  "bed": 3
+ },
+ {
+  "k": "poland_walbrzych",
+  "q": "Q110732",
+  "wv": "Wałbrzych",
+  "ar": "واوب جيخ",
+  "arw": "واوب جيخ",
+  "enw": "Wałbrzych",
+  "ll": [
+   50.76666667,
+   16.28333333
+  ],
+  "see": 24,
+  "bed": 9
+ },
+ {
+  "k": "poland_warsaw",
+  "q": "Q270",
+  "wv": "Warsaw",
+  "ar": "وارسو",
+  "arw": "وارسو",
+  "enw": "Warsaw",
+  "ll": [
+   52.23,
+   21.01111111
+  ],
+  "see": 9,
+  "bed": 0
+ },
+ {
+  "k": "poland_lodz",
+  "q": "Q580",
+  "wv": "Łódź",
+  "ar": "وودج",
+  "arw": "وودج",
+  "enw": "Łódź",
+  "ll": [
+   51.77694444,
+   19.45472222
+  ],
+  "see": 61,
+  "bed": 22
+ },
+ {
+  "k": "poland_torun",
+  "q": "Q47554",
+  "wv": "Toruń",
+  "ar": "تورون",
+  "arw": "تورون",
+  "enw": "Toruń",
+  "ll": [
+   53.02222222,
+   18.61111111
+  ],
+  "see": 27,
+  "bed": 23
+ },
+ {
+  "k": "poland_poznan",
+  "q": "Q268",
+  "wv": "Poznań",
+  "ar": "بوزنان",
+  "arw": "بوزنان",
+  "enw": "Poznań",
+  "ll": [
+   52.40833333,
+   16.93361111
+  ],
+  "see": 44,
+  "bed": 14
+ },
+ {
+  "k": "poland_gdansk",
+  "q": "Q1792",
+  "wv": "Gdańsk",
+  "ar": "غدانسك",
+  "arw": "غدانسك",
+  "enw": "Gdańsk",
+  "ll": [
+   54.34805556,
+   18.655
+  ],
+  "see": 53,
+  "bed": 11
+ },
+ {
+  "k": "poland_sopot",
+  "q": "Q92689",
+  "wv": "Sopot",
+  "ar": "سوبوت",
+  "arw": "سوبوت",
+  "enw": "Sopot",
+  "ll": [
+   54.43333333,
+   18.55
+  ],
+  "see": 8,
+  "bed": 8
+ },
+ {
+  "k": "poland_hel",
+  "q": "Q848973",
+  "wv": "Hel",
+  "ar": "",
+  "arw": "",
+  "enw": "Hel, Poland",
+  "ll": [
+   54.61166667,
+   18.80805556
+  ],
+  "see": 6,
+  "bed": 1
+ },
+ {
+  "k": "poland_leba",
+  "q": "Q345339",
+  "wv": "Łeba",
+  "ar": "",
+  "arw": "",
+  "enw": "Łeba",
+  "ll": [
+   54.78333333,
+   17.55
+  ],
+  "see": 0,
+  "bed": 1
+ },
+ {
+  "k": "poland_malbork",
+  "q": "Q146820",
+  "wv": "Malbork",
+  "ar": "مالبورك",
+  "arw": "مالبورك",
+  "enw": "Malbork",
+  "ll": [
+   54.03333333,
+   19.03333333
+  ],
+  "see": 14,
+  "bed": 3
+ },
+ {
+  "k": "poland_kolobrzeg",
+  "q": "Q110011",
+  "wv": "Kołobrzeg",
+  "ar": "كووبجك",
+  "arw": "كووبجك",
+  "enw": "Kołobrzeg",
+  "ll": [
+   54.17611111,
+   15.57611111
+  ],
+  "see": 10,
+  "bed": 2
+ },
+ {
+  "k": "poland_swinoujscie",
+  "q": "Q41599",
+  "wv": "Świnoujście",
+  "ar": "اشوينواويشتشه",
+  "arw": "اشوينواويشتشه",
+  "enw": "Świnoujście",
+  "ll": [
+   53.91666667,
+   14.25
+  ],
+  "see": 6,
+  "bed": 4
+ },
+ {
+  "k": "poland_masuria",
+  "q": null,
+  "wv": "Mikołajki",
+  "ar": "",
+  "arw": "",
+  "enw": "Mikołajki, Warmian-Masurian Voivodeship",
+  "ll": [
+   null,
+   null
+  ],
+  "see": 4,
+  "bed": 0
+ },
+ {
+  "k": "poland_augustow",
+  "q": "Q464763",
+  "wv": "Augustów",
+  "ar": "أوغوستوف",
+  "arw": "أوغوستوف",
+  "enw": "Augustów",
+  "ll": [
+   53.84361111,
+   22.97944444
+  ],
+  "see": 1,
+  "bed": 5
+ },
+ {
+  "k": "poland_bialowieza",
+  "q": "Q6870388",
+  "wv": "Białowieża National Park",
+  "ar": "",
+  "arw": "",
+  "enw": "Białowieża National Park",
+  "ll": [
+   52.75212778,
+   23.87912778
+  ],
+  "see": 4,
+  "bed": 1
+ },
+ {
+  "k": "poland_lublin",
+  "q": "Q37333",
+  "wv": "Lublin",
+  "ar": "لوبلين",
+  "arw": "لوبلين",
+  "enw": "Lublin",
+  "ll": [
+   51.25,
+   22.56666667
+  ],
+  "see": 35,
+  "bed": 13
+ },
+ {
+  "k": "poland_zamosc",
+  "q": "Q145972",
+  "wv": "Zamość",
+  "ar": "زاموشتش",
+  "arw": "زاموشتش",
+  "enw": "Zamość",
+  "ll": [
+   50.71666667,
+   23.25277778
+  ],
+  "see": 8,
+  "bed": 3
+ },
+ {
+  "k": "poland_bieszczady",
+  "q": "Q613888",
+  "wv": "Bieszczady National Park",
+  "ar": "",
+  "arw": "",
+  "enw": "Bieszczady National Park",
+  "ll": [
+   49.288,
+   22.497
+  ],
+  "see": 8,
+  "bed": 1
+ }
+]

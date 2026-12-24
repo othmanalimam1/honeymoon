@@ -1,0 +1,2994 @@
+{
+ "date": "2026-12-24",
+ "news": [
+  {
+   "t": "تأشيرة شنغن من سفارة بولندا في الرياض: الموعد عبر e-Konsulat والحضور شخصيًا، والسفارة تقول إنها لا تتعامل مع وسطاء. الرسوم 90 يورو والقرار 15 يومًا وقد يصل 45",
+   "at": "2026-11",
+   "src": [
+    "https://www.gov.pl/web/saudiarabia/c-type-schengen-visa",
+    "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en"
+   ]
+  },
+  {
+   "t": "هجوم إطلاق نار في ساحة كراكوف يوم 7 نوفمبر 2026 قُتل فيه 6 أشخاص، والمهاجم توفي. تابعوا تنبيهات السفارة قبل السفر",
+   "at": "2026-11",
+   "src": [
+    "https://www.bbc.co.uk/news/articles/cmd7q15drwgeo",
+    "https://policja.pl/pol/aktualnosci/283825,Podsumowanie-przebiegu-tragicznych-wydarzen-w-Krakowie.html"
+   ]
+  },
+  {
+   "t": "الحلال محدود والأكل المحلي يعتمد على الخنزير ودهنه حتى في بعض المخبوزات. الأسهل زاكوباني وكراكوف ووارسو، والمطاعم أغلبها تعلن الحلال بنفسها بلا جهة موحدة، فاسألوا",
+   "at": "2026-10",
+   "src": [
+    "https://halalspy.com/halal-food-guide/europe/poland/",
+    "https://arcadia-tour.com/en/halal-restaurants-krakow-guide/",
+    "https://hyphenonline.com/2025/02/10/zakopane-poland-winter-ski-resort-muslim-gulf-tourists/"
+   ]
+  },
+  {
+   "t": "ما فيه طيران مباشر من السعودية إلى بولندا في الشتاء: خط LOT من الرياض إلى وارسو متوقف وعودته المعلنة 1 يوليو 2027 غير مؤكدة، وطيران ناس من الرياض إلى كراكوف في الصيف فقط",
+   "at": "2026-12",
+   "src": [
+    "https://www.rynek-lotniczy.pl/wiadomosci/lot-nie-wroci-wiosna-do-rijadu--30204.html",
+    "https://ajil-sa.com/en/destinations/poland"
+   ]
+  },
+  {
+   "t": "نظام الدخول الأوروبي EES يعمل منذ 10 أبريل 2026: بصمة وصورة عند أول دخول، فاحسبوا وقتًا إضافيًا في المطار",
+   "at": "2026-12",
+   "src": [
+    "https://www.gov.pl/web/saudiarabia/c-type-schengen-visa",
+    "https://arabiapoland.com"
+   ]
+  },
+  {
+   "t": "منطقة ممنوعة على حدود بيلاروسيا مُددت إلى آخر فبراير 2027 وقد تُمدد: تخص أطراف بياوفيجا. لا تقتربون من الحدود الشرقية ولا تشغّلون درون",
+   "at": "2026-12",
+   "src": [
+    "https://tvpworld.com/96756956/poland-extends-belarus-border-buffer-zone-through-february-2027",
+    "https://www.gov.pl/web/mswia-en/extension-of-the-buffer-zone-on-the-polish-belarusian-border"
+   ]
+  },
+  {
+   "t": "إذا رحتوا مسابح حرارية أو حديقة مائية، خذوا تذكرة المسابح فقط: أقسام الساونا في بولندا غالبًا بدون ملابس",
+   "at": "2026-12",
+   "src": [
+    "https://aquapark.wroc.pl/",
+    "https://u.profitroom.com/2017.termabania.pl/uploads/ULOTKATERMA_CENNIK_zima_2026_1.pdf"
+   ]
+  }
+ ],
+ "it": [
+  {
+   "t": "أسبوع الجنوب: كراكوف وجبال زاكوباني",
+   "days": 7,
+   "m": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "st": [
+    [
+     "كراكوف",
+     3,
+     "poland_krakow"
+    ],
+    [
+     "زاكوباني",
+     3,
+     "poland_zakopane"
+    ]
+   ],
+   "pl": [
+    {
+     "a": "كراكوف",
+     "do": [
+      "وصول وراحة",
+      "ساحة السوق",
+      "عشاء حلال قريب"
+     ],
+     "k": "poland_krakow"
+    },
+    {
+     "a": "كراكوف",
+     "do": [
+      "قلعة فافل وكهف التنين",
+      "رحلة نهرية"
+     ],
+     "k": "poland_krakow"
+    },
+    {
+     "a": "فياليتشكا",
+     "do": [
+      "منجم الملح",
+      "عصر حر في كراكوف"
+     ],
+     "mv": "نحو نصف ساعة من كراكوف",
+     "k": "poland_wieliczka"
+    },
+    {
+     "a": "زاكوباني",
+     "do": [
+      "الوصول والفندق",
+      "شارع كروبوفكي",
+      "قطار غوبالوفكا وقت الغروب"
+     ],
+     "mv": "حافلة أو سيارة نحو ساعتين",
+     "k": "poland_zakopane"
+    },
+    {
+     "a": "زاكوباني",
+     "do": [
+      "بحيرة مورسكي أوكو",
+      "راحة ومسابح حرارية"
+     ],
+     "k": "poland_zakopane"
+    },
+    {
+     "a": "زاكوباني",
+     "do": [
+      "تلفريك كاسبروفي",
+      "وادي كوشتشيليسكا"
+     ],
+     "k": "poland_zakopane"
+    },
+    {
+     "a": "مطار كراكوف",
+     "do": [
+      "المغادرة"
+     ],
+     "mv": "نحو ساعتين إلى المطار، واتركوا وقت احتياط",
+     "k": "poland_krakow"
+    }
+   ],
+   "note": "إذا كانت الرحلة بدري، ناموا آخر ليلة في كراكوف. احجزوا المنجم ومواقف مورسكي أوكو مسبقًا.",
+   "src": [
+    "https://qessatravel.com/poland-travel-itinerary-7-10-days/",
+    "https://honeymoon724.com/%d8%b4%d9%87%d8%b1-%d8%a7%d9%84%d8%b9%d8%b3%d9%84-%d9%81%d9%8a-%d8%a8%d9%88%d9%84%d9%86%d8%af%d8%a7/",
+    "https://www.thepolandguide.com/itineraries/10-days-poland/"
+   ]
+  },
+  {
+   "t": "عشرة أيام بالقطار: وارسو وكراكوف وزاكوباني وفروتسواف",
+   "days": 10,
+   "m": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "st": [
+    [
+     "وارسو",
+     2,
+     "poland_warsaw"
+    ],
+    [
+     "كراكوف",
+     3,
+     "poland_krakow"
+    ],
+    [
+     "زاكوباني",
+     2,
+     "poland_zakopane"
+    ],
+    [
+     "فروتسواف",
+     2,
+     "poland_wroclaw"
+    ]
+   ],
+   "pl": [
+    {
+     "a": "وارسو",
+     "do": [
+      "وصول وراحة",
+      "المدينة القديمة"
+     ],
+     "k": "poland_warsaw"
+    },
+    {
+     "a": "وارسو",
+     "do": [
+      "حدائق وازينكي",
+      "مركز كوبرنيكوس",
+      "منظر المدينة من فوق"
+     ],
+     "k": "poland_warsaw"
+    },
+    {
+     "a": "كراكوف",
+     "do": [
+      "القطار السريع",
+      "ساحة السوق مساءً"
+     ],
+     "mv": "قطار نحو ساعتين ونصف",
+     "k": "poland_krakow"
+    },
+    {
+     "a": "كراكوف",
+     "do": [
+      "قلعة فافل",
+      "رحلة نهرية"
+     ],
+     "k": "poland_krakow"
+    },
+    {
+     "a": "فياليتشكا",
+     "do": [
+      "منجم الملح",
+      "راحة في كراكوف"
+     ],
+     "k": "poland_wieliczka"
+    },
+    {
+     "a": "زاكوباني",
+     "do": [
+      "شارع كروبوفكي",
+      "غوبالوفكا"
+     ],
+     "mv": "حافلة نحو ساعتين",
+     "k": "poland_zakopane"
+    },
+    {
+     "a": "زاكوباني",
+     "do": [
+      "مورسكي أوكو أو تلفريك كاسبروفي",
+      "مسابح حرارية"
+     ],
+     "k": "poland_zakopane"
+    },
+    {
+     "a": "فروتسواف",
+     "do": [
+      "الطريق عبر كراكوف",
+      "تمشية على النهر"
+     ],
+     "mv": "حافلة ثم قطار، نحو 5 ساعات",
+     "k": "poland_wroclaw"
+    },
+    {
+     "a": "فروتسواف",
+     "do": [
+      "صيد الأقزام",
+      "النافورة المغنية"
+     ],
+     "k": "poland_wroclaw"
+    },
+    {
+     "a": "المطار",
+     "do": [
+      "المغادرة من فروتسواف أو وارسو"
+     ],
+     "k": "poland_wroclaw"
+    }
+   ],
+   "note": "احجزوا الوصول لوارسو والمغادرة من فروتسواف إذا السعر مناسب، وإلا القطار من فروتسواف لوارسو 3.5 إلى 4 ساعات.",
+   "src": [
+    "https://www.thepolandguide.com/itineraries/10-days-poland/",
+    "https://solotravelpro.com/poland-travel-guide/",
+    "https://www.acouplefortheroad.com/poland-itinerary-the-perfect-7-10-day-route-krakow-warsaw-wroclaw-gdansk/"
+   ]
+  },
+  {
+   "t": "ثمانية أيام: وارسو وساحل البلطيق صيفًا",
+   "days": 8,
+   "m": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "st": [
+    [
+     "وارسو",
+     3,
+     "poland_warsaw"
+    ],
+    [
+     "غدانسك",
+     3,
+     "poland_gdansk"
+    ],
+    [
+     "سوبوت",
+     1,
+     "poland_sopot"
+    ]
+   ],
+   "pl": [
+    {
+     "a": "وارسو",
+     "do": [
+      "وصول وراحة",
+      "النوافير المضيئة ليلًا"
+     ],
+     "k": "poland_warsaw"
+    },
+    {
+     "a": "وارسو",
+     "do": [
+      "القلعة الملكية",
+      "حدائق وازينكي وقارب"
+     ],
+     "k": "poland_warsaw"
+    },
+    {
+     "a": "وارسو",
+     "do": [
+      "ورشة شوكولاتة",
+      "قارب خشبي وقت الغروب"
+     ],
+     "k": "poland_warsaw"
+    },
+    {
+     "a": "غدانسك",
+     "do": [
+      "السوق الطويل",
+      "عجلة AmberSky ليلًا"
+     ],
+     "mv": "قطار 2.5 إلى 3 ساعات",
+     "k": "poland_gdansk"
+    },
+    {
+     "a": "غدانسك",
+     "do": [
+      "ورشة كهرمان",
+      "حدائق أوليفا"
+     ],
+     "k": "poland_gdansk"
+    },
+    {
+     "a": "مالبورك",
+     "do": [
+      "أكبر قلعة آجرية",
+      "الرجوع لغدانسك"
+     ],
+     "mv": "رحلة يوم من غدانسك",
+     "k": "poland_malbork"
+    },
+    {
+     "a": "سوبوت",
+     "do": [
+      "الرصيف الخشبي",
+      "جرف أورووفو"
+     ],
+     "mv": "قطار قصير داخل المدن الثلاث",
+     "k": "poland_sopot"
+    },
+    {
+     "a": "المطار",
+     "do": [
+      "المغادرة من غدانسك"
+     ],
+     "k": "poland_gdansk"
+    }
+   ],
+   "note": "البحر بارد حتى في الصيف. الساحل أحلى من يونيو إلى سبتمبر، وأغلب القوارب تتوقف بالشتاء.",
+   "src": [
+    "https://www.acouplefortheroad.com/poland-itinerary-the-perfect-7-10-day-route-krakow-warsaw-wroclaw-gdansk/",
+    "https://honeymoon724.com/%d8%b4%d9%87%d8%b1-%d8%a7%d9%84%d8%b9%d8%b3%d9%84-%d9%81%d9%8a-%d8%a8%d9%88%d9%84%d9%86%d8%af%d8%a7/",
+    "https://solotravelpro.com/poland-travel-guide/"
+   ]
+  }
+ ],
+ "ev": [
+  {
+   "m": 6,
+   "n": "موكب التنانين الكبير في كراكوف",
+   "d": "تنانين ضخمة على نهر فيستولا مع أضواء وألعاب نارية، أول عطلة أسبوع في يونيو. المتوقع 5-6 يونيو 2027 ولم يُؤكد",
+   "src": [
+    "https://paradasmokow.pl",
+    "https://traditrip.com"
+   ],
+   "k": "poland_krakow"
+  },
+  {
+   "m": 1,
+   "n": "حديقة المليون ضوء في كراكوف",
+   "d": "مسار ليلي مضيء، من 6 نوفمبر 2026 إلى 31 يناير 2027",
+   "src": [
+    "https://parkmilionaswiatel.pl/en/krakow/",
+    "https://www.inyourpocket.com/poland/krakow/events/krakow-park-of-a-million-lights"
+   ],
+   "k": "poland_krakow"
+  },
+  {
+   "m": 12,
+   "n": "أنوار حديقة أوليفا في غدانسك",
+   "d": "مجانية يوميًا من 16:00 إلى 22:00، من 5 ديسمبر 2026 إلى 2 فبراير 2027",
+   "src": [
+    "https://odkryjpomorze.pl/index.php/imprezy/iluminacje-w-parku-oliwskim",
+    "https://radiogdansk.pl/wiadomosci/trojmiasto/2026/12/21/swiateczny-spacer-po-trojmiescie/"
+   ],
+   "k": "poland_gdansk"
+  },
+  {
+   "m": 9,
+   "n": "مهرجان الأضواء Light Move في وودج",
+   "d": "عروض ضوئية على المباني أواخر سبتمبر، وموعد 2027 لم يُعلن",
+   "src": [
+    "https://lmf.com.pl",
+    "https://traditrip.com"
+   ],
+   "k": "poland_lodz"
+  },
+  {
+   "m": 4,
+   "n": "افتتاح إنرجي لانديا",
+   "d": "أكبر مدينة ملاهٍ في بولندا تبدأ موسم 2027 في 3 أبريل",
+   "src": [
+    "https://energylandia.pl/en/events/grand-opening-of-the-2027-season/"
+   ],
+   "k": "poland_zator"
+  },
+  {
+   "m": 4,
+   "n": "بداية الطوف الخشبي في دوناييتس",
+   "d": "الموسم من 1 أبريل إلى 31 أكتوبر",
+   "src": [
+    "https://flisacy.pl/o-splywie",
+    "https://szczawnica.pl/pl/2055/0/splyw-przelomem-dunajca.html"
+   ],
+   "k": "poland_szczawnica"
+  }
+ ],
+ "pl": [
+  {
+   "n": "قلعة فافل",
+   "en": "Wawel Castle",
+   "d": "قلعة ملكية على تلة فوق النهر بساحات وغرف ومعارض",
+   "src": [
+    "https://bilety.wawel.krakow.pl/en/wawel/tickets"
+   ],
+   "k": "poland_krakow",
+   "c": "h",
+   "ll": [
+    50.05441,
+    19.93602
+   ]
+  },
+  {
+   "n": "كهف التنين",
+   "en": "Smocza Jama",
+   "d": "كهف طبيعي تحت فافل مرتبط بأسطورة تنين المدينة",
+   "src": [
+    "https://wawel.krakow.pl/en/wystawa/smocza-jama"
+   ],
+   "k": "poland_krakow",
+   "c": "n",
+   "ll": [
+    50.05394,
+    19.93515
+   ]
+  },
+  {
+   "n": "قاعة الأقمشة",
+   "en": "Sukiennice",
+   "d": "سوق تاريخي وسط الساحة الرئيسية للهدايا",
+   "src": [
+    "https://www.muzeumkrakowa.pl/en/branches/rynek-underground"
+   ],
+   "k": "poland_krakow",
+   "c": "h",
+   "ll": [
+    50.0617,
+    19.93735
+   ]
+  },
+  {
+   "n": "بحيرة زاكشوفيك",
+   "en": "Zakrzowek",
+   "d": "محجر قديم صار بحيرة بصخور بيضاء وأحواض سباحة صيفية",
+   "src": [
+    "https://zakrzowek.krakow.pl/kapielisko/regulamin"
+   ],
+   "k": "poland_krakow",
+   "c": "n",
+   "ll": [
+    50.0362,
+    19.91608
+   ]
+  },
+  {
+   "n": "متحف الطيران",
+   "en": "Polish Aviation Museum",
+   "d": "طائرات ومروحيات كثيرة في ساحات مطار قديم",
+   "src": [
+    "https://muzeumlotnictwa.pl/en/visiting-regulations/"
+   ],
+   "k": "poland_krakow",
+   "c": "h",
+   "ll": [
+    50.07884,
+    19.99166
+   ]
+  },
+  {
+   "n": "حديقة حيوان كراكوف",
+   "en": "Krakow Zoo",
+   "d": "حديقة صغيرة هادئة وسط غابة لاس فولسكي",
+   "src": [
+    "https://zoo-krakow.pl/informacja/godziny-otwarcia/"
+   ],
+   "k": "poland_krakow",
+   "c": "n",
+   "ll": [
+    50.05351,
+    19.84951
+   ]
+  },
+  {
+   "n": "الساحة المركزية في نوفا هوتا",
+   "en": "Plac Centralny",
+   "d": "عمارة اشتراكية من الخمسينات بعيدة عن زحمة السياح",
+   "src": [
+    "https://www.crazyguides.com/krakow-tours/communism-tour-of-nowa-huta-district"
+   ],
+   "k": "poland_krakow",
+   "c": "h",
+   "ll": [
+    50.07158,
+    20.03656
+   ]
+  },
+  {
+   "n": "منجم ملح فياليتشكا",
+   "en": "Wieliczka Salt Mine",
+   "d": "منجم تاريخي بقاعات منحوتة وبحيرات ملحية",
+   "src": [
+    "https://www.kopalnia.pl/"
+   ],
+   "k": "poland_wieliczka",
+   "c": "h",
+   "ll": [
+    49.98305,
+    20.05571
+   ]
+  },
+  {
+   "n": "برج الملح",
+   "en": "Teznia Solankowa",
+   "d": "هيكل خشبي يتقطر منه الماء المالح للاستنشاق",
+   "src": [
+    "https://www.kopalnia.pl/turysta-indywidualny/teznia-solankowa"
+   ],
+   "k": "poland_wieliczka",
+   "c": "h",
+   "ll": [
+    49.98439,
+    20.05213
+   ]
+  },
+  {
+   "n": "منجم ملح بوخنيا",
+   "en": "Bochnia Salt Mine",
+   "d": "من أقدم مناجم الملح وفيه عبور بالقارب",
+   "src": [
+    "https://kopalnia-bochnia.pl/en/wycieczki/tourist-route-with-multimedia-exhibition-and-underground-boat-crossing-with-audioguide-in-foreign-languages/"
+   ],
+   "k": "poland_wieliczka",
+   "c": "h",
+   "ll": [
+    49.96963,
+    20.42071
+   ]
+  },
+  {
+   "n": "إنرجي لانديا",
+   "en": "Energylandia",
+   "d": "مدينة ملاهي كبيرة بأفعوانيات وحديقة مائية",
+   "src": [
+    "https://ticket.energylandia.pl/en/products/electronic/2-527"
+   ],
+   "k": "poland_zator",
+   "c": "p",
+   "ll": [
+    49.9994,
+    19.40982
+   ]
+  },
+  {
+   "n": "زاتورلاند",
+   "en": "Zatorland",
+   "d": "ديناصورات متحركة وحشرات ولونا بارك",
+   "src": [
+    "https://zatorland.pl/bilety/"
+   ],
+   "k": "poland_zator",
+   "c": "p",
+   "ll": [
+    49.98966,
+    19.44347
+   ]
+  },
+  {
+   "n": "ساحة زاتور",
+   "en": "Rynek Zator",
+   "d": "ساحة بلدة صغيرة هادئة قرب المدينة الترفيهية",
+   "src": [
+    "https://energylandia.pl/en/events/grand-opening-of-the-2027-season/"
+   ],
+   "k": "poland_zator",
+   "c": "h",
+   "ll": [
+    49.99631,
+    19.43785
+   ]
+  },
+  {
+   "n": "وادي الشبوط",
+   "en": "Dolina Karpia",
+   "d": "برك وطيور ومسارات دراجات حول زاتور",
+   "src": [
+    "https://housine.pl/en/"
+   ],
+   "k": "poland_zator",
+   "c": "n",
+   "ll": [
+    49.99631,
+    19.43768
+   ]
+  },
+  {
+   "n": "منجم غيدو",
+   "en": "Kopalnia Guido",
+   "d": "منجم فحم تاريخي بمسارات على عمق 320 مترا",
+   "src": [
+    "https://muzeumgornictwa.pl/zwiedzaj/dla-odwiedzajacych/"
+   ],
+   "k": "poland_katowice",
+   "c": "h",
+   "ll": [
+    50.28959,
+    18.79178
+   ]
+  },
+  {
+   "n": "سرداب الملكة لويزا",
+   "en": "Sztolnia Krolowa Luiza",
+   "d": "ممرات منجم ورحلة قوارب طويلة تحت الأرض",
+   "src": [
+    "https://www.sztolnialuiza.pl/index.php/pl/rezerwacje"
+   ],
+   "k": "poland_katowice",
+   "c": "h",
+   "ll": [
+    50.29631,
+    18.80706
+   ]
+  },
+  {
+   "n": "متحف سيليزيا",
+   "en": "Muzeum Slaskie",
+   "d": "متحف حديث تحت الأرض مع برج مشاهدة صيفي",
+   "src": [
+    "https://muzeumslaskie.pl/zaplanuj-wizyte/"
+   ],
+   "k": "poland_katowice",
+   "c": "h",
+   "ll": [
+    50.26401,
+    19.03398
+   ]
+  },
+  {
+   "n": "القبة الفلكية",
+   "en": "Planetarium Slaskie",
+   "d": "قبة فلكية ومعرض علوم الأرض والفضاء",
+   "src": [
+    "https://www.planetarium.edu.pl/cennik.html"
+   ],
+   "k": "poland_katowice",
+   "c": "h",
+   "ll": [
+    50.29073,
+    18.993
+   ]
+  },
+  {
+   "n": "حديقة سيليزيا",
+   "en": "Park Slaski",
+   "d": "حديقة واسعة بين كاتوفيتسه وخوجوف",
+   "src": [
+    "https://www.planetarium.edu.pl/cennik.html"
+   ],
+   "k": "poland_katowice",
+   "c": "n",
+   "ll": [
+    50.28657,
+    18.98707
+   ]
+  },
+  {
+   "n": "ليجنديا",
+   "en": "Legendia",
+   "d": "مدينة ملاهي مع موسم أنوار شتوي",
+   "src": [
+    "https://www.legendia.pl/nowosci-i-wydarzenia/winter-legendia-2026/2027"
+   ],
+   "k": "poland_katowice",
+   "c": "p",
+   "ll": [
+    50.27602,
+    18.992
+   ]
+  },
+  {
+   "n": "بحيرة مورسكي أوكو",
+   "en": "Morskie Oko",
+   "d": "بحيرة جبلية صافية وسط قمم شاهقة",
+   "src": [
+    "https://tpn.gov.pl/e-busy-do-morskiego-oka"
+   ],
+   "k": "poland_zakopane",
+   "c": "n",
+   "ll": [
+    49.19738,
+    20.07072
+   ]
+  },
+  {
+   "n": "كاسبروفي فيرخ",
+   "en": "Kasprowy Wierch",
+   "d": "قمة يوصل لها التلفريك بمنظر على حدود سلوفاكيا",
+   "src": [
+    "https://www.pkl.pl/kasprowy-wierch/cennik-kasprowy.html?setlang="
+   ],
+   "k": "poland_zakopane",
+   "c": "a",
+   "ll": [
+    49.2373,
+    19.97325
+   ]
+  },
+  {
+   "n": "غوبالوفكا",
+   "en": "Gubalowka",
+   "d": "تل بقطار جبلي ومنظر كامل للتاترا",
+   "src": [
+    "https://www.pkl.pl/gubalowka/kolej-linowo-terenowa-gubalowka-cennik.html"
+   ],
+   "k": "poland_zakopane",
+   "c": "a",
+   "ll": [
+    49.30779,
+    19.93593
+   ]
+  },
+  {
+   "n": "وادي كوشتشيليسكا",
+   "en": "Dolina Koscieliska",
+   "d": "وادي سهل المشي بين الصخور والغابات",
+   "src": [
+    "https://tatryguide.pl/warunki-w-tatrach-grudzien-2026/"
+   ],
+   "k": "poland_zakopane",
+   "c": "n",
+   "ll": [
+    49.25264,
+    19.86601
+   ]
+  },
+  {
+   "n": "شارع كروبوفكي",
+   "en": "Krupowki",
+   "d": "شارع المشاة والمطاعم والأكشاك وسط زاكوباني",
+   "src": [
+    "https://przystanekrodzinka.pl/zakopane-gdy-pada-deszcz/"
+   ],
+   "k": "poland_zakopane",
+   "c": "h",
+   "ll": [
+    49.29174,
+    19.96012
+   ]
+  },
+  {
+   "n": "روسينوفا بولانا",
+   "en": "Rusinowa Polana",
+   "d": "مرج ببانوراما للتاترا العالية بمشي خفيف",
+   "src": [
+    "https://tatryguide.pl/warunki-w-tatrach-grudzien-2026/"
+   ],
+   "k": "poland_zakopane",
+   "c": "n",
+   "ll": [
+    49.26069,
+    20.09004
+   ]
+  },
+  {
+   "n": "وادي خوخوووفسكا",
+   "en": "Dolina Chocholowska",
+   "d": "وادي طويل هادئ يشتهر بأزهار الربيع",
+   "src": [
+    "https://tatryguide.pl/warunki-w-tatrach-grudzien-2026/"
+   ],
+   "k": "poland_zakopane",
+   "c": "n",
+   "ll": [
+    49.24749,
+    19.81353
+   ]
+  },
+  {
+   "n": "تيرمي بوكوفينا",
+   "en": "Termy Bukovina",
+   "d": "مجمع مسابح حرارية مفتوحة على الجبال",
+   "src": [
+    "https://www.termybukovina.pl/"
+   ],
+   "k": "poland_bukowina",
+   "c": "w",
+   "ll": [
+    49.32518,
+    20.09417
+   ]
+  },
+  {
+   "n": "تيرما بانيا",
+   "en": "Terma Bania",
+   "d": "15 حوض وزلاقات بمياه حرارية",
+   "src": [
+    "https://www.termabania.pl/en/"
+   ],
+   "k": "poland_bukowina",
+   "c": "w",
+   "ll": [
+    49.38759,
+    20.09902
+   ]
+  },
+  {
+   "n": "منتجع كوتيلنيتسا",
+   "en": "Kotelnica Bialczanska",
+   "d": "منحدرات تزلج مناسبة للمبتدئين مع إضاءة ليلية",
+   "src": [
+    "https://bialkatatrzanska.pl/en/opening-hours/"
+   ],
+   "k": "poland_bukowina",
+   "c": "k",
+   "ll": [
+    49.37767,
+    20.08124
+   ]
+  },
+  {
+   "n": "وادي بيالكا",
+   "en": "Bialka river",
+   "d": "ضفاف نهر هادئة للمشي",
+   "src": [
+    "https://www.termabania.pl/en/"
+   ],
+   "k": "poland_bukowina",
+   "c": "n",
+   "ll": [
+    49.39464,
+    20.10505
+   ]
+  },
+  {
+   "n": "وادي دوناييتس",
+   "en": "Dunajec Gorge",
+   "d": "نهر يشق جبال بينيني بمنحدرات جيرية عالية",
+   "src": [
+    "https://szczawnica.pl/pl/2055/0/splyw-przelomem-dunajca.html"
+   ],
+   "k": "poland_szczawnica",
+   "c": "n",
+   "ll": [
+    49.41053,
+    20.42929
+   ]
+  },
+  {
+   "n": "قلعة نيدزيتسا",
+   "en": "Niedzica Castle",
+   "d": "قلعة على صخرة تطل على البحيرة",
+   "src": [
+    "https://zamekniedzica.pl/godziny-otwarcia-i-ceny-biletow.html"
+   ],
+   "k": "poland_szczawnica",
+   "c": "h",
+   "ll": [
+    49.42253,
+    20.31966
+   ]
+  },
+  {
+   "n": "أطلال تشورشتين",
+   "en": "Czorsztyn Castle",
+   "d": "أطلال مقابلة لنيدزيتسا بمنظر جميل",
+   "src": [
+    "https://www.eszczawnica.pl/rejsy-statkiem-po-jeziorze-czorsztynskim/"
+   ],
+   "k": "poland_szczawnica",
+   "c": "h",
+   "ll": [
+    49.43494,
+    20.31311
+   ]
+  },
+  {
+   "n": "تلفريك بالينيتسا",
+   "en": "Palenica",
+   "d": "كراسي معلقة من وسط البلدة للقمة",
+   "src": [
+    "https://www.pkl.pl/palenica/pakiet-przystan-palenica.html"
+   ],
+   "k": "poland_szczawnica",
+   "c": "a",
+   "ll": [
+    49.41869,
+    20.47681
+   ]
+  },
+  {
+   "n": "بحيرة تشورشتين",
+   "en": "Czorsztyn Lake",
+   "d": "بحيرة بقلعتين ومعديات",
+   "src": [
+    "https://www.eszczawnica.pl/rejsy-statkiem-po-jeziorze-czorsztynskim/"
+   ],
+   "k": "poland_szczawnica",
+   "c": "n",
+   "ll": [
+    49.44352,
+    20.26266
+   ]
+  },
+  {
+   "n": "برج قمم الأشجار",
+   "en": "Treetop tower",
+   "d": "ممشى خشبي مرتفع وبرج في سووتفيني",
+   "src": [
+    "https://www.atrakcjekrynicy.pl/wieza-widokowa-krynica-zdroj.html"
+   ],
+   "k": "poland_krynica",
+   "c": "a",
+   "ll": [
+    49.431,
+    20.93192
+   ]
+  },
+  {
+   "n": "يافوجينا كرينيتسكا",
+   "en": "Jaworzyna Krynicka",
+   "d": "قمة بغوندولا وشرفة بانورامية",
+   "src": [
+    "https://jaworzynakrynicka.pl/"
+   ],
+   "k": "poland_krynica",
+   "c": "a",
+   "ll": [
+    49.41805,
+    20.89551
+   ]
+  },
+  {
+   "n": "غورا باركوفا",
+   "en": "Gora Parkowa",
+   "d": "تل وحديقة بقطار جبلي من 1937",
+   "src": [
+    "https://sklep.pkl.pl/en/resorts/details,6,gora-parkowa.html"
+   ],
+   "k": "poland_krynica",
+   "c": "a",
+   "ll": [
+    49.41536,
+    20.96702
+   ]
+  },
+  {
+   "n": "مصحة كرينيتسا",
+   "en": "Krynica spa",
+   "d": "ممشى وبيوت خشبية وعيون مياه معدنية",
+   "src": [
+    "https://sklep.pkl.pl/en/resorts/details,6,gora-parkowa.html"
+   ],
+   "k": "poland_krynica",
+   "c": "h",
+   "ll": [
+    49.41704,
+    20.9576
+   ]
+  },
+  {
+   "n": "كهف ووكيتكا",
+   "en": "Jaskinia Lokietka",
+   "d": "كهف مرتبط بقصة ملك بولندي",
+   "src": [
+    "https://opn.gov.pl/obiekty-turystyczne"
+   ],
+   "k": "poland_ojcow",
+   "c": "n",
+   "ll": [
+    50.20163,
+    19.8189
+   ]
+  },
+  {
+   "n": "قلعة بيسكوفا سكاوا",
+   "en": "Pieskowa Skala",
+   "d": "قلعة بحديقة فوق الوادي",
+   "src": [
+    "https://pieskowaskala.eu/godziny-i-bilety"
+   ],
+   "k": "poland_ojcow",
+   "c": "h",
+   "ll": [
+    50.24418,
+    19.78008
+   ]
+  },
+  {
+   "n": "قلعة أوغروجينيتس",
+   "en": "Ogrodzieniec Castle",
+   "d": "أطلال ضخمة بين صخور بيضاء",
+   "src": [
+    "https://www.zamek-ogrodzieniec.pl/kategorie/ceny-biletow"
+   ],
+   "k": "poland_ojcow",
+   "c": "h",
+   "ll": [
+    50.45317,
+    19.55289
+   ]
+  },
+  {
+   "n": "جبل زبوروف",
+   "en": "Gora Zborow",
+   "d": "محمية صخرية بمنظر على الجورا",
+   "src": [
+    "https://www.juraonline.pl/poradniki/jaskinia-lokietka-ciemna-czy-gleboka"
+   ],
+   "k": "poland_ojcow",
+   "c": "n",
+   "ll": [
+    50.57269,
+    19.5303
+   ]
+  },
+  {
+   "n": "قلعة كشيونج",
+   "en": "Ksiaz Castle",
+   "d": "من أكبر قلاع بولندا بحدائق مدرجة",
+   "src": [
+    "https://www.ksiaz.walbrzych.pl/turystyka/zwiedzanie/dzienne/"
+   ],
+   "k": "poland_walbrzych",
+   "c": "h",
+   "ll": [
+    50.84222,
+    16.29185
+   ]
+  },
+  {
+   "n": "البيت الزجاجي",
+   "en": "Palmiarnia",
+   "d": "أكثر من 250 نوع نبات في بيت تاريخي",
+   "src": [
+    "https://www.ksiaz.walbrzych.pl/turystyka/zwiedzanie/dzienne/"
+   ],
+   "k": "poland_walbrzych",
+   "c": "h",
+   "ll": [
+    50.82963,
+    16.30882
+   ]
+  },
+  {
+   "n": "المنجم القديم",
+   "en": "Stara Kopalnia",
+   "d": "مجمع منجم فحم حوله لمركز ثقافي",
+   "src": [
+    "https://starakopalnia.pl/zwiedzanie/"
+   ],
+   "k": "poland_walbrzych",
+   "c": "h",
+   "ll": [
+    50.77239,
+    16.26145
+   ]
+  },
+  {
+   "n": "ستاد خيل كشيونج",
+   "en": "Ksiaz Stud",
+   "d": "إسطبلات تاريخية قرب القلعة",
+   "src": [
+    "https://www.ksiaz.walbrzych.pl/turystyka/zwiedzanie/dzienne/"
+   ],
+   "k": "poland_walbrzych",
+   "c": "h",
+   "ll": [
+    50.84328,
+    16.29863
+   ]
+  },
+  {
+   "n": "ساحة السوق",
+   "en": "Wroclaw Market Square",
+   "d": "بيوت ملونة وتماثيل أقزام في كل زاوية",
+   "src": [
+    "https://www.wroclaw.pl/go/wydarzenia/rozrywka/1323657-spacer-trasa-wroclawskich-krasnali-w-centrum-wroclawia"
+   ],
+   "k": "poland_wroclaw",
+   "c": "h",
+   "ll": [
+    51.11004,
+    17.03184
+   ]
+  },
+  {
+   "n": "الأفريكاريوم",
+   "en": "Afrykarium",
+   "d": "أحواض ضخمة بنفق تحت الماء",
+   "src": [
+    "https://zoo.wroclaw.pl/"
+   ],
+   "k": "poland_wroclaw",
+   "c": "h",
+   "ll": [
+    51.10437,
+    17.07524
+   ]
+  },
+  {
+   "n": "هيدروبوليس",
+   "en": "Hydropolis",
+   "d": "مركز تفاعلي عن الماء في خزان قديم",
+   "src": [
+    "https://hydropolis.pl/kontakt/"
+   ],
+   "k": "poland_wroclaw",
+   "c": "h",
+   "ll": [
+    51.1038,
+    17.05732
+   ]
+  },
+  {
+   "n": "القاعة المئوية",
+   "en": "Centennial Hall",
+   "d": "معلم معماري مسجل في اليونسكو",
+   "src": [
+    "https://halastulecia.pl/en/sightseeing/visitor-centre/"
+   ],
+   "k": "poland_wroclaw",
+   "c": "h",
+   "ll": [
+    51.10689,
+    17.07732
+   ]
+  },
+  {
+   "n": "الحديقة اليابانية",
+   "en": "Japanese Garden",
+   "d": "حديقة هادئة بشلال وجسور خشبية",
+   "src": [
+    "https://www.wroclaw.pl/zielony-wroclaw/ogrod-japonski-we-wroclawiu-sezon-zdjecia-bilety-godziny-otwarcia"
+   ],
+   "k": "poland_wroclaw",
+   "c": "n",
+   "ll": [
+    51.10994,
+    17.07987
+   ]
+  },
+  {
+   "n": "النافورة المتعددة الوسائط",
+   "en": "Multimedia Fountain",
+   "d": "عروض ماء وضوء بجانب القاعة المئوية",
+   "src": [
+    "https://pik.wroclaw.pl/wroclawska-fontanna-multimedialna-pergola-pokazy-specjalne/"
+   ],
+   "k": "poland_wroclaw",
+   "c": "h",
+   "ll": [
+    51.10864,
+    17.07876
+   ]
+  },
+  {
+   "n": "كوليكوفو",
+   "en": "Kolejkowo",
+   "d": "نموذج مصغر ضخم في سكاي تاور",
+   "src": [
+    "https://kolejkowo.pl/wroclaw/"
+   ],
+   "k": "poland_wroclaw",
+   "c": "h",
+   "ll": [
+    51.09452,
+    17.01955
+   ]
+  },
+  {
+   "n": "قمة سنيجكا",
+   "en": "Sniezka",
+   "d": "أعلى قمة في جبال العمالقة على الحدود التشيكية",
+   "src": [
+    "https://kpn.gov.pl/komunikat-turystyczny"
+   ],
+   "k": "poland_karpacz",
+   "c": "n",
+   "ll": [
+    50.73603,
+    15.73961
+   ]
+  },
+  {
+   "n": "شلال كامينتشيك",
+   "en": "Kamienczyk Falls",
+   "d": "أعلى شلال في المنطقة داخل خانق ضيق",
+   "src": [
+    "https://kpn.gov.pl/informacje-o-biletach"
+   ],
+   "k": "poland_karpacz",
+   "c": "n",
+   "ll": [
+    50.81356,
+    15.49667
+   ]
+  },
+  {
+   "n": "شلال شكلاركا",
+   "en": "Szklarki Falls",
+   "d": "شلال سهل الوصول بمشي قصير",
+   "src": [
+    "https://www.kpnmab.pl/najczesciej-zadawane-pytania"
+   ],
+   "k": "poland_karpacz",
+   "c": "n",
+   "ll": [
+    50.82959,
+    15.55487
+   ]
+  },
+  {
+   "n": "مصنع جوليا للكريستال",
+   "en": "Huta Julia",
+   "d": "مصنع زجاج تشوفون فيه النفخ وتشتغلون",
+   "src": [
+    "https://hutajulia.com/strony/faq"
+   ],
+   "k": "poland_karpacz",
+   "c": "h",
+   "ll": [
+    50.85078,
+    15.58946
+   ]
+  },
+  {
+   "n": "شلال جيكي",
+   "en": "Dziki Waterfall",
+   "d": "شلال صغير قرب محطة بياوي يار",
+   "src": [
+    "https://winterpol.eu/caloroczna-kolej-karpacz"
+   ],
+   "k": "poland_karpacz",
+   "c": "n",
+   "ll": [
+    50.76867,
+    15.72777
+   ]
+  },
+  {
+   "n": "صخور بليدني",
+   "en": "Bledne Skaly",
+   "d": "متاهة صخرية طبيعية في جبال الطاولة",
+   "src": [
+    "https://pngs.gov.pl/informacje-o-biletach"
+   ],
+   "k": "poland_klodzko",
+   "c": "n",
+   "ll": [
+    50.47827,
+    16.29058
+   ]
+  },
+  {
+   "n": "شتشيلينيتس فيلكي",
+   "en": "Szczeliniec Wielki",
+   "d": "قمة مسطحة بصخور غريبة ومنظر واسع",
+   "src": [
+    "https://pngs.gov.pl/informacje-o-biletach"
+   ],
+   "k": "poland_klodzko",
+   "c": "n",
+   "ll": [
+    50.48481,
+    16.34101
+   ]
+  },
+  {
+   "n": "مغارة الدب",
+   "en": "Bear Cave",
+   "d": "مغارة غنية بالهوابط والعظام القديمة",
+   "src": [
+    "https://www.jaskinianiedzwiedzia.pl/"
+   ],
+   "k": "poland_klodzko",
+   "c": "n",
+   "ll": [
+    50.23449,
+    16.84283
+   ]
+  },
+  {
+   "n": "منجم الذهب",
+   "en": "Zloty Stok Gold Mine",
+   "d": "منجم قديم بممرات وشلال داخلي",
+   "src": [
+    "https://kopalniazlota.pl/informacje-i-pomoc/praktyczne-informacje/"
+   ],
+   "k": "poland_klodzko",
+   "c": "h",
+   "ll": [
+    50.43976,
+    16.87464
+   ]
+  },
+  {
+   "n": "قلعة كوودزكو",
+   "en": "Klodzko Fortress",
+   "d": "حصن ضخم يطل على المدينة",
+   "src": [
+    "https://twierdza.klodzko.pl/zwiedzanie/zarezerwuj/"
+   ],
+   "k": "poland_klodzko",
+   "c": "h",
+   "ll": [
+    50.44032,
+    16.65276
+   ]
+  },
+  {
+   "n": "منتزه بولانيتسا",
+   "en": "Polanica Spa Park",
+   "d": "حديقة مصحة ونوافير",
+   "src": [
+    "https://polanica.pl/turysta/co-zobaczyc/park-zdrojowy.html"
+   ],
+   "k": "poland_klodzko",
+   "c": "n",
+   "ll": [
+    50.4093,
+    16.51087
+   ]
+  },
+  {
+   "n": "جبل سكشيتشني",
+   "en": "Skrzyczne",
+   "d": "أعلى قمة في بيسكيد شلونسكي",
+   "src": [
+    "https://www.szczyrkowski.pl/cennik/lato"
+   ],
+   "k": "poland_szczyrk",
+   "c": "n",
+   "ll": [
+    49.68457,
+    19.03027
+   ]
+  },
+  {
+   "n": "مركز التزلج في فيسوا",
+   "en": "Ski Centre Wisla",
+   "d": "معرض تفاعلي عن القفز التزلجي",
+   "src": [
+    "https://bcn.wisla.pl/"
+   ],
+   "k": "poland_szczyrk",
+   "c": "h",
+   "ll": [
+    49.65625,
+    18.86132
+   ]
+  },
+  {
+   "n": "منصة ماوش",
+   "en": "Malysz Ski Jump",
+   "d": "منصة قفز كبيرة تزورونها",
+   "src": [
+    "https://visit.wisla.pl/skocznia-narciarska-im-adama-malysza/"
+   ],
+   "k": "poland_szczyrk",
+   "c": "a",
+   "ll": [
+    49.62869,
+    18.91545
+   ]
+  },
+  {
+   "n": "جبل جار",
+   "en": "Gora Zar",
+   "d": "قمة تطل على بحيرة ونشاط طيران شراعي",
+   "src": [
+    "https://www.sklep.pkl.pl/obiekty/details,8,gora-zar.html"
+   ],
+   "k": "poland_szczyrk",
+   "c": "n",
+   "ll": [
+    49.77496,
+    19.22241
+   ]
+  },
+  {
+   "n": "القلعة الملكية",
+   "en": "Royal Castle, Warsaw",
+   "d": "قلعة أعيد بناؤها بعد الحرب وتطل على ساحة المدينة القديمة",
+   "src": [
+    "https://www.zamek-krolewski.pl/en/godziny-otwarcia-i-ceny-biletow"
+   ],
+   "k": "poland_warsaw",
+   "c": "h",
+   "ll": [
+    52.2478,
+    21.0142
+   ]
+  },
+  {
+   "n": "حدائق وازينكي",
+   "en": "Lazienki Park",
+   "d": "أكبر حدائق وارسو: طواويس وقصر على الماء ودخول الحديقة مجاني",
+   "src": [
+    "https://lazienki-krolewskie.pl/en/zwiedzanie/godziny-otwarcia"
+   ],
+   "k": "poland_warsaw",
+   "c": "h",
+   "ll": [
+    52.21278,
+    21.03278
+   ]
+  },
+  {
+   "n": "قصر فيلانوف",
+   "en": "Wilanow Palace",
+   "d": "قصر ملكي بحدائق على البحيرة",
+   "src": [
+    "https://wilanow-palac.pl/en/opening-hours"
+   ],
+   "k": "poland_warsaw",
+   "c": "h",
+   "ll": [
+    52.16528,
+    21.09028
+   ]
+  },
+  {
+   "n": "مركز كوبرنيكوس للعلوم",
+   "en": "Copernicus Science Centre",
+   "d": "علوم تفاعلية وقبة سماوية على ضفة النهر",
+   "src": [
+    "https://www.kopernik.org.pl/en/visit/ticket-price"
+   ],
+   "k": "poland_warsaw",
+   "c": "h",
+   "ll": [
+    52.24194,
+    21.02833
+   ]
+  },
+  {
+   "n": "حديقة سطح مكتبة الجامعة",
+   "en": "University of Warsaw Library Garden",
+   "d": "مبنى المكتبة قرب النهر وعلى سطحه حديقة موسمية هادئة",
+   "src": [
+    "https://en.wikipedia.org/wiki/University_of_Warsaw_Library"
+   ],
+   "k": "poland_warsaw",
+   "c": "n",
+   "ll": [
+    52.24203,
+    21.02483
+   ]
+  },
+  {
+   "n": "حصن بيما",
+   "en": "Fort Bema",
+   "d": "حصن قديم تحول إلى متنزه حول خندق ماء، مكان غير مزدحم",
+   "src": [
+    "https://en.wikipedia.org/wiki/Fort_Bema"
+   ],
+   "k": "poland_warsaw",
+   "c": "h",
+   "ll": [
+    52.26203,
+    20.93728
+   ]
+  },
+  {
+   "n": "غابة كامبينوس",
+   "en": "Kampinos National Park",
+   "d": "غابة وكثبان وأيائل على أطراف العاصمة",
+   "src": [
+    "https://kampn.gov.pl/english-version"
+   ],
+   "k": "poland_warsaw",
+   "c": "n",
+   "ll": [
+    52.31667,
+    20.58333
+   ]
+  },
+  {
+   "n": "برج فارسو",
+   "en": "Varso Tower",
+   "d": "أعلى شرفة مشاهدة في الاتحاد الأوروبي بارتفاع 230 مترا",
+   "src": [
+    "https://highlinewarsaw.com/en/tickets/"
+   ],
+   "k": "poland_warsaw",
+   "c": "h",
+   "ll": [
+    52.22863,
+    20.99918
+   ]
+  },
+  {
+   "n": "مانوفاكتورا",
+   "en": "Manufaktura",
+   "d": "مصانع نسيج من الطوب صارت مجمع تسوق وساحات",
+   "src": [
+    "https://expatspoland.eu/a/lodz-weekend-guide"
+   ],
+   "k": "poland_lodz",
+   "c": "h",
+   "ll": [
+    51.77944,
+    19.4475
+   ]
+  },
+  {
+   "n": "شارع بيوتركوفسكا",
+   "en": "Piotrkowska Street",
+   "d": "من أطول شوارع المشاة في أوروبا بواجهات مزخرفة",
+   "src": [
+    "https://expatspoland.eu/a/lodz-weekend-guide"
+   ],
+   "k": "poland_lodz",
+   "c": "h",
+   "ll": [
+    51.77611,
+    19.45472
+   ]
+  },
+  {
+   "n": "غابة Łagiewniki",
+   "en": "Las Lagiewnicki",
+   "d": "غابة داخل حدود المدينة للمشي الهادئ",
+   "src": [
+    "https://pl.wikipedia.org/wiki/Las_%C5%81agiewnicki"
+   ],
+   "k": "poland_lodz",
+   "c": "n",
+   "ll": [
+    51.83333,
+    19.48333
+   ]
+  },
+  {
+   "n": "مركز EC1",
+   "en": "EC1 Lodz",
+   "d": "محطة كهرباء قديمة صارت مركز علوم وقبة سماوية",
+   "src": [
+    "https://ec1lodz.pl/cennik/bilety-wspolne"
+   ],
+   "k": "poland_lodz",
+   "c": "h",
+   "ll": [
+    51.76764,
+    19.46803
+   ]
+  },
+  {
+   "n": "البرج المائل",
+   "en": "Leaning Tower of Torun",
+   "d": "برج قديم مائل عند سور المدينة",
+   "src": [
+    "https://polandwander.com/attractions/torun"
+   ],
+   "k": "poland_torun",
+   "c": "h",
+   "ll": [
+    53.00834,
+    18.6022
+   ]
+  },
+  {
+   "n": "أطلال قلعة تورون",
+   "en": "Teutonic Castle Ruins",
+   "d": "بقايا قلعة من القرن 13 مع أقبية للعرض",
+   "src": [
+    "https://polandwander.com/attractions/torun"
+   ],
+   "k": "poland_torun",
+   "c": "h",
+   "ll": [
+    53.00944,
+    18.61083
+   ]
+  },
+  {
+   "n": "القبة السماوية",
+   "en": "Planetarium Torun",
+   "d": "عروض فلك داخل خزان غاز قديم",
+   "src": [
+    "https://polandwander.com/attractions/torun"
+   ],
+   "k": "poland_torun",
+   "c": "h",
+   "ll": [
+    53.01137,
+    18.60272
+   ]
+  },
+  {
+   "n": "المتحف المفتوح",
+   "en": "Ethnographic Park",
+   "d": "قرية خشبية بجانب المدينة القديمة",
+   "src": [
+    "https://tripto.pl/en/atrakcje/muzeum-etnograficzne-w-toruniu/"
+   ],
+   "k": "poland_torun",
+   "c": "h",
+   "ll": [
+    53.0146,
+    18.60436
+   ]
+  },
+  {
+   "n": "غابة Barbarka",
+   "en": "Barbarka",
+   "d": "غابة على طرف المدينة بحديقة حبال",
+   "src": [
+    "https://parklinowy.com/opening-hours/"
+   ],
+   "k": "poland_torun",
+   "c": "n",
+   "ll": [
+    53.055,
+    18.53944
+   ]
+  },
+  {
+   "n": "بحيرة مالتا",
+   "en": "Lake Malta",
+   "d": "بحيرة داخل المدينة للمشي والزلاجة والتزلج",
+   "src": [
+    "https://odkrywajpoznan.pl/en/plans"
+   ],
+   "k": "poland_poznan",
+   "c": "n",
+   "ll": [
+    52.40194,
+    16.97056
+   ]
+  },
+  {
+   "n": "قلعة كورنيك",
+   "en": "Kornik Castle",
+   "d": "قلعة على طراز قوطي جديد ومكتبة تاريخية",
+   "src": [
+    "https://odkrywajpoznan.pl/en/attractions/zamek-kornik"
+   ],
+   "k": "poland_poznan",
+   "c": "h",
+   "ll": [
+    52.24389,
+    17.09056
+   ]
+  },
+  {
+   "n": "قصر روغالين",
+   "en": "Rogalin Palace",
+   "d": "قصر وحديقة بأشجار بلوط معمرة",
+   "src": [
+    "https://mnp.art.pl/wp-content/uploads/2022/10/Plansza-Rogalin-cennik-i-regulamin_2026.pdf"
+   ],
+   "k": "poland_poznan",
+   "c": "h",
+   "ll": [
+    52.23458,
+    16.92969
+   ]
+  },
+  {
+   "n": "ستاري بروفار",
+   "en": "Stary Browar",
+   "d": "مبنى طوب تاريخي صار مجمع تسوق ومعارض",
+   "src": [
+    "https://starybrowar5050.com/wydarzenia/"
+   ],
+   "k": "poland_poznan",
+   "c": "h",
+   "ll": [
+    52.40118,
+    16.92803
+   ]
+  },
+  {
+   "n": "منتزه فيلكوبولسكا الوطني",
+   "en": "Wielkopolska National Park",
+   "d": "بحيرات وغابات جنوب المدينة للمشي",
+   "src": [
+    "https://pl.wikipedia.org/wiki/Wielkopolski_Park_Narodowy"
+   ],
+   "k": "poland_poznan",
+   "c": "n",
+   "ll": [
+    52.26861,
+    16.79806
+   ]
+  },
+  {
+   "n": "شارع مارياتسكا",
+   "en": "Mariacka Street",
+   "d": "شارع حجري بمحلات الكهرمان",
+   "src": [
+    "https://holamapas.com/en/gdansk"
+   ],
+   "k": "poland_gdansk",
+   "c": "h",
+   "ll": [
+    54.3496,
+    18.65548
+   ]
+  },
+  {
+   "n": "ويستربلاته",
+   "en": "Westerplatte",
+   "d": "شبه جزيرة خضراء بنصب تذكاري عند مدخل الميناء",
+   "src": [
+    "https://holamapas.com/en/gdansk",
+    "https://www.cestee.com/destination/poland/gdansk/what-to-do"
+   ],
+   "k": "poland_gdansk",
+   "c": "h",
+   "ll": [
+    54.40852,
+    18.67538
+   ]
+  },
+  {
+   "n": "تلة غرادوفا",
+   "en": "Gora Gradowa",
+   "d": "حصن وإطلالة على المدينة كلها",
+   "src": [
+    "https://holamapas.com/en/gdansk"
+   ],
+   "k": "poland_gdansk",
+   "c": "h",
+   "ll": [
+    54.3575,
+    18.64028
+   ]
+  },
+  {
+   "n": "حديقة أوليفا",
+   "en": "Oliwa Park",
+   "d": "حديقة تاريخية بورد وحديقة يابانية",
+   "src": [
+    "https://gdanskinsider.com/blog/oliwa-park-and-cathedral-gdansk.html"
+   ],
+   "k": "poland_gdansk",
+   "c": "n",
+   "ll": [
+    54.41111,
+    18.5625
+   ]
+  },
+  {
+   "n": "رصيف Brzeźno",
+   "en": "Brzezno Pier",
+   "d": "رصيف مضاء ليلًا بجانب شاطئ وحديقة",
+   "src": [
+    "https://kidsinthecity.pl/gdansk-with-children/"
+   ],
+   "k": "poland_gdansk",
+   "c": "b",
+   "ll": [
+    54.41439,
+    18.62522
+   ]
+  },
+  {
+   "n": "جزيرة أولوفيانكا",
+   "en": "Olowianka",
+   "d": "أجمل زاوية لصور المدينة القديمة وفيها العجلة",
+   "src": [
+    "https://holamapas.com/en/gdansk"
+   ],
+   "k": "poland_gdansk",
+   "c": "h",
+   "ll": [
+    54.35194,
+    18.66
+   ]
+  },
+  {
+   "n": "رصيف سوبوت",
+   "en": "Sopot Pier",
+   "d": "رصيف خشبي طويل ومعلم المدينة",
+   "src": [
+    "https://visit.sopot.pl/en/news/last-days-to-enjoy-free-entry-to-the-pier-30978143"
+   ],
+   "k": "poland_sopot",
+   "c": "b",
+   "ll": [
+    54.44778,
+    18.57611
+   ]
+  },
+  {
+   "n": "جرف أورووفو",
+   "en": "Orlowo Cliff",
+   "d": "جرف ساحلي وغابة ومناظر على الخليج",
+   "src": [
+    "https://odkrywczym-szlakiem.pl/en/gdynia-what-to-see-orlowo-cliff-dar-pomorza-blyskawica-aquarium/"
+   ],
+   "k": "poland_sopot",
+   "c": "n",
+   "ll": [
+    54.48528,
+    18.56889
+   ]
+  },
+  {
+   "n": "دار أوبرا الغابة",
+   "en": "Opera Lesna",
+   "d": "مسرح مكشوف بسقف شراعي وسط الغابة",
+   "src": [
+    "https://operalesna.pl/zwiedzanie/"
+   ],
+   "k": "poland_sopot",
+   "c": "n",
+   "ll": [
+    54.4448,
+    18.5444
+   ]
+  },
+  {
+   "n": "أكواريوم غدينيا",
+   "en": "Gdynia Aquarium",
+   "d": "أكثر من 200 نوع في مبنى على الرصيف الجنوبي",
+   "src": [
+    "https://gdynianin.pl/oceanarium-gdynia/"
+   ],
+   "k": "poland_sopot",
+   "c": "h",
+   "ll": [
+    54.51833,
+    18.5575
+   ]
+  },
+  {
+   "n": "محطة الفقمات",
+   "en": "Hel Seal Sanctuary",
+   "d": "أحواض فقمات البلطيق الرمادية",
+   "src": [
+    "https://fokarium.ug.edu.pl/"
+   ],
+   "k": "poland_hel",
+   "c": "n",
+   "ll": [
+    54.60675,
+    18.8008
+   ]
+  },
+  {
+   "n": "منارة هيل",
+   "en": "Hel Lighthouse",
+   "d": "برج آجري بإطلالة على البحر من الجهتين",
+   "src": [
+    "https://zdrojowy.com/en/guide/atrakcje-na-helu-co-zobaczyc",
+    "https://tripto.pl/en/regions/polwysep-helski/"
+   ],
+   "k": "poland_hel",
+   "c": "h",
+   "ll": [
+    54.6,
+    18.81278
+   ]
+  },
+  {
+   "n": "ياستارنيا",
+   "en": "Jastarnia",
+   "d": "بلدة صيد هادئة بمرسى وشاطئين",
+   "src": [
+    "https://zdrojowy.com/en/guide/atrakcje-na-helu-co-zobaczyc"
+   ],
+   "k": "poland_hel",
+   "c": "h",
+   "ll": [
+    54.69917,
+    18.67278
+   ]
+  },
+  {
+   "n": "خاوبي",
+   "en": "Chalupy",
+   "d": "مركز الرياضات الهوائية على الخليج",
+   "src": [
+    "https://windmaster.app/kite-schools/hel-peninsula"
+   ],
+   "k": "poland_hel",
+   "c": "a",
+   "ll": [
+    54.75861,
+    18.51056
+   ]
+  },
+  {
+   "n": "كثيب وونتسكا",
+   "en": "Lacka Dune",
+   "d": "أكبر كثيب متحرك في بولندا",
+   "src": [
+    "https://tripto.pl/en/atrakcje/ruchome-wydmy-w-slowinskim-parku-narodowym/"
+   ],
+   "k": "poland_leba",
+   "c": "n",
+   "ll": [
+    54.74889,
+    17.43083
+   ]
+  },
+  {
+   "n": "منارة ستيلو",
+   "en": "Stilo Lighthouse",
+   "d": "منارة هادئة وسط الغابة",
+   "src": [
+    "https://zamekleba.pl/en/attractions"
+   ],
+   "k": "poland_leba",
+   "c": "h",
+   "ll": [
+    54.78667,
+    17.73389
+   ]
+  },
+  {
+   "n": "بحيرة سارسبكو",
+   "en": "Lake Sarbsko",
+   "d": "قرية وبحيرة هادئة قرب Łeba",
+   "src": [
+    "https://www.hotelsaltic.pl/leba/en/hotel/attractions-saltic-resort"
+   ],
+   "k": "poland_leba",
+   "c": "n",
+   "ll": [
+    54.76611,
+    17.63611
+   ]
+  },
+  {
+   "n": "قلعة مالبورك",
+   "en": "Malbork Castle",
+   "d": "قلعة آجرية ضخمة من العصور الوسطى",
+   "src": [
+    "https://zamek.malbork.pl/en/night-tour/"
+   ],
+   "k": "poland_malbork",
+   "c": "h",
+   "ll": [
+    54.04006,
+    19.02839
+   ]
+  },
+  {
+   "n": "بلدة شتوم",
+   "en": "Sztum",
+   "d": "قلعة صغيرة هادئة بين بحيرتين",
+   "src": [
+    "https://zamek.malbork.pl/en/news/museum-night-2026-three-castles-one-exceptional-night/"
+   ],
+   "k": "poland_malbork",
+   "c": "h",
+   "ll": [
+    53.92083,
+    19.02972
+   ]
+  },
+  {
+   "n": "قناة إلبلونغ",
+   "en": "Elblag Canal",
+   "d": "السفن تعبر اليابسة على منحدرات",
+   "src": [
+    "https://www.statkiempotrawie.com/en/"
+   ],
+   "k": "poland_malbork",
+   "c": "h",
+   "ll": [
+    54.02444,
+    19.59778
+   ]
+  },
+  {
+   "n": "قلعة غنييف",
+   "en": "Gniew Castle",
+   "d": "قلعة صارت فندقا مطلا على النهر",
+   "src": [
+    "https://www.zamek-gniew.pl/en"
+   ],
+   "k": "poland_malbork",
+   "c": "h",
+   "ll": [
+    53.83417,
+    18.82778
+   ]
+  },
+  {
+   "n": "منارة كولوبجيغ",
+   "en": "Kolobrzeg Lighthouse",
+   "d": "إطلالة على الميناء والبحر",
+   "src": [
+    "https://www.nadparseta.pl/en/attractions/-4"
+   ],
+   "k": "poland_kolobrzeg",
+   "c": "h",
+   "ll": [
+    54.18639,
+    15.55425
+   ]
+  },
+  {
+   "n": "دجفيجينو",
+   "en": "Dzwirzyno",
+   "d": "قرية ساحلية هادئة بمرفأ صغير",
+   "src": [
+    "https://koalaparkilinowe.pl/"
+   ],
+   "k": "poland_kolobrzeg",
+   "c": "h",
+   "ll": [
+    54.15944,
+    15.40556
+   ]
+  },
+  {
+   "n": "متحف السلاح البولندي",
+   "en": "Museum of Polish Arms",
+   "d": "دبابات وطائرات وأسلحة تاريخية",
+   "src": [
+    "https://www.nadparseta.pl/en/attractions/-4"
+   ],
+   "k": "poland_kolobrzeg",
+   "c": "h",
+   "ll": [
+    54.177,
+    15.574
+   ]
+  },
+  {
+   "n": "ميدزيزدرويه",
+   "en": "Miedzyzdroje",
+   "d": "منتجع على البحر وبوابة حديقة Wolin",
+   "src": [
+    "https://swinoujscienoclegi.pl/en/blog/miedzyzdroje-wolin-national-park-day-trip/"
+   ],
+   "k": "poland_swinoujscie",
+   "c": "h",
+   "ll": [
+    53.92833,
+    14.45056
+   ]
+  },
+  {
+   "n": "طاحونة ستافا مويني",
+   "en": "Stawa Mlyny",
+   "d": "رمز المدينة على كاسر الأمواج",
+   "src": [
+    "https://visit.swinoujscie.pl/en/"
+   ],
+   "k": "poland_swinoujscie",
+   "c": "h",
+   "ll": [
+    53.9262,
+    14.27741
+   ]
+  },
+  {
+   "n": "حصن غيرهارد",
+   "en": "Fort Gerharda",
+   "d": "حصن بروسي ومتحف",
+   "src": [
+    "https://visit.swinoujscie.pl/en/"
+   ],
+   "k": "poland_swinoujscie",
+   "c": "h",
+   "ll": [
+    53.91752,
+    14.28604
+   ]
+  },
+  {
+   "n": "منارة سفينويشتشه",
+   "en": "Swinoujscie Lighthouse",
+   "d": "أعلى منارة على ساحل بولندا",
+   "src": [
+    "https://villawolin.com/things-to-do-wolin-island"
+   ],
+   "k": "poland_swinoujscie",
+   "c": "h",
+   "ll": [
+    53.916,
+    14.28417
+   ]
+  },
+  {
+   "n": "منصة كافتشا",
+   "en": "Kawcza Gora",
+   "d": "جرف عال بإطلالة على البحر",
+   "src": [
+    "https://villawolin.com/things-to-do-wolin-island"
+   ],
+   "k": "poland_swinoujscie",
+   "c": "n",
+   "ll": [
+    53.93972,
+    14.46583
+   ]
+  },
+  {
+   "n": "ميكووايكي",
+   "en": "Mikolajki",
+   "d": "بلدة المرسى الأشهر في مازوريا",
+   "src": [
+    "https://mikolajki.eu/dla-turysty/wypoczynek-na-jeziorach/rejsy-statkami"
+   ],
+   "k": "poland_masuria",
+   "c": "h",
+   "ll": [
+    53.80083,
+    21.57611
+   ]
+  },
+  {
+   "n": "قرية كروتين",
+   "en": "Krutyn",
+   "d": "نقطة انطلاق الكاياك الأشهر",
+   "src": [
+    "https://fshoq.com/a/masuria-poland-lakes"
+   ],
+   "k": "poland_masuria",
+   "c": "n",
+   "ll": [
+    53.68694,
+    21.43
+   ]
+  },
+  {
+   "n": "ولفشانتسه",
+   "en": "Wolf's Lair",
+   "d": "ملاجئ عسكرية ضخمة في الغابة",
+   "src": [
+    "https://naczarter.pl/en/mazury/attractions-events-regattas/masuria-in-winter-ice-yachts-winter-swimming"
+   ],
+   "k": "poland_masuria",
+   "c": "h",
+   "ll": [
+    54.07944,
+    21.49361
+   ]
+  },
+  {
+   "n": "بحيرة أوكييل",
+   "en": "Lake Ukiel",
+   "d": "بحيرة بشاطئ داخل Olsztyn",
+   "src": [
+    "https://www.zalesiemazury.pl/en/hotel/blog/atrakcje-turystyczne-warmii-i-mazur-15-miejsc-w-okolicy-olsztyna"
+   ],
+   "k": "poland_masuria",
+   "c": "n",
+   "ll": [
+    53.78333,
+    20.41667
+   ]
+  },
+  {
+   "n": "قلعة ليدزبارك",
+   "en": "Lidzbark Warminski Castle",
+   "d": "قلعة قوطية بديلة عن قلعة Olsztyn المغلقة",
+   "src": [
+    "https://www.zalesiemazury.pl/en/hotel/blog/atrakcje-turystyczne-warmii-i-mazur-15-miejsc-w-okolicy-olsztyna"
+   ],
+   "k": "poland_masuria",
+   "c": "h",
+   "ll": [
+    54.12576,
+    20.58286
+   ]
+  },
+  {
+   "n": "حصن بوين",
+   "en": "Boyen Fortress",
+   "d": "حصن نجمي بين بحيرتين",
+   "src": [
+    "https://twierdza.gizycko.pl/eng/"
+   ],
+   "k": "poland_masuria",
+   "c": "h",
+   "ll": [
+    54.03212,
+    21.74804
+   ]
+  },
+  {
+   "n": "بحيرة فيغري",
+   "en": "Lake Wigry",
+   "d": "بحيرة داخل منتزه وطني",
+   "src": [
+    "https://www.miastosuwalki.pl/artykul/5567,rozpoczynamy-wakacje-nad-wigrami-wigierski-park-narodowy-zaprasza-do-odkrywania-przyrody"
+   ],
+   "k": "poland_augustow",
+   "c": "n",
+   "ll": [
+    54.01927,
+    23.08021
+   ]
+  },
+  {
+   "n": "جسور ستانتشيكي",
+   "en": "Stanczyki Viaducts",
+   "d": "جسور خرسانية ضخمة وسط الغابة",
+   "src": [
+    "https://infosuwalki.pl/wiadukty-kolejowe-stanczyki/"
+   ],
+   "k": "poland_augustow",
+   "c": "h",
+   "ll": [
+    54.29744,
+    22.65461
+   ]
+  },
+  {
+   "n": "بحيرة هانتشا",
+   "en": "Lake Hancza",
+   "d": "أعمق بحيرة في بولندا بين التلال",
+   "src": [
+    "https://czarna-hancza.pl/"
+   ],
+   "k": "poland_augustow",
+   "c": "n",
+   "ll": [
+    54.27169,
+    22.81431
+   ]
+  },
+  {
+   "n": "هاينوفكا",
+   "en": "Hajnowka",
+   "d": "بوابة الغابة وقطارها ودرزيناتها",
+   "src": [
+    "https://hajnowskiedrezyny.pl/"
+   ],
+   "k": "poland_bialowieza",
+   "c": "h",
+   "ll": [
+    52.74306,
+    23.58306
+   ]
+  },
+  {
+   "n": "سيميانوفكا",
+   "en": "Siemianowka",
+   "d": "قرية هادئة على أطراف الغابة",
+   "src": [
+    "https://bialowieza.travel/images/Pliki/Oferta-rekomendowana-przez-LOT-Region-Puszczy-Bialowieskiej-2021.pdf"
+   ],
+   "k": "poland_bialowieza",
+   "c": "h",
+   "ll": [
+    52.89972,
+    23.83944
+   ]
+  },
+  {
+   "n": "متحف الغابة",
+   "en": "Nature and Forest Museum",
+   "d": "متحف وبرج مشاهدة داخل حديقة القصر",
+   "src": [
+    "https://bpn.gov.pl/godziny-otwarcia-i-oplaty"
+   ],
+   "k": "poland_bialowieza",
+   "c": "n",
+   "ll": [
+    52.70056,
+    23.86778
+   ]
+  },
+  {
+   "n": "كازيميج دولني",
+   "en": "Kazimierz Dolny",
+   "d": "بلدة نهضوية على نهر Vistula",
+   "src": [
+    "https://tripto.pl/inspiracje/kazimierz-dolny-atrakcje/"
+   ],
+   "k": "poland_lublin",
+   "c": "h",
+   "ll": [
+    51.32222,
+    21.9475
+   ]
+  },
+  {
+   "n": "ناوينتشوف",
+   "en": "Naleczow",
+   "d": "بلدة استشفاء بحديقة قديمة",
+   "src": [
+    "https://lubelskie.travel/en/regiony/kraina-lessowych-wawozow/kraina-lessowych-wawozow"
+   ],
+   "k": "poland_lublin",
+   "c": "h",
+   "ll": [
+    51.28778,
+    22.215
+   ]
+  },
+  {
+   "n": "قلعة لوبلين",
+   "en": "Lublin Castle",
+   "d": "قلعة على تلة بجانب البلدة القديمة",
+   "src": [
+    "https://www.odkryjlubelskie.pl/en/tourism/536-trips-in-the-lublin-voivodeship-what-worth-seeing-in-the-lublin-region-206f"
+   ],
+   "k": "poland_lublin",
+   "c": "h",
+   "ll": [
+    51.25053,
+    22.57173
+   ]
+  },
+  {
+   "n": "متحف قرية لوبلين",
+   "en": "Lublin Village Museum",
+   "d": "بيوت ريفية تقليدية في الهواء الطلق",
+   "src": [
+    "https://lubelskie.travel/en/regiony/lubelskie/lubelskie-co-robic/lubelskie-w-4-dni-program-pobytu"
+   ],
+   "k": "poland_lublin",
+   "c": "n",
+   "ll": [
+    51.26028,
+    22.50722
+   ]
+  },
+  {
+   "n": "حديقة حيوان زاموشتش",
+   "en": "Zamosc Zoo",
+   "d": "حديقة قريبة من البلدة القديمة",
+   "src": [
+    "https://tripto.pl/en/atrakcje/zoo-w-zamosciu/"
+   ],
+   "k": "poland_zamosc",
+   "c": "n",
+   "ll": [
+    50.7167,
+    23.2393
+   ]
+  },
+  {
+   "n": "زفيجينيتس",
+   "en": "Zwierzyniec",
+   "d": "بوابة منتزه Roztocze الوطني",
+   "src": [
+    "https://poland-guidebook.com/regions/lublin-roztocze/"
+   ],
+   "k": "poland_zamosc",
+   "c": "h",
+   "ll": [
+    50.61417,
+    22.97417
+   ]
+  },
+  {
+   "n": "يوزيفوف",
+   "en": "Jozefow",
+   "d": "محجر حجر أبيض وبرج مراقبة",
+   "src": [
+    "https://okoli.pl/plany/roztocze-na-weekend-zamosc-zwierzyniec-szumy-nad-tanwia-i-czartowe-pole--1790492200601"
+   ],
+   "k": "poland_zamosc",
+   "c": "h",
+   "ll": [
+    50.48083,
+    23.055
+   ]
+  },
+  {
+   "n": "بولانتشيك",
+   "en": "Polanczyk",
+   "d": "بلدة على بحيرة سولينا",
+   "src": [
+    "https://podkarpackie.travel/en/regions/bieszczady"
+   ],
+   "k": "poland_bieszczady",
+   "c": "h",
+   "ll": [
+    49.36972,
+    22.42111
+   ]
+  },
+  {
+   "n": "أوهيرتسي",
+   "en": "Uherce Mineralne",
+   "d": "مركز رحلات الدرزينة",
+   "src": [
+    "https://podkarpackie.travel/en/regions/bieszczady"
+   ],
+   "k": "poland_bieszczady",
+   "c": "h",
+   "ll": [
+    49.46083,
+    22.40722
+   ]
+  },
+  {
+   "n": "فوووساتي",
+   "en": "Wolosate",
+   "d": "إسطبل خيول هوتسول الجبلية",
+   "src": [
+    "https://bdpn.gov.pl/wolosate"
+   ],
+   "k": "poland_bieszczady",
+   "c": "h",
+   "ll": [
+    49.06389,
+    22.68389
+   ]
+  },
+  {
+   "n": "أوستشيكي غورنه",
+   "en": "Ustrzyki Gorne",
+   "d": "قرية جبلية عند أعلى القمم",
+   "src": [
+    "https://tripto.pl/en/regions/bieszczady/"
+   ],
+   "k": "poland_bieszczady",
+   "c": "h",
+   "ll": [
+    49.10556,
+    22.64972
+   ]
+  }
+ ],
+ "op": {
+  "poland_krakow": {
+   "pro": [
+    "المعالم الرئيسية قريبة من بعض وتتمشون أغلبها بدون مواصلات",
+    "أكل الشارع ورحلات النهر تعطيكم أجواء هادئة بعيد عن الساحة"
+   ],
+   "con": [
+    "الساحة وشارع فلوريانسكا مزدحمة خصوصا الصيف والمساء",
+    "فيه سياحة سهر وشرب تضايق بعض الزوار في الوسط",
+    "الضباب الدخاني شتاءً ملحوظ",
+    "الأكل: فيها عدة مطاعم تعلن إنها حلال (المدينة وزايكا وبيروت شاورما وجمرا) بدون شهادة طرف ثالث فاسألوا."
+   ],
+   "src": [
+    "https://www.theworldwasherefirst.com/visit-krakow-pros-cons/",
+    "https://www.theblondtravels.com/living-krakow-expat-pros-cons/",
+    "https://www.machupicchu.org/krakow-travel-tips-2026-essential-planning-and-practical-advice.htm",
+    "https://nohatravel.com/blog/halal-restaurants-krakow",
+    "https://www.halaleuropeguide.com/halal-restaurants-krakow/",
+    "https://bitekrakow.com/halal-krakow/"
+   ]
+  },
+  "poland_wieliczka": {
+   "pro": [
+    "المنجم تجربة غير معتادة ومناسبة لأي طقس",
+    "حرارته ثابتة طول السنة"
+   ],
+   "con": [
+    "درج كثير ومشي طويل",
+    "زحمة وانتظار في المواسم",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://www.kopalnia.pl/",
+    "https://kopalnia-bochnia.pl/wycieczki/trasa-turystyczna-z-ekspozycja-multimedialna-i-podziemna-przeprawa-lodzia-3/",
+    "https://sklep.kopalnia.pl/"
+   ]
+  },
+  "poland_zator": {
+   "pro": [
+    "تنوع كبير للألعاب يكفي يوم كامل أو أكثر",
+    "المدينتان الترفيهيتان قريبتان من بعض ومن كراكوف"
+   ],
+   "con": [
+    "طوابير طويلة في أيام الصيف",
+    "مغلقة شتاءً",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://ticket.energylandia.pl/en/products/electronic/2-527",
+    "https://zatorland.pl/bilety/",
+    "https://energylandia.pl/en/events/grand-opening-of-the-2027-season/"
+   ]
+  },
+  "poland_katowice": {
+   "pro": [
+    "تراث المناجم تجربة فريدة وجولاتها منظمة",
+    "أغلب الأنشطة داخلية تنفع للشتاء"
+   ],
+   "con": [
+    "المعالم موزعة بين مدن متجاورة وتحتاج سيارة أو تاكسي",
+    "جولات المناجم غالبًا بالبولندية",
+    "الأكل: خيارات الحلال قليلة، ودليل Zabihah يذكر Amir Kebab في شارع 3 Maja؛ معلومة من مصدر واحد فتأكدوا."
+   ],
+   "src": [
+    "https://muzeumgornictwa.pl/zwiedzaj/przez-przyjazdem/",
+    "https://www.sztolnialuiza.pl/index.php/pl/rezerwacje",
+    "https://www.zabihah.com/restaurants/cb7b326e-7767-11ef-95ae-6045bdeb9f57/amir-kebab-katowice-lskie"
+   ]
+  },
+  "poland_zakopane": {
+   "pro": [
+    "تنوع الأنشطة صيفًا وشتاء من تلفريك وتزلج وحمامات حرارية",
+    "الأودية القريبة هادئة وجميلة حتى بالشتاء"
+   ],
+   "con": [
+    "زحمة شديدة في الأعياد والإجازات",
+    "طريق مورسكي أوكو طويل وقد يكون جليديا شتاءً",
+    "الثلج غير مضمون لبعض العروض",
+    "الأكل: مطاعم الحلال كثيرة نسبيا حول كروبوفكي والشهادات غير موحدة فاسألوا."
+   ],
+   "src": [
+    "https://tatryguide.pl/warunki-w-tatrach-grudzien-2026/",
+    "https://hoptozakopane.com/",
+    "https://przystanekrodzinka.pl/zakopane-gdy-pada-deszcz/",
+    "https://hyphenonline.com/2025/02/10/zakopane-poland-winter-ski-resort-muslim-gulf-tourists/",
+    "https://rmx.news/article/arabic-billboards-spotted-in-poland-as-tourist-hotspots-target-wealthy-clients-from-middle-east/"
+   ]
+  },
+  "poland_bukowina": {
+   "pro": [
+    "مسابح دافئة مع منظر ثلجي جميل",
+    "تزلج مناسب للمبتدئين"
+   ],
+   "con": [
+    "زحمة في الأعياد وعطلة الشتاء",
+    "الأسعار ترتفع في الموسم",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://www.termybukovina.pl/bilety",
+    "https://bialkatatrzanska.pl/en/opening-hours/",
+    "https://www.termabania.pl/en/pricelist",
+    "https://u.profitroom.com/2017.termabania.pl/uploads/ULOTKATERMA_CENNIK_zima_2026_1.pdf"
+   ]
+  },
+  "poland_szczawnica": {
+   "pro": [
+    "منظر النهر والقلاع من أجمل مناظر جنوب بولندا",
+    "أجواء أهدأ من زاكوباني"
+   ],
+   "con": [
+    "أغلب الأنشطة موسمية",
+    "طوابير الرفت صيفًا",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://www.eszczawnica.pl/rejsy-statkiem-po-jeziorze-czorsztynskim/",
+    "https://szczawnica.pl/pl/2055/0/splyw-przelomem-dunajca.html",
+    "https://piepn.gov.pl/splyw-dunajcem-kajaki-i-pontony"
+   ]
+  },
+  "poland_krynica": {
+   "pro": [
+    "بلدة مصحة هادئة تناسب الأزواج",
+    "القمم سهلة الوصول بالقطارات"
+   ],
+   "con": [
+    "بعيدة عن كراكوف وتحتاج سيارة",
+    "بعض المسارات تغلق حسب الطقس",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://sklep.pkl.pl/en/resorts/details,6,gora-parkowa.html",
+    "https://jaworzynakrynicka.pl/"
+   ]
+  },
+  "poland_ojcow": {
+   "pro": [
+    "طبيعة صخرية وقلاع قريبة من كراكوف",
+    "دخول الحديقة نفسها مجاني"
+   ],
+   "con": [
+    "الانتظار للكهف قد يصل ساعة بالويكند",
+    "الكهوف موسمية",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://opn.gov.pl/wstep-do-parku",
+    "https://www.juraonline.pl/poradniki/jaskinia-lokietka-ciemna-czy-gleboka"
+   ]
+  },
+  "poland_walbrzych": {
+   "pro": [
+    "القلعة والحدائق تكفي يوم كامل",
+    "المنجم القديم تجربة منظمة"
+   ],
+   "con": [
+    "الجولات المرشدة غالبًا بالبولندية",
+    "النخيل بعيد كيلومترين عن القلعة",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://starakopalnia.pl/zwiedzanie/",
+    "https://www.ksiaz.walbrzych.pl/turystyka/zwiedzanie/dzienne/"
+   ]
+  },
+  "poland_wroclaw": {
+   "pro": [
+    "مدينة تمشي فيها وصيد الأقزام ممتع للاثنين",
+    "خيارات مائية على النهر"
+   ],
+   "con": [
+    "النافورة والحديقة اليابانية موسمية",
+    "مطاعم الحلال الموثقة قليلة",
+    "الأكل: لا يوجد مطعم موثق الحلال بشكل مؤكد وفيه محلات كباب تقول إنها حلال فاسألوا، ومنها محل Halal4Poland للحوم الحلال."
+   ],
+   "src": [
+    "https://visitwroclaw.eu/dla-zakochanych/",
+    "https://visitwroclaw.eu/informacja-turystyczna/rejsy-po-odrze/",
+    "https://halaleuropeguide.com/wroclaw/",
+    "https://www.gohalaltravel.com/destinations/wroclaw",
+    "https://aquapark.wroc.pl/"
+   ]
+  },
+  "poland_karpacz": {
+   "pro": [
+    "جبال وشلالات بمسارات متنوعة",
+    "ورش الزجاج تجربة مختلفة"
+   ],
+   "con": [
+    "الطقس قوي على القمم",
+    "الثلج غير مضمون مع الدفء",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://nj24.pl/stacje-narciarskie-czekaja-na-swiatecznych-gosci/",
+    "https://kpn.gov.pl/komunikat-turystyczny",
+    "https://karpaczskiarena.pl/"
+   ]
+  },
+  "poland_klodzko": {
+   "pro": [
+    "طبيعة متنوعة: صخور ومغارات ومناجم ومصحات",
+    "هادئة مقارنة بزاكوباني"
+   ],
+   "con": [
+    "تحتاج سيارة",
+    "كثير منها موسمي ومحدود الأعداد",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://odkryjsudety.pl/blog/polanica-zdroj-przewodnik",
+    "https://kopalniazlota.pl/informacje-i-pomoc/faq-turysta-indywidualny/",
+    "https://www.jaskinianiedzwiedzia.pl/",
+    "https://pngs.gov.pl/informacje-o-biletach"
+   ]
+  },
+  "poland_szczyrk": {
+   "pro": [
+    "جبال لطيفة قريبة من كاتوفيتسه وكراكوف",
+    "أنشطة صيف وشتاء"
+   ],
+   "con": [
+    "أقل شهرة وخدمات عربية",
+    "زحمة تزلج في الأعياد",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://www.sklep.pkl.pl/obiekty/details,8,gora-zar.html",
+    "https://www.szczyrkowski.pl/cennik/lato",
+    "https://www.pkl.pl/gora-zar/faq-gora-zar.html"
+   ]
+  },
+  "poland_warsaw": {
+   "pro": [
+    "أسعار معقولة مقارنة بغرب أوروبا",
+    "تنوع كبير: قصور وحدائق ومتاحف تفاعلية وأبراج، وتحتاج 4 أيام على الأقل",
+    "النهر والحدائق جميلة جدا في أشهر الصيف المعتدلة"
+   ],
+   "con": [
+    "المدينة القديمة أغلبها إعادة بناء بعد الحرب وتحيط بها أبراج حديثة",
+    "المطاعم الحلال متفرقة على عدة أحياء",
+    "الشتاء مظلم مبكرًا والثلج غير مضمون",
+    "الأكل: توجد عدة مطاعم تعلن إنها حلال مثل Big Szef في الوسط وGuzar Garden الأوزبكي، ولا توجد جهة وطنية واحدة للشهادة فاسألوا عن المصدر وعن تقديم الكحول."
+   ],
+   "src": [
+    "https://www.nomadicmatt.com/travel-guides/poland-travel-guide/",
+    "https://www.halaleuropeguide.com/warsaw/",
+    "https://halalspy.com/halal-food-guide/europe/warsaw/",
+    "https://restauracjaleila.pl/en/lebanese-restaurant-warsaw/",
+    "https://wilanow-palac.pl/en/opening-hours",
+    "https://www.zone4.pl/en/gorka-szczesliwicka/otwarcie-2026-2027"
+   ]
+  },
+  "poland_lodz": {
+   "pro": [
+    "المدينة رخيصة ويمكن استكشاف مركزها مشيا",
+    "عمارة المصانع الحمراء والجداريات مميزة وغير مزدحمة"
+   ],
+   "con": [
+    "معالمها متباعدة على محور طويل وتحتاج ترام",
+    "أغلب المتاحف مغلقة يوم الاثنين",
+    "الأكل: توجد مطاعم كباب تصنف حلال مثل TANDOOR Kebab في وسط المدينة (ساعات الجمعة أقصر)، فاسألوا عن مصدر اللحم."
+   ],
+   "src": [
+    "https://expatspoland.eu/a/lodz-weekend-guide",
+    "https://www.thepolandguide.com/city/lodz/things-to-do/",
+    "https://exa.ai/library/place/sk4p1y53wfp"
+   ]
+  },
+  "poland_torun": {
+   "pro": [
+    "مدينة قديمة مدمجة وجميلة وإضاءتها ليلًا رائعة",
+    "ورش خبز الزنجبيل تجربة مشتركة ممتعة"
+   ],
+   "con": [
+    "حياة النهر موسمية وشبه متوقفة شتاء",
+    "الورش الإنجليزية محدودة المواعيد",
+    "الأكل: خيارات قليلة، منها Tendur Kebab في المدينة القديمة الذي يذكر توفر الحلال، فاسألوا قبل الطلب."
+   ],
+   "src": [
+    "https://agaonthe.run/how-to-spend-one-day-in-torun-perfect-walking-itinerary/",
+    "https://www.toruntravel.com/city/torun/articles/the-best-evening-river-cruises-in-torun",
+    "https://halalfoodle.com/restaurants/poland/torun/tendur-kebab-szeroka-8-ii",
+    "https://visittorun.com/en/content/leisure-cruise"
+   ]
+  },
+  "poland_poznan": {
+   "pro": [
+    "ساحة سوق جميلة ومرحة مع عرض التيوس وورشة الكرواسون",
+    "البحيرة قريبة وتعطي نشاطا صيفًا وشتاء"
+   ],
+   "con": [
+    "متحف البلدية مغلق للترميم حتى نوفمبر 2027 وبيت النخيل مغلق",
+    "قلعة كورنيك موسمية",
+    "الأكل: توجد عدة مطاعم تعلن إنها حلال، منها Turkish Kebab في شارع Święty Marcin 45 ومطعم أوزبكي في Bukowska 112."
+   ],
+   "src": [
+    "https://expatspoland.eu/a/poznan-weekend-guide",
+    "https://www.meridiandispatch.com/poland/poznan",
+    "https://visitpoznan.pl/turkish-kebab-halal",
+    "https://www.menumiasta.pl/restauracje/mieso-turkish-doner-uzbek-foods-halal",
+    "https://odkrywajpoznan.pl/en/"
+   ]
+  },
+  "poland_gdansk": {
+   "pro": [
+    "واجهة نهرية جميلة ليلًا ونهارا",
+    "تنوع بين الماء والحدائق والشاطئ داخل مدينة واحدة",
+    "مطاعم تركية حلال أكثر من مدن الشمال الأخرى"
+   ],
+   "con": [
+    "الرحلات البحرية موسمية",
+    "الشتاء بارد جدا ورياحه قوية",
+    "المدينة القديمة مزدحمة صيفًا",
+    "الأكل: خيارات جيدة مثل Tendur Kebab وCzeburek & Kebab halal، وفي Wrzeszcz مطعم Bosfor & Bałtyk يذكر لحما حلالا معتمدا (فيه صالة شيشة)."
+   ],
+   "src": [
+    "https://staywildtravels.com/gdansk-in-winter/",
+    "https://scratchyourmapa.com/best-things-to-do-in-gdansk/",
+    "https://bosforbaltyk.com/en/post-halal-food-gdansk",
+    "https://exa.ai/library/place/dgzqmbyqlzz",
+    "https://exa.ai/library/place/mjrtzxyr39l",
+    "https://www.gov.uk/foreign-travel-advice/poland/safety-and-security"
+   ]
+  },
+  "poland_sopot": {
+   "pro": [
+    "البحر والغابة والمدينة متقاربة ويربطها قطار متكرر",
+    "غدينيا تعطي يوما بحريا مختلفا عن غدانسك"
+   ],
+   "con": [
+    "ماء البلطيق بارد حتى صيفًا",
+    "سوبوت مزدحمة وليلها صاخب في موسم الصيف",
+    "الأكل: يوجد Zahir Kebab المصنف حلال في سوبوت وغدينيا، ونفس الشوارع فيها بارات فاختاروا الأوقات الهادئة."
+   ],
+   "src": [
+    "https://odkrywczym-szlakiem.pl/en/gdynia-what-to-see-orlowo-cliff-dar-pomorza-blyskawica-aquarium/",
+    "https://esopot.pl/pl/11_wiadomosci/41735_ile-kosztuja-popularne-atrakcje-w-sopocie-przewodnik-po-cenach-i-znizkach.html",
+    "https://halalfoodle.com/restaurants/poland/sopot/zahir-kebab-bohaterow-monte-cassino-14-16",
+    "https://halalfoodle.com/restaurants/poland/gdynia/zahir-kebab-10-lutego-32",
+    "https://visit.sopot.pl/en/news/last-days-to-enjoy-free-entry-to-the-pier-30978143",
+    "https://muzeummw.pl/en/price-list-and-opening-hours/"
+   ]
+  },
+  "poland_hel": {
+   "pro": [
+    "بحر من الجهتين وغابة صنوبر وهدوء خارج الصيف",
+    "الدراجة والقطار يغنيان عن السيارة"
+   ],
+   "con": [
+    "الزحام على الطريق الوحيد شديد في يوليو وأغسطس",
+    "أغلب المتاحف والقوارب موسمية",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://tripto.pl/en/regions/polwysep-helski/",
+    "https://zdrojowy.com/en/guide/atrakcje-na-helu-co-zobaczyc",
+    "https://zdrojowy.com/en/guide/chalupy"
+   ]
+  },
+  "poland_leba": {
+   "pro": [
+    "مشهد الرمال بين البحر والبحيرة نادر",
+    "الحديقة شبه خالية خارج الصيف"
+   ],
+   "con": [
+    "مشي طويل على الرمل",
+    "الوصول بلا سيارة صعب: خط القطار مغلق للأعمال",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://tripto.pl/en/atrakcje/ruchome-wydmy-w-slowinskim-parku-narodowym/",
+    "https://www.meridiandispatch.com/poland/leba/slowinski-national-park"
+   ]
+  },
+  "poland_malbork": {
+   "pro": [
+    "القلعة ضخمة وتكفي نصف يوم كاملا",
+    "رحلة المنحدرات تجربة لا تتكرر كثيرا"
+   ],
+   "con": [
+    "منطقة إلبلونغ قريبة من حدود كالينينغراد الروسية: لا تقتربوا من الحدود ولا تشغّلون درون",
+    "البلدة نفسها هادئة جدا بعد إغلاق القلعة",
+    "رحلة القناة بعيدة وتحتاج سيارة",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://zamek.malbork.pl/nocne-zwiedzanie/",
+    "https://www.statkiempotrawie.com/en/",
+    "https://www.gov.uk/foreign-travel-advice/poland/safety-and-security"
+   ]
+  },
+  "poland_kolobrzeg": {
+   "pro": [
+    "منتجعات سبا كثيرة وأجواء هادئة خارج الصيف",
+    "الرصيف والمنارة والمتاحف متقاربة مشيا"
+   ],
+   "con": [
+    "مزدحمة صيفًا",
+    "خيارات الأكل الحلال غير مؤكدة",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://www.nadparseta.pl/en/attractions/-4",
+    "https://kolobrzeg24.com.pl/blog-post.php?lang=en&slug=what-to-see-in-kolobrzeg-top-attractions-en",
+    "https://kolobrzeghotel.pl/aktualnosci/kebab-kolobrzeg-5-miejsc-gdzie-zjesz-naprawde-dobrze"
+   ]
+  },
+  "poland_swinoujscie": {
+   "pro": [
+    "شاطئ عريض وغابة وجروف في مكان واحد",
+    "قريبة من برلين ويمكن التنقل بالعبّارة والقطار"
+   ],
+   "con": [
+    "جزء من الشاطئ قرب الحدود الألمانية مخصص للعراة: خلّوكم على شاطئ المدينة الرئيسي",
+    "بعيدة عن وارسو وغدانسك",
+    "بعض المسارات تغلق بسبب الانهيارات",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://villawolin.com/things-to-do-wolin-island",
+    "https://tripto.pl/en/atrakcje/wolinski-park-narodowy/"
+   ]
+  },
+  "poland_masuria": {
+   "pro": [
+    "آلاف البحيرات المتصلة وأجواء ريفية هادئة",
+    "الكاياك والقوارب مناسبة للمبتدئين"
+   ],
+   "con": [
+    "كل أنشطة الماء متوقفة شتاء",
+    "المسافات كبيرة وتحتاج سيارة",
+    "قريبة من منطقة حدودية: لا تقتربوا من الحدود ولا تشغّلون درون",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://tripto.pl/en/regions/mazury/",
+    "https://fshoq.com/a/masuria-poland-lakes",
+    "https://naczarter.pl/en/mazury/attractions-events-regattas/masuria-in-winter-ice-yachts-winter-swimming",
+    "https://www.gov.uk/foreign-travel-advice/poland/safety-and-security"
+   ]
+  },
+  "poland_augustow": {
+   "pro": [
+    "طبيعة هادئة وقليلة الزحام",
+    "أنشطة ماء متنوعة للمبتدئين"
+   ],
+   "con": [
+    "الموسم قصير والشتاء قاس",
+    "تحتاجون سيارة",
+    "قريبة من منطقة حدودية: لا تقتربوا من الحدود ولا تشغّلون درون",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://vita.augustow.pl/en/augustow-attractions/",
+    "https://www.polandtraveltours.com/en/travelguide/wigry-national-park-travel-guide/",
+    "https://www.gov.uk/foreign-travel-advice/poland/safety-and-security",
+    "https://czarna-hancza.pl/"
+   ]
+  },
+  "poland_bialowieza": {
+   "pro": [
+    "أقدم غابة طبيعية في أوروبا وفرصة رؤية البيسون",
+    "هدوء تام وطبيعة نادرة"
+   ],
+   "con": [
+    "قريبة جدا من حدود بيلاروسيا",
+    "بعيدة ومواصلاتها محدودة",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://bpn.gov.pl/komunikaty-turystyczne",
+    "https://bpn.gov.pl/godziny-otwarcia-i-oplaty",
+    "https://www.gov.pl/web/mswia/przedluzenie-strefy-buforowej-na-granicy-polsko-bialoruskiej-o-kolejne-90-dni",
+    "https://defence24.com/defence-policy/drones-and-balloons-fly-in-from-belarus-interior-ministry-to-extend-buffer-zone",
+    "https://www.gov.uk/foreign-travel-advice/poland/safety-and-security"
+   ]
+  },
+  "poland_lublin": {
+   "pro": [
+    "بلدات جميلة ومتقاربة تصلح لرحلة هادئة",
+    "أسعار معتدلة مقارنة بالمدن الكبرى"
+   ],
+   "con": [
+    "أقرب لحدود أوكرانيا من باقي المدن: دخلت مسيّرات المجال الجوي قبل وأُغلقت مطارات، فتابعوا التنبيهات ورحلتكم",
+    "كازيميج مزدحمة في عطل الصيف",
+    "العبّارة وبعض الأخاديد قد تتوقف",
+    "الأكل: قائمة محلية تجارية تذكر أن Mustafa Kebab وKebab Turecki وPiri-Piri في لوبلين تقدم لحما حلالا، فتأكدوا من الشهادة (مصدر واحد)."
+   ],
+   "src": [
+    "https://tripto.pl/inspiracje/kazimierz-dolny-atrakcje/",
+    "https://lubelskie.travel/en/regiony/kraina-lessowych-wawozow/kraina-lessowych-wawozow",
+    "https://faraonkebab.pl/ranking-kebabow-lublin/",
+    "https://www.gov.uk/foreign-travel-advice/poland/safety-and-security"
+   ]
+  },
+  "poland_zamosc": {
+   "pro": [
+    "مدينة هادئة وجميلة مع طبيعة قريبة",
+    "أسعار مناسبة وزحام قليل"
+   ],
+   "con": [
+    "بعيدة عن وارسو",
+    "الطبيعة تحتاج سيارة",
+    "قريبة من منطقة حدودية: لا تقتربوا من الحدود ولا تشغّلون درون",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://poland-guidebook.com/regions/lublin-roztocze/",
+    "https://okoli.pl/plany/roztocze-na-weekend-zamosc-zwierzyniec-szumy-nad-tanwia-i-czartowe-pole--1790492200601",
+    "https://www.gov.uk/foreign-travel-advice/poland/safety-and-security"
+   ]
+  },
+  "poland_bieszczady": {
+   "pro": [
+    "جبال هادئة وبحيرة كبيرة وسماء صافية",
+    "أنشطة مختلفة عن المدن"
+   ],
+   "con": [
+    "الطرق طويلة وملتوية والمواصلات قليلة",
+    "الشتاء يغلق كثيرا من الأنشطة",
+    "قريبة من منطقة حدودية: لا تقتربوا من الحدود ولا تشغّلون درون",
+    "الأكل: ما لقينا مطعم حلال مؤكد هنا، فاعتمدوا السمك والنباتي"
+   ],
+   "src": [
+    "https://tripto.pl/en/regions/bieszczady/",
+    "https://mntn.pl/przewodnik/atrakcje-bieszczady",
+    "https://www.gov.uk/foreign-travel-advice/poland/safety-and-security"
+   ]
+  }
+ }
+}

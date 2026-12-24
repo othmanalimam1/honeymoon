@@ -10,7 +10,8 @@
    "هروب من حر الخليج صيفًا وأسعار رخيصة"
   ],
   "con": [
-   "اليورو غير مقبول غالبًا — خذ نقودًا محلية"
+   "اليورو غير مقبول غالبًا — خذ نقودًا محلية",
+   "ألغام قديمة في بعض الجبال والأرياف حولها: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد"
   ],
   "src": [
    "https://salaamgateway.com/story/top-reasons-why-bosnia-and-herzegovina-is-southern-europes-dream-destination",
@@ -26,6 +27,14 @@
      43.8621021,
      18.4390609
     ]
+   },
+   {
+    "n": "Hotel Halvat",
+    "tier": 1,
+    "p": "فندق صغير قرب باشچارشيا بسعر مناسب",
+    "u": "https://www.halvat.com.ba/",
+    "su": "",
+    "ll": null
    },
    {
     "n": "Garni Hotel Konak",
@@ -48,6 +57,28 @@
     ]
    },
    {
+    "n": "Hotel Aziza",
+    "tier": 2,
+    "p": "فندق عائلي صغير قرب البلدة القديمة ومعروف بأنه حلال",
+    "u": "https://www.hotelaziza.ba/",
+    "su": "",
+    "ll": [
+     43.86316,
+     18.43616
+    ]
+   },
+   {
+    "n": "City Boutique Hotel",
+    "tier": 2,
+    "p": "يذكر شهادة حلال وقريب من باشچارشيا",
+    "u": "https://www.cityhotelsarajevo.com/",
+    "su": "",
+    "ll": [
+     43.85905,
+     18.42268
+    ]
+   },
+   {
     "n": "Hotel Holiday",
     "tier": 3,
     "p": "236 KM",
@@ -66,6 +97,17 @@
      43.8528,
      18.3897
     ]
+   },
+   {
+    "n": "Swissôtel Sarajevo",
+    "tier": 3,
+    "p": "فخم وفيه سبا ومناظر على المدينة",
+    "u": "https://swissotel.accor.com/en/hotels/sarajevo/B1B7.html",
+    "su": "",
+    "ll": [
+     43.85525,
+     18.40752
+    ]
    }
   ],
   "s": [
@@ -81,13 +123,6 @@
     "ll": [
      43.85971,
      18.43122
-    ]
-   },
-   {
-    "n": "Sacred Heart Cathedral",
-    "ll": [
-     43.859444,
-     18.425278
     ]
    },
    {
@@ -128,6 +163,13 @@
     "سراييفو: أجواء صيفية حول المدينة القديمة منتصف أغسطس؛ محتوى الأفلام متفاوت",
     "https://sarajevo.travel/en/event/sarajevo-film-festival-2026/19065"
    ]
+  ],
+  "bm": [
+   5,
+   6,
+   7,
+   8,
+   9
   ]
  },
  {
@@ -146,7 +188,8 @@
   ],
   "con": [
    "أحر من سراييفو صيفًا",
-   "معظم الزوار يأتون يومًا واحدًا فتزدحم نهارًا"
+   "معظم الزوار يأتون يومًا واحدًا فتزدحم نهارًا",
+   "ألغام قديمة في بعض الجبال والأرياف حولها: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد"
   ],
   "src": [
    "https://blog.wego.com/things-to-do-in-sarajevo-mostar-bosnia/",
@@ -164,6 +207,14 @@
     ]
    },
    {
+    "n": "Shangri La Mansion",
+    "tier": 1,
+    "p": "بيت ضيافة هادئ على بعد خطوات من الجسر",
+    "u": "https://www.shangrila.com.ba/en/",
+    "su": "",
+    "ll": null
+   },
+   {
     "n": "Hotel Bevanda",
     "tier": 2,
     "p": "",
@@ -178,11 +229,44 @@
     "ll": null
    },
    {
+    "n": "Boutique Hotel Kapetanovina",
+    "tier": 2,
+    "p": "قريب جدا من الجسر القديم",
+    "u": "https://kapetanovina.com/",
+    "su": "",
+    "ll": [
+     43.33599,
+     17.81392
+    ]
+   },
+   {
+    "n": "Muslibegovic House",
+    "tier": 2,
+    "p": "بيت عثماني تاريخي وفيه غرف للإقامة",
+    "u": "https://www.muslibegovichouse.com/",
+    "su": "",
+    "ll": [
+     43.34505,
+     17.8107
+    ]
+   },
+   {
     "n": "Hotel Pellegrino",
     "tier": 3,
     "p": "136 KM",
     "u": "https://pellegrino.ba",
     "ll": null
+   },
+   {
+    "n": "Hotel Mepas",
+    "tier": 3,
+    "p": "فندق حديث فيه مسبح داخلي، على بعد 10 دقائق مشي من البلدة",
+    "u": "https://mepas-hotel.ba/en/",
+    "su": "",
+    "ll": [
+     43.34833,
+     17.80462
+    ]
    }
   ],
   "s": [
@@ -212,20 +296,6 @@
     "ll": [
      43.33895,
      17.81595
-    ]
-   },
-   {
-    "n": "Koski Mehmed Pasha Mosque",
-    "ll": [
-     43.33866,
-     17.81473
-    ]
-   },
-   {
-    "n": "Karađoz Bey Mosque",
-    "ll": [
-     43.34124,
-     17.81369
     ]
    }
   ],
@@ -302,6 +372,13 @@
     "a": "",
     "q": "Villa Sara Mostar"
    }
+  ],
+  "bm": [
+   4,
+   5,
+   6,
+   9,
+   10
   ]
  },
  {
@@ -335,6 +412,14 @@
     ]
    },
    {
+    "n": "Japodski otoci",
+    "tier": 1,
+    "p": "أكواخ وقباب على جزر في النهر",
+    "u": "https://japodskiotoci.ba/en/",
+    "su": "",
+    "ll": null
+   },
+   {
     "n": "Hotel Park",
     "tier": 2,
     "p": "60 double, 35 single",
@@ -355,6 +440,14 @@
      44.89892,
      15.93611
     ]
+   },
+   {
+    "n": "Hotel Kostelski Buk",
+    "tier": 2,
+    "p": "على شلالات أونا، 8 كم من المدينة",
+    "u": "https://kostelski-buk.com/",
+    "su": "",
+    "ll": null
    },
    {
     "n": "Hotel Opal Exclusive",
@@ -409,7 +502,12 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Biha%C4%87_%E2%80%93_Kapetanova_kula.jpg/960px-Biha%C4%87_%E2%80%93_Kapetanova_kula.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "https://commons.wikimedia.org/wiki/File:Biha%C4%87_%E2%80%93_Kapetanova_kula.jpg"
   ],
-  "tg": []
+  "tg": [],
+  "bm": [
+   5,
+   6,
+   9
+  ]
  },
  {
   "k": "bosnia_jajce",
@@ -429,7 +527,32 @@
   "pro": [],
   "con": [],
   "src": [],
-  "h": [],
+  "h": [
+   {
+    "n": "Hotel Stari Grad",
+    "tier": 1,
+    "p": "داخل البلدة القديمة قريب من القلعة",
+    "u": "https://www.jajcetours.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Turist 98",
+    "tier": 1,
+    "p": "قريب من وسط يايتسي",
+    "u": "https://www.hotel-turist98.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Plivsko jezero",
+    "tier": 2,
+    "p": "على البحيرة وعنده قوارب خاصة",
+    "u": "https://www.plivskojezero.com/en",
+    "su": "",
+    "ll": null
+   }
+  ],
   "s": [
    {
     "n": "Fortress",
@@ -498,7 +621,12 @@
    "تاريخ",
    "متاحف"
   ],
-  "imgt": "Pliva Waterfall"
+  "imgt": "Pliva Waterfall",
+  "bm": [
+   5,
+   6,
+   9
+  ]
  },
  {
   "k": "bosnia_trebinje",
@@ -520,6 +648,17 @@
   "src": [],
   "h": [
    {
+    "n": "Hotel Leotar",
+    "tier": 1,
+    "p": "على النهر وإطلالة على البلدة القديمة",
+    "u": "https://www.hotelleotar.com/en/hotel/",
+    "su": "",
+    "ll": [
+     42.71091,
+     18.34982
+    ]
+   },
+   {
     "n": "Hotel Platani",
     "tier": 2,
     "p": "Double room 85 KM",
@@ -539,6 +678,17 @@
     "ll": [
      42.7125,
      18.3537
+    ]
+   },
+   {
+    "n": "Hotel SL Industry",
+    "tier": 3,
+    "p": "فندق 4 نجوم بتصميم صناعي ومناسب للعائلات",
+    "u": "",
+    "su": "",
+    "ll": [
+     42.71885,
+     18.36186
     ]
    }
   ],
@@ -587,6 +737,13 @@
   ],
   "tg": [
    "تسوق"
+  ],
+  "bm": [
+   4,
+   5,
+   6,
+   9,
+   10
   ]
  },
  {
@@ -609,6 +766,25 @@
   "src": [],
   "h": [
    {
+    "n": "Hotel Oaza",
+    "tier": 1,
+    "p": "وسط كونيتس جنب الجسر القديم",
+    "u": "https://www.hoteloazakonjic.com/",
+    "su": "",
+    "ll": [
+     43.65258,
+     17.96342
+    ]
+   },
+   {
+    "n": "Herzegovina Lodges",
+    "tier": 2,
+    "p": "أكواخ عند بحيرة بوراتشكو وسط الطبيعة",
+    "u": "https://www.herzegovinalodges.com/",
+    "su": "",
+    "ll": null
+   },
+   {
     "n": "Džajića Buk Rooms",
     "tier": 3,
     "p": "20 KM",
@@ -617,6 +793,17 @@
     "ll": [
      43.61495,
      18.01384
+    ]
+   },
+   {
+    "n": "Garden City Hotel & Resort",
+    "tier": 3,
+    "p": "منتجع على نيريتفا فيه مسابح وسبا",
+    "u": "https://gardencity.ba/",
+    "su": "",
+    "ll": [
+     43.64011,
+     17.96987
     ]
    }
   ],
@@ -677,6 +864,1253 @@
   "tg": [
    "طبيعة"
   ],
-  "imgt": "Jablanica lake"
+  "imgt": "Jablanica lake",
+  "bm": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "k": "bosnia_ilidza",
+  "n": "إليجا ومنبع نهر البوسنة",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.8167,
+   18.3
+  ],
+  "f": [
+   "منبع نهر البوسنة (فريلو بوسنه)",
+   "ممشى الأشجار بعربة خيل",
+   "مسابح مياه دافئة"
+  ],
+  "v": "ضاحية خضراء هادئة غرب سراييفو، فيها منبع نهر البوسنة وعربات الخيل ومسابح المياه الدافئة، وفيها فنادق كثيرة.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Terme (Hoteli Ilidza)",
+    "tier": 1,
+    "p": "ضمن مجمع الفنادق القديم جنب الحديقة",
+    "u": "https://hoteliilidza.ba/about/",
+    "su": "",
+    "ll": [
+     43.82689,
+     18.30766
+    ]
+   },
+   {
+    "n": "Hotel Hollywood",
+    "tier": 2,
+    "p": "فندق كبير في وسط إليجا",
+    "u": "https://www.hotel-hollywood.ba/",
+    "su": "",
+    "ll": [
+     43.82919,
+     18.30927
+    ]
+   },
+   {
+    "n": "Hotel Hills",
+    "tier": 3,
+    "p": "خمس نجوم بمسابح ومرافق ترفيه",
+    "u": "https://hotelhills.ba/",
+    "su": "",
+    "ll": [
+     43.82681,
+     18.31317
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bosnia_and_Herzegovina"
+  ],
+  "auto": 1,
+  "q": "Q247962",
+  "arw": "",
+  "t": [
+   2,
+   5,
+   10,
+   15,
+   20,
+   23,
+   26,
+   26,
+   23,
+   16,
+   8,
+   3
+  ],
+  "r": null,
+  "st": "Ilidža — Weatherbase",
+  "u": "https://en.wikipedia.org/wiki/Ilidža#Climate",
+  "imgt": "Vrelo Bosne",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Bridge_on_Vrelo_Bosne.jpg/960px-Bridge_on_Vrelo_Bosne.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Bridge_on_Vrelo_Bosne.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "tg": [
+   "طبيعة",
+   "متاحف"
+  ]
+ },
+ {
+  "k": "bosnia_jahorina",
+  "n": "ياهورينا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.6932,
+   18.6142
+  ],
+  "f": [
+   "منحدرات أولمبياد 1984",
+   "تلفريك وإطلالات جبلية",
+   "غابات صنوبر وجو بارد صيفًا"
+  ],
+  "v": "جبل أولمبي قريب من سراييفو: تزلج ليلي ونهاري شتاءً، وتلفريك ومشي بين الغابات صيفًا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Aparthotel Poljice",
+    "tier": 2,
+    "p": "شقق قرب مسار ولفت بوليتسه",
+    "u": "https://poljice.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Bistrica",
+    "tier": 2,
+    "p": "فندق كبير بإطلالة ومسبح وباقات",
+    "u": "https://bistricahotel.com/",
+    "su": "",
+    "ll": [
+     43.73108,
+     18.57642
+    ]
+   },
+   {
+    "n": "Hotel Termag",
+    "tier": 3,
+    "p": "أربع نجوم جنب المسار وفيه مسبح",
+    "u": "https://termaghotel.com/",
+    "su": "",
+    "ll": [
+     43.73522,
+     18.56751
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bosnia_and_Herzegovina"
+  ],
+  "auto": 1,
+  "q": "Q187944",
+  "arw": "ياهورينا",
+  "imgt": "Jahorina",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jahorina_from_Trebevi%C4%87_1.jpg/960px-Jahorina_from_Trebevi%C4%87_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Jahorina_from_Trebevi%C4%87_1.jpg"
+  ],
+  "bm": [
+   1,
+   2,
+   3,
+   7,
+   8
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "bosnia_bjelasnica",
+  "n": "بيلاشنيتسا وإيغمان وقرية لوكومير",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.704,
+   18.257
+  ],
+  "f": [
+   "قرية لوكومير الجبلية",
+   "منصات القفز الأولمبية في إيغمان",
+   "تزلج شتاءً ومشي صيفًا"
+  ],
+  "v": "جبل أولمبي ثانٍ قرب سراييفو، ووراءه قرى حجرية معلقة على حافة وادي راكيتنيتسا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Aparthotel Phoenix",
+    "tier": 1,
+    "p": "شقق فندقية على الجبل",
+    "u": "https://aparthotelphoenix.ba/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Han",
+    "tier": 2,
+    "p": "فندق المركز الأولمبي عند المسارات",
+    "u": "https://ocbjelasnica.com/hotel-han/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Bjelasnica",
+    "tier": 2,
+    "p": "فندق في بابين دو قرب المصاعد",
+    "u": "https://www.hotelbjelasnica.ba/",
+    "su": "",
+    "ll": [
+     43.72034,
+     18.28293
+    ]
+   },
+   {
+    "n": "Hotel Monti",
+    "tier": 2,
+    "p": "فندق على إيغمان مع أنشطة شتوية",
+    "u": "https://www.monti.ba/",
+    "su": "",
+    "ll": [
+     43.74824,
+     18.26521
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bosnia_and_Herzegovina"
+  ],
+  "auto": 1,
+  "q": "Q879414",
+  "arw": "",
+  "t": [
+   -4,
+   -4,
+   -2,
+   1,
+   6,
+   10,
+   12,
+   12,
+   9,
+   5,
+   1,
+   -3
+  ],
+  "r": [
+   14,
+   15,
+   16,
+   16,
+   16,
+   17,
+   13,
+   12,
+   12,
+   11,
+   15,
+   15
+  ],
+  "st": "Bjelašnica (1961–1990) — MeteoBiH",
+  "u": "https://en.wikipedia.org/wiki/Bjelašnica#Climate",
+  "imgt": "Lukomir",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/7/7e/Lukomir%2C_celkovy_pohled_na_nejvyse_polozenou_ves_BaH_%281460_m%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Lukomir%2C_celkovy_pohled_na_nejvyse_polozenou_ves_BaH_%281460_m%29.jpg"
+  ],
+  "bm": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "bosnia_travnik",
+  "n": "ترافنيك وجبل فلاشيتش",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   44.2264,
+   17.6597
+  ],
+  "f": [
+   "قلعة ترافنيك",
+   "نبع بلافا فودا",
+   "جبل فلاشيتش"
+  ],
+  "v": "بلدة الوزراء العثمانية بقلعتها ونبعها الأزرق، وفوقها جبل فلاشيتش للثلج والمراعي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Central Vlasic",
+    "tier": 1,
+    "p": "فندق بسيط في منتجع فلاشيتش",
+    "u": "https://hotelcentralvlasic.com/hotel/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Motel ABA",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Pahuljica",
+    "tier": 2,
+    "p": "أربع نجوم قرب المصعد، وعنده برامج موسيقية",
+    "u": "https://pahuljica.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Blanca Resort & Spa",
+    "tier": 3,
+    "p": "خمس نجوم بمسابح وسبا وأنشطة",
+    "u": "https://blanca-resort.com/",
+    "su": "",
+    "ll": [
+     44.31258,
+     17.57303
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Birth house of Andrić",
+    "ll": [
+     44.2265,
+     17.6681
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Travnik"
+  ],
+  "auto": 1,
+  "q": "Q159818",
+  "arw": "تراونيك",
+  "imgt": "File:Travnik Fort.jpg",
+  "bm": [
+   1,
+   2,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Travnik_Fort.jpg/500px-Travnik_Fort.jpg",
+   "https://commons.wikimedia.org/wiki/File:Travnik_Fort.jpg"
+  ],
+  "tg": []
+ },
+ {
+  "k": "bosnia_fojnica",
+  "n": "فوينيتسا وبحيرة بروكوشكو",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.9667,
+   17.9
+  ],
+  "f": [
+   "مسابح مياه حارة",
+   "بحيرة بروكوشكو الجبلية",
+   "طرق جبلية هادئة"
+  ],
+  "v": "بلدة علاجية صغيرة بين الجبال، وفوقها بحيرة جبلية تحيطها بيوت الرعاة الخشبية.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Reumal Fojnica",
+    "tier": 2,
+    "p": "منتجع علاجي بمسابح حرارية وسط المدينة",
+    "u": "",
+    "su": "",
+    "ll": [
+     43.96428,
+     17.90079
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bosnia_and_Herzegovina"
+  ],
+  "auto": 1,
+  "q": "Q1017950",
+  "arw": "فوينيكا",
+  "imgt": "Prokoško Lake",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Prokosko_jezero.jpg/960px-Prokosko_jezero.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Prokosko_jezero.jpg"
+  ],
+  "bm": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "tg": []
+ },
+ {
+  "k": "bosnia_visegrad",
+  "n": "فيشيغراد ونهر درينا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.7828,
+   19.2911
+  ],
+  "f": [
+   "جسر محمد باشا سوكولوفيتش (يونسكو)",
+   "قوارب وادي درينا",
+   "بلدة أندريتشغراد الحجرية"
+  ],
+  "v": "مدينة على نهر درينا بجسر عثماني مسجل في اليونسكو، وقوارب في الوادي وقطار جبلي قديم.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Motel Aura",
+    "tier": 1,
+    "p": "موتيل عائلي صغير على ضفة الدرينا",
+    "u": "http://www.auramotel.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Višegrad",
+    "tier": 2,
+    "p": "Peak/off-peak: 55/57 KM for double room",
+    "u": "https://hotel-visegrad.com/en/",
+    "su": "",
+    "ll": [
+     43.7822,
+     19.2894
+    ]
+   },
+   {
+    "n": "Turisticki centar Andricgrad",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     43.7851,
+     19.2933
+    ]
+   },
+   {
+    "n": "Guesthouse Kruna Višegrad",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Prenociste Andricgrad",
+    "tier": 2,
+    "p": "تنامون داخل المدينة الحجرية بإطلالة على الجسر",
+    "u": "https://www.andricgrad.com/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Mehmed Pasa Sokolovic Bridge",
+    "ll": [
+     43.78243,
+     19.28794
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Višegrad"
+  ],
+  "auto": 1,
+  "q": "Q239266",
+  "arw": "فيزيغراد",
+  "t": [
+   5,
+   8,
+   13,
+   18,
+   23,
+   27,
+   29,
+   30,
+   24,
+   19,
+   11,
+   5
+  ],
+  "r": [
+   8,
+   9,
+   9,
+   11,
+   11,
+   11,
+   9,
+   7,
+   8,
+   8,
+   9,
+   10
+  ],
+  "st": "Višegrad (1991–2020) — NOAA",
+  "u": "https://en.wikipedia.org/wiki/Višegrad#Climate",
+  "imgt": "Mehmed Paša Sokolović Bridge",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Bridge_on_the_Drina%2C_januar_2018.jpg/960px-Bridge_on_the_Drina%2C_januar_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Bridge_on_the_Drina%2C_januar_2018.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ]
+ },
+ {
+  "k": "bosnia_sutjeska",
+  "n": "متنزه سوتيسكا ونهر تارا",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.3333,
+   18.6833
+  ],
+  "f": [
+   "قمة ماغليتش وغابة بيروتشيتسا",
+   "بحيرات جبلية",
+   "تجديف نهر تارا"
+  ],
+  "v": "أقدم متنزه وطني في البوسنة: أعلى قممها وغابة بكر وشلال، وقربه تجديف نهري تارا ودرينا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Mladost NP Sutjeska",
+    "tier": 1,
+    "p": "فندق المحمية نفسها في تينتيشتي",
+    "u": "https://sutjeskanp.com/",
+    "su": "",
+    "ll": [
+     43.3509,
+     18.6882
+    ]
+   },
+   {
+    "n": "Hotel Zelengora Foca",
+    "tier": 2,
+    "p": "وسط فوتشا على النهر وفيه أجنحة بجاكوزي",
+    "u": "https://hotel-zelengora.com/",
+    "su": "",
+    "ll": [
+     43.50798,
+     18.77631
+    ]
+   },
+   {
+    "n": "Rajska Rijeka Camp",
+    "tier": 2,
+    "p": "مخيم رافتنج يمنع إدخال الكحول لكن عنده بار وموسيقى",
+    "u": "https://rajskarijeka.com/en/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bosnia_and_Herzegovina"
+  ],
+  "auto": 1,
+  "q": "Q1262800",
+  "arw": "محمية سوتيسكا",
+  "imgt": "Sutjeska National Park",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/NP001_nacionalni_park_sutjeska_perucica.jpg/960px-NP001_nacionalni_park_sutjeska_perucica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:NP001_nacionalni_park_sutjeska_perucica.jpg"
+  ],
+  "bm": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "bosnia_tuzla",
+  "n": "توزلا وبحيراتها المالحة",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   44.5381,
+   18.6761
+  ],
+  "f": [
+   "بحيرات بانونيا المالحة",
+   "ساحة الحرية والمركز القديم",
+   "متحف الملح"
+  ],
+  "v": "مدينة الملح: بحيرات مالحة بشواطئ وسط المدينة، ومركز قديم هادئ للمشي.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Tehnograd",
+    "tier": 1,
+    "p": "فندق بسعر مناسب بعيد شوي عن زحمة الوسط",
+    "u": "https://hotel-tehnograd.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Tuzla",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     44.53154,
+     18.68809
+    ]
+   },
+   {
+    "n": "Hotel Dom penzionera",
+    "tier": 2,
+    "p": "",
+    "u": "",
+    "su": "",
+    "ll": [
+     44.53461,
+     18.67932
+    ]
+   },
+   {
+    "n": "Motel Rudar",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.motel.rudar.ba/",
+    "su": "",
+    "ll": [
+     44.53154,
+     18.65458
+    ]
+   },
+   {
+    "n": "Hotel Grand Tuzla",
+    "tier": 2,
+    "p": "فندق معروف بغرف مجددة في المدينة",
+    "u": "http://grandhotel.ba/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Mellain",
+    "tier": 3,
+    "p": "فندق فاخر بمسبح وسبا وقريب من البحيرات",
+    "u": "https://mellainhotel.ba/en/",
+    "su": "",
+    "ll": [
+     44.53398,
+     18.68726
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Museum of Eastern Bosnia",
+    "ll": [
+     44.5421,
+     18.67396
+    ]
+   },
+   {
+    "n": "Pannonica Lakes",
+    "ll": [
+     44.53994,
+     18.6785
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Tuzla"
+  ],
+  "auto": 1,
+  "q": "Q174684",
+  "arw": "طوزلة (البوسنة والهرسك)",
+  "t": [
+   6,
+   8,
+   13,
+   18,
+   23,
+   26,
+   28,
+   29,
+   24,
+   19,
+   13,
+   6
+  ],
+  "r": [
+   9,
+   9,
+   9,
+   10,
+   11,
+   11,
+   9,
+   7,
+   8,
+   9,
+   8,
+   10
+  ],
+  "st": "Tuzla (1991–2020, extremes 1961–2020) — NOAA NCEI",
+  "u": "https://en.wikipedia.org/wiki/Tuzla#Climate",
+  "imgt": "File:Panonsko jezero.JPG",
+  "bm": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Panonsko_jezero.JPG/500px-Panonsko_jezero.JPG",
+   "https://commons.wikimedia.org/wiki/File:Panonsko_jezero.JPG"
+  ],
+  "tg": [
+   "متاحف"
+  ]
+ },
+ {
+  "k": "bosnia_blagaj",
+  "n": "بلاغاي وبوتشيتيل",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.2574,
+   17.8947
+  ],
+  "f": [
+   "نبع نهر بونا",
+   "قلعة ستيبان غراد",
+   "قرية بوتشيتيل الحجرية"
+  ],
+  "v": "نبع نهر بونا الفيروزي تحت جرف شاهق، وقربه قرية بوتشيتيل الحجرية المعلقة فوق النهر.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Blagaj",
+    "tier": 1,
+    "p": "وسط بلاغاي قريب من النبع، فيه مطعم ومواقف",
+    "u": "https://www.hotel-blagaj.com/",
+    "su": "",
+    "ll": [
+     43.25794,
+     17.89684
+    ]
+   },
+   {
+    "n": "Hotel Ada",
+    "tier": 2,
+    "p": "على نهر بونا في بلاغاي، فيه سبا ومطعم",
+    "u": "https://hotel-ada.ba/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel President Capljina",
+    "tier": 3,
+    "p": "على نيريتفا قريب من بوتشيتل، فيه مسبح على السطح",
+    "u": "https://www.hotel-president.ba/",
+    "su": "",
+    "ll": [
+     43.10717,
+     17.71539
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bosnia_and_Herzegovina"
+  ],
+  "auto": 1,
+  "q": "Q1277723",
+  "arw": "بلاغاي",
+  "imgt": "Počitelj, Čapljina",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/BiH_2012_-_Pocitelj_%288144171214%29.jpg/960px-BiH_2012_-_Pocitelj_%288144171214%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:BiH_2012_-_Pocitelj_%288144171214%29.jpg"
+  ],
+  "bm": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "bosnia_kravice",
+  "n": "شلالات كرافيتسا وليوبوشكي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.1541,
+   17.6037
+  ],
+  "f": [
+   "شلالات كرافيتسا",
+   "شلال كوتشوشا",
+   "سباحة وقوارب صيفًا"
+  ],
+  "v": "ستار من الشلالات حول بحيرة خضراء للسباحة والقوارب صيفًا، وقربها شلال كوتشوشا الهادئ.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Storia",
+    "tier": 1,
+    "p": "في تشابلينا، فيه مسبح ومواقف مجانية",
+    "u": "https://hotel-storia.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Bigeste",
+    "tier": 2,
+    "p": "وسط ليوبوشكي، قريب من كرافيتسا وكوتشوشا",
+    "u": "",
+    "su": "",
+    "ll": [
+     43.19916,
+     17.54735
+    ]
+   },
+   {
+    "n": "Hotel President Capljina",
+    "tier": 3,
+    "p": "على نيريتفا وفيه مسبح على السطح",
+    "u": "https://www.hotel-president.ba/",
+    "su": "",
+    "ll": [
+     43.10717,
+     17.71539
+    ]
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bosnia_and_Herzegovina"
+  ],
+  "auto": 1,
+  "q": "Q37472",
+  "arw": "",
+  "imgt": "Kravica (waterfall)",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Waterfalls_Kravica_5%2C_Bosnia_and_Herzegovina.jpg/960px-Waterfalls_Kravica_5%2C_Bosnia_and_Herzegovina.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "https://commons.wikimedia.org/wiki/File:Waterfalls_Kravica_5%2C_Bosnia_and_Herzegovina.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "bosnia_blidinje",
+  "n": "متنزه بليدينيه",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   43.62,
+   17.61
+  ],
+  "f": [
+   "بحيرة بليدينيه",
+   "جبل تشفرسنيتسا",
+   "مركز ريسوفاتس للتزلج"
+  ],
+  "v": "بحيرة جبلية واسعة بين جبلي تشفرسنيتسا وفران، وبيوت حجرية وسهول هادئة وتزلج شتاءً.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Visitor Center Blidinje",
+    "tier": 1,
+    "p": "غرف بسيطة في مركز الزوار بماسنا لوكا",
+    "u": "https://www.visit-blidinje.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Blidinje Ski & Nature",
+    "tier": 2,
+    "p": "جنب منحدرات التزلج وفيه جولات كواد وجيب",
+    "u": "https://www.blidinje.biz/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Zimski san",
+    "tier": 3,
+    "p": "أجنحة وبيوت جبلية فاخرة في ريسوفاتس",
+    "u": "https://www.zimskisan.com/en/home",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Bosnia_and_Herzegovina"
+  ],
+  "auto": 1,
+  "q": "Q2906584",
+  "arw": "",
+  "imgt": "File:Blidinjsko jezero 1.jpg",
+  "bm": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9
+  ],
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Blidinjsko_jezero_1.jpg/500px-Blidinjsko_jezero_1.jpg",
+   "https://commons.wikimedia.org/wiki/File:Blidinjsko_jezero_1.jpg"
+  ],
+  "tg": [
+   "طبيعة"
+  ]
+ },
+ {
+  "k": "bosnia_neum",
+  "n": "نيوم والبحر الأدرياتيكي",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   42.925,
+   17.6167
+  ],
+  "f": [
+   "شاطئ خليج نيوم",
+   "محمية هوتوفو بلاتو",
+   "قريبة من دوبروفنيك"
+  ],
+  "v": "المنفذ البحري الوحيد للبوسنة: خليج هادئ وفنادق على الماء، وقربه محمية هوتوفو بلاتو بالقوارب.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Porat",
+    "tier": 1,
+    "p": "فندق صغير على الساحل",
+    "u": "https://hotel-porat.ba/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Nova",
+    "tier": 2,
+    "p": "B&B double 150 BAM",
+    "u": "https://hotel-nova.info/",
+    "su": "",
+    "ll": [
+     42.9289,
+     17.6052
+    ]
+   },
+   {
+    "n": "Hotel Stella",
+    "tier": 2,
+    "p": "",
+    "u": "http://stella-neum.com/",
+    "su": "",
+    "ll": [
+     42.9272,
+     17.6117
+    ]
+   },
+   {
+    "n": "Hotel Sunce",
+    "tier": 2,
+    "p": "B&B double 150 BAM",
+    "u": "http://hotel-sunce.com/",
+    "su": "",
+    "ll": [
+     42.9256,
+     17.6126
+    ]
+   },
+   {
+    "n": "Grand Hotel Neum",
+    "tier": 3,
+    "p": "أكبر فندق في نيوم بشاطئ ومسابح وسبا",
+    "u": "https://www.hotel-neum.com/en/",
+    "su": "",
+    "ll": [
+     42.92047,
+     17.61687
+    ]
+   }
+  ],
+  "s": [
+   {
+    "n": "Muzej i Galerija Neum",
+    "ll": [
+     42.9281,
+     17.6219
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Neum"
+  ],
+  "auto": 1,
+  "q": "Q320623",
+  "arw": "نيوم (البوسنة والهرسك)",
+  "t": [
+   10,
+   11,
+   14,
+   18,
+   23,
+   26,
+   30,
+   29,
+   26,
+   21,
+   15,
+   11
+  ],
+  "r": null,
+  "st": "Neum — Wikipedia",
+  "u": "https://en.wikipedia.org/wiki/Neum#Climate",
+  "imgt": "File:Neum, Adriatic Sea, Bosnia and Herzegovina.jpg",
+  "img": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Neum%2C_Adriatic_Sea%2C_Bosnia_and_Herzegovina.jpg/500px-Neum%2C_Adriatic_Sea%2C_Bosnia_and_Herzegovina.jpg",
+   "https://commons.wikimedia.org/wiki/File:Neum,_Adriatic_Sea,_Bosnia_and_Herzegovina.jpg"
+  ],
+  "bm": [
+   6,
+   9
+  ],
+  "tg": []
+ },
+ {
+  "k": "bosnia_banjaluka",
+  "n": "بانيا لوكا ووادي فرباس",
+  "tx": 1,
+  "city": null,
+  "ll": [
+   44.7725,
+   17.1925
+  ],
+  "f": [
+   "قلعة كاستل على نهر فرباس",
+   "تجديف وادي فرباس",
+   "شلالات وطواحين كروبا"
+  ],
+  "v": "ثاني أكبر مدن البوسنة: شوارع أشجار وقلعة على النهر، وقربها وادٍ للتجديف وطواحين كروبا.",
+  "pro": [],
+  "con": [],
+  "src": [],
+  "h": [
+   {
+    "n": "Hotel Ideja",
+    "tier": 1,
+    "p": "وسط المدينة، 400 متر من قلعة كاستل",
+    "u": "https://hotelideja.net/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Cezar Banja Luka",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotel-cezar.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Palace",
+    "tier": 2,
+    "p": "",
+    "u": "http://hotelpalasbl.com/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Bosna",
+    "tier": 2,
+    "p": "",
+    "u": "http://www.hotelbosna.com",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Hotel Jelena",
+    "tier": 2,
+    "p": "دقائق من الوسط مع مواقف مجانية",
+    "u": "https://www.hotel-jelenabl.com/en/",
+    "su": "",
+    "ll": null
+   },
+   {
+    "n": "Courtyard by Marriott Banja Luka",
+    "tier": 3,
+    "p": "فندق حديث من ماريوت في قلب المدينة",
+    "u": "https://www.marriott.com/en-us/hotels/bnxcy-courtyard-banja-luka/overview/",
+    "su": "",
+    "ll": null
+   }
+  ],
+  "s": [
+   {
+    "n": "Kastel Fortress",
+    "ll": [
+     44.76669,
+     17.19
+    ]
+   },
+   {
+    "n": "Banski Dvor",
+    "ll": [
+     44.7732,
+     17.1924
+    ]
+   },
+   {
+    "n": "Monument to the Fallen Krajina Fighters",
+    "ll": [
+     44.74389,
+     17.16295
+    ]
+   },
+   {
+    "n": "Gospodska street",
+    "ll": [
+     44.77087,
+     17.19002
+    ]
+   }
+  ],
+  "wv": [
+   "https://en.wikivoyage.org/wiki/Banja_Luka"
+  ],
+  "auto": 1,
+  "q": "Q131127",
+  "arw": "بانيا لوكا",
+  "t": [
+   6,
+   9,
+   14,
+   19,
+   23,
+   27,
+   30,
+   30,
+   24,
+   19,
+   12,
+   7
+  ],
+  "r": [
+   9,
+   9,
+   10,
+   10,
+   11,
+   9,
+   8,
+   7,
+   9,
+   8,
+   9,
+   10
+  ],
+  "st": "Banja Luka (1991–2020, extremes 1961–present) — NOAA NCEI",
+  "u": "https://en.wikipedia.org/wiki/Banja_Luka#Climate",
+  "imgt": "File:Kastel Banja Luka.jpg",
+  "img": [
+   "https://upload.wikimedia.org/wikipedia/commons/8/87/Kastel_Banja_Luka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://commons.wikimedia.org/wiki/File:Kastel_Banja_Luka.jpg"
+  ],
+  "bm": [
+   5,
+   6,
+   9
+  ],
+  "tg": [
+   "طبيعة",
+   "تاريخ"
+  ]
  }
 ]

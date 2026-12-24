@@ -1,0 +1,2066 @@
+{
+ "date": "2026-12-24",
+ "news": [
+  {
+   "t": "السعوديون يحتاجون تأشيرة الآن: الإعفاء الموسمي (حتى 60 يومًا) انتهى في 30 سبتمبر 2026، وما أُعلن شيء لصيف 2027، والمفوضية الأوروبية تطالب بإلغائه. تابعوا قبل الحجز",
+   "at": "2026-12",
+   "src": [
+    "https://sluzbenilist.ba/page/akt/Wi2t0dd7Lq4=",
+    "https://politicki.ba/vijesti/danas-istice-bezvizni-rezim-za-gradane-saudijske-arabije/110032",
+    "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/bih-pod-pritiskom-brisela-eu-trazi-ukidanje-bezviznih-izuzecca/666035"
+   ]
+  },
+  {
+   "t": "من عنده تأشيرة شنغن أو أمريكية سارية ومتعددة الدخول يدخل بدون تأشيرة: 30 يومًا متصلة، و90 يومًا خلال كل 180",
+   "at": "2026-12",
+   "src": [
+    "https://mvp.gov.ba",
+    "https://politicki.ba/vijesti/danas-istice-bezvizni-rezim-za-gradane-saudijske-arabije/110032"
+   ]
+  },
+  {
+   "t": "ألغام من حرب التسعينات ما زالت في بعض الأرياف والغابات والمباني المهجورة. المدن والمواقع السياحية عادية، لكن لا تطلعون عن الطرق المعبدة والمسارات المعلمة، والمشي في الجبال مع مرشد محلي",
+   "at": "2026-12",
+   "src": [
+    "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security",
+    "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bosnia-and-herzegovina-travel-advisory.html"
+   ]
+  },
+  {
+   "t": "طيران ناس مباشر إلى سراييفو من الرياض وجدة والمدينة، وطيران أديل في الصيف فقط",
+   "at": "2026-12",
+   "src": [
+    "https://www.flynas.com/en/flights-to-sarajevo",
+    "https://www.flightconnections.com/flights-from-jed-to-sjj",
+    "https://www.traveldailynews.com/aviation/flyadeal-launches-2026-summer-routes/"
+   ]
+  },
+  {
+   "t": "الحلال هو الغالب في سراييفو والمدن ذات الأغلبية المسلمة، أما في جمهورية صرب البوسنة (ياهورينا، تريبيني، فيشيغراد، بانيا لوكا) فلحم الخنزير شائع واسألوا دائمًا",
+   "at": "2026-10",
+   "src": [
+    "https://halalrihla.com/en/cities/sarajevo/",
+    "https://www.safaribosna.ba/en/travel-guide/food-culture/halal-food-in-bosnia-and-herzegovina"
+   ]
+  },
+  {
+   "t": "سرقة من السيارات في مواقف جبل تريبيفيتش: لا تتركون شيئًا ظاهرًا (مصدر واحد: الخارجية البريطانية)",
+   "at": "2026-12",
+   "src": [
+    "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security"
+   ]
+  }
+ ],
+ "it": [
+  {
+   "t": "أسبوع البوسنة الكلاسيكي: سراييفو ويايتسي وموستار",
+   "days": 7,
+   "m": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "st": [
+    [
+     "سراييفو",
+     3,
+     "sarajevo"
+    ],
+    [
+     "يايتسي",
+     1,
+     "bosnia_jajce"
+    ],
+    [
+     "موستار",
+     2,
+     "mostar"
+    ]
+   ],
+   "pl": [
+    {
+     "a": "سراييفو",
+     "do": [
+      "وصول وراحة",
+      "باشچارشيا وقهوة بوسنية",
+      "عشاء في البلدة القديمة"
+     ],
+     "k": "sarajevo"
+    },
+    {
+     "a": "سراييفو",
+     "do": [
+      "تلفريك تريبيفيتش",
+      "نفق الأمل",
+      "غروب القلعة الصفراء"
+     ],
+     "k": "sarajevo"
+    },
+    {
+     "a": "ترافنيك ثم يايتسي",
+     "do": [
+      "قلعة ترافنيك والنبع الأزرق",
+      "شلال يايتسي",
+      "مشي في البلدة القديمة"
+     ],
+     "mv": "سيارة نحو ساعتين ونصف مع وقفة ترافنيك",
+     "k": "bosnia_jajce"
+    },
+    {
+     "a": "يايتسي ثم موستار",
+     "do": [
+      "طواحين بليفا والبحيرة",
+      "الطريق على وادي نيريتفا",
+      "الجسر القديم مساءً"
+     ],
+     "mv": "سيارة نحو 3 ساعات",
+     "k": "mostar"
+    },
+    {
+     "a": "موستار",
+     "do": [
+      "نبع بونا في بلاغاي",
+      "بوتشيتيل",
+      "شلالات كرافيتسا"
+     ],
+     "mv": "مسافات قصيرة بين 20 و45 دقيقة",
+     "k": "mostar"
+    },
+    {
+     "a": "كونيتس ثم سراييفو",
+     "do": [
+      "جسر كونيتس أو مخبأ تيتو",
+      "الرجوع لسراييفو",
+      "عشاء هادئ"
+     ],
+     "mv": "سيارة نحو ساعتين إلى ساعتين ونصف",
+     "k": "sarajevo"
+    },
+    {
+     "a": "سراييفو",
+     "do": [
+      "هدايا وقهوة أخيرة",
+      "المغادرة"
+     ],
+     "k": "sarajevo"
+    }
+   ],
+   "note": "كرافيتسا للسباحة من يونيو إلى سبتمبر، وخارجها للمنظر والتصوير. مخبأ تيتو بحجز مسبق.",
+   "src": [
+    "https://travellige.com/ar/al-baramij/al-bosna-al-klasikiya-7-ayyam/",
+    "https://facetedtravel.com/bosnia-road-trip-itinerary/",
+    "https://koon-sa.com/%D9%85%D8%AC%D9%84%D8%A9-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9/%D8%AC%D8%AF%D9%88%D9%84-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A-%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9"
+   ]
+  },
+  {
+   "t": "عشرة أيام بالسيارة: سراييفو وكونيتس وموستار ويايتسي وشلالات أونا",
+   "days": 10,
+   "m": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "st": [
+    [
+     "سراييفو",
+     3,
+     "sarajevo"
+    ],
+    [
+     "كونيتس",
+     1,
+     "bosnia_konjic"
+    ],
+    [
+     "موستار",
+     2,
+     "mostar"
+    ],
+    [
+     "يايتسي",
+     1,
+     "bosnia_jajce"
+    ],
+    [
+     "بيهاتش",
+     2,
+     "bosnia_bihac"
+    ]
+   ],
+   "pl": [
+    {
+     "a": "سراييفو",
+     "do": [
+      "وصول وراحة",
+      "باشچارشيا"
+     ],
+     "k": "sarajevo"
+    },
+    {
+     "a": "سراييفو",
+     "do": [
+      "تلفريك تريبيفيتش",
+      "ورشة نحاس أو قهوة",
+      "غروب القلعة الصفراء"
+     ],
+     "k": "sarajevo"
+    },
+    {
+     "a": "كونيتس",
+     "do": [
+      "قارب مطاطي في نهر نيريتفا",
+      "غداء على النهر"
+     ],
+     "mv": "سيارة نحو ساعة",
+     "k": "bosnia_konjic"
+    },
+    {
+     "a": "موستار",
+     "do": [
+      "مخبأ تيتو صباحًا",
+      "الجسر القديم مساءً"
+     ],
+     "mv": "سيارة نحو ساعة",
+     "k": "mostar"
+    },
+    {
+     "a": "موستار",
+     "do": [
+      "بلاغاي",
+      "بوتشيتيل",
+      "شلالات كرافيتسا"
+     ],
+     "k": "mostar"
+    },
+    {
+     "a": "يايتسي",
+     "do": [
+      "الطريق الجبلي",
+      "شلال يايتسي مساءً"
+     ],
+     "mv": "سيارة نحو 3 ساعات",
+     "k": "bosnia_jajce"
+    },
+    {
+     "a": "بيهاتش",
+     "do": [
+      "طواحين بليفا",
+      "الوصول لنهر أونا"
+     ],
+     "mv": "سيارة 2 إلى 3 ساعات",
+     "k": "bosnia_bihac"
+    },
+    {
+     "a": "بيهاتش",
+     "do": [
+      "شلالات شترباتشكي بوك",
+      "كاياك أو قارب مطاطي في أونا"
+     ],
+     "k": "bosnia_bihac"
+    },
+    {
+     "a": "سراييفو",
+     "do": [
+      "الرجوع لسراييفو بهدوء",
+      "عشاء أخير"
+     ],
+     "mv": "سيارة 4 إلى 5 ساعات",
+     "k": "sarajevo"
+    },
+    {
+     "a": "المطار",
+     "do": [
+      "المغادرة"
+     ],
+     "k": "sarajevo"
+    }
+   ],
+   "note": "أطول طريق هو بيهاتش إلى سراييفو، فخلّوا آخر ليلة في سراييفو. لا تطلعون عن الطرق والمسارات المعلمة بسبب الألغام القديمة.",
+   "src": [
+    "https://facetedtravel.com/bosnia-road-trip-itinerary/",
+    "https://theorangebackpack.nl/en/bosnia-and-herzegovina/bosnia-road-trip-itinerary/",
+    "https://koon-sa.com/%D9%85%D8%AC%D9%84%D8%A9-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9/%D8%AC%D8%AF%D9%88%D9%84-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A-%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9"
+   ]
+  },
+  {
+   "t": "أسبوع شتوي: سراييفو وثلج ياهورينا",
+   "days": 7,
+   "m": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "st": [
+    [
+     "سراييفو",
+     3,
+     "sarajevo"
+    ],
+    [
+     "ياهورينا",
+     3,
+     "bosnia_jahorina"
+    ]
+   ],
+   "pl": [
+    {
+     "a": "سراييفو",
+     "do": [
+      "وصول وراحة",
+      "عشاء دافئ في البلدة القديمة"
+     ],
+     "k": "sarajevo"
+    },
+    {
+     "a": "سراييفو",
+     "do": [
+      "دار البلدية الملونة",
+      "بيت سفرزو",
+      "قهوة بوسنية"
+     ],
+     "k": "sarajevo"
+    },
+    {
+     "a": "ياهورينا",
+     "do": [
+      "الوصول للجبل",
+      "جندولا ومنظر الثلج"
+     ],
+     "mv": "سيارة نحو 45 دقيقة إلى ساعة (30 كم)",
+     "k": "bosnia_jahorina"
+    },
+    {
+     "a": "ياهورينا",
+     "do": [
+      "درس تزلج للاثنين",
+      "مسبح دافئ",
+      "تزلج ليلي"
+     ],
+     "k": "bosnia_jahorina"
+    },
+    {
+     "a": "ياهورينا",
+     "do": [
+      "سنو موبيل مع مرشد",
+      "زلاجات وحرب ثلج"
+     ],
+     "k": "bosnia_jahorina"
+    },
+    {
+     "a": "إليجا ثم سراييفو",
+     "do": [
+      "ينابيع فريلو بوسنه",
+      "مسابح حرارية",
+      "عشاء أخير"
+     ],
+     "k": "sarajevo"
+    },
+    {
+     "a": "المطار",
+     "do": [
+      "المغادرة"
+     ],
+     "k": "sarajevo"
+    }
+   ],
+   "note": "السيارة تحتاج إطارات شتوية من 1 نوفمبر إلى 1 أبريل. الضباب في سراييفو ممكن يأخر الرحلات، فاتركوا وقت احتياط.",
+   "src": [
+    "https://alhosanigroup.com/trip/honeymoon-7-days/",
+    "https://koon-sa.com/%D9%85%D8%AC%D9%84%D8%A9-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9/%D8%AC%D8%AF%D9%88%D9%84-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A-%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9",
+    "https://www.jahorinatravel.com/en/kada-pocinje-ski-sezona-2026-27/"
+   ]
+  }
+ ],
+ "ev": [
+  {
+   "m": 1,
+   "n": "موسم التزلج في ياهورينا",
+   "d": "بدأ 5 ديسمبر 2026 ويستمر حتى أواخر أبريل حسب الثلج. تذكرة اليوم 98 مارك، وفيه تزلج ليلي من 18:00 إلى 21:00",
+   "src": [
+    "https://www.jahorinatravel.com/en/kada-pocinje-ski-sezona-2026-27/",
+    "https://www.ski.ba/en/2026/12/05/jahorina-otvorila-skijasku-sezonu-2026-27-prvi-skijasi-na-stazama-ovog-vikenda-50-posto-po/"
+   ],
+   "k": "bosnia_jahorina"
+  },
+  {
+   "m": 1,
+   "n": "حلبة التزلج المجانية في سراييفو",
+   "d": "تزلج على الجليد على ممشى ويلسون حتى 31 يناير 2027 (مصدر واحد)",
+   "src": [
+    "https://www.sarajevonavigator.ba/en/places/sarajevo-cable-car-funicular-1325"
+   ],
+   "k": "sarajevo"
+  },
+  {
+   "m": 6,
+   "n": "افتتاح بحيرات توزلا المالحة",
+   "d": "موسم السباحة في بحيرات بانونيكا من يونيو إلى سبتمبر تقريبًا",
+   "src": [
+    "https://panonika.ba/cjenovnik/",
+    "https://tourismbih.com/location/pannonica-salt-lakes/"
+   ],
+   "k": "bosnia_tuzla"
+  },
+  {
+   "m": 5,
+   "n": "أفضل وقت للشلالات والقارب المطاطي",
+   "d": "ماء الأنهار قوي بعد ذوبان الثلج، والأنشطة المائية تبدأ",
+   "src": [
+    "https://www.mostar-trip.com/guides/neretva-river-rafting-guide/"
+   ],
+   "k": "bosnia_konjic"
+  }
+ ],
+ "pl": [
+  {
+   "n": "سبيل باشچارشيا",
+   "en": "Sebilj",
+   "d": "قلب السوق القديم ونقطة البداية",
+   "src": [
+    "https://sarajevodaytrips.com/muslim-guide-sarajevo/"
+   ],
+   "k": "sarajevo",
+   "c": "h",
+   "ll": [
+    43.85972,
+    18.43122
+   ]
+  },
+  {
+   "n": "القلعة الصفراء",
+   "en": "Yellow Fortress",
+   "d": "أشهر مكان للغروب ومجاني",
+   "src": [
+    "https://www.sarajevonavigator.ba/en/places/yellow-fortress-482"
+   ],
+   "k": "sarajevo",
+   "c": "h",
+   "ll": [
+    43.86146,
+    18.43772
+   ]
+  },
+  {
+   "n": "فييتشنيتسا",
+   "en": "Vijecnica City Hall",
+   "d": "دار البلدية بزخرفتها وسقفها الملون",
+   "src": [
+    "https://vijecnica.ba/en"
+   ],
+   "k": "sarajevo",
+   "c": "h",
+   "ll": [
+    43.85917,
+    18.43335
+   ]
+  },
+  {
+   "n": "تلفريك تريبيفيتش",
+   "en": "Trebevic Cable Car",
+   "d": "محطة الانطلاق للجبل",
+   "src": [
+    "https://www.zicara.ba/en"
+   ],
+   "k": "sarajevo",
+   "c": "a",
+   "ll": [
+    43.84768,
+    18.44255
+   ]
+  },
+  {
+   "n": "نفق الأمل",
+   "en": "Tunnel of Hope",
+   "d": "متحف النفق وقت الحصار",
+   "src": [
+    "https://www.mcsarajevo.ba/tunel-spasa"
+   ],
+   "k": "sarajevo",
+   "c": "h",
+   "ll": [
+    43.82461,
+    18.34083
+   ]
+  },
+  {
+   "n": "جسر الماعز",
+   "en": "Goat's Bridge",
+   "d": "جسر حجري هادي آخر ممر داريفا",
+   "src": [
+    "https://www.sarajevonavigator.ba/en/places/dariva-136"
+   ],
+   "k": "sarajevo",
+   "c": "h",
+   "ll": [
+    43.85365,
+    18.45719
+   ]
+  },
+  {
+   "n": "شلال سكاكافاتس",
+   "en": "Skakavac Waterfall",
+   "d": "شلال عالي في غابة شمال المدينة",
+   "src": [
+    "https://zppks.ba/en/turisticke-ponude/skakavac-tourism-offer/"
+   ],
+   "k": "sarajevo",
+   "c": "n",
+   "ll": [
+    43.94864,
+    18.44871
+   ]
+  },
+  {
+   "n": "مغارة بيامباري",
+   "en": "Bijambare",
+   "d": "مغارة ومحمية على بعد ساعة",
+   "src": [
+    "https://zppks.ba/en/zasticena_podrucja/bijambare-en/"
+   ],
+   "k": "sarajevo",
+   "c": "n",
+   "ll": [
+    44.09389,
+    18.50351
+   ]
+  },
+  {
+   "n": "ينابيع فريلو بوسنه",
+   "en": "Vrelo Bosne",
+   "d": "حديقة عيون ماء وبحيرات عند منبع نهر البوسنة",
+   "src": [
+    "https://zppks.ba/en/zasticena_podrucja/vrelo-bosne-en/"
+   ],
+   "k": "bosnia_ilidza",
+   "c": "n",
+   "ll": [
+    43.82199,
+    18.26942
+   ]
+  },
+  {
+   "n": "ممر الدلب الطويل",
+   "en": "Velika Aleja",
+   "d": "شارع مشجر طويل للمشي والحنطور",
+   "src": [
+    "https://www.sarajevonavigator.ba/en/places/vrelo-bosne-244"
+   ],
+   "k": "bosnia_ilidza",
+   "c": "h",
+   "ll": [
+    43.81803,
+    18.27428
+   ]
+  },
+  {
+   "n": "ريفييرا إليجا الحرارية",
+   "en": "Thermal Riviera Ilidza",
+   "d": "مسابح ماء حراري مفتوحة ومغطاة",
+   "src": [
+    "https://terme-ilidza.ba/"
+   ],
+   "k": "bosnia_ilidza",
+   "c": "w",
+   "ll": [
+    43.82799,
+    18.31112
+   ]
+  },
+  {
+   "n": "بوليتسه",
+   "en": "Poljice",
+   "d": "منطقة المبتدئين ومحطة الجندولة",
+   "src": [
+    "https://tourismbih.com/location_cat/skiing-winter-activities/"
+   ],
+   "k": "bosnia_jahorina",
+   "c": "k",
+   "ll": [
+    43.73672,
+    18.56732
+   ]
+  },
+  {
+   "n": "أوغوريليتسا",
+   "en": "Ogorjelica",
+   "d": "منطقة المصاعد والتزلج الليلي",
+   "src": [
+    "https://www.oc-jahorina.com/en/nocno-skijanje-info/"
+   ],
+   "k": "bosnia_jahorina",
+   "c": "k",
+   "ll": [
+    43.72476,
+    18.56778
+   ]
+  },
+  {
+   "n": "رايسكا دولينا",
+   "en": "Rajska Dolina",
+   "d": "منطقة وسط المنتجع قرب مصعد ترنوفو",
+   "src": [
+    "https://jahorinaeden.com/en/"
+   ],
+   "k": "bosnia_jahorina",
+   "c": "k",
+   "ll": [
+    43.7382,
+    18.56636
+   ]
+  },
+  {
+   "n": "بابين دو",
+   "en": "Babin Do",
+   "d": "قاعدة التزلج والأنشطة",
+   "src": [
+    "https://ocbjelasnica.com/en/ljeto/"
+   ],
+   "k": "bosnia_bjelasnica",
+   "c": "k",
+   "ll": [
+    43.71582,
+    18.2873
+   ]
+  },
+  {
+   "n": "لوكومير",
+   "en": "Lukomir",
+   "d": "أعلى قرية مأهولة ببيوت حجرية فوق وادي عميق",
+   "src": [
+    "https://www.safaribosna.ba/en/travel-guide/nature/lukomir-rakitnica-highlands-guide"
+   ],
+   "k": "bosnia_bjelasnica",
+   "c": "n",
+   "ll": [
+    43.63732,
+    18.18313
+   ]
+  },
+  {
+   "n": "أومولياني",
+   "en": "Umoljani",
+   "d": "قرية جبلية وبداية الدروب",
+   "src": [
+    "https://artandtours.ba/hiking-to-lukomir-village/"
+   ],
+   "k": "bosnia_bjelasnica",
+   "c": "h",
+   "ll": [
+    43.67021,
+    18.22786
+   ]
+  },
+  {
+   "n": "فيليكو بوليه إيغمان",
+   "en": "Veliko Polje Igman",
+   "d": "سهل جبلي للمشي والدراجات",
+   "src": [
+    "https://www.visitsarajevo.ba/igman/"
+   ],
+   "k": "bosnia_bjelasnica",
+   "c": "n",
+   "ll": [
+    43.74854,
+    18.27122
+   ]
+  },
+  {
+   "n": "قلعة ترافنيك",
+   "en": "Travnik Old Town Fortress",
+   "d": "قلعة مطلة على المدينة",
+   "src": [
+    "https://halalbalkan.com/en/things-to-do-in-travnik/"
+   ],
+   "k": "bosnia_travnik",
+   "c": "h",
+   "ll": [
+    44.33854,
+    17.27023
+   ]
+  },
+  {
+   "n": "بلافا فودا",
+   "en": "Plava Voda",
+   "d": "عين ماء وجلسات على الجداول",
+   "src": [
+    "https://travnik.com/en/guides/vlasic"
+   ],
+   "k": "bosnia_travnik",
+   "c": "n",
+   "ll": [
+    44.22989,
+    17.67231
+   ]
+  },
+  {
+   "n": "فلاشيتش - بابانوفاتس",
+   "en": "Vlasic Babanovac",
+   "d": "قاعدة التزلج والأنشطة الجبلية",
+   "src": [
+    "https://vlasicski.ba/vlasic/"
+   ],
+   "k": "bosnia_travnik",
+   "c": "k",
+   "ll": [
+    44.31299,
+    17.57333
+   ]
+  },
+  {
+   "n": "بيت إيفو أندريتش",
+   "en": "Ivo Andric Birth House",
+   "d": "متحف صغير للأديب",
+   "src": [
+    "https://travnik.com/en/guides/vlasic"
+   ],
+   "k": "bosnia_travnik",
+   "c": "h",
+   "ll": [
+    44.22654,
+    17.66803
+   ]
+  },
+  {
+   "n": "طواحين بليفا",
+   "en": "Pliva Watermills",
+   "d": "طواحين خشبية صغيرة فوق الشلالات",
+   "src": [
+    "https://anastasifink.com/pliva-lakes-watermills-bridge-of-love-jajce/"
+   ],
+   "k": "bosnia_travnik",
+   "c": "h",
+   "ll": [
+    44.34732,
+    17.2266
+   ]
+  },
+  {
+   "n": "بحيرة بروكوشكو",
+   "en": "Prokosko Lake",
+   "d": "بحيرة جبلية بأكواخ خشبية",
+   "src": [
+    "https://tourismbih.com/location/prokosko-lake/"
+   ],
+   "k": "bosnia_fojnica",
+   "c": "n",
+   "ll": [
+    43.95754,
+    17.75464
+   ]
+  },
+  {
+   "n": "ريومال",
+   "en": "Reumal spa",
+   "d": "مسابح حرارية وعلاج طبيعي",
+   "src": [
+    "https://www.reumal.ba/prirodni-resursi"
+   ],
+   "k": "bosnia_fojnica",
+   "c": "w",
+   "ll": [
+    43.96428,
+    17.90079
+   ]
+  },
+  {
+   "n": "شلالات كوزيتسا",
+   "en": "Kozica Waterfalls",
+   "d": "شلالات على بعد نحو 10 كم من البلدة",
+   "src": [
+    "https://tourismbih.com/location/fojnica/"
+   ],
+   "k": "bosnia_fojnica",
+   "c": "n",
+   "ll": [
+    44.01643,
+    17.85341
+   ]
+  },
+  {
+   "n": "جسر محمد باشا",
+   "en": "Mehmed Pasa Sokolovic Bridge",
+   "d": "جسر حجري من القرن 16 ضمن تراث اليونسكو",
+   "src": [
+    "https://en.wikivoyage.org/wiki/Vi%C5%A1egrad"
+   ],
+   "k": "bosnia_visegrad",
+   "c": "h",
+   "ll": [
+    43.78263,
+    19.28754
+   ]
+  },
+  {
+   "n": "أندريتشغراد",
+   "en": "Andricgrad",
+   "d": "حي حجري حديث على طراز قديم",
+   "src": [
+    "https://visitsrpska.org/en/visegrad/"
+   ],
+   "k": "bosnia_visegrad",
+   "c": "h",
+   "ll": [
+    43.78612,
+    19.29395
+   ]
+  },
+  {
+   "n": "بحيرة بيروتشاتس",
+   "en": "Perucac Lake",
+   "d": "آخر كانيون الدرينا من جهة صربيا",
+   "src": [
+    "https://visegradturizam.com/en/drina-river-cruise/"
+   ],
+   "k": "bosnia_visegrad",
+   "c": "n",
+   "ll": [
+    43.9759,
+    19.35743
+   ]
+  },
+  {
+   "n": "تينتيشتي",
+   "en": "Tjentiste",
+   "d": "قاعدة المحمية",
+   "src": [
+    "https://sutjeskanp.com/attractions/"
+   ],
+   "k": "bosnia_sutjeska",
+   "c": "n",
+   "ll": [
+    43.34658,
+    18.68982
+   ]
+  },
+  {
+   "n": "غابة بيروتشيتسا",
+   "en": "Perucica Forest",
+   "d": "من آخر الغابات البكر في أوروبا",
+   "src": [
+    "https://sutjeskanp.com/perucica-planinarenje/"
+   ],
+   "k": "bosnia_sutjeska",
+   "c": "n",
+   "ll": [
+    43.3015,
+    18.70118
+   ]
+  },
+  {
+   "n": "دراغوش سيدلو",
+   "en": "Dragos Sedlo",
+   "d": "نقطة بداية الغابة ومنظر الجبال",
+   "src": [
+    "https://sutjeskanp.com/perucica-planinarenje/"
+   ],
+   "k": "bosnia_sutjeska",
+   "c": "n",
+   "ll": [
+    43.32291,
+    18.70751
+   ]
+  },
+  {
+   "n": "بحيرة دونيه باره",
+   "en": "Donje Bare Lake",
+   "d": "بحيرة صغيرة في زيلينغورا",
+   "src": [
+    "https://sutjeskanp.com/planinarenje/"
+   ],
+   "k": "bosnia_sutjeska",
+   "c": "n",
+   "ll": [
+    43.31814,
+    18.6304
+   ]
+  },
+  {
+   "n": "بحيرات بانونيكا",
+   "en": "Pannonian Salt Lakes",
+   "d": "بحيرات ماء مالح وسط المدينة",
+   "src": [
+    "https://tourismbih.com/location/pannonica-salt-lakes/"
+   ],
+   "k": "bosnia_tuzla",
+   "c": "n",
+   "ll": [
+    44.54006,
+    18.67788
+   ]
+  },
+  {
+   "n": "ساحة الحرية",
+   "en": "Freedom Square",
+   "d": "ساحة كبيرة للمشاة",
+   "src": [
+    "https://halalbalkan.com/en/things-to-do-in-tuzla/"
+   ],
+   "k": "bosnia_tuzla",
+   "c": "h",
+   "ll": [
+    44.5391,
+    18.67585
+   ]
+  },
+  {
+   "n": "سلانا بانيا",
+   "en": "Slana Banja Park",
+   "d": "حديقة واسعة بممرات ومناظر",
+   "src": [
+    "https://halalbalkan.com/en/things-to-do-in-tuzla/"
+   ],
+   "k": "bosnia_tuzla",
+   "c": "h",
+   "ll": [
+    44.53782,
+    18.68757
+   ]
+  },
+  {
+   "n": "إيلينتشيتسا",
+   "en": "Ilincica",
+   "d": "غابة ونزهة فوق المدينة",
+   "src": [
+    "https://halalbalkan.com/en/things-to-do-in-tuzla/"
+   ],
+   "k": "bosnia_tuzla",
+   "c": "n",
+   "ll": [
+    44.52492,
+    18.67454
+   ]
+  },
+  {
+   "n": "بحيرة مودراتس",
+   "en": "Lake Modrac",
+   "d": "بحيرة كبيرة قرب لوكافاتس",
+   "src": [
+    "https://halalbalkan.com/en/things-to-do-in-tuzla/"
+   ],
+   "k": "bosnia_tuzla",
+   "c": "n",
+   "ll": [
+    44.49414,
+    18.52107
+   ]
+  },
+  {
+   "n": "الجسر القديم",
+   "en": "Stari Most",
+   "d": "جسر عثماني فوق نيريتفا، ومنه يقفز الغطاسون صيفًا",
+   "src": [
+    "https://www.thebalkanguide.com/things-to-do/mostar-bridge-jumping/"
+   ],
+   "k": "mostar",
+   "c": "h",
+   "ll": [
+    43.33726,
+    17.81504
+   ]
+  },
+  {
+   "n": "منصة فورتيتسا",
+   "en": "Fortica Skywalk",
+   "d": "أرضية زجاجية وزيبلاين فوق المدينة",
+   "src": [
+    "https://exploremostar.com/fortica-sky-walk-mostar/",
+    "https://zipline.ba/price-list/"
+   ],
+   "k": "mostar",
+   "c": "a",
+   "ll": [
+    43.35331,
+    17.83092
+   ]
+  },
+  {
+   "n": "جسر كريفا تشوبريا",
+   "en": "Kriva Cuprija",
+   "d": "جسر حجري صغير وهادئ على رادوبوليا",
+   "src": [
+    "https://mostartravelguide.com/guides/mostar-in-winter/"
+   ],
+   "k": "mostar",
+   "c": "h",
+   "ll": [
+    43.33676,
+    17.81313
+   ]
+  },
+  {
+   "n": "بيت مسلي بيغوفيتش",
+   "en": "Muslibegovic House",
+   "d": "بيت عثماني مرمم يبين حياة العائلات قديما",
+   "src": [
+    "https://www.mostar-trip.com/guides/ottoman-house-museums-in-mostar/"
+   ],
+   "k": "mostar",
+   "c": "h",
+   "ll": [
+    43.34505,
+    17.8107
+   ]
+  },
+  {
+   "n": "بيت بيشيفيتش",
+   "en": "Biscevic House",
+   "d": "بيت تاجر قديم بشرفة خشبية فوق النهر",
+   "src": [
+    "https://www.mostar-trip.com/guides/ottoman-house-museums-in-mostar/"
+   ],
+   "k": "mostar",
+   "c": "h",
+   "ll": [
+    43.34063,
+    17.81318
+   ]
+  },
+  {
+   "n": "متحف الهرسك",
+   "en": "Herzegovina Museum",
+   "d": "متحف صغير قريب من البلدة القديمة، خيار مناسب للمطر",
+   "src": [
+    "https://mostartravelguide.com/itineraries/mostar-in-the-rain/"
+   ],
+   "k": "mostar",
+   "c": "h",
+   "ll": [
+    43.33902,
+    17.81605
+   ]
+  },
+  {
+   "n": "نبع بونا",
+   "en": "Vrelo Bune",
+   "d": "نهر كامل يطلع من كهف تحت جرف عالي",
+   "src": [
+    "https://bosniaguidebook.com/attractions/blagaj-tekke/"
+   ],
+   "k": "bosnia_blagaj",
+   "c": "n",
+   "ll": [
+    43.25733,
+    17.90377
+   ]
+  },
+  {
+   "n": "قلعة ستيبان غراد",
+   "en": "Stjepan Grad",
+   "d": "قلعة قديمة فوق بلاغاي بإطلالة على الوادي",
+   "src": [
+    "https://exploremostar.com/blagaj-worth-visiting/"
+   ],
+   "k": "bosnia_blagaj",
+   "c": "h",
+   "ll": [
+    43.26121,
+    17.90406
+   ]
+  },
+  {
+   "n": "بوتشيتل",
+   "en": "Pocitelj",
+   "d": "بلدة حجرية متدرجة على نيريتفا",
+   "src": [
+    "https://bosniaguidebook.com/attractions/pocitelj/"
+   ],
+   "k": "bosnia_blagaj",
+   "c": "h",
+   "ll": [
+    43.13458,
+    17.73196
+   ]
+  },
+  {
+   "n": "برج غافرانكابيتانوفيتش",
+   "en": "Gavrankapetan Tower",
+   "d": "أعلى نقطة في بوتشيتل ومنظرها أشهر صورة",
+   "src": [
+    "https://wander-lush.org/mostar-to-pocitelj-bosnia/"
+   ],
+   "k": "bosnia_blagaj",
+   "c": "h",
+   "ll": [
+    43.13537,
+    17.73171
+   ]
+  },
+  {
+   "n": "ستولاتس",
+   "en": "Stolac",
+   "d": "بلدة هادئة على نهر بريغافا بجسور وطواحين",
+   "src": [
+    "https://www.sarajevo-trip.com/guides/pocitelj-and-stolac-day-trip/"
+   ],
+   "k": "bosnia_blagaj",
+   "c": "h",
+   "ll": [
+    43.08306,
+    17.958
+   ]
+  },
+  {
+   "n": "شلالات كرافيتسا",
+   "en": "Kravica",
+   "d": "نصف دائرة من الشلالات حول بحيرة خضراء للسباحة",
+   "src": [
+    "https://kravica.ba/en/for-visitors/"
+   ],
+   "k": "bosnia_kravice",
+   "c": "n",
+   "ll": [
+    43.18042,
+    17.52709
+   ]
+  },
+  {
+   "n": "شلال كوتشوشا",
+   "en": "Kocusa",
+   "d": "شلال عريض هادئ بجنبه طواحين حجرية",
+   "src": [
+    "https://tourismbih.com/location/trebizat-valley/"
+   ],
+   "k": "bosnia_kravice",
+   "c": "n",
+   "ll": [
+    43.24934,
+    17.45222
+   ]
+  },
+  {
+   "n": "ستروغه",
+   "en": "Struge",
+   "d": "نهاية رحلات الكانو على تريبيجات",
+   "src": [
+    "https://ero-travel.com/tour/canoeing-trebizat-river/"
+   ],
+   "k": "bosnia_kravice",
+   "c": "n",
+   "ll": [
+    43.09237,
+    17.69696
+   ]
+  },
+  {
+   "n": "موغوريلو",
+   "en": "Mogorjelo",
+   "d": "بقايا فيلا رومانية بين الأشجار قرب تشابلينا",
+   "src": [
+    "https://www.shangrila.com.ba/en/"
+   ],
+   "k": "bosnia_kravice",
+   "c": "h",
+   "ll": [
+    43.09955,
+    17.69994
+   ]
+  },
+  {
+   "n": "مخبأ تيتو",
+   "en": "ARK D-0",
+   "d": "منشأة نووية سرية داخل الجبل صارت معرض",
+   "src": [
+    "https://bunker.ba/visit-guide/"
+   ],
+   "k": "bosnia_konjic",
+   "c": "h",
+   "ll": [
+    43.6353,
+    17.99511
+   ]
+  },
+  {
+   "n": "متحف الحفر على الخشب",
+   "en": "Woodcarving Museum",
+   "d": "حرفة كونيتس المسجلة في يونسكو",
+   "src": [
+    "https://discoverkonjic.com/en/blog/konjic-woodcarving-museum-unesco-heritage"
+   ],
+   "k": "bosnia_konjic",
+   "c": "h",
+   "ll": [
+    43.65568,
+    17.95376
+   ]
+  },
+  {
+   "n": "بحيرة بوراتشكو",
+   "en": "Boracko Lake",
+   "d": "بحيرة طبيعية صغيرة وسط غابة صنوبر",
+   "src": [
+    "https://exploremostar.com/boracko-lake/"
+   ],
+   "k": "bosnia_konjic",
+   "c": "n",
+   "ll": [
+    43.55216,
+    18.03093
+   ]
+  },
+  {
+   "n": "بحيرة يابلانيتسا",
+   "en": "Jablanica Lake",
+   "d": "بحيرة طويلة على نيريتفا للقوارب والقعدة",
+   "src": [
+    "https://exploremostar.com/boracko-lake/"
+   ],
+   "k": "bosnia_konjic",
+   "c": "n",
+   "ll": [
+    43.70253,
+    17.82812
+   ]
+  },
+  {
+   "n": "شلال شيشتيتسا",
+   "en": "Sistica",
+   "d": "شلال 12 متر يصب في نيريتفا",
+   "src": [
+    "https://raft.ba/en/atrakcijekonjica.html"
+   ],
+   "k": "bosnia_konjic",
+   "c": "n",
+   "ll": [
+    43.54569,
+    18.06919
+   ]
+  },
+  {
+   "n": "قرية لوكومير",
+   "en": "Lukomir",
+   "d": "قرية حجرية جبلية عالية فوق كانيون راكيتنيتسا",
+   "src": [
+    "https://raft.ba/en/atrakcijekonjica.html"
+   ],
+   "k": "bosnia_konjic",
+   "c": "n",
+   "ll": [
+    43.63732,
+    18.18313
+   ]
+  },
+  {
+   "n": "بحيرة بليدينيه",
+   "en": "Blidinje Lake",
+   "d": "أكبر بحيرة جبلية طبيعية في البلد",
+   "src": [
+    "https://visit-blidinje.com/wp-content/uploads/2025/06/ENG-brochure-PP-Blidinje_compressed.pdf"
+   ],
+   "k": "bosnia_blidinje",
+   "c": "n",
+   "ll": [
+    43.6072,
+    17.49285
+   ]
+  },
+  {
+   "n": "ماسنا لوكا",
+   "en": "Masna Luka",
+   "d": "واحة صنوبر وبداية مسارات تشفرسنيتسا",
+   "src": [
+    "https://next-stop-anywhere.com/bosnia-and-herzegovina/blidinje-nature-park/"
+   ],
+   "k": "bosnia_blidinje",
+   "c": "n",
+   "ll": [
+    43.63378,
+    17.55169
+   ]
+  },
+  {
+   "n": "هايدوتشكا فراتا",
+   "en": "Hajducka Vrata",
+   "d": "فتحة صخرية دائرية على ارتفاع عالي، طلعتها 4 ساعات",
+   "src": [
+    "https://visit-blidinje.com/wp-content/uploads/2025/06/ENG-brochure-PP-Blidinje_compressed.pdf"
+   ],
+   "k": "bosnia_blidinje",
+   "c": "n",
+   "ll": [
+    43.6303,
+    17.655
+   ]
+  },
+  {
+   "n": "أخدود ديفا غرابوفيتسا",
+   "en": "Diva Grabovica",
+   "d": "أخدود عميق على طرف جبل تشفرسنيتسا",
+   "src": [
+    "https://tourismbih.com/location/blidinje-nature-park/?cat=outdoor-activities"
+   ],
+   "k": "bosnia_blidinje",
+   "c": "n",
+   "ll": [
+    43.60364,
+    17.67635
+   ]
+  },
+  {
+   "n": "جسر أرسلاناغيتش",
+   "en": "Arslanagic Bridge",
+   "d": "جسر عثماني من القرن 16 انتقل حجر حجر لموقعه الحالي",
+   "src": [
+    "https://visitsrpska.org/en/trebinje/"
+   ],
+   "k": "bosnia_trebinje",
+   "c": "h",
+   "ll": [
+    42.71465,
+    18.35401
+   ]
+  },
+  {
+   "n": "البلدة القديمة",
+   "en": "Trebinje Old Town",
+   "d": "حي مسوّر على النهر بأزقة ومقاهي",
+   "src": [
+    "https://tourismbih.com/location/trebinje/?cat=sights-culture"
+   ],
+   "k": "bosnia_trebinje",
+   "c": "h",
+   "ll": [
+    42.71092,
+    18.34707
+   ]
+  },
+  {
+   "n": "متحف الهرسك",
+   "en": "Herzegovina Museum",
+   "d": "آثار وحياة شعبية ولوحات داخل البلدة القديمة",
+   "src": [
+    "https://gotrebinje.com/wp-content/uploads/2019/12/TO-BROSURA-2019-WEB.pdf"
+   ],
+   "k": "bosnia_trebinje",
+   "c": "h",
+   "ll": [
+    42.71127,
+    18.34739
+   ]
+  },
+  {
+   "n": "ساحة الدلب والسوق",
+   "en": "Trg Slobode",
+   "d": "سوق محلي تحت أشجار عمرها أكثر من 100 سنة",
+   "src": [
+    "https://gotrebinje.com/wp-content/uploads/2019/12/TO-BROSURA-2019-WEB.pdf"
+   ],
+   "k": "bosnia_trebinje",
+   "c": "h",
+   "ll": [
+    42.71148,
+    18.3448
+   ]
+  },
+  {
+   "n": "كهف فيترينيتسا",
+   "en": "Vjetrenica",
+   "d": "كهف على قائمة التراث العالمي ببحيرات وكائنات نادرة",
+   "src": [
+    "https://bosniaguidebook.com/attractions/vjetrenica-cave/"
+   ],
+   "k": "bosnia_trebinje",
+   "c": "n",
+   "ll": [
+    42.84586,
+    17.98378
+   ]
+  },
+  {
+   "n": "جبل ليوتار",
+   "en": "Leotar",
+   "d": "الجبل المطل على المدينة",
+   "src": [
+    "https://visitsrpska.org/en/trebinje/"
+   ],
+   "k": "bosnia_trebinje",
+   "c": "n",
+   "ll": [
+    42.74492,
+    18.34369
+   ]
+  },
+  {
+   "n": "خليج تيها لوكا",
+   "en": "Tiha Luka",
+   "d": "خليج هادئ للكاياك والسباحة",
+   "src": [
+    "https://euroaquatours.com/neum-cruises-and-boat-tours/"
+   ],
+   "k": "bosnia_neum",
+   "c": "b",
+   "ll": [
+    42.91769,
+    17.62235
+   ]
+  },
+  {
+   "n": "شبه جزيرة كليك",
+   "en": "Klek",
+   "d": "خلجان مخفية وإطلالة على خليج نيوم",
+   "src": [
+    "https://lovebih.com/en/neum-2026/"
+   ],
+   "k": "bosnia_neum",
+   "c": "n",
+   "ll": [
+    42.91967,
+    17.58951
+   ]
+  },
+  {
+   "n": "ساحل نيوم",
+   "en": "Neum",
+   "d": "منفذ البوسنة الوحيد على البحر وممشى طويل",
+   "src": [
+    "https://www.takeyourbackpack.com/backpacking-in-bosnia-and-herzegovina/visit-neum-beach/"
+   ],
+   "k": "bosnia_neum",
+   "c": "b",
+   "ll": [
+    42.92586,
+    17.61572
+   ]
+  },
+  {
+   "n": "هوتوفو بلاتو",
+   "en": "Hutovo Blato",
+   "d": "أراضي رطبة فيها أكثر من 240 نوع طيور",
+   "src": [
+    "https://hutovo-blato.ba/"
+   ],
+   "k": "bosnia_neum",
+   "c": "n",
+   "ll": [
+    43.06538,
+    17.75454
+   ]
+  },
+  {
+   "n": "قلعة يايتسي",
+   "en": "Jajce Fortress",
+   "d": "قلعة ملكية من العصور الوسطى فوق البلدة",
+   "src": [
+    "https://www.agencija-jajce.ba/images/pdf/pdf-vodic-Jajce.pdf"
+   ],
+   "k": "bosnia_jajce",
+   "c": "h",
+   "ll": [
+    44.34069,
+    17.26917
+   ]
+  },
+  {
+   "n": "طواحين بليفا",
+   "en": "Mlincici",
+   "d": "صف طواحين خشبية صغيرة فوق قناة الماء",
+   "src": [
+    "https://www.agencija-jajce.ba/discover-the-beauty-of-jajce/"
+   ],
+   "k": "bosnia_jajce",
+   "c": "h",
+   "ll": [
+    44.34731,
+    17.22657
+   ]
+  },
+  {
+   "n": "بحيرة بليفا الكبيرة",
+   "en": "Great Pliva Lake",
+   "d": "بحيرة خضراء للقوارب والكاياك",
+   "src": [
+    "https://www.plivskojezero.com/en"
+   ],
+   "k": "bosnia_jajce",
+   "c": "n",
+   "ll": [
+    44.34491,
+    17.20468
+   ]
+  },
+  {
+   "n": "برج الدب",
+   "en": "Medvjed Tower",
+   "d": "برج من تحصينات البلدة القديمة",
+   "src": [
+    "https://www.agencija-jajce.ba/images/pdf/pdf-vodic-Jajce.pdf"
+   ],
+   "k": "bosnia_jajce",
+   "c": "h",
+   "ll": [
+    44.3393,
+    17.26813
+   ]
+  },
+  {
+   "n": "متحف أفنوي",
+   "en": "AVNOJ Museum",
+   "d": "متحف تاريخ سياسي من الحرب العالمية الثانية",
+   "src": [
+    "https://www.thebalkanguide.com/country/bosnia-and-herzegovina/jajce/things-to-do/"
+   ],
+   "k": "bosnia_jajce",
+   "c": "h",
+   "ll": [
+    44.33813,
+    17.26804
+   ]
+  },
+  {
+   "n": "شترباتشكي بوك",
+   "en": "Strbacki Buk",
+   "d": "أشهر شلالات منتزه أونا",
+   "src": [
+    "https://npuna.com/wp-content/uploads/2020/03/1-Cjenovnik-za-2026.god_.-ENG.pdf"
+   ],
+   "k": "bosnia_bihac",
+   "c": "n",
+   "ll": [
+    44.65623,
+    16.00988
+   ]
+  },
+  {
+   "n": "مارتن برود",
+   "en": "Martin Brod",
+   "d": "قرية بين شلالات وطواحين",
+   "src": [
+    "https://www.arabtrvl.com/vb/t5132-6.html"
+   ],
+   "k": "bosnia_bihac",
+   "c": "n",
+   "ll": [
+    44.4883,
+    16.14221
+   ]
+  },
+  {
+   "n": "قلعة أوستروجاتس",
+   "en": "Ostrozac Castle",
+   "d": "قلعة قديمة بقصر قوطي فوق وادي أونا",
+   "src": [
+    "https://ckt.ba/information-for-tourists/"
+   ],
+   "k": "bosnia_bihac",
+   "c": "h",
+   "ll": [
+    44.91399,
+    15.93231
+   ]
+  },
+  {
+   "n": "برج القبطان",
+   "en": "Captain's Tower",
+   "d": "متحف المنطقة داخل برج حجري",
+   "src": [
+    "https://halalbalkan.com/en/things-to-do-in-bihac/"
+   ],
+   "k": "bosnia_bihac",
+   "c": "h",
+   "ll": [
+    44.81401,
+    15.87039
+   ]
+  },
+  {
+   "n": "قلعة سوكولاتس",
+   "en": "Sokolac",
+   "d": "قلعة على صخرة تطل على سهل بيهاتش",
+   "src": [
+    "https://halalbalkan.com/en/things-to-do-in-bihac/"
+   ],
+   "k": "bosnia_bihac",
+   "c": "h",
+   "ll": [
+    44.78657,
+    15.89735
+   ]
+  },
+  {
+   "n": "جزر يابودسكي",
+   "en": "Japodski Islands",
+   "d": "خمس جزر خضراء للكاياك والقعدة",
+   "src": [
+    "https://japodskiotoci.ba/en/"
+   ],
+   "k": "bosnia_bihac",
+   "c": "n",
+   "ll": [
+    44.74632,
+    15.94018
+   ]
+  },
+  {
+   "n": "قلعة كاستل",
+   "en": "Kastel Fortress",
+   "d": "أسوار قديمة على ضفة فرباس",
+   "src": [
+    "https://visitsrpska.org/en/banja-luka/"
+   ],
+   "k": "bosnia_banjaluka",
+   "c": "h",
+   "ll": [
+    44.76637,
+    17.18675
+   ]
+  },
+  {
+   "n": "جبل بانج بردو",
+   "en": "Banj brdo",
+   "d": "أشهر إطلالة على المدينة",
+   "src": [
+    "https://tourismbih.com/location/banja-luka/?cat=outdoor-activities"
+   ],
+   "k": "bosnia_banjaluka",
+   "c": "n",
+   "ll": [
+    44.74327,
+    17.16391
+   ]
+  },
+  {
+   "n": "كروبا على فرباس",
+   "en": "Krupa na Vrbasu",
+   "d": "شلالات صغيرة وطواحين",
+   "src": [
+    "https://visitsrpska.org/en/banja-luka/"
+   ],
+   "k": "bosnia_banjaluka",
+   "c": "n",
+   "ll": [
+    44.61754,
+    17.14523
+   ]
+  },
+  {
+   "n": "كارانوفاتس",
+   "en": "Karanovac",
+   "d": "منطقة مخيمات الرافتنج عند مدخل الكانيون",
+   "src": [
+    "https://argonaut-bl.com/en/"
+   ],
+   "k": "bosnia_banjaluka",
+   "c": "a",
+   "ll": [
+    44.69656,
+    17.19829
+   ]
+  }
+ ],
+ "op": {
+  "sarajevo": {
+   "pro": [
+    "البلدة القديمة تنمشي ومليانة أكل حلال وقهاوي",
+    "الناس ودودين ومتعودين على الزوار العرب",
+    "طبيعة وجبال على ربع ساعة من المدينة",
+    "الأسعار أخف من غرب أوروبا"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "أغلب التعامل كاش",
+    "التدخين منتشر حتى داخل المطاعم",
+    "المطاعم والمحلات تقفل بدري بالليل",
+    "الشتاء فيه ضباب وتلوث وممكن تتأخر الرحلات",
+    "الأكل: أغلب مطاعم البلدة القديمة حلال وبعضها بدون كحول وفي شرق سراييفو اسألوا لأن الخنزير منتشر."
+   ],
+   "src": [
+    "https://www.arabtrvl.com/vb/t56383.html",
+    "https://www.rahhala.sa/ar/country/bosnia-and-herzegovina",
+    "https://www.ireland.ie/en/dfa/overseas-travel/advice/bosnia-and-herzegovina/",
+    "https://sarajevodaytrips.com/muslim-guide-sarajevo/",
+    "https://halalrihla.com/vacations/sarajevo-week/",
+    "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security"
+   ]
+  },
+  "bosnia_ilidza": {
+   "pro": [
+    "خضرة وماء وهدوء على ربع ساعة من سراييفو",
+    "الممر الطويل بالحنطور تجربة رومانسية",
+    "مناسبة لمن يبي سكن أهدى من وسط المدينة"
+   ],
+   "con": [
+    "تزدحم في الصيف ونهاية الأسبوع",
+    "بعيدة عن البلدة القديمة وتحتاج ترام أو تكسي",
+    "ما فيها أشياء كثيرة لأكثر من يومين أو ثلاثة",
+    "الأكل: إليجا ضمن كانتون سراييفو والأكل الحلال منتشر، واسألوا عن المشروبات في مطاعم الفنادق."
+   ],
+   "src": [
+    "https://riverwalk.ba/guide/vrelo-bosne-visitor-guide/",
+    "https://exploresarajevo.com/destinations/vrelo-bosne/",
+    "https://sarajevodaytrips.com/muslim-guide-sarajevo/",
+    "https://halalrihla.com/vacations/sarajevo-week/",
+    "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security"
+   ]
+  },
+  "bosnia_jahorina": {
+   "pro": [
+    "قريب من سراييفو ومرافقه حديثة",
+    "نشاط شتا وصيف في نفس المكان",
+    "أسعار التزلج أرخص من الألب"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "زحمة نهاية الأسبوع ورأس السنة",
+    "هادي جدا في الربيع والخريف وأغلب الألعاب مقفلة",
+    "أجواء بعض الفنادق فيها بار وموسيقى",
+    "الأكل: الجبل داخل جمهورية صربسكا والخنزير موجود، فاسألوا عن مصدر اللحم أو اختاروا سمك ونباتي."
+   ],
+   "src": [
+    "https://jahorinaeden.com/en/blog/jahorina-in-summer/",
+    "https://termaghotel.com/en",
+    "https://balkland.com/ar/%D8%AF%D9%84%D9%8A%D9%84/%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D8%B1/%D9%87%D9%84-%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9-%D8%B5%D8%AF%D9%8A%D9%82%D8%A9-%D9%84%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86-%D8%AF%D9%84%D9%8A%D9%84-%D8%B9%D9%85%D9%84%D9%8A-%D9%84%D9%84%D8%B3%D9%81%D8%B1-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84/",
+    "https://halalrihla.com/vacations/sarajevo-week/",
+    "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security",
+    "https://www.bhmac.org/wp-content/uploads/2026/07/Plan-deminiranja-u-BiH-za-2026-Prijedlog.pdf"
+   ]
+  },
+  "bosnia_bjelasnica": {
+   "pro": [
+    "طبيعة خام وقرى جبلية ما تلقونها بالمدينة",
+    "أقل من ساعة من سراييفو",
+    "أنشطة كثيرة صيف وشتا وأرخص من ياهورينا"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "المرافق أبسط",
+    "طرق القرى وعرة",
+    "الشبكة والمطاعم محدودة برا بابين دو",
+    "الأكل: قرى الجبل وفنادقه ضمن الاتحاد والأكل الحلال هو الغالب، واسألوا في الفنادق عن المشروبات."
+   ],
+   "src": [
+    "https://www.bosnia-spirit.com/guides/lukomir-village-hike-guide/",
+    "https://tourismbih.com/location_cat/skiing-winter-activities/",
+    "https://balkland.com/ar/%D8%AF%D9%84%D9%8A%D9%84/%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D8%B1/%D9%87%D9%84-%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9-%D8%B5%D8%AF%D9%8A%D9%82%D8%A9-%D9%84%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86-%D8%AF%D9%84%D9%8A%D9%84-%D8%B9%D9%85%D9%84%D9%8A-%D9%84%D9%84%D8%B3%D9%81%D8%B1-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84/",
+    "https://sarajevodaytrips.com/muslim-guide-sarajevo/",
+    "https://www.bhmac.org/wp-content/uploads/2026/07/Plan-deminiranja-u-BiH-za-2026-Prijedlog.pdf",
+    "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Meetings/2026/23MSP-Bosnia-and-Herzegovina-Art5-ExtReq-Revised.pdf"
+   ]
+  },
+  "bosnia_travnik": {
+   "pro": [
+    "أكل ترافنيك وجبنة فلاشيتش مشهورين",
+    "هواء نقي ومراعي واسعة",
+    "أسعار رخيصة مقارنة بغيرها"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "المنتجع هادي جدا خارج المواسم",
+    "تحتاجون سيارة",
+    "الأنشطة تنحجز بالتواصل المسبق وما فيه مكتب واحد",
+    "الأكل: ترافنيك وأغلب محيطها أكلها حلال، وفيه دليل يدرج مطاعم حلال بالاسم مثل تشيفابجينيتسا فاها."
+   ],
+   "src": [
+    "https://alwayspacked.com/2026/11/16/travnik-bosnia-and-herzegovina-costs-and-budget-2026/",
+    "https://putolovac.com/travnik-vlasic-zima-vodic/",
+    "https://halalbalkan.com/en/things-to-do-in-travnik/",
+    "https://balkland.com/ar/%D8%AF%D9%84%D9%8A%D9%84/%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D8%B1/%D9%87%D9%84-%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9-%D8%B5%D8%AF%D9%8A%D9%82%D8%A9-%D9%84%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86-%D8%AF%D9%84%D9%8A%D9%84-%D8%B9%D9%85%D9%84%D9%8A-%D9%84%D9%84%D8%B3%D9%81%D8%B1-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84/",
+    "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Meetings/2026/23MSP-Bosnia-and-Herzegovina-Art5-ExtReq-Revised.pdf",
+    "https://tourismbih.com/location/vlasic/"
+   ]
+  },
+  "bosnia_fojnica": {
+   "pro": [
+    "هدوء واسترخاء ومياه حرارية",
+    "بحيرة بروكوشكو من أجمل مناظر البلد",
+    "قريبة من سراييفو"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "طريق البحيرة وعر ومتعب",
+    "البلدة صغيرة وأنشطتها قليلة",
+    "ريومال أقرب لمركز علاجي من فندق فخم",
+    "الأكل: فوينيتسا في وسط البوسنة والأكل الحلال هو المعتاد."
+   ],
+   "src": [
+    "https://www.safaribosna.ba/en/travel-guide/nature/prokosko-lake-guide",
+    "https://www.sarajevo-trip.com/guides/fojnica-spa-guide/",
+    "https://balkland.com/ar/%D8%AF%D9%84%D9%8A%D9%84/%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D8%B1/%D9%87%D9%84-%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9-%D8%B5%D8%AF%D9%8A%D9%82%D8%A9-%D9%84%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86-%D8%AF%D9%84%D9%8A%D9%84-%D8%B9%D9%85%D9%84%D9%8A-%D9%84%D9%84%D8%B3%D9%81%D8%B1-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84/",
+    "https://sarajevodaytrips.com/muslim-guide-sarajevo/",
+    "https://tourismbih.com/location/fojnica/"
+   ]
+  },
+  "bosnia_visegrad": {
+   "pro": [
+    "الجسر والنهر منظرهم خرافي",
+    "بلدة هادية وأسعارها رخيصة",
+    "القوارب تاخذكم لكانيون ما توصلونه بالسيارة"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "صغيرة ويكفيها يومين",
+    "الأكل الحلال أقل من سراييفو",
+    "أغلب الأنشطة صيفية وتنحجز بالتلفون",
+    "الأكل: البلدة في جمهورية صربسكا والخنزير موجود، اسألوا عن اللحم أو اطلبوا سمك."
+   ],
+   "src": [
+    "https://en.wikivoyage.org/wiki/Vi%C5%A1egrad",
+    "https://visitsrpska.org/en/visegrad/",
+    "https://balkland.com/ar/%D8%AF%D9%84%D9%8A%D9%84/%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D8%B1/%D9%87%D9%84-%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9-%D8%B5%D8%AF%D9%8A%D9%82%D8%A9-%D9%84%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86-%D8%AF%D9%84%D9%8A%D9%84-%D8%B9%D9%85%D9%84%D9%8A-%D9%84%D9%84%D8%B3%D9%81%D8%B1-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84/",
+    "https://halalrihla.com/vacations/sarajevo-week/",
+    "https://visegradturizam.com/en/train-ride/",
+    "https://www.bhmac.org/wp-content/uploads/2026/07/Plan-deminiranja-u-BiH-za-2026-Prijedlog.pdf"
+   ]
+  },
+  "bosnia_sutjeska": {
+   "pro": [
+    "طبيعة من أنقى ما في البلقان",
+    "رافتنج تارا من أقوى التجارب",
+    "هدوء تام بعيد عن الزحمة"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "مخيمات الرافتنج أغلبها فيها موسيقى وسهر",
+    "الخدمات بسيطة والشبكة ضعيفة",
+    "الطريق من سراييفو متعرج",
+    "الأكل: المنطقة في جمهورية صربسكا، خبروا المخيم أو الفندق مسبقًا إنكم تبون حلال بدون خنزير."
+   ],
+   "src": [
+    "https://rajskarijeka.com/en/tour/rafting-horse-riding-at-the-peaks-of-tara-canyon/",
+    "https://seesrpska.com/en/avantura/kako-posjetiti-najatraktivnije-destinacije-nacionalnog-parka-sutjeska-30-11-2026",
+    "https://balkland.com/ar/%D8%AF%D9%84%D9%8A%D9%84/%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D8%B1/%D9%87%D9%84-%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9-%D8%B5%D8%AF%D9%8A%D9%82%D8%A9-%D9%84%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86-%D8%AF%D9%84%D9%8A%D9%84-%D8%B9%D9%85%D9%84%D9%8A-%D9%84%D9%84%D8%B3%D9%81%D8%B1-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84/",
+    "https://www.bhmac.org/wp-content/uploads/2026/07/Plan-deminiranja-u-BiH-za-2026-Prijedlog.pdf",
+    "https://sutjeskanp.com/planinarenje/",
+    "https://www.raftingtara.com/eng/"
+   ]
+  },
+  "bosnia_tuzla": {
+   "pro": [
+    "سباحة مالحة وسط اليابسة",
+    "أرخص من سراييفو",
+    "أهلها ودودين والمدينة تنمشي"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "البحيرات زحمة بالصيف",
+    "بعيدة ساعتين عن سراييفو",
+    "معالمها قليلة لأكثر من يومين",
+    "الأكل: توزلا ضمن الاتحاد والأكل الحلال منتشر، وأكدوا في مطاعم الفنادق."
+   ],
+   "src": [
+    "https://lovebih.com/en/adventure-and-recreation-in-tuzla/",
+    "https://halalbalkan.com/en/things-to-do-in-tuzla/",
+    "https://balkland.com/ar/%D8%AF%D9%84%D9%8A%D9%84/%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D8%B1/%D9%87%D9%84-%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9-%D8%B5%D8%AF%D9%8A%D9%82%D8%A9-%D9%84%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86-%D8%AF%D9%84%D9%8A%D9%84-%D8%B9%D9%85%D9%84%D9%8A-%D9%84%D9%84%D8%B3%D9%81%D8%B1-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84/",
+    "https://www.bhmac.org/wp-content/uploads/2026/07/Plan-deminiranja-u-BiH-za-2026-Prijedlog.pdf",
+    "https://panonika.ba/cjenovnik/"
+   ]
+  },
+  "mostar": {
+   "pro": [
+    "المدينة القديمة والجسر فوق الماء الأخضر يستاهلون مبيت، وأهدأ وأحلى بعد ما تمشي باصات الرحلات",
+    "أرخص بشكل واضح من ساحل كرواتيا القريب",
+    "الأكل البوسني مشاوي ومحاشي لذيذة وأجواء النهر حلوة"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "زحمة قوية عند الجسر من آخر الصبح في الصيف",
+    "الحر في يوليو وأغسطس شديد والظل قليل على الجسر",
+    "أرضية الحجر تزلق خصوصا وقت المطر",
+    "الأكل: المشاوي والأكل البوسني الحلال متوفر خصوصا شرق النهر، لكن بعض مطاعم الجسر تقدم كحول وأحيانا لحم خنزير، فاسألوا قبل الطلب."
+   ],
+   "src": [
+    "https://passporttrails.com/%d9%85%d9%88%d8%b3%d8%aa%d8%a7%d8%b1-2026/",
+    "https://halalfoodietravel.wordpress.com/2020/03/31/bosnia-herzegovina/",
+    "https://www.tastesfromtheroad.com/post/btp-travel-profile-mostar-bosnia-and-herzegovina",
+    "https://balkland.com/guide/travel-know-how/is-bosnia-muslim-friendly-halal-travel-guide/",
+    "https://www.bhmac.org/wp-content/uploads/2025/09/Mine-Action-Strategy-in-Bosnia-and-Herzegovina.pdf",
+    "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security"
+   ]
+  },
+  "bosnia_blagaj": {
+   "pro": [
+    "منظر النبع تحت الجرف وصوت الماء من أحلى الأماكن للقعدة",
+    "بوتشيتل بعد ما تمشي المجموعات تصير شبه لكم لحالكم",
+    "الماء بارد والجو عنده منعش حتى في الصيف"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "زحمة باصات بين 11 و2 في الصيف",
+    "طلعة بوتشيتل والقلعة متعبة وبدون ظل",
+    "المواصلات العامة بين الأماكن ضعيفة وتحتاجون سيارة",
+    "الأكل: الأكل في مطاعم النبع سمك ومشاوي، اسألوا عن ذبح اللحم وعن تقديم الكحول."
+   ],
+   "src": [
+    "https://wander-lush.org/mostar-to-pocitelj-bosnia/",
+    "https://www.sarajevo-trip.com/guides/pocitelj-and-stolac-day-trip/",
+    "https://bosniaguidebook.com/attractions/pocitelj/",
+    "https://www.safaribosna.ba/en/travel-guide/food-culture/halal-food-in-bosnia-and-herzegovina",
+    "https://balkland.com/guide/travel-know-how/is-bosnia-muslim-friendly-halal-travel-guide/",
+    "https://bosniaguidebook.com/attractions/blagaj-tekke/"
+   ]
+  },
+  "bosnia_kravice": {
+   "pro": [
+    "من أجمل أماكن السباحة في جنوب البلد",
+    "الصبح بدري هادئ ومناسب للتصوير",
+    "فيه مقاهي وظل عند الماء"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "بعد الظهر زحمة وملابس سباحة قد ما تناسب العوائل المحافظة، وكثير من الخليجيين يكتفون بالتصوير من فوق",
+    "الدخول ارتفع أو بيرتفع",
+    "النزول والطلوع من المواقف متعب",
+    "الأكل: المنطقة أغلب أهلها مو مسلمين، فاسألوا عن الحلال قبل طلب أي لحم أو خذوا غداكم معكم."
+   ],
+   "src": [
+    "https://arabtrvl.com/vb/t37096.html",
+    "https://balkland.com/guide/travel-know-how/is-bosnia-muslim-friendly-halal-travel-guide/",
+    "https://tourismbih.com/location/trebizat-valley/",
+    "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security"
+   ]
+  },
+  "bosnia_konjic": {
+   "pro": [
+    "الرافتنج ماؤه نقي جدا والمنظر داخل الكانيون ما يوصف",
+    "مطاعم على النهر مشهورة بالمشاوي",
+    "قريبة من سراييفو وموستار وسهل تسوونها محطة"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "الأنشطة المائية موسمية وتتوقف أغلب الشتاء",
+    "البحيرات عند بعض العوائل عادية ما تستاهل وقت طويل",
+    "بوراتشكو بدون مواصلات عامة",
+    "الأكل: الأغلبية مسلمين والمشاوي منتشرة، اسألوا عن الكحول في الفنادق والمطاعم."
+   ],
+   "src": [
+    "https://arabtrvl.com/vb/t37096.html",
+    "https://www.almosaferoon.com/blogs/europe/bosnia/my-family-trip-to-bosnia-and-herzegovina/",
+    "https://exploremostar.com/boracko-lake/",
+    "https://www.safaribosna.ba/en/travel-guide/food-culture/halal-food-in-bosnia-and-herzegovina",
+    "https://www.bhmac.org/wp-content/uploads/2025/09/Mine-Action-Strategy-in-Bosnia-and-Herzegovina.pdf",
+    "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security"
+   ]
+  },
+  "bosnia_blidinje": {
+   "pro": [
+    "هدوء وطبيعة واسعة بعيد عن الزحمة",
+    "مناسب للتزلج العائلي البسيط",
+    "منظر البحيرة وقت الشروق للتصوير"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "ما فيه بقالة ولا محطة بنزين داخل المنتزه",
+    "الشبكة ضعيفة في الجبل",
+    "البحيرة تصغر آخر الصيف",
+    "الأكل: المنطقة أغلب أهلها مو مسلمين، فاسألوا عن الحلال أو خذوا أكلكم معكم."
+   ],
+   "src": [
+    "https://next-stop-anywhere.com/bosnia-and-herzegovina/blidinje-nature-park/",
+    "https://balkland.com/guide/travel-know-how/is-bosnia-muslim-friendly-halal-travel-guide/",
+    "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security",
+    "https://visit-blidinje.com/wp-content/uploads/2025/06/ENG-brochure-PP-Blidinje_compressed.pdf",
+    "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Art7Reports/2026-Bosnia-and-Herzegovina-Art7Report-for2025.pdf"
+   ]
+  },
+  "bosnia_trebinje": {
+   "pro": [
+    "مدينة هادئة ونظيفة ومشي سهل على النهر",
+    "جو دافئ أغلب السنة",
+    "قريبة من دوبروفنيك ومناسبة محطة"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "في الصيف حارة جدا",
+    "الخضار والمنتجات المحلية حلوة لكن أماكن الأكل فيها لحم خنزير وكحول بكثرة",
+    "الأنشطة المنظمة قليلة وتحتاج حجز",
+    "الأكل: الحلال مو افتراضي هنا ولحم الخنزير شائع، اسألوا دائما أو اختاروا سمك وأكل بدون لحم."
+   ],
+   "src": [
+    "https://trebinjetravelguide.com/trebinje-what-to-see/",
+    "https://balkland.com/guide/travel-know-how/is-bosnia-muslim-friendly-halal-travel-guide/",
+    "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Art7Reports/2026-Bosnia-and-Herzegovina-Art7Report-for2025.pdf",
+    "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security"
+   ]
+  },
+  "bosnia_neum": {
+   "pro": [
+    "بحر هادئ وصافي ومناسب لغير السباحين",
+    "أجواء عائلية هادئة مو صاخبة",
+    "أرخص من ساحل كرواتيا"
+   ],
+   "con": [
+    "الحلال صعب لأن ما فيه سكان مسلمين تقريبًا",
+    "الشاطئ حصى وزحمة في الصيف",
+    "خارج الموسم محلات كثيرة مغلقة",
+    "الأكل: الحلال صعب هنا حسب تجربة زوار مسلمين، اعتمدوا السمك والأكل النباتي واسألوا عن الكحول في الطبخ."
+   ],
+   "src": [
+    "https://islamicportal.co.uk/visit-to-bosnia-the-paradise-of-europe/",
+    "https://www.takeyourbackpack.com/backpacking-in-bosnia-and-herzegovina/visit-neum-beach/",
+    "https://balkland.com/guide/travel-know-how/is-bosnia-muslim-friendly-halal-travel-guide/",
+    "https://www.smartraveller.gov.au/destinations/europe/bosnia-and-herzegovina"
+   ]
+  },
+  "bosnia_jajce": {
+   "pro": [
+    "شلال كبير وسط المدينة ومنظره من فوق ممتاز",
+    "بلدة صغيرة هادئة تتمشون فيها براحة",
+    "خليجيين يعدونها من أجمل محطاتهم"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "النزول للمنصة السفلية برسوم وبعض الزوار ما يشوفه ضروري",
+    "حرارة الصيف تكون عالية",
+    "يوم أو يومين يكفونها",
+    "الأكل: الأغلبية مسلمين والحلال متوفر لكن الخيارات أقل من سراييفو، فاسألوا."
+   ],
+   "src": [
+    "https://lbsbworld.com/jajce-travel-guide-what-to-do-and-where-to-eat/",
+    "https://www.almosaferoon.com/blogs/europe/bosnia/my-family-trip-to-bosnia-and-herzegovina/",
+    "https://www.almosaferoon.com/blogs/europe/bosnia/bosnia-road-trip-8-days-itinerary/",
+    "https://www.safaribosna.ba/en/travel-guide/food-culture/halal-food-in-bosnia-and-herzegovina",
+    "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security",
+    "https://www.thebalkanguide.com/country/bosnia-and-herzegovina/jajce/things-to-do/"
+   ]
+  },
+  "bosnia_bihac": {
+   "pro": [
+    "خليجيين يقولون شترباتشكي من أجمل الشلالات اللي شافوها",
+    "ماء أونا صافي وأنشطة كثيرة",
+    "البلد آمن والناس طيبين"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "الطريق للشلالات ضيق وفيه جزء ترابي",
+    "بعيدة عن سراييفو 4 إلى 5 ساعات",
+    "دورات المياه عند بعض الشلالات مو نظيفة وما فيه حواجز كافية",
+    "الأكل: الأغلبية مسلمين والحلال هو المعتاد، وتأكدوا من تقديم الكحول في الفنادق ومطاعم النهر."
+   ],
+   "src": [
+    "https://arabtrvl.com/vb/t37096.html",
+    "https://www.almosaferoon.com/blogs/europe/bosnia/my-family-trip-to-bosnia-and-herzegovina/",
+    "https://www.arabtrvl.com/vb/t5132-6.html",
+    "https://balkland.com/guide/travel-know-how/is-bosnia-muslim-friendly-halal-travel-guide/",
+    "https://www.safaribosna.ba/en/travel-guide/food-culture/halal-food-in-bosnia-and-herzegovina",
+    "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Art7Reports/2026-Bosnia-and-Herzegovina-Art7Report-for2025.pdf"
+   ]
+  },
+  "bosnia_banjaluka": {
+   "pro": [
+    "النهر وسط المدينة وأجواء الغداء على الماء حلوة",
+    "قوارب الداياك تجربة ما تلقونها في مكان ثاني",
+    "أرخص من المدن السياحية المزدحمة"
+   ],
+   "con": [
+    "ألغام قديمة في بعض الأرياف القريبة: ابقوا على الطرق والمسارات المعلمة، والمشي في الجبال مع مرشد",
+    "بعض الزوار يشتكون من خدمة باردة في المحلات",
+    "الصيف حار جدا",
+    "وسط المدينة أقل جمال من موستار وسراييفو",
+    "الأكل: المدينة أغلب أهلها مو مسلمين ولحم الخنزير شائع، اسألوا دائما (هل اللحم حلال؟) ويوجد مطاعم حلال قليلة."
+   ],
+   "src": [
+    "https://roadsaway.com/2019/07/11/last-stop-in-bosnia/",
+    "https://www.andyshiddeneurope.com/bosnia-herzegovina",
+    "https://halalspy.com/halal-food-guide/europe/bosnia/",
+    "https://balkland.com/guide/travel-know-how/is-bosnia-muslim-friendly-halal-travel-guide/",
+    "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security",
+    "https://argonaut-bl.com/en/"
+   ]
+  }
+ }
+}

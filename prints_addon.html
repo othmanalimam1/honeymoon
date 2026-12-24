@@ -4,9 +4,9 @@
 #page.prt{--bg:#fff}#page.prt .ph2{background:var(--grad)}
 .fp{display:block;fill:currentColor;stroke:currentColor;stroke-width:5;stroke-linejoin:round;overflow:visible}
 .fp text{fill:#fff;stroke:none;font-weight:700}
-.fht{position:relative;display:inline-block;width:1em;height:.92em;vertical-align:middle;flex:none}.fht .fp{position:absolute;width:.58em;height:.52em;top:.2em;left:.21em;mix-blend-mode:multiply}
-.fht .fa{color:var(--ha);transform:translateX(.17em) rotate(12deg)}.fht .fb{color:var(--hb);transform:translateX(-.17em) rotate(-12deg)}
-.fht.xl{font-size:150px}.fht.rd{background:#fff;border-radius:50%;width:1.05em;height:1.05em}.fht.rd .fp{width:.5em;height:.45em;top:.31em;left:.275em}.fht.rd .fa{transform:translateX(.145em) rotate(12deg)}.fht.rd .fb{transform:translateX(-.145em) rotate(-12deg)}
+.fht{position:relative;display:inline-block;width:1em;height:.92em;vertical-align:middle;flex:none}.fht .fp{position:absolute;width:.6em;height:.54em;top:.19em;left:.2em;stroke:var(--ho,#fff);stroke-width:9;paint-order:stroke}
+.fht .fa{color:#ee93ab;transform:translate(.15em,-.04em) rotate(13deg)}.fht .fb{color:var(--pri);transform:translate(-.13em,.04em) rotate(-11deg)}:is(.fm,.fst,.fmt) .fa{color:var(--ha)}:is(.fm,.fst,.fmt) .fb{color:var(--hb)}
+.fht.xl{font-size:150px}.fht.rd{background:#fff;border-radius:50%;width:1.05em;height:1.05em}.fht.rd .fp{width:.5em;height:.45em;top:.31em;left:.275em}.fht.rd .fa{transform:translate(.12em,-.03em) rotate(13deg)}.fht.rd .fb{transform:translate(-.1em,.03em) rotate(-11deg)}
 .prt h3.ti{font-size:25px;font-weight:800;line-height:1.45;margin:4px 0 2px}.prt .su{margin:0 0 14px;font-size:15px;line-height:1.75;color:var(--mute)}
 .fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;margin:0 -10px}
 .fg button{position:relative;height:172px;padding:0;border:0;border-radius:6px;overflow:hidden;color:#fff;background:#fff;font:inherit;cursor:pointer;touch-action:manipulation}
@@ -23,13 +23,21 @@
 .fm{text-align:center;padding-bottom:22px}.fm .im,.fst .im{height:240px;border-radius:8px;background:var(--soft) center/cover no-repeat}.fm .fht{font-size:128px;margin-top:-62px;background:radial-gradient(#fff 56%,#fff0 71%)}.fm b{display:block;font-size:28px;font-weight:800;line-height:1.4}.fm .fbtn{margin-top:8px}
 .fone{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:center;padding:8px 0;line-height:1.55}.fone .im{width:58px;height:58px;border-radius:10px;background:var(--soft) center/cover no-repeat}.fone b{display:block}.fone small{font-size:14px;color:var(--mute)}
 .fone button{min-height:44px;padding:0 14px;border-radius:12px;border:2px solid var(--pri);background:#fff;color:var(--pri);font:inherit;font-size:14px;font-weight:700;cursor:pointer}.fone [aria-pressed=true]{background:var(--grad);color:#fff}
+.fmo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}.fmo button{min-height:56px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}.fmo button[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}.fmb{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px}.fg.fgw button{height:210px}
+.mbar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 14px}.mbar p{flex-basis:100%;margin:0}.mbar .fbtn{width:auto;flex:1}.mbar .sec2{flex:1;min-height:48px;padding:0 14px;border:1px solid var(--pri);border-radius:12px;background:#fff;color:var(--pri);font:inherit;font-weight:700;cursor:pointer}.fwl [data-mk] .im{transition:opacity .15s}.fwl [data-mk][aria-pressed=true] .im{opacity:.4;outline:3px solid var(--pri);outline-offset:-3px}.fwl [data-mk][aria-pressed=true] b::before{content:"✓ ";color:var(--pri)}#mres{margin-bottom:14px}
 .fst{position:relative}.fst .im{height:min(62vw,340px)}.fst .fht{position:absolute;left:8px;bottom:8px;font-size:118px}
-.fkp label{display:block;font-size:15px;line-height:1.9}.fkp input[type=text]{width:100%;min-height:48px;border:1.5px solid #a8788a;border-radius:12px;padding:0 12px;font:inherit;background:#fff;color:var(--ink)}
+.fkp label{display:block;font-size:15px;line-height:1.9}.fkp input:is([type=text],[type=search],[type=date]){width:100%;min-height:48px;border:1.5px solid #a8788a;border-radius:12px;padding:0 12px;font:inherit;background:#fff;color:var(--ink)}
 .fup{position:relative;display:inline-flex!important;align-items:center;min-height:48px;margin-top:8px;padding:0 16px;border:2px solid var(--pri);border-radius:12px;font-weight:700;cursor:pointer}.fup input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.fup:focus-within{outline:3px solid #36121f;outline-offset:2px}
 .fwl{columns:2;column-gap:12px}.fwl button{display:block;width:100%;margin:0 0 16px;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:start;break-inside:avoid;line-height:1.6;cursor:pointer}.fwl .im{height:172px;border-radius:6px;background:var(--soft) center/cover no-repeat}.fwl button:nth-child(3n+2) .im{height:120px}.fwl .fht{display:block;font-size:62px;margin:-30px 0 0;margin-inline-start:8px}.fwl b{display:block;font-size:18px}.fwl small{display:block;font-size:14px;overflow-wrap:anywhere}
 @media(min-width:700px){.fwl{columns:4}}
-#fhome{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;width:calc(100% - 32px);margin:0 16px 14px;padding:12px 14px;border:0;border-radius:14px;background:var(--soft);color:var(--ink);font:inherit;text-align:start;line-height:1.6;cursor:pointer}#fhome .fht{font-size:84px}#fhome b{display:block;font-size:18px;font-weight:800;line-height:1.5}#fhome span span{font-size:14px}body.srch #fhome{display:none}
+#fhome{--ho:var(--soft);display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;width:calc(100% - 32px);margin:0 16px 14px;padding:12px 14px;border:0;border-radius:14px;background:var(--soft);color:var(--ink);font:inherit;text-align:start;line-height:1.6;cursor:pointer}#fhome .fht{font-size:84px}#fhome b{display:block;font-size:18px;font-weight:800;line-height:1.5}#fhome span span{font-size:14px}body.srch #fhome{display:none}
 .fgo{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center;width:100%;margin:14px 0;padding:10px 14px;min-height:68px;border:1px solid #f1cdd6;border-radius:14px;background:#fff;color:var(--ink);font:inherit;font-weight:700;text-align:start;line-height:1.5;cursor:pointer}.fgo .fht{font-size:56px}.fgo small{display:block;font-weight:400;font-size:14px;color:var(--mute)}
+.fmt{position:relative;height:150px;display:grid;place-items:center;overflow-x:clip}.fmt .fht{font-size:160px}.fmt.no .fa{transform:translate(.33em,0) rotate(8deg)}.fmt.no .fb{transform:translate(-.33em,0) rotate(-8deg)}
+@media(prefers-reduced-motion:no-preference){.meet .fa{--m:.75em;animation:fmeet 1s cubic-bezier(.3,0,.25,1) backwards}.meet .fb{--m:-.75em;animation:fmeet 1s cubic-bezier(.3,0,.25,1) backwards}.meet{animation:fbeat .45s .95s ease-in-out}
+ .no .meet{animation:none}.fmt:not(.no)::before{content:"";position:absolute;width:120px;height:120px;border-radius:50%;border:3px solid var(--pri);opacity:0;animation:fring .7s 1s ease-out}
+ .frev>:not(.fmt){animation:frise .5s 1.45s cubic-bezier(.2,.7,.2,1) backwards}.frev>.fm~.fm{animation-delay:1.65s}.frev>.fm~.fm~.fm{animation-delay:1.85s}.frev>.fbot{animation-name:ffade}
+ @keyframes fmeet{0%{translate:var(--m) 0;opacity:0}20%{opacity:1}62%{translate:calc(var(--m)*-.17) 0}82%{translate:calc(var(--m)*.05) 0}100%{translate:0 0}}
+ @keyframes fbeat{40%{scale:1.16}70%{scale:.97}}@keyframes fring{0%{scale:.6;opacity:.7}100%{scale:1.9;opacity:0}}@keyframes frise{from{translate:0 26px;opacity:0}}@keyframes ffade{from{opacity:0}}}
 @media(prefers-reduced-motion:no-preference){.fpop{animation:fpop .32s ease-in}@keyframes fpop{from{scale:1.8;opacity:0}}}
 #page.prt~#toast,body:has(#page.prt) #toast{bottom:152px}
 /* ===== ثيم «تذكرة سفر»: أحمر الشعار، وكل دولة تذكرة (صورة فوقها، وقسيمة مقصوصة تحتها) ===== */
@@ -60,7 +68,7 @@ header p{display:block!important;margin:0;opacity:1;font-size:14px;line-height:1
 <script>
 /* الاختيارات في localStorage rahhal_picks (المفتاح "@" للدول، وغيره اسم الدولة)، والذكريات في rahhal_mem، وصورها في IndexedDB. كلها في الجوال فقط. */
 // قلب واحد يتلوّن حسب صاحبه، والاثنان معًا متداخلان
-$("#fpdf").innerHTML='<symbol id="fps" viewBox="0 0 100 90" overflow="visible"><path d="M50 87C18 63 4 47 4 28 4 14 14 4 27 4c10 0 18 5 23 14C55 9 63 4 73 4c13 0 23 10 23 24 0 19-14 35-46 59Z"/></symbol>';
+$("#fpdf").innerHTML='<symbol id="fps" viewBox="0 0 100 90" overflow="visible"><path d="M50 86C19 63 4 46 4 28 4 14 14 4 27 4c10 0 18 5 23 14C55 9 63 4 73 4c13 0 23 10 23 24 0 18-15 35-46 58Z"/></symbol>';
 // اسما القلبين ثابتان بطلب صاحب التطبيق
 const nm=w=>w==="A"?"موني":"توتة",nmTo=w=>"ل"+nm(w);
 const FP=(c="",w="")=>`<svg class="fp ${c}" viewBox="0 0 100 90" aria-hidden="true"><use href="#fps"/>${w?`<text x="50" y="47" text-anchor="middle" direction="rtl" style="font-size:${Math.min(23,118/Math.max(4,nm(w).length))}px">${nm(w)}</text>`:""}</svg>`,FH=(c="")=>`<span class="fht ${c}">${FP("fa")}${FP("fb")}</span>`;
@@ -69,7 +77,7 @@ let FK=jget("rahhal_picks",{}),MEM=jget("rahhal_mem",{}),FST={},FPD=[0,0];
 const jset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){toast("ما قدرنا نحفظ، مساحة المتصفح ممتلئة أو مقفلة");return false}};
 const fOf=s=>FK[s]||(FK[s]={A:[],B:[],g:[]}),fSave=()=>jset("rahhal_picks",FK),mSave=()=>jset("rahhal_mem",MEM);
 const cImg=c=>(IMG[(D.find(d=>d.c===c)||{}).n]||[""])[0],rN=r=>r.n.split(" — ")[0].replace(/\s*\([^)]*\)/g,"");
-const fList=s=>s==="@"?[...new Set(D.map(d=>d.c))].map(c=>({k:c,n:c,i:cImg(c),t:typeof WHEN!=="undefined"&&WHEN&&WHEN.m?fit(c,WHEN.m):null})).sort((a,b)=>a.t?b.t.sc-a.t.sc:0):REG[s].map(r=>({k:r.k,n:rN(r),i:regImg(r)}));
+const fList=s=>s==="@"?[...new Set(D.map(d=>d.c))].map(c=>({k:c,n:c,i:cImg(c),t:fM().length?moFit(c,fM()):null,w:fM().length?wxOf(c,fM()):""})).sort((a,b)=>a.t?b.t.sc-a.t.sc:0):REG[s].map(r=>({k:r.k,n:rN(r),i:regImg(r)}));
 const both=f=>f.A.filter(k=>f.B.includes(k)),fPlan=f=>[...both(f),...f.g.filter(k=>!both(f).includes(k))],bg=u=>`<div class="im" style="background-image:url('${u}')"></div>`;
 const canPick=c=>c==="@"||(REG[c]||[]).length>3,mFull=k=>MEM[k]&&MEM[k].a&&MEM[k].b,mAll=()=>Object.keys(MEM).filter(mFull).sort((a,b)=>MEM[b].d.localeCompare(MEM[a].d));
 const plN=n=>n===1?"مكان واحد":n===2?"مكانين":n<11?n+" أماكن":n+" مكانًا",dAr=d=>new Date(d+"T12:00:00").toLocaleDateString("ar-u-nu-latn-ca-gregory",{day:"numeric",month:"long",year:"numeric"});
@@ -83,20 +91,35 @@ const mImg=k=>{const r=regOf(k);return PHU[k]||(r?regImg(r[2]):"")};
 async function phSave(k,file){const u=URL.createObjectURL(file);try{const im=new Image();im.src=u;await im.decode();const s=Math.min(1,1400/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement("canvas");c.width=Math.round(im.naturalWidth*s);c.height=Math.round(im.naturalHeight*s);c.getContext("2d").drawImage(im,0,0,c.width,c.height);
   const b=await new Promise(r=>c.toBlob(r,"image/jpeg",.84));if(!b)throw 0;await dbDo("readwrite",s=>s.put(b,k));if(PHU[k])URL.revokeObjectURL(PHU[k]);PHU[k]=URL.createObjectURL(b);if(MEM[k]){MEM[k].p=1;mSave();}toast("حفظنا صورتكم");}
  catch(e){toast("ما قدرنا نحفظ هذي الصورة، جرّبوا صورة ثانية");}finally{URL.revokeObjectURL(u);}}
+/* ---- شهور السفر: شهر أو شهران، وتطلع الدول المناسبة مع تعليق عن جوها ---- */
+let FMS=null,FAL=false;
+const fM=()=>(fOf("@").m||[]),mTx=m=>m.map(x=>GM[x-1]).join(" و");
+// متوسط العظمى وأيام المطر من بيانات المناخ المحفوظة لكل مدينة
+const mGood=(c,ms)=>D.filter(d=>d.c===c&&ms.every(m=>d.best.includes(m)));
+function wxOf(c,ms){const al=D.filter(d=>d.c===c),gd=mGood(c,ms),pt=gd.length&&gd.length<al.length,cs=pt?gd:al,av=a=>a.reduce((s,x)=>s+x,0)/a.length,T=cs.map(d=>av(ms.map(m=>d.t[m-1]))),R=cs.filter(d=>d.r).map(d=>av(ms.map(m=>d.r[m-1])));
+ const w=t=>t>=36?"حر شديد":t>=32?"حار":t>=27?"دافي مايل للحر":t>=21?"معتدل ودافي":t>=15?"لطيف ومنعش":t>=8?"بارد":t>=3?"بارد جدًا":"برد وثلج",lo=Math.min(...T),hi=Math.max(...T),r=R.length?av(R):-1;
+ return`${pt?`أحلى شي ${gd.slice(0,2).map(d=>d.n.split(" — ")[0]).join(" و")}: `:""}${hi-lo>=9&&w(lo)!==w(hi)?`حسب المنطقة، من ${w(lo)} إلى ${w(hi)} (${Math.round(lo)}° إلى ${Math.round(hi)}°)`:`${w(av(T))}، حول ${Math.round(av(T))}°`}${r<0?"":r>=15?"، والمطر كثير":r>=9?"، ومطر متفرق":r>=4?"، ومطر قليل":"، ونادر تمطر"}`;}
+// مناسبة = كل شهر مختار فيها مقبول على الأقل، ومتوسطها جيد أو فيها مدينتان مناسبتان في كل الشهور المختارة
+function moFit(c,ms){const F=ms.map(m=>fit(c,m)),sc=F.reduce((s,f)=>s+f.sc,0)/F.length;return{sc,ok:(sc>=1||mGood(c,ms).length>1)&&F.every(f=>["f5","f4","f3"].includes(f.lab[1])),top:F.every(f=>f.lab[1]==="f5")};}
+function monthStage(B){const n=FMS.length,cnt=n?new Set(D.map(d=>d.c).filter(c=>moFit(c,FMS).ok)).size:0;
+ B.innerHTML=`<h3 class="ti">متى السفر؟</h3><p class="su" role="status">${n?`${mTx(FMS)}: ${cnt===1?"دولة وحدة مناسبة":cnt===2?"دولتين مناسبة":cnt<11?cnt+" دول مناسبة":cnt+" دولة مناسبة"}`:"اختاروا شهر أو شهرين، ونطلع لكم الدول اللي جوها مناسب"}</p><div class="fmo">${GM.map((g,i)=>`<button type="button" data-fmo="${i+1}" aria-pressed="${FMS.includes(i+1)}">${g}</button>`).join("")}</div><div class="fbot"><button type="button" class="fbtn" data-fa="mgo" ${n&&cnt?"":"disabled"}>${n?"شوفوا الدول المناسبة":"اختاروا الشهر أول"}</button><button type="button" class="fln" data-fa="mall">كملوا بدون شهر</button></div>`;}
 /* ---- مرحلة الاختيار ---- */
-const fStage=s=>FST[s]||(f=>f.A.length<3?"A":f.B.length<3?"cB":f.o?"R":"cR")(fOf(s));
+const fStage=s=>FST[s]||(f=>s==="@"&&!f.m&&!f.A.length?"M":f.A.length<3?"A":f.B.length<3?"cB":f.o?"R":"cR")(fOf(s));
+let FREV="";
 const kind=s=>s==="@"?"دول":"مناطق";
 const headT=(w,n)=>n===3?"اكتملت. المس أي وحدة إذا تبغى تشيلها":n?`باقي ${n===2?"وحدة":"ثنتين"}`:"اللي قلبك يبغاه، بدون ما يشوف الثاني";
 const nextT=(w,n)=>n<3?(n===2?"باقي اختيار واحد":n===1?"باقي اختياران":"اختيارك 3"):w==="A"?`مرّر الجوال ${nmTo("B")}`:"خلّصت، شوفوا المشترك";
 function pickPage(s){const f=fOf(s),st=fStage(s),L=fList(s),by=k=>L.find(x=>x.k===k),B=$("#pbody");
  f.A=f.A.filter(by);f.B=f.B.filter(by);f.g=f.g.filter(by);
- $("#ptitle").textContent=s==="@"?"وين نروح؟":`مناطقنا في ${s}`;
- if(st==="A"||st==="B"){const n=f[st].length;B.innerHTML=`<div style="--p:var(--h${st.toLowerCase()})"><h3 class="ti">${nm(st)}، ${st==="A"?"اختر":"اختاري"} 3 ${kind(s)}</h3><p class="su" role="status">${headT(st,n)}</p><div class="fg">${L.map(p=>{const on=f[st].includes(p.k);return`<button type="button" data-fk="${p.k}" aria-pressed="${on}">${bg(p.i)}${on?FP("",st):""}<span>${p.n}${p.t?`<small>${p.t.lab[0]}</small>`:""}</span></button>`}).join("")}</div><div class="fbot"><button type="button" class="fbtn" data-fa="next" ${n<3?"disabled":""}>${nextT(st,n)}</button></div></div>`;return;}
+ B.classList.remove("frev");$("#ptitle").textContent=s==="@"?"وين نروح؟":`مناطقنا في ${s}`;
+ if(st==="M"){if(!FMS)FMS=(f.m&&f.m.length?f.m:typeof WHEN!=="undefined"&&WHEN&&WHEN.m?[WHEN.m]:[]).slice();monthStage(B);return;}
+ if(st==="A"||st==="B"){const n=f[st].length,ms=s==="@"?fM():[],V=ms.length&&!FAL?L.filter(p=>p.t.ok||f[st].includes(p.k)):L;B.innerHTML=`<div style="--p:var(--h${st.toLowerCase()})"><h3 class="ti">${nm(st)}، ${st==="A"?"اختر":"اختاري"} 3 ${kind(s)}</h3><p class="su" role="status">${headT(st,n)}</p>${s==="@"?`<div class="fmb"><span>${ms.length?`${FAL?"كل الدول، والأنسب":"الدول المناسبة"} في <b>${mTx(ms)}</b>`:"كل الدول، بدون شهر محدد"}</span>${st==="A"?`<button type="button" class="fln" data-fa="M">${ms.length?"غيّروا الشهر":"حددوا الشهر"}</button>`:""}</div>`:""}<div class="fg${ms.length?" fgw":""}">${V.map(p=>{const on=f[st].includes(p.k);return`<button type="button" data-fk="${p.k}" aria-pressed="${on}">${bg(p.i)}${on?FP("",st):""}<span>${p.n}${p.w?`<small>${p.t.top?"الأنسب لكم. ":p.t.ok?"":"مو أفضل وقت. "}${p.w}</small>`:""}</span></button>`}).join("")}</div>${ms.length?`<p style="text-align:center"><button type="button" class="fln" data-fa="fal" aria-pressed="${FAL}">${FAL?"رجّعوا المناسبة فقط":"شوفوا باقي الدول"}</button></p>`:""}<div class="fbot"><button type="button" class="fbtn" data-fa="next" ${n<3?"disabled":""}>${nextT(st,n)}</button></div></div>`;return;}
  if(st==="cB"){B.innerHTML=`<div class="fcov">${`<div style="color:var(--hb)">${FP("","B").replace("<svg",'<svg width="110" height="99"')}</div>`}<h3 class="ti">مرّر الجوال ${nmTo("B")}</h3><p>اختيارات ${nm("A")} مخبّاة إلى النهاية</p><button type="button" class="fbtn" data-fa="B">أنا ${nm("B")}، أبدأ</button><button type="button" class="fln" data-fa="A">رجوع لاختيارات ${nm("A")}</button></div>`;return;}
  if(st==="cR"){FPD=[0,0];B.innerHTML=`<div class="fcov"><h3 class="ti">كل واحد يلمس قلبه عشان تنفتح النتيجة</h3><div class="fpads">${[["a","A"],["b","B"]].map(([w,t],i)=>`<button type="button" data-fo="${i}" aria-pressed="false" aria-label="قلب ${nm(t)}"><span style="color:var(--h${w})">${FP("",t)}</span></button>`).join("")}</div></div>`;return;}
  const S=both(f),rest=["A","B"].flatMap(w=>f[w].filter(k=>!S.includes(k)).map(k=>[k,nm(w)])),P=fPlan(f);
- B.innerHTML=`<h3 class="ti">${["ما اتفقتوا على شيء، بعد","اتفقتوا على وحدة","اتفقتوا على ثنتين","اتفقتوا على الثلاث كلها"][S.length]}</h3><p class="su"></p>
- ${S.map(k=>`<div class="fm">${bg(by(k).i)}${FH("fpop")}<b>${by(k).n}</b>${s==="@"?`<button type="button" class="fbtn" data-fc="${k}">${canPick(k)?"اختاروا مناطقها سوا":"افتحوا "+k}</button>`:""}</div>`).join("")}
+ const rev=FREV===s;FREV="";B.classList.toggle("frev",rev);
+ B.innerHTML=`${rev?`<div class="fmt${S.length?"":" no"}">${FH("meet")}</div>`:""}<h3 class="ti"${rev?' style="text-align:center"':""}>${["ما اتفقتوا على شيء، بعد","اتفقتوا على وحدة","اتفقتوا على ثنتين","اتفقتوا على الثلاث كلها"][S.length]}</h3><p class="su"${rev?' style="text-align:center"':""}></p>
+ ${S.map(k=>`<div class="fm">${bg(by(k).i)}${FH("fpop")}<b>${by(k).n}</b>${by(k).w?`<p class="su" style="margin:0">${mTx(fM())}: ${by(k).w}</p>`:""}${s==="@"?`<button type="button" class="fbtn" data-fc="${k}">${canPick(k)?"اختاروا مناطقها سوا":"افتحوا "+k}</button>`:""}</div>`).join("")}
  ${rest.length?`<h3 class="sec">${S.length?"وكل واحد باقي بخاطره":"كل واحد يهدي الثاني وحدة"}</h3>${rest.map(([k,t])=>{const on=f.g.includes(k);return`<div class="fone">${bg(by(k).i)}<span><b>${by(k).n}</b><small>اختيار ${t}</small></span><button type="button" ${s==="@"?`data-fc="${k}">افتحوها`:`data-fg="${k}" aria-pressed="${on}">${on?"معنا":"ضيفوها"}`}</button></div>`}).join("")}`:""}
  <p style="text-align:center"><button type="button" class="fln" data-fa="edit">عدّلوا الاختيارات</button><button type="button" class="fln" data-fa="reset">ابدؤوا من جديد</button></p>
  ${s==="@"?"":`<div class="fbot"><button type="button" class="fbtn" data-fa="plan" ${P.length?"":"disabled"}>${P.length?`ضيفوا ${plN(P.length)} لخطة الرحلة`:"ضيفوا مكانًا واحدًا على الأقل"}</button></div>`}`;
@@ -106,18 +129,34 @@ function fToPlan(c){const ks=fPlan(fOf(c));ensure(c).then(()=>{if(!localStorage.
   toast(n?`أضفنا ${plN(n)}، ليلتان لكل مكان، وتقدرون تعدّلونها`:"كلها موجودة في خطتكم");},()=>toast("الخطة تحتاج اتصالًا بالإنترنت أول مرة"));}
 /* ---- وضع القلبين على مكان، وصفحة الذكريات ---- */
 function stampPage(c,k,pop){const r=regOf(k);if(!r)return;const m=MEM[k]||{},ok=mFull(k),B=$("#pbody");$("#ptitle").textContent=rN(r[2]);
- B.innerHTML=`<div class="fst">${bg(mImg(k))}${ok?FH("rd"+(pop?" fpop":"")):""}</div><h3 class="ti" style="margin-top:12px">${ok?`كنّا في ${rN(r[2])}`:"وصلتوا؟ حطوا قلبيكم"}</h3>
- ${ok?`<p class="su">${dAr(m.d)}</p><div class="fkp"><label>سطر تتذكرونه بعدين<input type="text" maxlength="80" data-fn="${k}" value="${esc(m.t||"")}"></label><label class="fup">${m.p?"غيّروا الصورة":"حطوا صورتكم هنا"}<input type="file" accept="image/*" data-fph="${k}"></label></div><p class="su" style="margin-top:14px">الذكرى والصورة محفوظة في هذا الجوال فقط، وتنمسح إذا مسحتوا بيانات المتصفح.</p><button type="button" class="fbtn" data-fa="mem">شوفوا كل الذكريات</button><p style="text-align:center"><button type="button" class="fln" data-fd="${k}">احذفوا هذي الذكرى</button></p>`
+ B.innerHTML=`<div class="fst">${bg(mImg(k))}${ok?FH("rd"+(pop?" meet":"")):""}</div><h3 class="ti" style="margin-top:12px">${ok?`كنّا في ${rN(r[2])}`:"وصلتوا؟ حطوا قلبيكم"}</h3>
+ ${ok?`<p class="su">${dAr(m.d)}</p><div class="fkp"><label>سطر تتذكرونه بعدين<input type="text" maxlength="80" data-fn="${k}" value="${esc(m.t||"")}"></label><label>تاريخ الزيارة<input type="date" data-fdt="${k}" value="${m.d}"></label><label class="fup">${m.p?"غيّروا الصورة":"حطوا صورتكم هنا"}<input type="file" accept="image/*" data-fph="${k}"></label></div><p class="su" style="margin-top:14px">الذكرى والصورة محفوظة في هذا الجوال فقط، وتنمسح إذا مسحتوا بيانات المتصفح.</p><button type="button" class="fbtn" data-fa="mem">شوفوا كل الذكريات</button><p style="text-align:center"><button type="button" class="fln" data-fd="${k}">احذفوا هذي الذكرى</button></p>`
  :`<p class="su">كل واحد يلمس قلبه، ويصير المكان ذكرى</p><div class="fpads">${[["a","A"],["b","B"]].map(([w,t])=>`<button type="button" data-fs="${w}" aria-pressed="${!!m[w]}" aria-label="قلب ${nm(t)}"><span style="color:var(--h${w})">${FP("",t)}</span></button>`).join("")}</div>`}`;
  if(m.p&&!PHU[k])phLoad([k]).then(()=>{const e=$("#pbody .fst .im"),t=STK[STK.length-1];if(e&&PHU[k]&&t&&t[2]===k)e.style.backgroundImage=`url('${PHU[k]}')`;});}
+/* إدارة الذكريات: إضافة ذكرى لأي مكان بالبحث، أو حذف أكثر من ذكرى مرة وحدة */
+let MX=null,MQ=null;
+const memBar=n=>MX?`<div class="mbar"><p class="su" role="status">${MX.size?`اخترتوا ${MX.size} من ${n}`:"المسوا الذكريات اللي تبغون تحذفونها"}</p><button type="button" class="fbtn" data-mx="del"${MX.size?"":" disabled"}>احذفوا المحدد</button><button type="button" class="sec2" data-mx="off">رجوع بلا حذف</button></div>`
+ :`<div class="mbar"><button type="button" class="sec2" data-mx="add" aria-expanded="${MQ!==null}">${MQ===null?"أضيفوا ذكرى":"إخفاء البحث"}</button>${n?`<button type="button" class="sec2" data-mx="on">احذفوا ذكريات</button>`:""}</div>${MQ===null?"":`<div class="fkp"><label>وين كنتوا؟<input type="search" data-mq autocomplete="off" placeholder="اسم المدينة أو الدولة" value="${esc(MQ)}"></label></div><div id="mres"></div>`}`;
+const memNz=s=>s.replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").trim();
+function memFind(){const e=$("#mres");if(!e)return;const q=memNz(MQ||"");if(q.length<2){e.innerHTML="";return;}
+ const L=[];for(const c in REG)for(const r of REG[c]){const n=memNz(r.n);if(!mFull(r.k)&&(n.includes(q)||memNz(c).includes(q)))L.push([n.startsWith(q)?0:n.includes(q)?1:2,c,r]);}
+ L.sort((a,b)=>a[0]-b[0]);e.innerHTML=L.length?L.slice(0,12).map(([,c,r])=>`<div class="fone">${bg(regImg(r))}<span><b>${rN(r)}</b><small>${c}</small></span><button type="button" data-fm="${r.k}">أضيفوها</button></div>`).join("")+(L.length>12?`<p class="su">فيه نتائج أكثر، اكتبوا اسم المدينة</p>`:""):`<p class="su">ما لقينا مكان بهذا الاسم. جرّبوا اسم الدولة.</p>`;}
+function memDel(k){delete MEM[k];if(PHU[k]){URL.revokeObjectURL(PHU[k]);delete PHU[k];}dbDo("readwrite",x=>x.delete(k)).catch(()=>{});}
+document.addEventListener("click",e=>{const x=e.target.closest("[data-mx],[data-mk]");if(!x||x.disabled)return;const a=x.dataset.mx,y=$("#page").scrollTop;
+ if(x.dataset.mk){const k=x.dataset.mk;MX.has(k)?MX.delete(k):MX.add(k);}
+ else if(a==="add"){MQ=MQ===null?"":null;}else if(a==="on"){MX=new Set();MQ=null;}else if(a==="off")MX=null;
+ else{if(!confirm(MX.size===1?"تحذفون الذكرى وصورتها؟ ما ترجع بعد الحذف.":`تحذفون الذكريات المحددة (${MX.size}) وصورها؟ ما ترجع بعد الحذف.`))return;MX.forEach(memDel);mSave();MX=null;toast("انحذفت من ذكرياتكم");}
+ memPage();$("#page").scrollTop=y;const f=a==="add"&&MQ!==null?$("[data-mq]"):x.dataset.mk?$(`[data-mk="${x.dataset.mk}"]`):$("#pbody .mbar button:not(:disabled)");if(f)f.focus({preventScroll:true});});
+document.addEventListener("input",e=>{if(e.target.dataset&&"mq" in e.target.dataset){MQ=e.target.value;memFind();}});
+document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.fdt;if(k&&MEM[k]&&/^\d{4}-\d\d-\d\d$/.test(e.target.value)){MEM[k].d=e.target.value;mSave();const p=$("#pbody .su");if(p)p.textContent=dAr(MEM[k].d);}});
 function memPage(){const M=mAll(),CS=Object.keys(FK).filter(c=>c!=="@"&&REG[c]&&fOf(c).o),next=CS.flatMap(c=>fPlan(fOf(c)).filter(k=>!mFull(k)&&regOf(k)).map(k=>[c,k]));
  $("#ptitle").textContent=`ذكريات ${nm("A")} و${nm("B")}`;
- $("#pbody").innerHTML=(M.length?`<h3 class="ti">ذكرياتنا في ${plN(M.length)}</h3><p class="su">المسوا أي ذكرى تفتحونها</p><div class="fwl">${M.map(k=>{const r=regOf(k);return r?`<button type="button" data-fm="${k}"><div class="im" data-ph="${k}" style="background-image:url('${mImg(k)}')"></div>${FH("rd")}<b>${rN(r[2])}</b><small>${dAr(MEM[k].d)}</small>${MEM[k].t?`<small>${esc(MEM[k].t)}</small>`:""}</button>`:""}).join("")}</div>`
-  :`<div style="text-align:center;padding:10px 0 4px">${FH("xl")}</div><h3 class="ti" style="text-align:center">قلبين، وأماكن تجمعكم</h3><p class="su" style="text-align:center">كل واحد يختار 3 لحاله ويطلع المشترك. وإذا زرتوا المكان تحطون قلبيكم عليه، ويصير ذكرى هنا.</p>`)
+ $("#pbody").innerHTML=(M.length?`<h3 class="ti">ذكرياتنا في ${plN(M.length)}</h3>${memBar(M.length)}${MX?"":`<p class="su">المسوا أي ذكرى تفتحونها</p>`}<div class="fwl">${M.map(k=>{const r=regOf(k);return r?`<button type="button" ${MX?`data-mk="${k}" aria-pressed="${MX.has(k)}"`:`data-fm="${k}"`}><div class="im" data-ph="${k}" style="background-image:url('${mImg(k)}')"></div>${FH("rd")}<b>${rN(r[2])}</b><small>${dAr(MEM[k].d)}</small>${MEM[k].t?`<small>${esc(MEM[k].t)}</small>`:""}</button>`:""}).join("")}</div>`
+  :`<div style="text-align:center;padding:10px 0 4px">${FH("xl")}</div><h3 class="ti" style="text-align:center">قلبين، وأماكن تجمعكم</h3><p class="su" style="text-align:center">كل واحد يختار 3 لحاله ويطلع المشترك. وإذا زرتوا المكان تحطون قلبيكم عليه، ويصير ذكرى هنا.</p>${memBar(0)}`)
  +(next.length?`<h3 class="sec">أماكن تنتظركم</h3>${next.map(([c,k])=>{const r=regOf(k);return`<div class="fone">${bg(regImg(r[2]))}<span><b>${rN(r[2])}</b><small>${c}</small></span><button type="button" data-fm="${k}">وصلنا</button></div>`}).join("")}`:"")
  +fEntry("@")+CS.concat(Object.keys(FK).filter(c=>c!=="@"&&REG[c]&&!fOf(c).o&&fOf(c).A.length)).map(fEntry).join("");
- phLoad(M).then(()=>document.querySelectorAll("#pbody [data-ph]").forEach(e=>{if(PHU[e.dataset.ph])e.style.backgroundImage=`url('${PHU[e.dataset.ph]}')`;}));}
-function fState(s){const f=fOf(s),n=both(f).length;return f.A.length<3?(f.A.length?`كمّلوا اختيار ${nm("A")}`:`كل واحد يختار 3 لحاله، ويطلع المشترك`):f.B.length<3?`باقي اختيار ${nm("B")}`:!f.o?"النتيجة جاهزة، افتحوها سوا":n?`المشترك: ${both(f).map(k=>s==="@"?k:rN((regOf(k)||[0,0,{n:""}])[2])).join("، ")}`:"ما طلع مشترك، شوفوا اختيارات بعض";}
+ memFind();phLoad(M).then(()=>document.querySelectorAll("#pbody [data-ph]").forEach(e=>{if(PHU[e.dataset.ph])e.style.backgroundImage=`url('${PHU[e.dataset.ph]}')`;}));}
+function fState(s){const f=fOf(s),n=both(f).length;return f.A.length<3?(s==="@"&&!f.A.length?"حددوا شهر السفر، وتطلع الدول المناسبة":f.A.length?`كمّلوا اختيار ${nm("A")}`:`كل واحد يختار 3 لحاله، ويطلع المشترك`):f.B.length<3?`باقي اختيار ${nm("B")}`:!f.o?"النتيجة جاهزة، افتحوها سوا":n?`المشترك: ${both(f).map(k=>s==="@"?k:rN((regOf(k)||[0,0,{n:""}])[2])).join("، ")}`:"ما طلع مشترك، شوفوا اختيارات بعض";}
 const fEntry=s=>`<button type="button" class="fgo" data-fp="${s}">${FH()}<span>${s==="@"?"اختاروا الدولة سوا":`اختاروا مناطق ${s} سوا`}<small>${fState(s)}</small></span></button>`;
 /* ---- ربطها بالصفحات الموجودة ---- */
 const _stF=showTop;showTop=function(){const t=STK[STK.length-1],pg=$("#page"),mine=t&&["pick","stamp","mem"].includes(t[0]);pg.classList.toggle("prt",!!mine);
@@ -131,12 +170,12 @@ function fHome(){let e=$("#fhome");if(!e){e=document.createElement("button");e.t
  const n=mAll().length,f=fOf("@"),go=n&&f.o?"mem":"@";e.dataset.fp=go;e.style.display=MODE==="home"?"":"none";
  e.innerHTML=`${FH()}<span><b>${go==="mem"?`ذكرياتنا في ${plN(n)}`:"وين نروح؟ اختاروا سوا"}</b><span>${go==="mem"?"افتحوا ذكرياتكم":fState("@")}</span></span>`;}
 const _rF=render;render=function(){_rF();fHome();};
-function goPrints(){const go=()=>{openPage("mem","");setNav("mem");};if(STK.length){window.addEventListener("popstate",go,{once:true});closePages();}else go();}
+function goPrints(){MX=null;MQ=null;const go=()=>{openPage("mem","");setNav("mem");};if(STK.length){window.addEventListener("popstate",go,{once:true});closePages();}else go();}
 document.querySelector('#nav [data-v=map]').insertAdjacentHTML("afterend",`<button data-v="mem" onclick="goPrints()"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12M3 17l4-4 4 4 2-2 4 4"/></svg></i>ذكرياتنا</button>`);
 const buzz=n=>{try{navigator.userActivation&&navigator.userActivation.hasBeenActive&&navigator.vibrate&&navigator.vibrate(n)}catch(e){}};
 // اللمس بإصبعين معًا لا يولّد click للإصبع الثاني، فنعتمد pointerup للقلبين، وclick للوحة المفاتيح والقارئ الصوتي
 function padTap(b){const t=STK[STK.length-1];if(!t)return;buzz(20);
- if(b.dataset.fo){const i=+b.dataset.fo;FPD[i]=FPD[i]?0:1;b.setAttribute("aria-pressed",!!FPD[i]);if(FPD[0]&&FPD[1])setTimeout(()=>{if(STK[STK.length-1]!==t||!FPD[0]||!FPD[1])return;fOf(t[1]).o=1;fSave();FST[t[1]]="R";showTop();},380);return;}
+ if(b.dataset.fo){const i=+b.dataset.fo;FPD[i]=FPD[i]?0:1;b.setAttribute("aria-pressed",!!FPD[i]);if(FPD[0]&&FPD[1])setTimeout(()=>{if(STK[STK.length-1]!==t||!FPD[0]||!FPD[1])return;fOf(t[1]).o=1;fSave();FST[t[1]]="R";FREV=t[1];showTop();},380);return;}
  const k=t[2],w=b.dataset.fs,m=MEM[k]||(MEM[k]={c:t[1]});if(mFull(k))return;m[w]=m[w]?0:1;if(!m.a&&!m.b){delete MEM[k];mSave();stampPage(t[1],k);return;}
  if(m.a&&m.b&&!m.d){const d=new Date();m.d=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{});}
  mSave();b.setAttribute("aria-pressed",!!m[w]);if(m.d)setTimeout(()=>{if(STK[STK.length-1]===t){stampPage(t[1],k,1);$("#page").scrollTop=0;}},300);}
@@ -147,14 +186,18 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-fk],[data-
   b.setAttribute("aria-pressed",on);if(on)b.querySelector(".im").insertAdjacentHTML("afterend",FP("fpop",w));else b.querySelector(".fp").remove();
   const n=L.length,x=$("#pbody [data-fa=next]");$("#pbody .su").textContent=headT(w,n);x.disabled=n<3;x.textContent=nextT(w,n);return;}
  if(d.fp){d.fp==="mem"?goPrints():(delete FST[d.fp],openPage("pick",d.fp));return;}
- if(d.fm){const r=regOf(d.fm);if(r)openPage("stamp",r[0],d.fm);return;}
+ if(d.fm){const r=regOf(d.fm);if(b.closest("#mres"))MQ=null;if(r)openPage("stamp",r[0],d.fm);return;}
  if(d.fc){canPick(d.fc)&&both(fOf(s)).includes(d.fc)?(delete FST[d.fc],openPage("pick",d.fc)):openPage("country",d.fc);return;}
  if(d.fg){const g=fOf(s).g,i=g.indexOf(d.fg);i<0?g.push(d.fg):g.splice(i,1);fSave();const y=$("#page").scrollTop;pickPage(s);$("#page").scrollTop=y;const f=$(`#pbody [data-fg="${d.fg}"]`);if(f)f.focus({preventScroll:true});return;}
- if(d.fd){if(!confirm("تحذفون الذكرى وصورتها؟ ما ترجع بعد الحذف."))return;delete MEM[d.fd];mSave();if(PHU[d.fd]){URL.revokeObjectURL(PHU[d.fd]);delete PHU[d.fd];}dbDo("readwrite",x=>x.delete(d.fd)).catch(()=>{});showTop();return;}
+ if(d.fd){if(!confirm("تحذفون الذكرى وصورتها؟ ما ترجع بعد الحذف."))return;memDel(d.fd);mSave();showTop();return;}
  if(d.fa==="mem")return goPrints();if(d.fa==="plan")return fToPlan(s);
- if(d.fa==="reset"){if(!confirm("تمسحون اختياراتكم وتبدؤون من جديد؟"))return;FK[s]={A:[],B:[],g:[]};fSave();FST[s]="A";}
+ if(d.fa==="reset"){if(!confirm("تمسحون اختياراتكم وتبدؤون من جديد؟"))return;FK[s]={A:[],B:[],g:[]};fSave();FMS=null;FAL=false;FST[s]=s==="@"?"M":"A";}
+ else if(d.fa==="mgo"||d.fa==="mall"){fOf("@").m=d.fa==="mgo"?FMS.slice().sort((a,b)=>a-b):[];fSave();FMS=null;FAL=false;FST[s]="A";}
+ else if(d.fa==="M")FMS=null,FST[s]="M";else if(d.fa==="fal")FAL=!FAL;
  else if(d.fa==="edit")FST[s]="A";else if(d.fa==="next")FST[s]=fStage(s)==="A"?"cB":"cR";else FST[s]=d.fa;
  showTop();});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-fmo]");if(!b)return;const m=+b.dataset.fmo,i=FMS.indexOf(m);if(i>=0)FMS.splice(i,1);else{if(FMS.length===2)FMS.shift();FMS.push(m);}
+ const y=$("#page").scrollTop;pickPage("@");$("#page").scrollTop=y;const f=$(`#pbody [data-fmo="${m}"]`);if(f)f.focus({preventScroll:true});});
 document.addEventListener("input",e=>{const k=e.target.dataset&&e.target.dataset.fn;if(k&&MEM[k]){MEM[k].t=e.target.value;mSave();}});
 document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.fph,f=k&&e.target.files[0];if(f)phSave(k,f).then(()=>{const t=STK[STK.length-1];if(t&&t[0]==="stamp"&&t[2]===k)stampPage(t[1],k);});});
 {const m=document.querySelector("meta[name=theme-color]");if(m)m.content="#c2194b";}fHome();
