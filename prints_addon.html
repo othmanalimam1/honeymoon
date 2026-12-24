@@ -1,7 +1,7 @@
 <style>
 /* ===== القلبان (أزرق لموني وأحمر لتوتة): كل واحد يختار 3، يطلع المشترك، ثم تحطون قلبيكم على كل مكان تزورونه ===== */
 :root{--ha:#1747a6;--hb:#c9184a}
-#page.prt{--bg:#fff}#page.prt .ph2{background:#241b3a}
+#page.prt{--bg:#fff}#page.prt .ph2{background:var(--grad)}
 .fp{display:block;fill:currentColor;stroke:currentColor;stroke-width:5;stroke-linejoin:round;overflow:visible}
 .fp text{fill:#fff;stroke:none;font-weight:700}
 .fht{position:relative;display:inline-block;width:1em;height:.92em;vertical-align:middle;flex:none}.fht .fp{position:absolute;width:.58em;height:.52em;top:.2em;left:.21em;mix-blend-mode:multiply}
@@ -11,41 +11,47 @@
 .fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;margin:0 -10px}
 .fg button{position:relative;height:172px;padding:0;border:0;border-radius:6px;overflow:hidden;color:#fff;background:#fff;font:inherit;cursor:pointer;touch-action:manipulation}
 .fg .im{position:absolute;inset:0;background:var(--soft) center/cover no-repeat;transition:opacity .2s,filter .2s}
-.fg span{position:absolute;inset:auto 0 0;padding:42px 12px 9px;text-align:start;font-weight:600;font-size:16px;line-height:1.4;background:linear-gradient(transparent,#140d26e0);z-index:1}.fg small{display:block;font-size:13px;font-weight:400}
+.fg span{position:absolute;inset:auto 0 0;padding:42px 12px 9px;text-align:start;font-weight:600;font-size:16px;line-height:1.4;background:linear-gradient(transparent,#2a0a16e0);z-index:1}.fg small{display:block;font-size:13px;font-weight:400}
 .fg .fp{position:absolute;width:98px;height:88px;left:50%;top:26px;margin-left:-49px;transform:rotate(-8deg)}
 .fg [aria-pressed=true]{color:var(--p)}.fg [aria-pressed=true] .im{opacity:.2;filter:grayscale(1)}.fg [aria-pressed=true] span{background:none;color:var(--ink)}.fg [aria-pressed=true] small{visibility:hidden}
 .fbot{position:sticky;bottom:0;z-index:4;margin:0 -16px;padding:18px 16px 12px;background:linear-gradient(transparent,var(--bg) 34%)}
-.fbtn{display:block;width:100%;min-height:52px;border:0;border-radius:14px;background:#241b3a;color:#fff;font:inherit;font-weight:700;cursor:pointer}.fbtn:disabled{background:#dedbe6;color:#4d4660;cursor:default}
+.fbtn{display:block;width:100%;min-height:52px;border:0;border-radius:14px;background:var(--grad);color:#fff;font:inherit;font-weight:700;cursor:pointer}.fbtn:disabled{background:#f3dde2;color:#6b4450;cursor:default}
 .fln{min-height:44px;padding:0 8px;border:0;background:none;color:var(--ink);font:inherit;font-size:15px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .fcov{min-height:60vh;display:grid;align-content:center;justify-items:center;text-align:center;gap:14px;line-height:1.7}.fcov .fbtn{max-width:300px}.fcov p{margin:0}
 .fpads{display:flex;gap:26px;justify-content:center;padding:12px 0}.fpads button{width:126px;padding:4px 0;border:0;background:none;font:inherit;font-weight:700;color:var(--ink);cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none}
 .fpads .fp{width:108px;height:97px;margin:0 auto 10px;fill:transparent;transition:fill .18s;pointer-events:none}.fpads .fp text{fill:currentColor;transition:fill .18s}.fpads [aria-pressed=true] .fp{fill:currentColor}.fpads [aria-pressed=true] .fp text{fill:#fff}
 .fm{text-align:center;padding-bottom:22px}.fm .im,.fst .im{height:240px;border-radius:8px;background:var(--soft) center/cover no-repeat}.fm .fht{font-size:128px;margin-top:-62px;background:radial-gradient(#fff 56%,#fff0 71%)}.fm b{display:block;font-size:28px;font-weight:800;line-height:1.4}.fm .fbtn{margin-top:8px}
 .fone{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:center;padding:8px 0;line-height:1.55}.fone .im{width:58px;height:58px;border-radius:10px;background:var(--soft) center/cover no-repeat}.fone b{display:block}.fone small{font-size:14px;color:var(--mute)}
-.fone button{min-height:44px;padding:0 14px;border-radius:12px;border:2px solid #241b3a;background:#fff;color:#241b3a;font:inherit;font-size:14px;font-weight:700;cursor:pointer}.fone [aria-pressed=true]{background:#241b3a;color:#fff}
+.fone button{min-height:44px;padding:0 14px;border-radius:12px;border:2px solid var(--pri);background:#fff;color:var(--pri);font:inherit;font-size:14px;font-weight:700;cursor:pointer}.fone [aria-pressed=true]{background:var(--grad);color:#fff}
 .fst{position:relative}.fst .im{height:min(62vw,340px)}.fst .fht{position:absolute;left:8px;bottom:8px;font-size:118px}
-.fkp label{display:block;font-size:15px;line-height:1.9}.fkp input[type=text]{width:100%;min-height:48px;border:1.5px solid #857d99;border-radius:12px;padding:0 12px;font:inherit;background:#fff;color:var(--ink)}
-.fup{position:relative;display:inline-flex!important;align-items:center;min-height:48px;margin-top:8px;padding:0 16px;border:2px solid #241b3a;border-radius:12px;font-weight:700;cursor:pointer}.fup input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.fup:focus-within{outline:3px solid #1747a6;outline-offset:2px}
+.fkp label{display:block;font-size:15px;line-height:1.9}.fkp input[type=text]{width:100%;min-height:48px;border:1.5px solid #a8788a;border-radius:12px;padding:0 12px;font:inherit;background:#fff;color:var(--ink)}
+.fup{position:relative;display:inline-flex!important;align-items:center;min-height:48px;margin-top:8px;padding:0 16px;border:2px solid var(--pri);border-radius:12px;font-weight:700;cursor:pointer}.fup input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.fup:focus-within{outline:3px solid #36121f;outline-offset:2px}
 .fwl{columns:2;column-gap:12px}.fwl button{display:block;width:100%;margin:0 0 16px;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:start;break-inside:avoid;line-height:1.6;cursor:pointer}.fwl .im{height:172px;border-radius:6px;background:var(--soft) center/cover no-repeat}.fwl button:nth-child(3n+2) .im{height:120px}.fwl .fht{display:block;font-size:62px;margin:-30px 0 0;margin-inline-start:8px}.fwl b{display:block;font-size:18px}.fwl small{display:block;font-size:14px;overflow-wrap:anywhere}
 @media(min-width:700px){.fwl{columns:4}}
-#fhome{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;width:calc(100% - 32px);margin:0 16px 14px;padding:12px 14px;border:0;border-radius:14px;background:#efedf5;color:var(--ink);font:inherit;text-align:start;line-height:1.6;cursor:pointer}#fhome .fht{font-size:84px}#fhome b{display:block;font-size:18px;font-weight:800;line-height:1.5}#fhome span span{font-size:14px}body.srch #fhome{display:none}
-.fgo{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center;width:100%;margin:14px 0;padding:10px 14px;min-height:68px;border:1px solid #dcd8e6;border-radius:14px;background:#fff;color:var(--ink);font:inherit;font-weight:700;text-align:start;line-height:1.5;cursor:pointer}.fgo .fht{font-size:56px}.fgo small{display:block;font-weight:400;font-size:14px;color:var(--mute)}
+#fhome{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;width:calc(100% - 32px);margin:0 16px 14px;padding:12px 14px;border:0;border-radius:14px;background:var(--soft);color:var(--ink);font:inherit;text-align:start;line-height:1.6;cursor:pointer}#fhome .fht{font-size:84px}#fhome b{display:block;font-size:18px;font-weight:800;line-height:1.5}#fhome span span{font-size:14px}body.srch #fhome{display:none}
+.fgo{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center;width:100%;margin:14px 0;padding:10px 14px;min-height:68px;border:1px solid #f1cdd6;border-radius:14px;background:#fff;color:var(--ink);font:inherit;font-weight:700;text-align:start;line-height:1.5;cursor:pointer}.fgo .fht{font-size:56px}.fgo small{display:block;font-weight:400;font-size:14px;color:var(--mute)}
 @media(prefers-reduced-motion:no-preference){.fpop{animation:fpop .32s ease-in}@keyframes fpop{from{scale:1.8;opacity:0}}}
 #page.prt~#toast,body:has(#page.prt) #toast{bottom:152px}
-/* ===== هوية التطبيق على نفس التصميم: أبيض، حبر داكن، صور كبيرة والاسم عليها ===== */
-:root{--bg:#fff;--card:#fff;--ink:#241b3a;--mute:#5f5873;--pri:#241b3a;--acc:#c9184a;--soft:#efedf5;--grad:#241b3a}
+/* ===== ثيم «تذكرة سفر»: أحمر الشعار، وكل دولة تذكرة (صورة فوقها، وقسيمة مقصوصة تحتها) ===== */
+:root{--bg:#fff;--card:#fff;--ink:#36121f;--mute:#74505c;--pri:#b0164a;--acc:#b0164a;--soft:#fde6eb;--line:#f1cdd6;--grad:linear-gradient(100deg,#d81f58,#a80f3f)}
 body,button,input,select{font-family:Alexandria,Tajawal,"Segoe UI",Tahoma,sans-serif}
-:focus-visible{outline-color:#1747a6}
-#page{--bg:#f5f4f9;background:var(--bg)}
-header{background:#fff;color:var(--ink);padding:14px 16px 6px}header p{opacity:1;color:var(--mute)}header h1{font:700 29px/1.35 Marhey,Alexandria,sans-serif}header p{display:block!important;margin:0;font-size:14px;line-height:1.6;color:#b0164a!important}header img{width:58px;height:58px}
-.card,.pl-box,.day,.pc>div,.costs>div{box-shadow:none;border:1px solid #e3dfec}
-.hint{margin:0 16px 12px}#nav{box-shadow:none;border-color:#e3dfec}#when{box-shadow:none;background:#f5f4f9}
+:focus-visible{outline-color:#36121f}
+#page{--bg:#fff8f9;background:var(--bg)}
+header{background:var(--grad);color:#fff;padding:14px 16px 20px;margin-bottom:4px;-webkit-mask:radial-gradient(circle 6px at 50% 100%,#0000 97%,#000) 50% 0/20px 100%;mask:radial-gradient(circle 6px at 50% 100%,#0000 97%,#000) 50% 0/20px 100%}
+header h1{font:700 29px/1.35 Marhey,Alexandria,sans-serif}header p{display:block!important;margin:0;opacity:1;font-size:14px;line-height:1.6;color:#fff}header img{width:58px;height:58px;border-radius:14px;box-shadow:0 0 0 2px #ffffff80}
+.card,.pl-box,.day,.pc>div,.costs>div{box-shadow:none;border:1px solid var(--line)}
+.hint{margin:0 16px 12px}#nav{box-shadow:none;border-color:var(--line)}#when{box-shadow:none;background:#fff5f6;border:1px solid var(--line)}
 #when .ms{display:flex;overflow-x:auto;margin:0 -14px;padding:2px 14px;scrollbar-width:none}#when .ms button{flex:none;min-width:86px;min-height:52px}#when .ms button small{font-size:12px}
-#grid>.card{border:0;border-radius:8px;background:#241b3a;overflow:hidden}#grid>.card .ph{height:212px}
-#grid>.card .bd{position:absolute;inset:auto 0 0;padding:46px 12px 10px;color:#fff;background:linear-gradient(transparent,#140d26c7 48%,#140d26e6)}
-#grid>.card h3{color:#fff;font-size:21px;font-weight:800;line-height:1.35;margin:0}#grid>.card :is(.cnt,.fitx,small){color:#fff;font-size:13px}#grid>.card br,#grid>.card .tag~.cnt{display:none}
-#grid>.card .tag{display:block;margin:2px 0 0;padding:0;background:none;color:#fff;font-size:13px;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-@media(max-width:600px){#grid{gap:6px;padding:0 8px 16px}}
+/* قصّة التذكرة بين القلبين والكلام */
+#fhome,.fgo{--n:108px;border:0;background:var(--soft);-webkit-mask:radial-gradient(circle 9px at calc(100% - var(--n)) 0,#0000 96%,#000) top/100% 51% no-repeat,radial-gradient(circle 9px at calc(100% - var(--n)) 100%,#0000 96%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 9px at calc(100% - var(--n)) 0,#0000 96%,#000) top/100% 51% no-repeat,radial-gradient(circle 9px at calc(100% - var(--n)) 100%,#0000 96%,#000) bottom/100% 51% no-repeat}
+#fhome:focus-visible,.fgo:focus-visible{outline-offset:-4px}#fhome{gap:24px;grid-template-columns:82px 1fr}.fgo{--n:82px;gap:24px}
+#fhome>span:last-child,.fgo>span:last-child{position:relative}#fhome>span:last-child:before,.fgo>span:last-child:before{content:"";position:absolute;inset-block:4px;inset-inline-start:-12px;border-inline-start:2px dashed #e08aa3}
+#grid{gap:10px}#grid>:not(.card){grid-column:1/-1}#grid>.card{border-radius:12px;background:#fff;overflow:hidden}#grid>.card .ph{height:150px}
+#grid>.card .bd{position:relative;padding:9px 10px 11px;border-top:2px dashed #e08aa3;background:#fff}
+#grid>.card .bd:before,#grid>.card .bd:after{content:"";position:absolute;top:-9px;width:14px;height:14px;border:1px solid var(--line);border-radius:50%;background:var(--bg)}#grid>.card .bd:before{right:-8px}#grid>.card .bd:after{left:-8px}
+#grid>.card h3{color:var(--ink);font-size:18px;font-weight:800;line-height:1.4;margin:0}#grid>.card :is(.cnt,.fitx,small){font-size:13px}#grid>.card br,#grid>.card .tag~.cnt{display:none}
+#grid>.card .tag{display:block;margin:2px 0 0;padding:0;background:none;color:var(--mute);font-size:13px;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:600px){#grid{padding:0 14px 16px}}
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="fpdf"></defs></svg>
 <script>
@@ -112,9 +118,9 @@ function fState(s){const f=fOf(s),n=both(f).length;return f.A.length<3?(f.A.leng
 const fEntry=s=>`<button type="button" class="fgo" data-fp="${s}">${FH()}<span>${s==="@"?"اختاروا الدولة سوا":`اختاروا مناطق ${s} سوا`}<small>${fState(s)}</small></span></button>`;
 /* ---- ربطها بالصفحات الموجودة ---- */
 const _stF=showTop;showTop=function(){const t=STK[STK.length-1],pg=$("#page"),mine=t&&["pick","stamp","mem"].includes(t[0]);pg.classList.toggle("prt",!!mine);
- if(mine){["--pri","--grad","--soft"].forEach(k=>document.body.style.removeProperty(k));delete document.body.dataset.th;const m=document.querySelector("meta[name=theme-color]");if(m)m.content="#241b3a";
+ if(mine){["--pri","--grad","--soft"].forEach(k=>document.body.style.removeProperty(k));delete document.body.dataset.th;const m=document.querySelector("meta[name=theme-color]");if(m)m.content="#c2194b";
   pg.style.display="block";pg.scrollTop=0;t[0]==="pick"?pickPage(t[1]):t[0]==="stamp"?stampPage(t[1],t[2]):memPage();return;}
- _stF();if(!t){setNav(MODE==="fav"?"fav":$("#map").style.display==="block"?"map":"home");fHome();const m=document.querySelector("meta[name=theme-color]");if(m)m.content="#ffffff";}};
+ _stF();if(!t){setNav(MODE==="fav"?"fav":$("#map").style.display==="block"?"map":"home");fHome();const m=document.querySelector("meta[name=theme-color]");if(m)m.content="#c2194b";}};
 const _cpF=countryPage;countryPage=function(c){_cpF(c);if(!canPick(c))return;const g=$("#pbody .rgrid"),a=$("#pbody .mchips")||g;if(a)(a.closest(".tp")||a.parentElement).insertAdjacentHTML("afterbegin",fEntry(c));};
 const _dpF=detailPage;detailPage=function(f,t,n){_dpF(f,t,n);const s=STK[STK.length-1];if(!s||s[0]!=="region")return;const r=REG[s[1]][s[2]],p=$("#pbody .tp");if(!r||!p)return;const ok=mFull(r.k);
  p.insertAdjacentHTML("beforeend",`<button type="button" class="fgo" data-fm="${r.k}">${FH()}<span>${ok?"ذكراكم هنا":"وصلتوا؟ حطوا قلبيكم على المكان"}<small>${ok?dAr(MEM[r.k].d):"يصير ذكرى بتاريخها وصورتكم"}</small></span></button>`);};
@@ -148,6 +154,6 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-fk],[data-
  showTop();});
 document.addEventListener("input",e=>{const k=e.target.dataset&&e.target.dataset.fn;if(k&&MEM[k]){MEM[k].t=e.target.value;mSave();}});
 document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.fph,f=k&&e.target.files[0];if(f)phSave(k,f).then(()=>{const t=STK[STK.length-1];if(t&&t[0]==="stamp"&&t[2]===k)stampPage(t[1],k);});});
-{const m=document.querySelector("meta[name=theme-color]");if(m)m.content="#ffffff";}fHome();
+{const m=document.querySelector("meta[name=theme-color]");if(m)m.content="#c2194b";}fHome();
 $("#grid").after($(".hint"));if($("#offl"))$(".hint").after($("#offl")); // الصور أولًا، والتلميح وزر التحميل بعدها
 </script>
