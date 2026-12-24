@@ -1,0 +1,116 @@
+<style>
+/* ===== الوضع البسيط: صفحات مختصرة لتوتة، والوضع الكامل ما يتغير ===== */
+.smh{display:flex;align-items:center;justify-content:space-between}#smt{color:var(--pri);font-weight:700}
+#nav [data-v=wish]{display:none}
+.sm :is(.smh,.hint,#offl,#cats,#when,#whenre,#cmpchip,#smt,#fbtn,body>p.legend),.sm:not(.sma) .bar{display:none!important}
+.sm #nav :is([data-v=map],[data-v=cmp],[data-v=fav]){display:none}.sm #nav [data-v=wish]{display:flex}
+.sm:not(.sma) #grid>.card:nth-child(n+9){display:none}
+.smd{margin:18px 16px}.smd h2{margin:0 0 10px;font-size:20px;line-height:1.5}
+.smg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.smg button{min-height:56px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-size:16px;font-weight:700;cursor:pointer}.smg button[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}
+.smr{display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:center;width:100%;margin-top:10px;padding:0;border:0;background:none;color:var(--ink);font:inherit;line-height:1.6;text-align:start;cursor:pointer}.smr .im{height:88px;border-radius:12px;background:var(--soft) center/cover no-repeat}.smr b{display:block;font-size:17px}.smr small{display:block;font-size:14px;color:var(--mute)}.smr span span{display:block;font-size:15px}
+.smw{display:block;width:100%;min-height:48px;margin:12px 0 0;padding:0 14px;border:1px solid var(--pri);border-radius:12px;background:#fff;color:var(--pri);font:inherit;font-weight:700;cursor:pointer}
+#smend{margin:0 16px 20px;text-align:center}#smend .fln{margin-top:12px}
+.smi{height:230px;margin-bottom:12px;border-radius:14px;background:var(--soft) center/cover no-repeat}.smp{margin:0 0 12px;font-size:16px;line-height:1.8}
+.sml{list-style:none;margin:0;padding:0}.sml>li{display:grid;grid-template-columns:1fr 48px;gap:8px;align-items:start;padding:8px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.7}.sml>li[hidden]{display:none}.sml>li:first-child{border-top:0}.sml>li>:first-child{align-self:center;min-width:0}.sml small{display:block;font-size:14px;color:var(--mute)}
+.smx{width:48px;height:48px;padding:0;border:0;background:none;color:var(--pri);cursor:pointer;touch-action:manipulation}.smx svg,.smb svg{width:26px;height:24px;overflow:visible;fill:none;stroke:currentColor;stroke-width:8;vertical-align:middle}.smx[aria-pressed=true] svg,.smb[aria-pressed=true] svg{fill:currentColor}
+.smb{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;margin:0 0 20px;border:2px solid var(--pri);border-radius:14px;background:#fff;color:var(--pri);font:inherit;font-weight:700;cursor:pointer}.smb[aria-pressed=true]{background:var(--pri);color:#fff}
+.sml summary{min-height:44px;padding:8px 0;font-weight:700;cursor:pointer}.sml ol{list-style:none;margin:0;padding:0 0 6px}.sml ol li{display:grid;grid-template-columns:58px 1fr;gap:8px;padding:7px 0;font-size:15px}.sml ol b{color:var(--pri);font-size:14px}
+.smn{margin:4px 0 8px;padding:10px 12px;border-radius:12px;background:var(--soft);font-size:14px;line-height:1.7}
+.smk{margin:0;font-size:15px;line-height:1.7}.smk div{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line)}.smk div:first-child{border-top:0}.smk dt{color:var(--mute)}.smk dd{margin:0}
+.smq{margin:0 0 20px}.smq .smr{margin:0 0 4px}.rgrid.smc{grid-template-columns:1fr 1fr;gap:10px}.rgrid.smc .card{border-top:0}.rgrid.smc .ph{height:120px}.rgrid.smc .why{-webkit-line-clamp:2}
+</style>
+<script>
+/* ===== الوضع البسيط =====
+   rahhal_simple="1" يشغّله في هذا الجوال، والرابط ‎#simple يشغّله مباشرة. الأمنيات في rahhal_wish: [مفتاح المنطقة، النوع، النص]، والمستلمة في rahhal_wish_in.
+   يخفي أدوات التخطيط والمصادر والخرائط والأسعار، وتبقى التأشيرة والحلال والشهور والتنبيهات مختصرة، و«كل التفاصيل» يفتح الصفحة الكاملة. */
+if(location.hash==="#simple"){jset("rahhal_simple",1);history.replaceState(null,"",location.pathname+location.search);}
+const SM=(()=>{try{return localStorage.getItem("rahhal_simple")==="1"}catch(e){return false}})();
+window.addEventListener("hashchange",()=>{if(location.hash==="#simple")location.reload();});
+let WSH=jget("rahhal_wish",[]);
+const smHeart='<svg viewBox="0 0 100 90" aria-hidden="true"><use href="#fps"/></svg>',wHas=(k,t)=>WSH.some(w=>w[0]===k&&w[2]===t);
+const smX=(k,y,t)=>`<button type="button" class="smx" data-wk="${k}" data-wy="${y}" data-wt="${esc(t)}" aria-pressed="${wHas(k,t)}" aria-label="أبغى هذا: ${esc(t)}">${smHeart}</button>`;
+const smFav=n=>`<button type="button" class="smb" data-wf="${esc(n)}" aria-pressed="${FAV.has(n)}">${smHeart}<span>${FAV.has(n)?"في أمنياتي":"أبغى أروح هنا"}</span></button>`;
+/* ---- وش مزاجك؟ [المفتاح، السبب، اسم أوضح عند الحاجة]. الأسباب من محتوى المناطق، وكل ثلاث لمسة ---- */
+const MOOD={
+"بحر":[["tr_fethiye","بحيرة زرقاء، وماؤها هادي ودافي"],["indonesia_gili","تسبحون مع السلاحف، وبلا سيارات"],["mu_east","رمل أبيض طويل بين الأشجار","شرق موريشيوس"],["capetown","جبال على البحر، وبطاريق على الشاطئ"],["langkawi","منتجعات بين الغابة والبحر"],["id_lombok","شواطئ أهدأ من بالي، والحلال هو الأصل"],["batumi","كورنيش طويل على البحر الأسود"],["sc_ladigue","أكثر جزر سيشل استرخاءً","لاديغ"],["krabi","غروب بين صخور فوق البحر"]],
+"جبال وبرود":[["kazbegi","جبل ثلجي قدامكم وخيل الصباح"],["trabzon","ضباب وخضرة وبحيرة أوزنجول"],["interlaken","جبال وبحيرات في قلب الألب"],["id_bandung","مرتفعات خضراء وجو معتدل"],["at_zellamsee","بحيرة صافية بين الجبال"],["southafrica_drakensberg","جبال شاهقة وطبيعة واسعة"],["georgia_mestia","قرى وأبراج قديمة بين القمم"],["cameron","مزارع شاي على تلال خضراء"],["lucerne","جسر خشبي وبلدة على البحيرة"]],
+"دلال وهدوء":[["bali","مساج وحمّام ورد، ومدرجات أرز"],["tbilisi","حمّام كبريتي خاص لكم الاثنين"],["jo_deadsea","تطفون على الماء، ومنتجعات قريبة"],["za_kruger","نُزُل خاصة هادية وسط الطبيعة"],["turkey_pamukkale","مصاطب بيضاء ومياه دافية"],["om_jebelakhdar","عزلة جبلية، وجو أبرد من مسقط"],["ge_sighnaghi","بلدة صغيرة اسمها مدينة الحب"],["mv_baa","جزر هادية وماء صافي","أتول با"],["hu_heviz","بحيرة طبيعية ماؤها دافي","هيفيز"]],
+"مغامرة":[["cappadocia","منطاد وقت الشروق"],["za_kruger","سفاري في أشهر حدائق أفريقيا"],["indonesia_bromotenggersemerunationalpark","شروق فوق بركان بالجيب"],["jo_wadirum","تنامون تحت النجوم في الصحراء"],["georgia_martvili","قارب بين جدران الوادي"],["indonesia_labuanbajo","جزر وتنانين كومودو"],["tz_ngorongoro","حيوانات داخل فوهة كبيرة"],["southafrica_tsitsikamma","جسر معلّق فوق النهر"],["turkey_kas","غوص في مياه صافية"]]};
+// بعض الأسماء تبدأ باسم الدولة («المجر — إيغر»)، فنعرض ما بعده
+const smN=(r,c)=>{const p=r.n.split(" — ");return(p[0]===c&&p[1]?p[1]:p[0]).replace(/\s*\([^)]*\)/g,"");};
+let MDK="",MDN=0;
+const smRow=(r,l,n)=>`<button type="button" class="smr" onclick="openPage('region','${r[0]}',${r[1]})">${bg(regImg(r[2]))}<span><b>${n||smN(r[2],r[0])}</b><small>${r[0]}</small><span>${l}</span></span></button>`;
+function smMood(){const L=MDK?MOOD[MDK].map(m=>[regOf(m[0]),m[1],m[2]]).filter(m=>m[0]):[],P=[0,1,2].map(i=>L[(MDN+i)%L.length]).filter(Boolean);
+ $("#smmood").innerHTML=`<h2>وش مزاجك اليوم؟</h2><div class="smg" role="group" aria-label="المزاج">${Object.keys(MOOD).map(k=>`<button type="button" data-md="${k}" aria-pressed="${k===MDK}">${k}</button>`).join("")}</div><div role="status">${P.map(m=>smRow(...m)).join("")}</div>${P.length?'<button type="button" class="smw" data-md="+">وريني غيرها</button>':""}`;}
+/* ---- الصفحات المختصرة ---- */
+const smOk=t=>!/مسجد|مساجد|جوامع/.test(t),smTx=s=>String(s||"").replace(/^[^\p{L}\d]+/u,"").replace(/ والمساجد منتشرة/,""),smMon=b=>b&&b.length?b.map(m=>GM[m-1]).join("، "):"";
+function smFacts(c,d,best){const v=CV[c]||["",""],vs=VS[v[0]],h=halal(d);
+ const K=[["التأشيرة",vs?smTx(vs[0])+(v[1]?` · ${v[1]}`:"")+(v[2]?`<br>${v[2]}`:""):""],["الأكل الحلال",h?h.p===null&&!HL[d.n]?"ما عندنا نسبة مؤكدة، فاسألوا قبل الطلب":smTx(h.lvl):""],["أحلى الشهور",smMon(best)]].filter(x=>x[1]),nw=(XT[c]&&XT[c].news)||[];
+ return`<h3 class="sec">قبل ما تسافرون</h3><dl class="smk">${K.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl>${nw.length?`<details class="info"><summary>تنبيهات وأخبار للمسافر (${nw.length})</summary>${nw.map(n=>`<p class="smn">${n.t}${n.one?" (من مصدر واحد)":""}</p>`).join("")}</details>`:""}`;}
+const smFull='<button type="button" class="smw" data-smf>كل التفاصيل</button>';
+function smCountry(c){const R=REG[c],d=D.find(x=>x.c===c),p=RC[c]?RC[c].p.map(x=>x[0]):[],A=R.map((r,i)=>[r,i]).filter(([r])=>!p.includes(r.k)),n=p.length?4:6;
+ const best=[...new Set(D.filter(x=>x.c===c).flatMap(x=>x.best))].sort((a,b)=>a-b);
+ $("#ptitle").textContent=c;
+ $("#pbody").innerHTML=`<div class="smi" style="background-image:url('${cImg(c)}')"></div><p class="smp">${cLine(c)}</p>${smFav(c)}${RC[c]?rcBox(c):""}
+ <h3 class="sec">${p.length?"وفيها بعد":"أحلى المناطق"}</h3><div class="rgrid smc">${A.map(([r,i],j)=>`<div class="card" data-k="${esc(r.n)}" ${j>=n?"hidden":""} onclick="openPage('region','${c}',${i})"><div class="ph" style="background-image:url('${regImg(r)}')"></div><div class="bd"><h3>${smN(r,c)}</h3><div class="why">${(r.f||[]).filter(smOk)[0]||r.v||""}</div></div></div>`).join("")}</div>
+ ${A.length>n?`<button type="button" class="smw" data-smm>شوفي باقي المناطق (${A.length-n})</button>`:""}${smFacts(c,d,best.length<12?best:[])}${canPick(c)?`<div style="margin-top:18px">${fEntry(c)}</div>`:""}${smFull}`;}
+function smHotels(r){const seen=new Set(),A=[...(RES[r.k]||[]).map(h=>[h.n,h.a||"منتجع",4]),...(r.h||[]).map(h=>[h.n,smTx(TIER[h.tier]),h.tier])].filter(([n])=>!/camping|hostel|backpack/i.test(n)&&!seen.has(n)&&seen.add(n));
+ return A.sort((a,b)=>b[2]-a[2]).slice(0,3);}
+function smRegion(c,i){const r=REG[c][i],g=regData(r),k=r.k,f=(r.f||[]).filter(smOk).slice(0,4),H=smHotels(r),dy=[...(r.dy||[])].sort((a,b)=>!!a.x-!!b.x);
+ $("#ptitle").textContent=smN(r,c);
+ $("#pbody").innerHTML=`<div class="smi" style="background-image:url('${regImg(r)}')"></div><p class="smp">${r.v||""}</p>${smFav(r.n)}
+ ${f.length?`<h3 class="sec">وش الحلو فيها؟</h3><p class="srcn">المسي القلب على أي شي تبغينه، ويروح لأمنياتك.</p><ul class="sml">${f.map(t=>`<li><span>${t}</span>${smX(k,"f",t)}</li>`).join("")}</ul>`:""}
+ ${dy.length?`<h3 class="sec">يومنا هناك</h3><ul class="sml">${dy.map((d,j)=>`<li ${j>2?"hidden":""}><details><summary>${d.t}<small>${DYC[d.c]} · ${dyMon(d.m)}</small></summary><ol>${d.st.map(s=>`<li><b>${s.h}</b><span>${s.t}</span></li>`).join("")}</ol>${d.nt?`<p class="smn">${d.nt}</p>`:""}</details>${smX(k,"d",d.t)}</li>`).join("")}</ul>${dy.length>3?`<button type="button" class="smw" data-smm>شوفي باقي الأيام (${dy.length-3})</button>`:""}`:""}
+ ${H.length?`<h3 class="sec">وين نسكن؟</h3><ul class="sml">${H.map(([n,a])=>`<li><span><bdi>${n}</bdi><small>${a}</small></span>${smX(k,"h",n)}</li>`).join("")}</ul>`:""}
+ ${smFacts(c,D.find(x=>x.n===r.city&&x.c===c)||D.find(x=>x.c===c),g&&g.best)}${(r.con||[]).length?`<details class="info"><summary>أشياء تنتبهون لها</summary>${r.con.map(t=>`<p class="smn">${t}</p>`).join("")}</details>`:""}${smFull}`;}
+const _smTop=()=>STK[STK.length-1]||[];
+const _cpS=countryPage;countryPage=function(c){SM&&REG[c]&&!_smTop().full?smCountry(c):_cpS(c);};
+const _dpS=detailPage;detailPage=function(f,t,n){const s=_smTop();SM&&s[0]==="region"&&!s.full?smRegion(s[1],s[2]):_dpS(f,t,n);};
+/* ---- أمنيات توتة ---- */
+const wIn=()=>jget("rahhal_wish_in",null);
+function wGroups(W,F){const G=[],by=n=>{let g=G.find(x=>x.n===n);if(g)return g;const ri=regionByName(n),di=D.findIndex(d=>d.n===n);
+  if(ri){const r=REG[ri[0]][ri[1]];g={n,t:smN(r,ri[0]),c:ri[0],i:regImg(r),go:`openPage('region','${ri[0]}',${ri[1]})`,w:[]};}
+  else if(isCountry(n))g={n,t:n,c:"دولة",i:cImg(n),go:`openPage('country','${n}')`,w:[]};
+  else if(di>=0)g={n,t:n,c:D[di].c,i:(IMG[n]||[""])[0],go:`openPage('city',${di})`,w:[]};else return null;G.push(g);return g;};
+ F.forEach(n=>{const g=by(n);if(g)g.p=1;});W.forEach(w=>{const r=regOf(w[0]),g=r&&by(r[2].n);if(g)g.w.push(w);});return G;}
+const WY={f:"",d:"يوم: ",h:"سكن: "};
+function wishPage(src){const inn=src==="in",o=inn?wIn()||{w:[],f:[]}:{w:WSH,f:[...FAV]},G=wGroups(o.w,o.f);
+ $("#ptitle").textContent=inn?`أمنيات ${nm("B")}`:"أمنياتي";
+ $("#pbody").innerHTML=G.length?`<p class="su">${inn?`هذي الأشياء اللي تبغاها ${nm("B")}`:`كل شي حطيتي عليه قلب، ترسلينه ${nmTo("A")} بلمسة`}</p>${G.map(g=>`<section class="smq"><button type="button" class="smr" onclick="${g.go}">${bg(g.i)}<span><b>${g.t}</b><small>${g.c}</small></span></button>${g.w.length||(!inn&&g.p)?`<ul class="sml">${!inn&&g.p?`<li><span>أبغى أروح هنا</span><button type="button" class="smx" data-wf="${esc(g.n)}" aria-pressed="true" aria-label="شيلي ${esc(g.t)} من أمنياتي">${smHeart}</button></li>`:""}${g.w.map(w=>`<li><span>${WY[w[1]]||""}<bdi>${esc(w[2])}</bdi></span>${inn?"":smX(...w)}</li>`).join("")}</ul>`:""}</section>`).join("")}${inn?"":`<div class="fbot"><button type="button" class="fbtn" data-ws>أرسليها ${nmTo("A")}</button></div>`}`
+ :`<div class="fcov">${FH("xl")}<h3 class="ti">ما فيه أمنيات للحين</h3><p class="su">افتحي أي مكان، والمسي القلب على اللي يعجبك.</p><button type="button" class="fbtn" onclick="goHome()">شوفي الدول</button></div>`;}
+function goWish(src){const go=()=>openPage("wish",src||"me");if(STK.length){window.addEventListener("popstate",go,{once:true});closePages();}else go();}
+async function wSend(){const f=[...FAV],G=wGroups(WSH,f),url=location.origin+location.pathname+"#w="+await packShare({v:1,w:WSH,f});
+ const txt=`أمنيات ${nm("B")}\n`+G.map(g=>`• ${g.t}${g.w.length?": "+g.w.map(w=>w[2]).join("، "):""}`).join("\n");
+ if(navigator.share){try{await navigator.share({title:`أمنيات ${nm("B")}`,text:txt,url});return;}catch(e){if(e.name==="AbortError")return;}}
+ try{await navigator.clipboard.writeText(txt+"\n"+url);toast(`نسخنا الأمنيات، الصقيها ${nmTo("A")} في الواتساب`);}catch(e){prompt("انسخي الرابط وأرسليه:",url);}}
+async function wRecv(){const m=location.hash.match(/^#w=([zj][\w-]+)/);if(!m)return;let o;
+ try{o=await unpackShare(m[1]);}catch(e){toast("رابط الأمنيات ناقص. اطلب إرساله مرة ثانية");return;}
+ history.replaceState(null,"",location.pathname+location.search);
+ const w=(Array.isArray(o.w)?o.w:[]).filter(x=>Array.isArray(x)&&typeof x[2]==="string"&&x[2].length<300&&"fdh".includes(x[1])&&regOf(x[0])).slice(0,300),f=(Array.isArray(o.f)?o.f:[]).filter(n=>D.some(d=>d.n===n||d.c===n)||regionByName(n));
+ if(!w.length&&!f.length){toast("الرابط ما فيه أمنيات");return;}
+ jset("rahhal_wish_in",{w,f});goWish("in");}
+const _stS=showTop;showTop=function(){const t=_smTop();if(t[0]!=="wish")return _stS();
+ ["--pri","--grad","--soft"].forEach(k=>document.body.style.removeProperty(k));delete document.body.dataset.th;const m=$("meta[name=theme-color]");if(m)m.content="#c2194b";
+ const pg=$("#page");pg.classList.add("prt");pg.style.display="block";pg.scrollTop=0;setNav(SM?"wish":"fav");wishPage(t[1]);};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-md],[data-wk],[data-wf],[data-ws],[data-smf],[data-smm],[data-smo]");if(!b)return;const d=b.dataset;
+ if(d.md){if(d.md==="+")MDN+=3;else{MDK=d.md;MDN=0;}smMood();const f=$(`#smmood [data-md="${d.md}"]`);if(f)f.focus({preventScroll:true});return;}
+ if(d.smo!==undefined){if(d.smo==="all"){document.documentElement.classList.add("sma");b.remove();return;}
+  if(jset("rahhal_simple",+d.smo))location.reload();return;}
+ if(d.ws!==undefined)return void wSend();
+ if(d.smm!==undefined){const L=b.previousElementSibling,x=L.querySelector(":scope>[hidden]");L.querySelectorAll(":scope>[hidden]").forEach(y=>y.hidden=false);b.remove();const f=x&&x.querySelector("summary");if(f)f.focus({preventScroll:true});return;}
+ if(d.smf!==undefined){const s=[..._smTop()];s.full=1;STK.push(s);history.pushState({p:STK.length},"");showTop();return;}
+ const on=b.getAttribute("aria-pressed")!=="true";
+ if(d.wf){on?FAV.add(d.wf):FAV.delete(d.wf);saveFav();const s=b.querySelector("span");if(s)s.textContent=on?"في أمنياتي":"أبغى أروح هنا";}
+ else{WSH=on?[...WSH,[d.wk,d.wy,d.wt]]:WSH.filter(w=>!(w[0]===d.wk&&w[2]===d.wt));jset("rahhal_wish",WSH);}
+ b.setAttribute("aria-pressed",on);buzz(15);toast(on?"انضاف لأمنياتك":"انشال من أمنياتك");});
+/* ---- الربط بالواجهة ---- */
+const _rS=render;render=function(){_rS();const n=(wIn()||{w:[],f:[]}),b=$("#shbar");if(!SM&&MODE==="fav"&&b&&!FVR&&n.w.length+n.f.length)b.insertAdjacentHTML("afterbegin",`<button type="button" onclick="goWish('in')">أمنيات ${nm("B")}</button>`);};
+$("#nav [data-v=mem]").insertAdjacentHTML("beforebegin",`<button data-v="wish" onclick="goWish()"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/></svg></i>أمنياتي</button>`);
+$("#count").parentElement.classList.add("smh");
+$("#count").parentElement.insertAdjacentHTML("beforeend",'<button type="button" id="smt" class="fln" data-smo="1">الوضع البسيط</button>');
+if(SM){document.documentElement.classList.add("sm");cmpPick=()=>{};
+ $("header p").textContent=`أهلًا ${nm("B")}، وين نروح؟`;
+ $("#fhome").insertAdjacentHTML("beforebegin",'<section id="smmood" class="smd"></section>');smMood();
+ $("#grid").insertAdjacentHTML("afterend",`<div id="smend"><button type="button" class="smw" data-smo="all">شوفي كل الدول</button><button type="button" class="fln" data-smo="0">الوضع الكامل</button></div>`);}
+wRecv();window.addEventListener("hashchange",wRecv);
+</script>
